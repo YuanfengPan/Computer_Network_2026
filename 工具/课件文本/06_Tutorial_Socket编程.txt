@@ -1,0 +1,627 @@
+SOURCE: C:\Users\pyh\Desktop\2026秋\计算机网络\01-课件\Turorial_1(a)_Socket编程.pptx
+SLIDE_COUNT: 35
+
+===== SLIDE 1/35 =====
+计算机网络-2026年秋Socket编程入门
+授课教师：黄群
+huangqun@pku.edu.cn
+1
+
+===== SLIDE 2/35 =====
+创建一个网络应用
+由一个客户程序和一个服务器程序组成
+两个程序可以运行在不同的端系统上，并通过网络进行通信
+P2P架构的程序类似：每个程序既有客户端功能，又有服务器端功能
+Socket(套接字)：程序间调用网络发送/接收数据的接口
+目标：学习如何在程序中创建套接字，进行数据收发
+2
+Internet
+操作系统控制
+应用程序控制
+transport
+application
+physical
+link
+network
+process
+transport
+application
+physical
+link
+network
+process
+socket
+
+===== SLIDE 3/35 =====
+样例程序：回音服务
+客户程序从键盘读入一行字符（数据），发送给服务器
+服务器接收数据，然后将收到的数据回送给客户
+客户接收回送的数据，在屏幕上显示出来
+3
+
+===== SLIDE 4/35 =====
+应用编程接口：socket API
+Socket API于1981年在BSD UNIX 4.1中引入，此后成为编写因特网程序的标准接口
+应用需显式地创建、使用和释放套接字 
+采用客户-服务器模式：
+客户总是主动发起通信的一方，服务器始终在等待客户的服务请求到来
+应用可以通过socket API调用两种传输服务: 
+不可靠的数据报服务：由UDP协议实现
+可靠的字节流服务：由TCP协议实现
+4
+
+===== SLIDE 5/35 =====
+使用socket: 套接字描述符
+Linux系统中程序通过访问套接字描述符来进行套接字通信
+套接字描述符在类型上与文件描述符完全兼容
+在套接字描述符上的发送、接收数据的行为可以用文件读写调用完成
+read从描述符fd中读取(接收)长度为返回值的字节数至buf中
+write向描述符fd中写入(发送)buf中长度为返回值的字节数
+5
+#include <unistd.h>
+int read(int fd, void *buf, size_t count);
+int write(int fd, void *buf, size_t count);
+
+===== SLIDE 6/35 =====
+问题
+仅仅read与write函数还不够
+
+读写操作前，需要对套接字描述符进行设置
+特别是与网络相关信息进行关联
+如：
+网络通信类型（TCP、UDP）
+自身主机IP地址
+应用程序区分（当主机有多个网络应用）：设置端口
+通信对象
+6
+
+===== SLIDE 7/35 =====
+进程如何标识自己
+每个进程需要一个标识，以便其它进程能够找到它
+问题：可以用进程所在主机的地址来标识进程吗？
+回答：不能！因为同一个主机上可能运行着许多进程
+端口号（port number）：
+端口号被用来区分同一个主机上的不同进程
+因此，进程标识包括：
+主机地址 +与该进程关联的端口号
+7
+
+===== SLIDE 8/35 =====
+创建套接字：socket()
+客户或服务器调用socket()创建本地套接字，返回套接字描述符
+domain指明网络层地址家族，一般是“AF_xxx”形式的常量
+type指明传输层协议：
+SOCK_STREAM代表TCP字节流
+SOCK_DGRAM代表UDP数据报
+8
+#include <sys/socket.h>
+int socket(
+    int domain, /* AF_UNIX, AF_INET, etc. */
+    int type,  /* SOCK_STREAM, SOCK_DGRAM */
+    int protocol); /* usually zero */
+ /* Returns file descriptor or -1 on error (sets errno) */
+
+===== SLIDE 9/35 =====
+绑定套接字地址：bind()
+用来将服务器本地套接字地址sa与描述符socket_fd绑定
+提醒：地址 = 本地IP + 进程端口号
+通常在服务器端调用
+客户程序不需要调用bind()
+操作系统将为其在1024～50000之间分配一个端口号
+9
+#include <sys/socket.h>
+int bind(
+    int socket_fd,
+    const struct sockaddr *sa,
+    socklen_t sa_len);
+ /* Returns 0 if OK or -1 on error (sets errno) */
+参数：套接字描述符
+参数：存储地址的数据结构
+参数：地址数据结构的长度
+
+===== SLIDE 10/35 =====
+绑定套接字地址：通用地址
+所有Socket API函数都用 struct sockaddr 作为参数
+struct sockaddr是通用的套接字地址结构，是其他地址结构的“虚父类”
+调用时为防止编译错误需要做强制类型转换
+sa_family是2字节的地址家族，一般是“AF_xxx”形式的常量，常用地址类
+UNIX域套接字(本地进程间通信，比管道效率高)
+IPv4
+IPv6
+10
+struct 
+sockaddr{            /* struct to hold an address*/
+   u_short sa_family;        /*type of address，2 bytes*/
+   char    sa_data[14];      /*value of address，14 bytes*/
+}
+[NOTES]
+第三条可以参见后续代码
+[/NOTES]
+
+===== SLIDE 11/35 =====
+绑定套接字地址：IPv4地址
+struct sockaddr_in是专门描述IPv4套接字地址的结构，可以当作struct sockaddr的一个“子类”
+sin_family：AF_INET(IPv4)，编程时实际使用的地址类型
+sin_port：存放端口号(按照网络字节序存储)
+sin_addr：存放32位IP地址(无符号整数)
+sin_zero：为与sockaddr大小兼容而保留的空字节
+11
+struct sockaddr_in {  //struct to hold an address
+    sa_family_t sin_family;  //always AF_INET，2 bytes
+    in_port_t sin_port;  //protocol port number: uint16_t, 2 bytes
+    struct in_addr sin_addr; //IP address, 4 bytes
+    char sin_zero[8];        //unused(set to zero), 8 bytes
+}; 
+struct in_addr {
+    in_addr_t s_addr; //IPv4 address (uint32_t)
+};
+
+===== SLIDE 12/35 =====
+struct sockaddr 与 struct sockaddr_in
+struct sockaddr 可以看作是 struct sockaddr_in 的“父类”
+Linux系统（包括socket API)使用 struct sockaddr
+优点：无论何种类型的网络地址，都能统一处理，简化了操作系统实现
+缺点：sa_data是一个14字节的二进制数组，用户不好设置
+用户：
+使用 struct sockaddr_in 进行初始化（更结构化）
+调用socket API时，强制转换为 struct sockaddr （统一接口）
+12
+初始化
+调用：强制转换
+
+===== SLIDE 13/35 =====
+关闭套接字：close()
+客户和服务器调用close()关闭一个套接字
+当实参fd为TCP套接字描述符时：
+调用close()会引起本地进程向远程进程发送关闭连接的消息
+连接关闭后释放资源
+当实参fd为UDP套接字描述符时：
+调用close()会引起为此描述符分配的资源被内核释放
+13
+#include <unistd.h>
+
+int close(int fd);
+ /* Returns 0 if OK or -1 on error */
+
+===== SLIDE 14/35 =====
+UDP与TCP的Socket API
+设置完fd，就可以利用fd进行传输数据
+
+UDP：无连接，可以直接用fd收发数据，无需建立连接
+发送函数 sendto，接收函数 recvfrom
+fd可以被bind绑定到某个“本机IP+端口”组成的地址，也可以没有绑定（系统分配端口）
+无论是否绑定，都可以对fd调用sendto和/或recvfrom
+sendto时，直接在参数里指定目标，不用管目标是否接受数据（无连接）
+recvfrom时，直接接收数据
+
+TCP：面向连接，在收发数据前，还需要建立连接（收发完成后，也需要关闭）
+具体见后面内容
+14
+
+===== SLIDE 15/35 =====
+UDP的发送与接收函数
+客户或服务器调用sendto()发送数据：
+数据在buff中，长度为nbytes字节
+对方通信进程的地址在to中
+15
+#include <sys/socket.h>
+ssize_t sendto(
+        int socket_fd,
+        const void *buff,
+        size_t nbytes,
+        int flags, /* usually 0 */
+        const struct sockaddr *to, 
+        socklen_t *addrlen,
+        );
+/*Return number of bytes written if OK or -1 on error*/
+客户或服务器调用recvfrom()接收数据：
+收到的数据放在buff中
+对方通信进程的地址在from中
+#include <sys/socket.h>
+ssize_t recvfrom(
+        int socket_fd,
+        void *buff,
+        size_t nbytes,
+        int flags, /* usually 0*/
+        struct sockaddr *from, 
+        socklen_t *addrlen,
+        );
+/*Return number of bytes read if OK or -1 on error*/
+
+===== SLIDE 16/35 =====
+UDP的发送与接收函数
+客户或服务器调用sendto()发送数据：
+数据在buff中，长度为nbytes字节
+对方通信进程的地址在to中
+16
+#include <sys/socket.h>
+ssize_t sendto(
+        int socket_fd,
+        const void *buff,
+        size_t nbytes,
+        int flags, /* usually 0 */
+        const struct sockaddr *to, 
+        socklen_t *addrlen,
+        );
+/*Return number of bytes written if OK or -1 on error*/
+客户或服务器调用recvfrom()接收数据：
+收到的数据放在buff中
+对方通信进程的地址在from中
+#include <sys/socket.h>
+ssize_t recvfrom(
+        int socket_fd,
+        void *buff,
+        size_t nbytes,
+        int flags, /* usually 0*/
+        struct sockaddr *from, 
+        socklen_t *addrlen,
+        );
+/*Return number of bytes read if OK or -1 on error*/
+返回值：本次调用实际发送/接收的字节数
+
+可能小于参数里的字节数（如：截断、中断）
+需要多次调用，确保完成
+
+===== SLIDE 17/35 =====
+基于UDP的套接字通信流程
+17
+socket
+write
+close
+recvfrom
+/sendto
+recvfrom收到的消息可以来自不同的客户端；
+sendto即为一次服务，返回后继续为下个客户端服务
+客户端
+服务端
+read
+EOF
+request
+reply
+输出至
+显示器
+或其他
+外设
+socket
+bind
+sendto/
+recvfrom
+While(true)
+[NOTES]
+客户端的EOF代表用户在键盘输入Ctrl+D，对套接字调用了close
+
+服务端对客户端提供先来先服务
+
+无连接服务不需要监听、建立连接，只需要bind绑定本地服务地址
+[/NOTES]
+
+===== SLIDE 18/35 =====
+UDP回音服务器代码：main
+18
+1 int main(int argc, char **argv){
+2    char mesg[MAXLINE];
+3    int sockfd, n, len;
+4    struct sockaddr_in cliaddr, servaddr;
+5    
+6    sockfd = socket(AF_INET, SOCK_DGRAM, 0);
+7    bzero(&servaddr, sizeof(servaddr));
+8    servaddr.sin_family = AF_INET;
+9    servaddr.sin_addr.s_addr = htonl(INADDR_ANY);
+10   servaddr.sin_port = htons(SERV_PORT);  // predefined SERV_PORT 8000
+11   
+12   bind(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));
+13    
+14   for ( ; ; ) {
+15      len = sizeof(cliaddr);
+16      n = recvfrom(sockfd, mesg, MAXLINE, 0, cliaddr, &len);
+17      sendto(sockfd, mesg, n, 0, cliaddr, len); 
+18   }
+19 }
+[NOTES]
+第6行 AF_INET指IPv4协议地址，SOCK_DGRAM指传输层UPP协议
+第7行 bzero用来初始化地址结构体
+第9、10行 htonl和htons分别用来将IP地址和端口号转化为网络字节序；INADDR_ANY指多接口服务器的任意一个网卡的IP地址
+第16行 收到从客户端(地址信息在cliaddr中)发来的消息
+第17行 将消息返回客户端
+注意：本代码没有考虑出错处理
+[/NOTES]
+
+===== SLIDE 19/35 =====
+UDP回音客户端代码：Part 1
+19
+1 int main(int argc, char **argv){
+2    int sockfd, n;
+3    struct sockaddr_in servaddr;
+4    char sendline[MAXLINE], recvline[MAXLINE + 1]; 5    if (argc != 2){
+    fprintf(stderr, %s\n, "usage: echoCli <IPaddress>");
+    exit(EXIT_FAILURE);
+8     }
+9     sockfd = socket(AF_INET, SOCK_DGRAM, 0);
+10    bzero(&servaddr, sizeof(servaddr));
+11   servaddr.sin_family = AF_INET; 
+12   inet_pton(AF_INET, argv[1], &servaddr.sin_addr);
+13   servaddr.sin_port = htons(SERV_PORT);
+
+===== SLIDE 20/35 =====
+UDP回音客户端代码：Part 2
+20
+14  while (fgets(sendline, MAXLINE, stdin) != NULL) {  
+15     sendto(sockfd, sendline, strlen(sendline), 0, 
+                   (struct sockaddr *)servaddr, sizeof(servaddr));
+16      n = recvfrom(sockfd, recvline, MAXLINE, 0, NULL, NULL); 
+17     recvline[n] = 0;
+18     fputs(recvline, stdout);
+19    } 
+20   exit(0);
+21 }
+sendto自动给sockfd分配端口，可以调用getsockname查看
+[NOTES]
+第14行从标准输入流得到1行输入
+第15行将用户一行输入发送至服务端
+第16行收到服务端的回音，无需显式说明服务器地址
+第18行将服务器的消息显示在标准输出上
+[/NOTES]
+
+===== SLIDE 21/35 =====
+Warning：样例代码没有考虑sendto与recvfrom返回值
+21
+
+===== SLIDE 22/35 =====
+TCP套接字：面向连接
+使用TCP套接字编程时，需要建立连接
+可将TCP连接想像成一对套接字之间的一条封闭管道：
+发送端TCP将要发送的字节序列从管道的一端（套接字）送入
+接收端TCP从管道的另一端（套接字）取出字节序列
+在管道中传输的字节不丢失，并保持顺序
+22
+process
+TCP with
+buffers,
+variables
+socket
+由应用开发者控制
+由操作系统控制
+主机
+process
+TCP with
+buffers,
+variables
+socket
+由应用开发者控制
+由操作系统控制
+主机
+internet
+
+===== SLIDE 23/35 =====
+服务器端：监听新连接请求
+服务器进程维护多个套接字，包括1个监听套接字+多个连接套接字
+每个连接套接字对应一个连接
+过程
+服务器进程在监听套接字上等待客户的连接请求
+客户端调用connect()向监听套接字发起连接请求
+服务器收到连接请求后，系统自动创建一个临时套接字（称连接套接字），与客户进程通信
+监听套接字上可以继续等待：
+若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户（并发模式）
+也可以使用原服务进程处理所有连接套接字（循环模式）
+该客户服务结束后，关闭连接
+23
+
+===== SLIDE 24/35 =====
+建立连接：connect()
+客户端调用connect向服务器发起建立连接的请求
+服务器的IP地址和端口信息在servaddr中
+24
+#include <sys/socket.h>
+int connect(
+    int socket_fd, 
+    const struct sockaddr *servaddr, /* server address */
+    socklen_t *addrlen); /* address struct length */
+ /* Returns 0 or -1 on error */
+
+===== SLIDE 25/35 =====
+TCP服务器监听套接字：listen()
+将主动套接字转变为被动套接字，进入监听状态
+backlog设定了监听队列长度
+25
+#include <sys/socket.h>
+int listen(
+    int socket_fd;
+    int backlog;) //maximum connection queue length
+ /* Returns 0 if OK or -1 on error */
+
+===== SLIDE 26/35 =====
+TCP套接字接收连接请求：accept()
+服务端从已建立连接的队列中出队列一个客户端
+返回值是用来和客户端交换数据的临时套接字描述符
+需要在通信完毕后调用close关闭
+客户端的IP地址和端口记录在cliaddr中
+26
+#include <sys/socket.h>
+int accept(
+    int socket_fd, 
+    struct sockaddre *cliaddr,  /* client address */
+    socklen_t *addrlen); /* address struct length */
+ /* Returns file descriptor or -1 on error */
+
+===== SLIDE 27/35 =====
+基于TCP的套接字通信流程
+27
+socket
+socket
+connect
+bind
+listen
+accept
+write
+write
+/read
+close
+read
+/write
+close
+同时输出至标准输出
+结束服务，继续为下个客户端服务
+while(true)
+客户端
+服务端
+EOF
+read
+EOF
+[NOTES]
+客户端的EOF代表用户已在键盘按下Ctrl + D，可以对数据通信套接字调用close
+服务端的EOF代表客户端已不再需要服务，可以调用close关闭套接字
+
+accept及其后续流程处于while(true)的死循环中，对客户端提供先来先服务
+[/NOTES]
+
+===== SLIDE 28/35 =====
+TCP回音服务端代码：main
+28
+1 int main(int argc, char **argv){
+2    int listenfd, connfd;
+3    socklen_t clilen;
+4    struct sockaddr_in cliaddr, servaddr;
+5    
+6    listenfd = socket(AF_INET, SOCK_STREAM, 0);
+7    bzero(&servaddr, sizeof(servaddr));
+8    servaddr.sin_family = AF_INET;
+9    servaddr.sin_addr.s_addr = htonl(INADDR_ANY);
+10   servaddr.sin_port = htons(SERV_PORT);
+11   bind(listenfd, (struct sockaddr *) &servaddr, sizeof(servaddr));
+12   listen(listenfd, LISTENQ);
+13    
+14   for ( ; ; ) {
+15      clilen = sizeof(cliaddr);
+16      connfd = accept(listenfd, (struct sockaddr *) &cliaddr, &clilen);
+17      str_echo(connfd); /* process the request */
+18   }
+19 }
+临时套接字描述符
+注意：只是分配新的描述符，但不分配端口
+监听的套接字描述符
+[NOTES]
+第2行 listenfd是监听套接字，connfd是与客户端数据通信的套接字
+第6行 AF_INET指IPv4协议地址，SOCK_STREAM指传输层TCP协议
+第7行 bzero用来初始化地址结构体
+第9、10行 htonl和htons分别用来将IP地址和端口号转化为网络字节序；INADDR_ANY指多接口服务器的任意一个网卡的IP地址
+第16行 从已建立连接的客户端队列中返回一个客户端，返回数据通信套接字，在这个套接字上为这个客户端提供回音服务
+第17行 str_echo用来实现回音服务
+注意：本代码没有考虑出错处理
+[/NOTES]
+
+===== SLIDE 29/35 =====
+服务端通过sockfd提供回音服务
+29
+1 void str_echo(int sockfd)
+2 {
+3    ssize_t     n;
+4    char        buf[MAXLINE];
+56 again:
+7     while ( (n = read(sockfd, buf, MAXLINE)) > 0)
+8         write(sockfd, buf, n);9     if (n < 0 && errno == EINTR)
+10       goto again; //soft interrupt, try again
+11    else if (n < 0){
+12        perror(“fail to read");
+13         exit(EXIT_FAILURE);
+14 }
+[NOTES]
+第7、8行 主循环主要流程是
+     从套接字读一行，然后将读来的数据从同一套接字发送出去
+第9行 出错处理需要考虑read调用时被信号中断的可能
+所以要检查errno是否等于EINTR
+[/NOTES]
+
+===== SLIDE 30/35 =====
+回音客户端代码：main
+30
+1 int main(int argc, char **argv){
+2     int sockfd;
+3     struct sockaddr_in servaddr;
+45     if (argc != 2){
+6           fprintf(stderr, %s\n, "usage: echoCli <IPaddress>");
+7           exit(EXIT_FAILURE);
+8     }
+9     sockfd = socket(AF_INET, SOCK_STREAM, 0);
+1011    bzero(&servaddr, sizeof(servaddr));
+12    servaddr.sin_family = AF_INET;
+13    servaddr.sin_port = htons(SERV_PORT);
+14    inet_pton(AF_INET, argv[1], &servaddr.sin_addr);
+15    connect(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));
+16    str_cli(stdin, sockfd);   
+17    exit(EXIT_SUCCESSFUL);
+18  }
+[NOTES]
+第14行 inet_pton将点分十进制IP地址转化为32位无符号整数存入servaddr的数据成员sin_addr
+第15行 connect调用成功返回后
+        str_cli将标准输入的输入字节流按行通过sockfd发送至服务端，接收回音后显示在标准输出上
+[/NOTES]
+
+===== SLIDE 31/35 =====
+客户端通过sockfd获得回音服务
+31
+1 void str_cli(FILE *fp, int sockfd)
+2 {
+3     char sendline[MAXLINE], recvline[MAXLINE];
+4 5     while (fgets(sendline, MAXLINE, fp) != NULL) {
+6         write(sockfd, sendline, strlen(sendline));
+7        
+8         if (read(sockfd, recvline, MAXLINE) == 0){
+9             fprintf(stderr, %s\n, “server terminated prematurely”);
+10            exit(EXIT_FAILURE); 
+11        }
+12        fputs(recvline, stdout);
+13      }
+14 }
+[NOTES]
+第5行 每次循环从文件流指针fp读取一行存至sendline
+第6行 将sendline的内容发送至套接字(服务端)
+
+第8行 read等待服务端返回的回音，正常情况下返回值一定大于0
+第12行将服务器的回音显示在标准输出上，完成一次循环
+[/NOTES]
+
+===== SLIDE 32/35 =====
+Warning：read与write的返回实际接收/发送字节数（可能小于期望值）
+32
+
+===== SLIDE 33/35 =====
+比较：bind, listen, accept
+bind声明对某个端口（如HTTP对80端口）的占用
+通过绑定监听描述符
+listen：监听某个端口上是否有连接请求
+该端口必须首先被声明占用
+对于连接请求，放入队列
+accept
+从队列取出连接请求，如果决定接受，则为该连接分配新的描述符fd
+多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号
+系统内部用“源IP地址，源端口号，目的IP地址，目的端口号”区分连接
+因此，即使多个连接共用服务器端口号，也能区分
+即使原先监听描述符被提前关闭，也不影响已经建立的连接
+33
+
+===== SLIDE 34/35 =====
+比较：read/write, send/recv, sendto/recvfrom
+read/write: 与文件操作统一接口
+
+send/recv: 针对网络程序，加入第四个参数进行控制
+
+int recv(int sockfd,void *buf,int len,int flags);int send(int sockfd,void *buf,int len,int flags);
+
+sendto/recvfrom: UDP使用
+UDP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源
+34
+
+===== SLIDE 35/35 =====
+总结
+Socket编程：通过套接字描述符fd进行收发数据
+套接字描述符的创建、地址绑定
+UDP：收发数据
+TCP：连接建立、接收连接、收发数据
+阅读：教材 2.7
+在线手册：Linux man pages (die.net)
+更复杂的socket编程
+阻塞 / 非阻塞
+I/O多路复用：同时处理多个套接字描述符（select, poll, epoll…）
+多线程并行处理多个连接（pthread）
+阅读：《UNIX网络编程》
+35
