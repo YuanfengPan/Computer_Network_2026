@@ -182,7 +182,7 @@ export const questions: Question[] = [
     kind: 'diagram',
     examTag: '重点',
     boundState: 'l12-forwarded',
-    stem: '在默认转发场景下，把演示走到分组已从输出端口发出。相对进入路由器之前，IP 首部中哪一项被改写了？',
+    stem: '在默认转发场景下，把演示走到分组已到达输出端口。相对进入路由器之前，IP 首部中哪一项被改写了？',
     explanation: '课件写明：转发前后链路层封装更新，IP 首部 TTL 减 1，首部校验和更新。',
     source: { ...source, pages: '约第 19 页' },
     inner: {
