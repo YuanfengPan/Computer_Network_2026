@@ -1,0 +1,160 @@
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #f5f7fa;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.course-shell {
+  min-height: 100vh;
+}
+
+.course-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-inline: 16px;
+  background: #0f3d68;
+}
+
+.course-header-title {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.course-header-title a {
+  color: inherit;
+}
+
+.course-sider {
+  overflow: auto;
+  border-inline-end: 1px solid #f0f0f0;
+}
+
+.course-content {
+  min-width: 0;
+  padding: 16px;
+}
+
+.course-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.course-page h1,
+.course-page h2,
+.course-page h3 {
+  overflow-wrap: anywhere;
+}
+
+.layer-map {
+  width: 100%;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.layer-map svg {
+  display: block;
+  min-width: 640px;
+  width: 100%;
+  height: auto;
+}
+
+.player-shell {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.player-canvas {
+  overflow-x: auto;
+  min-height: 180px;
+  border: 1px dashed #d9d9d9;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.player-canvas-stage {
+  min-width: 720px;
+  padding: 12px;
+}
+
+.player-canvas-stage svg {
+  display: block;
+  width: 720px;
+  max-width: none;
+  height: auto;
+  font-size: 14px;
+}
+
+.player-caption,
+.player-clock {
+  margin-top: 12px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.player-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.player-controls .ant-btn {
+  min-width: 88px;
+  min-height: 40px;
+  font-size: 15px;
+}
+
+.player-params,
+.player-events {
+  margin-top: 12px;
+}
+
+.player-params-body {
+  margin-top: 8px;
+}
+
+.player-event-list {
+  margin-top: 8px;
+  max-height: 180px;
+  overflow: auto;
+}
+
+@media (max-width: 767px) {
+  .course-header-title {
+    font-size: 15px;
+    white-space: normal;
+  }
+
+  .course-content {
+    padding: 12px;
+  }
+
+  .layer-map svg {
+    min-width: 560px;
+  }
+
+  .player-shell {
+    padding: 12px;
+  }
+
+  .player-controls .ant-btn {
+    flex: 1 1 96px;
+  }
+}
