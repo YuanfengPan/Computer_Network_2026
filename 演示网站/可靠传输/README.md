@@ -21,6 +21,8 @@ npm run build
 npm run preview
 ```
 
+`npm run build` 的资源路径按 GitHub Pages 项目站点设置为 `/Computer_Network_2026/`。本地预览请打开 `http://localhost:4173/Computer_Network_2026/`。开发服务器仍使用站点根路径。
+
 ## 演示内容
 
 - 不可靠信道：比特差错、丢包、乱序
