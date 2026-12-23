@@ -1,0 +1,58 @@
+.l21-page .l21-demo-note {
+  margin: 0 0 8px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.l21-page .player-canvas-stage {
+  min-width: 960px;
+}
+
+.l21-page .player-canvas-stage svg {
+  width: 960px;
+}
+
+.l21-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  max-width: 100%;
+}
+
+.l21-practice {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.l21-practice .ant-btn {
+  min-height: 40px;
+}
+
+.l21-practice .ant-radio-wrapper,
+.l21-practice .ant-checkbox-wrapper {
+  display: flex;
+  align-items: flex-start;
+  white-space: normal;
+  margin-inline-end: 0;
+  line-height: 1.5;
+}
+
+.l21-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.l21-question + .l21-question {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 16px;
+}
+
+@media (max-width: 767px) {
+  .l21-practice {
+    padding: 12px;
+  }
+}
