@@ -1,5 +1,2 @@
-import { LecturePlaceholder } from '../createPlaceholder'
-
-export default function Lecture02Page() {
-  return <LecturePlaceholder id="02" />
-}
+export { lecture02Questions } from './questions'
+export { default } from './LecturePage'
