@@ -1,0 +1,40 @@
+.lecture-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lecture-panel,
+.practice-card {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.lecture-svg-label {
+  font-size: 14px;
+  fill: #102a43;
+}
+
+.lecture-svg-small {
+  font-size: 13px;
+  fill: #243b53;
+}
+
+.practice-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.order-row span {
+  flex: 1;
+}
