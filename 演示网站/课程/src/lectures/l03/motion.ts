@@ -27,3 +27,29 @@ export function flightX(
 export function arrived(timeMs: number, atMs: number): boolean {
   return timeMs >= atMs
 }
+
+export function estimateLabelWidth(text: string, fontSize: number): number {
+  let width = 0
+  for (const ch of text) width += ch.charCodeAt(0) > 0xff ? fontSize : fontSize * 0.58
+  return width
+}
+
+export function wrapSvgLabel(text: string, maxWidth: number, fontSize: number): string[] {
+  const tokens = text.match(/[A-Za-z0-9./:_=-]+|./gs) ?? []
+  const lines: string[] = []
+  let line = ''
+  let width = 0
+  for (const token of tokens) {
+    const next = estimateLabelWidth(token, fontSize)
+    if (line && width + next > maxWidth) {
+      lines.push(line.trimEnd())
+      line = token.trimStart()
+      width = estimateLabelWidth(line, fontSize)
+    } else {
+      line += token
+      width += next
+    }
+  }
+  if (line) lines.push(line.trimEnd())
+  return lines.length ? lines : ['']
+}

@@ -25,6 +25,10 @@ export interface HttpScene {
 const CX = 92
 const MX = 360
 const SX = 628
+const LANE = 28
+
+export const HTTP_HOST = { halfW: 84, top: 16, height: 96 }
+export const HTTP_PACKET = { halfW: 78, halfH: 14 }
 
 interface Flight {
   id: string
@@ -51,9 +55,9 @@ function eventsUpTo(timeMs: number, events: HttpScene['events']) {
 
 function handshake(prefix: string, start: number, from: number, to: number, y: number): Flight[] {
   return [
-    { id: `${prefix}-syn`, label: 'SYN', t0: start, t1: start + 350, from, to, y, fill: '#d6e4ff' },
-    { id: `${prefix}-synack`, label: 'SYN-ACK', t0: start + 350, t1: start + 700, from: to, to: from, y: y + 28, fill: '#d9f7be' },
-    { id: `${prefix}-ack`, label: 'ACK', t0: start + 700, t1: start + 1050, from, to, y, fill: '#d6e4ff' },
+    { id: `${prefix}-syn`, label: 'SYN', t0: start, t1: start + 350, from, to, y: y + LANE, fill: '#d6e4ff' },
+    { id: `${prefix}-synack`, label: 'SYN-ACK', t0: start + 350, t1: start + 700, from: to, to: from, y: y + 28 + LANE, fill: '#d9f7be' },
+    { id: `${prefix}-ack`, label: 'ACK', t0: start + 700, t1: start + 1050, from, to, y: y + LANE, fill: '#d6e4ff' },
   ]
 }
 
@@ -73,7 +77,7 @@ function sceneV10(timeMs: number): HttpScene {
       t1: t + 450,
       from: CX,
       to: SX,
-      y: 150,
+      y: 150 + LANE,
       fill: '#fff1b8',
     })
     events.push({ id: `get-${index}`, text: `发送 GET ${name}`, at: t })
@@ -85,7 +89,7 @@ function sceneV10(timeMs: number): HttpScene {
       t1: t + 550,
       from: SX,
       to: CX,
-      y: 206,
+      y: 206 + LANE,
       fill: '#ffd591',
     })
     events.push({ id: `resp-${index}`, text: `收到 ${name} 的 200 响应`, at: t + 550 })
@@ -97,7 +101,7 @@ function sceneV10(timeMs: number): HttpScene {
       t1: t + 350,
       from: SX,
       to: CX,
-      y: 150,
+      y: 150 + LANE,
       fill: '#ffccc7',
     })
     events.push({ id: `fin-${index}`, text: `HTTP/1.0 关闭第 ${index + 1} 条连接`, at: t + 350 })
@@ -135,7 +139,7 @@ function scenePersistent(timeMs: number, pipeline: boolean): HttpScene {
         t1: cursor + 400,
         from: CX,
         to: SX,
-        y: 150,
+        y: 150 + LANE,
         fill: '#fff1b8',
       })
       events.push({ id: `get-${index}`, text: `GET ${name}`, at: cursor })
@@ -147,7 +151,7 @@ function scenePersistent(timeMs: number, pipeline: boolean): HttpScene {
         t1: cursor + 500,
         from: SX,
         to: CX,
-        y: 206,
+        y: 206 + LANE,
         fill: '#ffd591',
       })
       events.push({ id: `resp-${index}`, text: `按序收到 ${name}`, at: cursor + 500 })
@@ -163,7 +167,7 @@ function scenePersistent(timeMs: number, pipeline: boolean): HttpScene {
         t1: start + 420,
         from: CX,
         to: SX,
-        y: 132 + index * 28,
+        y: 156 + index * 28,
         fill: '#fff1b8',
       })
       events.push({ id: `get-${index}`, text: `流水线发出 GET ${name}`, at: start })
@@ -177,7 +181,7 @@ function scenePersistent(timeMs: number, pipeline: boolean): HttpScene {
         t1: cursor + 480,
         from: SX,
         to: CX,
-        y: 150 + index * 28,
+        y: 178 + index * 28,
         fill: '#ffd591',
       })
       events.push({ id: `resp-${index}`, text: `流水线按序响应 ${name}`, at: cursor + 480 })
@@ -191,7 +195,7 @@ function scenePersistent(timeMs: number, pipeline: boolean): HttpScene {
     t1: cursor + 300,
     from: CX,
     to: SX,
-    y: 150,
+    y: 150 + LANE,
     fill: '#ffccc7',
   })
   const durationMs = cursor + 300
@@ -222,12 +226,12 @@ function sceneH2(timeMs: number): HttpScene {
   const flights: Flight[] = [...handshake('h2', 0, CX, SX, 150)]
   const events: HttpScene['events'] = [{ id: 'tcp', text: 'HTTP/2 仍先建立一条 TCP 连接', at: 0 }]
   const frames = [
-    { id: 's1', label: '流1 GET html', t0: 1100, dir: 1, y: 128 },
-    { id: 's3', label: '流3 GET a.jpg', t0: 1280, dir: 1, y: 168 },
-    { id: 's5', label: '流5 GET b.jpg', t0: 1460, dir: 1, y: 208 },
-    { id: 'r3', label: '流3 DATA', t0: 1900, dir: -1, y: 168 },
-    { id: 'r1', label: '流1 DATA', t0: 2080, dir: -1, y: 128 },
-    { id: 'r5', label: '流5 DATA', t0: 2260, dir: -1, y: 208 },
+    { id: 's1', label: '流1 GET html', t0: 1100, dir: 1, y: 156 },
+    { id: 's3', label: '流3 GET a.jpg', t0: 1280, dir: 1, y: 196 },
+    { id: 's5', label: '流5 GET b.jpg', t0: 1460, dir: 1, y: 236 },
+    { id: 'r3', label: '流3 DATA', t0: 1900, dir: -1, y: 196 },
+    { id: 'r1', label: '流1 DATA', t0: 2080, dir: -1, y: 156 },
+    { id: 'r5', label: '流5 DATA', t0: 2260, dir: -1, y: 236 },
   ]
   frames.forEach((frame) => {
     flights.push({
@@ -264,8 +268,8 @@ function sceneCookie(timeMs: number, revisit: boolean): HttpScene {
   const events: HttpScene['events'] = []
   if (!revisit) {
     flights.push(
-      { id: 'req1', label: 'GET /', t0: 0, t1: 500, from: CX, to: SX, y: 150, fill: '#fff1b8' },
-      { id: 'set', label: 'Set-Cookie: SID=1678', t0: 700, t1: 1300, from: SX, to: CX, y: 206, fill: '#ffadd2' },
+      { id: 'req1', label: 'GET /', t0: 0, t1: 500, from: CX, to: SX, y: 150 + LANE, fill: '#fff1b8' },
+      { id: 'set', label: 'Set-Cookie: SID=1678', t0: 700, t1: 1300, from: SX, to: CX, y: 206 + LANE, fill: '#ffadd2' },
     )
     events.push(
       { id: 'req1', text: '首次访问，请求不带 Cookie', at: 0 },
@@ -288,8 +292,8 @@ function sceneCookie(timeMs: number, revisit: boolean): HttpScene {
     }
   }
   flights.push(
-    { id: 'req2', label: 'Cookie: SID=1678', t0: 0, t1: 550, from: CX, to: SX, y: 150, fill: '#ffadd2' },
-    { id: 'resp2', label: '按 SID 返回页面', t0: 800, t1: 1400, from: SX, to: CX, y: 206, fill: '#ffd591' },
+    { id: 'req2', label: 'Cookie: SID=1678', t0: 0, t1: 550, from: CX, to: SX, y: 150 + LANE, fill: '#ffadd2' },
+    { id: 'resp2', label: '按 SID 返回页面', t0: 800, t1: 1400, from: SX, to: CX, y: 206 + LANE, fill: '#ffd591' },
   )
   events.push(
     { id: 'req2', text: '再次请求携带 Cookie: SID=1678', at: 0 },
@@ -315,7 +319,7 @@ function sceneCookie(timeMs: number, revisit: boolean): HttpScene {
 
 function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene {
   const flights: Flight[] = [
-    { id: 'c2p', label: 'GET 对象', t0: 0, t1: 450, from: CX, to: MX, y: 150, fill: '#fff1b8' },
+    { id: 'c2p', label: 'GET 对象', t0: 0, t1: 450, from: CX, to: MX, y: 150 + LANE, fill: '#fff1b8' },
   ]
   const events: HttpScene['events'] = [{ id: 'c2p', text: '浏览器把请求发给代理', at: 0 }]
   if (hit && !modified) {
@@ -326,7 +330,7 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
       t1: 1200,
       from: MX,
       to: CX,
-      y: 206,
+      y: 206 + LANE,
       fill: '#b7eb8f',
     })
     events.push({ id: 'hit', text: '代理缓存命中，原始服务器不参与', at: 700 })
@@ -355,7 +359,7 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
         t1: 1050,
         from: MX,
         to: SX,
-        y: 150,
+        y: 150 + LANE,
         fill: '#adc6ff',
       },
       {
@@ -365,7 +369,7 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
         t1: 1700,
         from: SX,
         to: MX,
-        y: 206,
+        y: 206 + LANE,
         fill: '#ffd591',
       },
       {
@@ -375,7 +379,7 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
         t1: 2300,
         from: MX,
         to: CX,
-        y: 206,
+        y: 206 + LANE,
         fill: '#ffd591',
       },
     )
@@ -400,9 +404,9 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
     }
   }
   flights.push(
-    { id: 'p2s', label: '未命中，转向源站', t0: 600, t1: 1050, from: MX, to: SX, y: 150, fill: '#ffa39e' },
-    { id: 's2p', label: '200 对象', t0: 1200, t1: 1700, from: SX, to: MX, y: 206, fill: '#ffd591' },
-    { id: 'p2c', label: '代理回给浏览器', t0: 1850, t1: 2350, from: MX, to: CX, y: 206, fill: '#ffd591' },
+    { id: 'p2s', label: '未命中，转向源站', t0: 600, t1: 1050, from: MX, to: SX, y: 150 + LANE, fill: '#ffa39e' },
+    { id: 's2p', label: '200 对象', t0: 1200, t1: 1700, from: SX, to: MX, y: 206 + LANE, fill: '#ffd591' },
+    { id: 'p2c', label: '代理回给浏览器', t0: 1850, t1: 2350, from: MX, to: CX, y: 206 + LANE, fill: '#ffd591' },
   )
   events.push(
     { id: 'miss', text: '代理未命中，向原始服务器请求对象', at: 600 },

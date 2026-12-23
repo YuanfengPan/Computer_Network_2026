@@ -4,11 +4,63 @@ export type DnsMode = 'iterative' | 'recursive'
 export type MailMode = 'smtp' | 'pop3' | 'imap'
 export type Lecture04Mode = 'dns' | 'mail'
 
-const HOST = { x: 78, y: 220 }
-const LOCAL = { x: 250, y: 220 }
-const ROOT = { x: 400, y: 70 }
-const TLD = { x: 530, y: 150 }
-const AUTH = { x: 650, y: 250 }
+export const DNS_NODES = {
+  host: { x: 78, y: 228 },
+  local: { x: 246, y: 228 },
+  root: { x: 400, y: 62 },
+  tld: { x: 528, y: 142 },
+  auth: { x: 646, y: 246 },
+} as const
+
+export const DNS_NODE_BOX = { halfW: 68, halfH: 32 }
+export const DNS_PACKET = { halfW: 72, halfH: 14 }
+
+const HOST = DNS_NODES.host
+const LOCAL = DNS_NODES.local
+const ROOT = DNS_NODES.root
+const TLD = DNS_NODES.tld
+const AUTH = DNS_NODES.auth
+
+function overlapsNode(x: number, y: number, node: { x: number; y: number }): boolean {
+  const gap = 6
+  return (
+    x + DNS_PACKET.halfW + gap > node.x - DNS_NODE_BOX.halfW &&
+    x - DNS_PACKET.halfW - gap < node.x + DNS_NODE_BOX.halfW &&
+    y + DNS_PACKET.halfH + gap > node.y - DNS_NODE_BOX.halfH &&
+    y - DNS_PACKET.halfH - gap < node.y + DNS_NODE_BOX.halfH
+  )
+}
+
+function clampDnsPacket(x: number, y: number): { x: number; y: number } {
+  return {
+    x: Math.min(720 - DNS_PACKET.halfW - 4, Math.max(DNS_PACKET.halfW + 4, x)),
+    y: Math.min(286 - DNS_PACKET.halfH, Math.max(DNS_PACKET.halfH + 4, y)),
+  }
+}
+
+export function clearDnsPacket(x: number, y: number): { x: number; y: number } {
+  const nodes = Object.values(DNS_NODES)
+  const free = (px: number, py: number) => nodes.every((node) => !overlapsNode(px, py, node))
+  const start = clampDnsPacket(x, y)
+  if (free(start.x, start.y)) return start
+  for (let radius = 4; radius <= 200; radius += 4) {
+    const candidates = [
+      [x, y - radius],
+      [x, y + radius],
+      [x - radius, y - radius],
+      [x + radius, y - radius],
+      [x - radius, y],
+      [x + radius, y],
+      [x - radius, y + radius],
+      [x + radius, y + radius],
+    ]
+    for (const [cx, cy] of candidates) {
+      const placed = clampDnsPacket(cx, cy)
+      if (free(placed.x, placed.y)) return placed
+    }
+  }
+  return start
+}
 
 export interface DnsPacket {
   id: string
@@ -45,7 +97,8 @@ function playHops(timeMs: number, hops: Hop[]): DnsPacket[] {
   return hops.flatMap((hop) => {
     const point = flightPoint(timeMs, hop.t0, hop.t1, hop.from, hop.to)
     if (!point) return []
-    return [{ id: hop.id, label: hop.label, x: point.x, y: point.y }]
+    const placed = clearDnsPacket(point.x, point.y)
+    return [{ id: hop.id, label: hop.label, x: placed.x, y: placed.y }]
   })
 }
 
@@ -63,8 +116,8 @@ export function buildDnsScene(mode: DnsMode, cacheOn: boolean, cached: boolean, 
           ? '缓存命中：本地 DNS 用上次结果回答。课件典型存放时间是 48 小时，到期后必须重新查询。'
           : '缓存打开且已有记录：查询停在本地 DNS。',
       stateId: timeMs >= 700 && timeMs < 1200 ? 'l04-dns-cache-hit' : timeMs >= durationMs ? 'l04-dns-cache-done' : 'l04-dns-cache-ask',
-      host: timeMs >= 1200 ? '得到 IP' : '等待本地 DNS',
-      local: '缓存中有 y.abc.com',
+      host: timeMs >= 1200 ? '得到 IP' : '等待本地',
+      local: '已缓存该域名',
       root: '本次未访问',
       tld: '本次未访问',
       auth: '本次未访问',
@@ -87,7 +140,7 @@ export function buildDnsScene(mode: DnsMode, cacheOn: boolean, cached: boolean, 
     ]
     const durationMs = 4000
     let local = '等待查询'
-    if (timeMs >= 3800) local = '已得到 IP，可缓存'
+    if (timeMs >= 3800) local = '可写入缓存'
     else if (timeMs >= 3250) local = '持有 A 记录'
     else if (timeMs >= 2300) local = '已知权威地址'
     else if (timeMs >= 1350) local = '已知 .com 地址'
@@ -133,7 +186,7 @@ export function buildDnsScene(mode: DnsMode, cacheOn: boolean, cached: boolean, 
         ? '递归查询结束：不知道答案的服务器替请求者继续查，请求者无需额外操作。'
         : '递归查询：中间服务器代为继续询问，答案再沿原路返回。',
     stateId: timeMs >= 1300 && timeMs < 1700 ? 'l04-recursive-tld-asks-auth' : timeMs >= durationMs ? 'l04-recursive-done' : 'l04-recursive-running',
-    host: timeMs >= 3500 ? '得到 IP' : '只等待本地 DNS',
+    host: timeMs >= 3500 ? '得到 IP' : '只等待本地',
     local: timeMs >= 3050 ? '收到最终答案' : '代替主机查询',
     root: timeMs >= 800 ? '代为继续查' : '等待',
     tld: timeMs >= 1250 ? '代为继续查' : '等待',
@@ -157,10 +210,42 @@ export interface MailScene {
   mailbox: string
 }
 
-const AUA = { x: 80, y: 160 }
-const AS = { x: 250, y: 160 }
-const BS = { x: 470, y: 160 }
-const BUA = { x: 640, y: 160 }
+export const MAIL_NODES = {
+  aliceUa: { x: 86, y: 176 },
+  aliceSrv: { x: 252, y: 176 },
+  bobSrv: { x: 468, y: 176 },
+  bobUa: { x: 634, y: 176 },
+} as const
+
+export const MAIL_NODE_BOX = { halfW: 70, halfH: 34 }
+export const MAIL_PACKET = { halfW: 68, halfH: 14 }
+const MAIL_LANE_Y = 92
+
+const AUA = MAIL_NODES.aliceUa
+const AS = MAIL_NODES.aliceSrv
+const BS = MAIL_NODES.bobSrv
+const BUA = MAIL_NODES.bobUa
+
+function placeMailPacket(x: number): { x: number; y: number } {
+  const nodes = Object.values(MAIL_NODES)
+  let px = x
+  const py = MAIL_LANE_Y
+  for (const node of nodes) {
+    const gap = 6
+    const hit =
+      px + MAIL_PACKET.halfW + gap > node.x - MAIL_NODE_BOX.halfW &&
+      px - MAIL_PACKET.halfW - gap < node.x + MAIL_NODE_BOX.halfW &&
+      py + MAIL_PACKET.halfH + gap > node.y - MAIL_NODE_BOX.halfH &&
+      py - MAIL_PACKET.halfH - gap < node.y + MAIL_NODE_BOX.halfH
+    if (hit) {
+      const left = node.x - MAIL_NODE_BOX.halfW - MAIL_PACKET.halfW - 8
+      const right = node.x + MAIL_NODE_BOX.halfW + MAIL_PACKET.halfW + 8
+      px = Math.abs(px - left) <= Math.abs(px - right) ? left : right
+    }
+  }
+  px = Math.min(720 - MAIL_PACKET.halfW - 4, Math.max(MAIL_PACKET.halfW + 4, px))
+  return { x: px, y: py }
+}
 
 export function buildMailScene(mode: MailMode, timeMs: number): MailScene {
   const hops: Hop[] = [
@@ -191,6 +276,8 @@ export function buildMailScene(mode: MailMode, timeMs: number): MailScene {
   let mailbox = 'Bob 邮箱为空'
   if (delivered && mode === 'pop3' && timeMs >= 4600) mailbox = 'POP3 更新后邮件已从服务器取走'
   else if (delivered) mailbox = '邮件已在 Bob 邮箱'
+  const bobSrvStatus =
+    delivered && mode === 'pop3' && timeMs >= 4600 ? '邮件已取走' : delivered ? '邮箱已有邮件' : '邮箱为空'
   return {
     durationMs,
     caption:
@@ -213,9 +300,12 @@ export function buildMailScene(mode: MailMode, timeMs: number): MailScene {
               : 'l04-mail-running',
     aliceUa: timeMs >= 400 ? '已提交' : '撰写邮件',
     aliceSrv: timeMs >= 2950 ? 'SMTP 发送完成' : '输出队列',
-    bobSrv: mailbox,
-    bobUa: mode === 'smtp' ? '尚未取信' : timeMs >= 4150 || timeMs >= 3700 ? '用户代理已看到邮件' : '准备收取',
-    packets: playHops(timeMs, all),
+    bobSrv: bobSrvStatus,
+    bobUa: mode === 'smtp' ? '尚未取信' : timeMs >= 3700 ? '已看到邮件' : '准备收取',
+    packets: playHops(timeMs, all).map((packet) => {
+      const placed = placeMailPacket(packet.x)
+      return { ...packet, x: placed.x, y: placed.y }
+    }),
     events: all.filter((hop) => timeMs >= hop.t0).map((hop) => ({ id: hop.id, text: hop.event, at: hop.t0 })),
     mailbox,
   }

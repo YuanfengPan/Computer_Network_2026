@@ -4,6 +4,25 @@ export function clamp01(value: number): number {
   return value
 }
 
+export function wrapSvgLabel(text: string, maxWidth: number, fontSize: number): string[] {
+  const lines: string[] = []
+  let line = ''
+  let width = 0
+  for (const ch of text) {
+    const next = ch.charCodeAt(0) > 0xff ? fontSize : fontSize * 0.58
+    if (line && width + next > maxWidth) {
+      lines.push(line)
+      line = ch
+      width = next
+    } else {
+      line += ch
+      width += next
+    }
+  }
+  if (line) lines.push(line)
+  return lines.length ? lines : ['']
+}
+
 export function flightPoint(
   timeMs: number,
   startMs: number,

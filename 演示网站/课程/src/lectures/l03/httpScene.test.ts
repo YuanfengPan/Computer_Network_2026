@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { buildHttpScene } from './httpScene'
+import { lecture03Questions } from './questions'
+import { wrapSvgLabel } from './motion'
+import { buildHttpScene, HTTP_HOST, HTTP_PACKET, type HttpMode } from './httpScene'
 
 const options = { revisit: false, cacheHit: false, modified: false }
 
@@ -18,5 +20,45 @@ describe('lecture 03 HTTP scene', () => {
     const miss = buildHttpScene('proxy', 800, options)
     expect(miss.stateId).toBe('l03-proxy-miss-origin')
     expect(miss.packets.some((packet) => packet.label.includes('源站') || packet.x > 360)).toBe(true)
+  })
+
+  it('keeps packet labels clear of host boxes and binds at least four diagram states', () => {
+    const modes: HttpMode[] = ['v10', 'v11', 'pipe', 'h2', 'cookie', 'proxy']
+    const hosts = [
+      { x: 92, y: HTTP_HOST.top + HTTP_HOST.height / 2 },
+      { x: 360, y: HTTP_HOST.top + HTTP_HOST.height / 2 },
+      { x: 628, y: HTTP_HOST.top + HTTP_HOST.height / 2 },
+    ]
+    for (const mode of modes) {
+      for (const revisit of [false, true]) {
+        for (const cacheHit of [false, true]) {
+          for (const modified of [false, true]) {
+            const options = { revisit, cacheHit, modified }
+            const duration = buildHttpScene(mode, 0, options).durationMs
+            for (let timeMs = 0; timeMs <= duration; timeMs += 50) {
+              const scene = buildHttpScene(mode, timeMs, options)
+              const activeHosts = mode === 'proxy' ? hosts : hosts.filter((host) => host.x !== 360)
+              for (const packet of scene.packets) {
+                for (const host of activeHosts) {
+                  const hit =
+                    packet.x + HTTP_PACKET.halfW > host.x - HTTP_HOST.halfW &&
+                    packet.x - HTTP_PACKET.halfW < host.x + HTTP_HOST.halfW &&
+                    packet.y + HTTP_PACKET.halfH > host.y - HTTP_HOST.height / 2 &&
+                    packet.y - HTTP_PACKET.halfH < host.y + HTTP_HOST.height / 2
+                  expect(hit, `${mode} ${timeMs} ${packet.label}`).toBe(false)
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    const done = buildHttpScene('v10', 20000, { revisit: false, cacheHit: false, modified: false })
+    const lines = wrapSvgLabel(done.client, HTTP_HOST.halfW * 2 - 16, 12)
+    expect(lines.length).toBeGreaterThan(1)
+    expect(lines.join('')).toContain('a.jpg')
+    expect(lines.some((line) => line.includes('a.jpg'))).toBe(true)
+    expect(lines.some((line) => line.includes('b.jpg'))).toBe(true)
+    expect(lecture03Questions.filter((question) => question.kind === 'diagram')).toHaveLength(4)
   })
 })
