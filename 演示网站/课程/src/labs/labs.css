@@ -1,0 +1,50 @@
+.lab-page .ant-typography,
+.lab-page .ant-list-item,
+.lab-page .ant-descriptions-item-content,
+.lab-page .ant-collapse-content {
+  overflow-wrap: anywhere;
+}
+
+.lab-pre {
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  overflow-x: auto;
+  background: #f6f8fb;
+  border: 1px solid #e6edf5;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.55;
+  white-space: pre;
+}
+
+.lab-stack {
+  width: 100%;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.lab-stack svg {
+  display: block;
+  width: 720px;
+  max-width: none;
+  height: auto;
+}
+
+.lab-nav-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 767px) {
+  .lab-nav-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-page .ant-steps-item-title {
+    white-space: normal;
+  }
+}
