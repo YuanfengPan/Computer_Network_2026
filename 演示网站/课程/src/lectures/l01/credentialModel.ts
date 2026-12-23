@@ -81,8 +81,8 @@ export function credentialFrame(timeMs: number, samePassword: boolean): Credenti
     records.forEach((record, index) => {
       const local = clamp01((t - index * 0.12) / 0.7)
       record.visible = true
-      record.x = lerp(540, 560, local)
-      record.y = lerp(90 + index * 30, 250 + index * 28, local)
+      record.x = lerp(540, 408, local)
+      record.y = lerp(90 + index * 30, 236 + index * 32, local)
     })
   }
 

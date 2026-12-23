@@ -113,8 +113,8 @@ export function SwitchingDemo({
         </Space>
       }
       canvas={
-        <svg viewBox="0 0 720 400" role="img" aria-label="分组交换与电路交换对比" data-demo="switching">
-          <rect x="0" y="0" width="720" height="400" fill="#f8fbff" />
+        <svg viewBox="0 0 720 500" role="img" aria-label="分组交换与电路交换对比" data-demo="switching">
+          <rect x="0" y="0" width="720" height="500" fill="#f8fbff" />
           <text x="16" y="24" fontSize="16" fill="#0f3d68" data-clock="sim">
             仿真时钟 {frame.simMs.toFixed(3)} / {frame.totalSimMs.toFixed(3)} ms
           </text>
@@ -159,7 +159,7 @@ export function SwitchingDemo({
                 ) : null,
               )}
               {params.congested ? (
-                <text x="16" y="200" fontSize="14" fill="#10233a">
+                <text x="16" y="172" fontSize="14" fill="#10233a" data-queue-text="switching">
                   队列长度 {frame.queueLength} · 丢弃 {frame.droppedCount}
                 </text>
               ) : null}
@@ -168,21 +168,21 @@ export function SwitchingDemo({
 
           {showCircuit ? (
             <g>
-              <text x="16" y={showPacket ? 230 : 78} fontSize="15" fill="#0f3d68">
+              <text x="16" y={showPacket ? 268 : 78} fontSize="15" fill="#0f3d68">
                 电路交换：先预留，再连续传送
               </text>
               {xs.map((x, index) => (
                 <g key={`c-node-${index}`}>
                   <rect
                     x={x - 28}
-                    y={showPacket ? 268 : 118}
+                    y={showPacket ? 300 : 118}
                     width="56"
                     height="36"
                     rx="6"
                     fill={frame.circuitReady ? '#e7f6ea' : '#fff4e8'}
                     stroke="#0f3d68"
                   />
-                  <text x={x} y={showPacket ? 291 : 141} textAnchor="middle" fontSize="13" fill="#10233a">
+                  <text x={x} y={showPacket ? 323 : 141} textAnchor="middle" fontSize="13" fill="#10233a">
                     {frame.nodeLabels[index]}
                   </text>
                 </g>
@@ -191,19 +191,21 @@ export function SwitchingDemo({
                 <line
                   key={`c-link-${index}`}
                   x1={x + 28}
-                  y1={showPacket ? 286 : 136}
+                  y1={showPacket ? 318 : 136}
                   x2={xs[index + 1] - 28}
-                  y2={showPacket ? 286 : 136}
+                  y2={showPacket ? 318 : 136}
                   stroke={frame.circuitReady ? '#2f6b3a' : '#c45c26'}
                   strokeWidth="3"
                 />
               ))}
               {frame.circuitBits.map((bit) => (
                 <g key={bit.id} data-bit={bit.id}>
-                  <circle cx={bit.x} cy={showPacket ? 286 : 136} r="8" fill="#2f6b3a" />
-                  <text x={bit.x} y={showPacket ? 318 : 168} textAnchor="middle" fontSize="12" fill="#10233a">
-                    {bit.id === 'setup' ? '建立' : '比特'}
-                  </text>
+                  <circle cx={bit.x} cy={bit.y} r="8" fill="#2f6b3a" />
+                  {bit.label ? (
+                    <text x={bit.x} y={bit.y + 24} textAnchor="middle" fontSize="12" fill="#10233a">
+                      {bit.label}
+                    </text>
+                  ) : null}
                 </g>
               ))}
             </g>

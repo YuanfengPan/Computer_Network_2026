@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest'
 import { checkAnswer } from '../../shared/checker'
-import { DEFAULT_SWITCH_PARAMS, packetTotalMs, switchingFrame, transDelayMs } from './delayModel'
+import {
+  DEFAULT_SWITCH_PARAMS,
+  circuitTotalMs,
+  packetTotalMs,
+  switchingFrame,
+  transDelayMs,
+} from './delayModel'
 import { encapFrame, encapStateId } from './encapModel'
 import { lecture02Questions } from './questions'
 
@@ -32,6 +38,31 @@ describe('lecture 02 models', () => {
     expect(dropAt).toBeGreaterThan(0)
     const dropped = switchingFrame(dropAt, { ...DEFAULT_SWITCH_PARAMS, mode: 'packet', congested: true })
     expect(dropped.packetViews.some((packet) => packet.dropped && packet.label.startsWith('P4'))).toBe(true)
+  })
+
+  it('side-by-side default run finishes circuit setup and bit flow', () => {
+    const end = switchingFrame(12000, DEFAULT_SWITCH_PARAMS)
+    expect(end.totalSimMs).toBeGreaterThanOrEqual(circuitTotalMs(DEFAULT_SWITCH_PARAMS))
+    expect(end.circuitReady).toBe(true)
+    expect(end.circuitBits.length).toBeGreaterThan(1)
+    expect(end.circuitBits.every((bit) => bit.id !== 'setup')).toBe(true)
+    expect(end.circuitBits.some((bit) => bit.label === '已到达')).toBe(true)
+    expect(new Set(end.circuitBits.map((bit) => bit.y)).size).toBe(1)
+    expect(end.caption).toContain('比特')
+    const flowing = switchingFrame(9000, DEFAULT_SWITCH_PARAMS)
+    const xs = flowing.circuitBits.map((bit) => bit.x)
+    expect(new Set(xs).size).toBe(xs.length)
+  })
+
+  it('keeps in-flight and queued packets on separate rows', () => {
+    const dropAt = findTime(
+      (timeMs) => switchingFrame(timeMs, { ...DEFAULT_SWITCH_PARAMS, mode: 'packet', congested: true }).stateId === 'sf-queue-drop',
+    )
+    const frame = switchingFrame(dropAt, { ...DEFAULT_SWITCH_PARAMS, mode: 'packet', congested: true })
+    const flying = frame.packetViews.filter((packet) => !packet.dropped && !packet.stored)
+    const ys = flying.map((packet) => packet.y)
+    expect(new Set(ys).size).toBe(ys.length)
+    expect(frame.packetViews.every((packet) => packet.y >= 186)).toBe(true)
   })
 
   it('higher rate shortens packet completion time', () => {

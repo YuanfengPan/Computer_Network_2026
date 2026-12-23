@@ -1,4 +1,16 @@
-import type { Question } from '../../shared/checker'
+import { checkAnswer, type CheckResult, type Question, type Submission } from '../../shared/checker'
+
+function compactAnswer(value: string): string {
+  return value.replace(/\s+/g, '')
+}
+
+export function checkLecture01Answer(question: Question, submission: Submission): CheckResult {
+  if (question.kind === 'term' && submission.kind === 'term') {
+    const compactQuestion = { ...question, accepted: question.accepted.map(compactAnswer) }
+    return checkAnswer(compactQuestion, { kind: 'term', value: compactAnswer(submission.value) })
+  }
+  return checkAnswer(question, submission)
+}
 
 const source = (pages: string) => ({
   file: '课程资料/01-课件/第一讲_(1) 课程介绍.pptx',
@@ -115,6 +127,7 @@ export const lecture01Questions: Question[] = [
     source: source('约第 31 页'),
     examTag: '重点',
     accepted: [
+      '特指遵循 TCP/IP 标准、利用路由器将各种计算机网络互连起来而形成的、覆盖全球的、特定的互连网',
       '特指遵循TCP/IP标准、利用路由器将各种计算机网络互连起来而形成的、覆盖全球的、特定的互连网',
       '遵循TCP/IP、用路由器互联、覆盖全球的特定互连网',
       '遵循 TCP/IP 标准、利用路由器将各种计算机网络互连起来而形成的、覆盖全球的特定互连网',

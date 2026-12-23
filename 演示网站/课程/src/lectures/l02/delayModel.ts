@@ -21,6 +21,13 @@ export interface PacketView {
   stored: boolean
 }
 
+export interface CircuitBit {
+  id: string
+  x: number
+  y: number
+  label: string
+}
+
 export interface SwitchFrame {
   simMs: number
   totalSimMs: number
@@ -31,7 +38,7 @@ export interface SwitchFrame {
   caption: string
   stateId: string
   packetViews: PacketView[]
-  circuitBits: Array<{ id: string; x: number; y: number }>
+  circuitBits: CircuitBit[]
   circuitReady: boolean
   queueLength: number
   droppedCount: number
@@ -90,7 +97,12 @@ export function switchingFrame(timeMs: number, params: SwitchParams): SwitchFram
   const proc = 0.2
   const packetTotal = packetTotalMs(normalized)
   const circuitTotal = circuitTotalMs(normalized)
-  const totalSimMs = params.mode === 'circuit' ? circuitTotal : packetTotal
+  const totalSimMs =
+    params.mode === 'circuit'
+      ? circuitTotal
+      : params.mode === 'both' && !params.congested
+        ? Math.max(packetTotal, circuitTotal)
+        : packetTotal
   const simMs = (Math.min(SWITCH_DURATION_MS, Math.max(0, timeMs)) / SWITCH_DURATION_MS) * totalSimMs
   const xs = nodeXs(hops)
   const labels = nodeLabels(hops)
@@ -179,6 +191,8 @@ export function switchingFrame(timeMs: number, params: SwitchParams): SwitchFram
     })
     drainUntil(simMs)
 
+    let flyingSlot = 0
+    let arrivedSlot = 0
     arrivals.forEach((arrive, index) => {
       if (simMs < arrive) return
       if (dropped[index]) {
@@ -187,8 +201,8 @@ export function switchingFrame(timeMs: number, params: SwitchParams): SwitchFram
         packetViews.push({
           id: `q${index + 1}`,
           label: `P${index + 1} 丢弃`,
-          x: xs[0] + 8,
-          y: 228 + dropSlot * 28,
+          x: 470,
+          y: 292 + dropSlot * 30,
           visible: true,
           dropped: true,
           stored: false,
@@ -202,8 +216,8 @@ export function switchingFrame(timeMs: number, params: SwitchParams): SwitchFram
         packetViews.push({
           id: `q${index + 1}`,
           label: `P${index + 1}`,
-          x: xs[0] + 8,
-          y: 168 + Math.max(0, slot) * 26,
+          x: 16,
+          y: 292 + Math.max(0, slot) * 30,
           visible: true,
           dropped: false,
           stored: true,
@@ -212,22 +226,26 @@ export function switchingFrame(timeMs: number, params: SwitchParams): SwitchFram
       }
       if (simMs < start + service) {
         const t = (simMs - start) / service
+        const lane = flyingSlot
+        flyingSlot += 1
         packetViews.push({
           id: `q${index + 1}`,
           label: `P${index + 1}`,
-          x: lerp(xs[0], xs[Math.min(1, xs.length - 1)], t),
-          y: 150,
+          x: lerp(xs[0] + 8, xs[Math.min(1, xs.length - 1)] - 20, t),
+          y: 186 + lane * 26,
           visible: true,
           dropped: false,
           stored: false,
         })
         return
       }
+      const lane = arrivedSlot
+      arrivedSlot += 1
       packetViews.push({
         id: `q${index + 1}`,
         label: `P${index + 1}`,
-        x: xs[Math.min(1, xs.length - 1)],
-        y: 150,
+        x: xs[Math.min(1, xs.length - 1)] + 36,
+        y: 186 + lane * 26,
         visible: true,
         dropped: false,
         stored: true,
@@ -246,27 +264,48 @@ export function switchingFrame(timeMs: number, params: SwitchParams): SwitchFram
 
   const setup = 1.5 * hops
   const circuitReady = simMs >= setup
-  const circuitBits: Array<{ id: string; x: number; y: number }> = []
+  const circuitY = params.mode === 'both' ? 318 : 150
+  const circuitBits: CircuitBit[] = []
   if (params.mode !== 'packet') {
     if (!circuitReady) {
       const t = setup === 0 ? 1 : simMs / setup
-      circuitBits.push({ id: 'setup', x: lerp(xs[0], xs[xs.length - 1], t), y: 280 })
+      circuitBits.push({
+        id: 'setup',
+        x: lerp(xs[0] + 36, xs[xs.length - 1] - 36, t),
+        y: circuitY,
+        label: '建立',
+      })
       if (params.mode === 'circuit') {
         caption = `电路交换：先建立连接并预留带宽。建立过程计时 ${simMs.toFixed(3)} / ${setup.toFixed(3)} ms。`
         stateId = 'circuit-setup'
       }
     } else {
       const stream = simMs - setup
+      const travel = Math.max(0.001, hops * params.propMs + trans)
+      let flying = 0
+      let arrived = 0
       for (let i = 0; i < 6; i += 1) {
-        const local = stream - i * 0.15
+        const local = stream - i * Math.max(0.15, travel / 6)
         if (local < 0) continue
-        const travel = hops * params.propMs + trans
-        const t = Math.min(1, local / Math.max(0.001, travel))
-        circuitBits.push({
-          id: `bit-${i}`,
-          x: lerp(xs[0], xs[xs.length - 1], t),
-          y: 280,
-        })
+        const t = Math.min(1, local / travel)
+        const arrivedNow = t >= 1 || simMs + 1e-6 >= circuitTotal
+        if (!arrivedNow) {
+          circuitBits.push({
+            id: `bit-${i}`,
+            x: lerp(xs[0] + 36, xs[xs.length - 1] - 36, t),
+            y: circuitY,
+            label: flying === 0 ? '比特' : '',
+          })
+          flying += 1
+        } else {
+          circuitBits.push({
+            id: `bit-${i}`,
+            x: 80 + arrived * 28,
+            y: circuitY + 52,
+            label: arrived === 0 ? '已到达' : '',
+          })
+          arrived += 1
+        }
       }
       if (params.mode === 'circuit') {
         caption = '电路交换连接建立后，比特流连续传送，中间节点不再按存储转发收齐整个分组。'
@@ -276,7 +315,12 @@ export function switchingFrame(timeMs: number, params: SwitchParams): SwitchFram
   }
 
   if (params.mode === 'both' && !params.congested) {
-    caption = `${caption} 下方同时播放电路交换：先预留，再连续传送比特。`
+    const circuitNote = !circuitReady
+      ? '下方电路交换仍在建立连接并预留资源。'
+      : simMs + 1e-6 >= circuitTotal
+        ? '下方电路交换已完成建立，比特已连续到达主机B。'
+        : '下方电路交换连接已建立，比特正在连续传送。'
+    caption = `${caption} ${circuitNote}`
   }
 
   return {

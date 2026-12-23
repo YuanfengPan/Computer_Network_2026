@@ -27,7 +27,7 @@ export function InternetGrowthDemo({
     const items = []
     if (player.timeMs > 0) items.push({ id: 'start', text: `开始播放，${frame.clockLabel}` })
     for (const node of frame.nodes) {
-      if (node.visible) items.push({ id: node.id, text: `${node.year} 年节点出现：${node.label}` })
+      if (node.visible) items.push({ id: node.id, text: node.eventText })
     }
     return items
   }, [frame.clockLabel, frame.nodes, player.timeMs])

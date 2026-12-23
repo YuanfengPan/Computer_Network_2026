@@ -11,12 +11,12 @@ import {
   Typography,
 } from 'antd'
 import {
-  checkAnswer,
   saveQuestionProgress,
   type CheckResult,
   type Question,
   type Submission,
 } from '../../shared/checker'
+import { checkLecture01Answer } from './questions'
 
 const { Paragraph, Text } = Typography
 
@@ -215,7 +215,7 @@ export function QuestionPanel({
       question.kind === 'diagram' && draft.kind === 'diagram'
         ? { ...draft, stateId: resolveStateId(question.boundState) }
         : draft
-    const result = checkAnswer(question, submission)
+    const result = checkLecture01Answer(question, submission)
     saveQuestionProgress(question, result)
     setResults((prev) => ({ ...prev, [question.id]: result }))
   }
