@@ -49,17 +49,17 @@ function renoWindow(round: number, bdp: number): { cwnd: number; queue: number }
 
 function cubicWindow(timeMs: number, bdp: number): { cwnd: number; queue: number } {
   const t = timeMs / 1000
-  const wmax = bdp + 2
+  const wmax = Math.max(4, bdp)
   const c = 0.4
-  const k = Math.cbrt((wmax * 0.3) / c)
+  const k = Math.cbrt(Math.max(0.001, wmax - 1) / c)
   const raw = c * (t - k) ** 3 + wmax
-  const cwnd = Math.max(1, Math.min(wmax + 6, raw))
+  const cwnd = Math.max(1, raw)
   return { cwnd, queue: Math.max(0, cwnd - bdp) }
 }
 
 function bbrWindow(timeMs: number, bdp: number): { cwnd: number; queue: number } {
   const rise = Math.min(1, timeMs / 2500)
-  const cwnd = Math.max(1, bdp * rise)
+  const cwnd = 1 + (Math.max(1, bdp) - 1) * rise
   return { cwnd, queue: timeMs < 2500 ? Math.max(0, cwnd - bdp * 0.9) * 0.15 : 0.4 }
 }
 
@@ -70,7 +70,8 @@ export function compareDuration(): number {
 export function compareScene(params: CompareParams, timeMs: number): CompareScene {
   const bdp = bdpPackets(params)
   const points: SeriesPoint[] = []
-  for (let t = 0; t <= DURATION; t += 250) {
+  const lastT = Math.max(0, Math.min(DURATION, timeMs))
+  for (let t = 0; t <= lastT; t += 250) {
     const round = Math.floor(t / Math.max(200, params.rttMs * 4))
     const reno = renoWindow(round, bdp)
     const cubic = cubicWindow(t, bdp)
@@ -85,12 +86,27 @@ export function compareScene(params: CompareParams, timeMs: number): CompareScen
       bbrQueue: bbr.queue,
     })
   }
+  if (points.at(-1)?.t !== lastT) {
+    const roundNow = Math.floor(lastT / Math.max(200, params.rttMs * 4))
+    const renoNow = renoWindow(roundNow, bdp)
+    const cubicNow = cubicWindow(lastT, bdp)
+    const bbrNow = bbrWindow(lastT, bdp)
+    points.push({
+      t: lastT,
+      reno: renoNow.cwnd,
+      cubic: cubicNow.cwnd,
+      bbr: bbrNow.cwnd,
+      renoQueue: renoNow.queue,
+      cubicQueue: cubicNow.queue,
+      bbrQueue: bbrNow.queue,
+    })
+  }
   const round = Math.floor(timeMs / Math.max(200, params.rttMs * 4))
   const reno = renoWindow(round, bdp)
   const cubic = cubicWindow(timeMs, bdp)
   const bbr = bbrWindow(timeMs, bdp)
   let stateId = 'l10-compare-start'
-  let caption = `瓶颈带宽 ${params.bandwidthMbps} Mb/s，时延 ${params.rttMs} ms，BDP 约 ${bdp} 段。`
+  let caption = `三条曲线都从窗口 1 开始。瓶颈带宽 ${params.bandwidthMbps} Mb/s，时延 ${params.rttMs} ms，BDP 约 ${bdp} 段。`
   if (timeMs >= 2000) {
     stateId = 'l10-compare-mid'
     caption = `Reno 窗口 ${reno.cwnd.toFixed(1)}，CUBIC ${cubic.cwnd.toFixed(1)}，BBR 目标靠近 BDP ${bdp}。`

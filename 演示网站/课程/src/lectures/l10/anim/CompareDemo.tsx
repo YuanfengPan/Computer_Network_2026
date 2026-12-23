@@ -29,6 +29,7 @@ export function CompareDemo({ onState }: { onState: (stateId: string) => void })
     onState(scene.stateId)
   }, [onState, scene.stateId])
 
+  const visible = scene.points.filter((point) => point.t <= scene.cursorT)
   const maxW = Math.max(scene.bdp * 1.6, scene.reno, scene.cubic, scene.bbr, 8)
   const cursorX = 48 + (scene.cursorT / scene.durationMs) * 640
 
@@ -45,9 +46,9 @@ export function CompareDemo({ onState }: { onState: (stateId: string) => void })
           <text className="lecture-svg-label" x="24" y="24">
             窗口随时间变化。蓝 Reno，绿 CUBIC，橙 BBR
           </text>
-          <polyline points={pathFor(scene.points.map((p) => ({ t: p.t, value: p.reno })), scene.durationMs, maxW)} fill="none" stroke="#1677ff" strokeWidth="3" />
-          <polyline points={pathFor(scene.points.map((p) => ({ t: p.t, value: p.cubic })), scene.durationMs, maxW)} fill="none" stroke="#389e0d" strokeWidth="3" />
-          <polyline points={pathFor(scene.points.map((p) => ({ t: p.t, value: p.bbr })), scene.durationMs, maxW)} fill="none" stroke="#d48806" strokeWidth="3" />
+          <polyline points={pathFor(visible.map((p) => ({ t: p.t, value: p.reno })), scene.durationMs, maxW)} fill="none" stroke="#1677ff" strokeWidth="3" />
+          <polyline points={pathFor(visible.map((p) => ({ t: p.t, value: p.cubic })), scene.durationMs, maxW)} fill="none" stroke="#389e0d" strokeWidth="3" />
+          <polyline points={pathFor(visible.map((p) => ({ t: p.t, value: p.bbr })), scene.durationMs, maxW)} fill="none" stroke="#d48806" strokeWidth="3" />
           <line x1={cursorX} y1="40" x2={cursorX} y2="210" stroke="#102a43" strokeWidth="2" />
           <text className="lecture-svg-label" x="24" y="240">
             Reno {scene.reno.toFixed(1)}　CUBIC {scene.cubic.toFixed(1)}　BBR {scene.bbr.toFixed(1)}

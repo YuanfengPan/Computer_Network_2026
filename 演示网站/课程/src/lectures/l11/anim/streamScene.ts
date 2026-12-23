@@ -25,7 +25,8 @@ export function streamScene(mode: StreamMode, timeMs: number): StreamScene {
     fly('g2', '绿流 2', timeMs, 1700, 2500, true, 100),
     fly('b2', '蓝流重传', timeMs, 3200, 4000, true, 140),
   ]
-  const blueLost = timeMs >= 900
+  const blueLostAt = 700 + (900 - 700) * 0.55
+  const blueLost = timeMs >= blueLostAt
   const blueRecovered = timeMs >= 4000
   let delivered = { red: 0, green: 0, blue: 0 }
   if (mode === 'quic') {
@@ -48,7 +49,10 @@ export function streamScene(mode: StreamMode, timeMs: number): StreamScene {
   }
   const blocked = mode === 'tcp' && blueLost && !blueRecovered && timeMs >= 1500
   let stateId = 'l11-stream-start'
-  let caption = '三条流同时发送。蓝流的一个报文即将丢失。'
+  let caption = '三条流同时发送。蓝流报文正在路上。'
+  if (blueLost && !blueRecovered && timeMs < 1500) {
+    caption = '蓝流 1 报文已经丢失。'
+  }
   if (blocked) {
     stateId = 'l11-tcp-hol'
     caption = 'TCP 多流复用：蓝流丢包后，红流和绿流已到达的后续数据也不能交给应用。'
@@ -71,6 +75,6 @@ export function streamScene(mode: StreamMode, timeMs: number): StreamScene {
       { id: 's2', text: '蓝流报文丢失。' },
       { id: 's3', text: mode === 'tcp' ? 'TCP 按连接保序，其他流被队头阻塞。' : 'QUIC 只阻塞蓝流。' },
       { id: 's4', text: '蓝流重传到达。' },
-    ].filter((_, index) => timeMs >= [300, 900, 1500, 4000][index]),
+    ].filter((_, index) => timeMs >= [300, blueLostAt, 1500, 4000][index]),
   }
 }

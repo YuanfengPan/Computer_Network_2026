@@ -34,37 +34,186 @@ interface Sample {
 }
 
 const BUFFER = 4
-const DURATION = 11000
+const FLIGHT = 700
 
-function samples(params: FlowParams): Sample[] {
-  const slow = params.readEveryMs >= 1200
-  const rows: Sample[] = [
-    { atMs: 0, rcvd: 0, read: 0, sent: 0, acked: 0, caption: '接收缓存为空，接收窗口为 4 段。', stateId: 'l09-flow-open', event: '初始窗口 4。发送方限制未确认段数不超过接收窗口。' },
-    { atMs: 400, rcvd: 0, read: 0, sent: 1, acked: 0, caption: '发送方发出数据 1。', stateId: 'l09-flow-open', event: '发送数据 1。' },
-    { atMs: 1200, rcvd: 1, read: 0, sent: 2, acked: 0, caption: '数据 1 到达。已收未读 1，窗口变为 3。', stateId: 'l09-flow-open', event: '数据 1 进入接收缓存，窗口通告 3。' },
-    { atMs: 2000, rcvd: 2, read: slow ? 0 : 1, sent: 3, acked: 1, caption: slow ? '应用读得慢，缓存继续增加。' : '应用读走 1 段，窗口回升。', stateId: 'l09-flow-open', event: slow ? '应用尚未读取，窗口继续缩小。' : '应用读取后，接收窗口增大。' },
-    { atMs: 2800, rcvd: 3, read: slow ? 1 : 2, sent: 4, acked: 2, caption: '窗口边界随已收和已读移动。', stateId: 'l09-flow-open', event: '接收窗口继续更新。' },
-  ]
+function rwndOf(rcvd: number, read: number): number {
+  return Math.max(0, BUFFER - (rcvd - read))
+}
 
-  if (params.pauseReads) {
-    rows.push(
-      { atMs: 3600, rcvd: 4, read: 1, sent: 4, acked: 3, caption: '应用暂停读取，缓存被填满，接收窗口变为 0。', stateId: 'l09-flow-zero', event: '通告零窗口。发送方必须停止发送。' },
-      { atMs: 4600, rcvd: 4, read: 1, sent: 4, acked: 4, caption: '发送方已停发。坚持定时器正在计时。', stateId: 'l09-flow-zero', event: '坚持定时器启动。' },
-      { atMs: 6200, rcvd: 4, read: 1, sent: 4, acked: 4, caption: '坚持定时器超时，发送零窗口探测。', stateId: 'l09-flow-probe', event: '发出零窗口探测，序号为上一段最后一个字节。' },
-      { atMs: 7200, rcvd: 4, read: 1, sent: 4, acked: 4, caption: '探测响应仍通告窗口 0。定时器重新启动。', stateId: 'l09-flow-probe', event: '接收方响应探测，窗口仍为 0。' },
-      { atMs: 8600, rcvd: 4, read: 3, sent: 4, acked: 4, caption: '应用恢复读取，窗口重新打开。', stateId: 'l09-flow-reopen', event: '应用读走数据，接收方通告非零窗口。' },
-      { atMs: 9600, rcvd: 4, read: 3, sent: 5, acked: 4, caption: '发送方按新窗口继续发送数据 5。', stateId: 'l09-flow-reopen', event: '窗口打开后恢复发送。' },
-      { atMs: 10600, rcvd: 5, read: 4, sent: 6, acked: 5, caption: '窗口边界继续前移。', stateId: 'l09-flow-reopen', event: '后续数据到达并被读取。' },
+function build(params: FlowParams): { durationMs: number; samples: Sample[]; flights: FlightSpec[]; zeroAt: number | null; probeAt: number | null; reopenAt: number | null } {
+  const samples: Sample[] = []
+  const flights: FlightSpec[] = []
+  let rcvd = 0
+  let read = 0
+  let sent = 0
+  let acked = 0
+  let nextRead = params.readEveryMs
+  const pauseAt = params.pauseReads ? 3200 : Number.POSITIVE_INFINITY
+  const resumeAt = params.pauseReads ? 9800 : Number.POSITIVE_INFINITY
+  let zeroAt: number | null = null
+  let probeAt: number | null = null
+  let reopenAt: number | null = null
+  let zeroAckArrived = false
+  let probeSent = false
+
+  const push = (atMs: number, caption: string, stateId: string, event?: string) => {
+    samples.push({ atMs, rcvd, read, sent, acked, caption, stateId, event })
+  }
+
+  push(0, `接收缓存为空，接收窗口为 ${BUFFER} 段。`, 'l09-flow-open', '初始窗口 4。发送方限制未确认段数不超过接收窗口。')
+
+  const sendData = (atMs: number, stateId: string) => {
+    sent += 1
+    const id = `d${sent}`
+    flights.push({
+      id,
+      label: `数据 ${sent}`,
+      startMs: atMs,
+      endMs: atMs + FLIGHT,
+      fromLeft: true,
+      lane: sent % 2,
+    })
+    push(atMs, `发送方发出数据 ${sent}。当前接收窗口 ${rwndOf(rcvd, read)}。`, stateId, `发送数据 ${sent}。`)
+    return atMs + FLIGHT
+  }
+
+  const arrive = (atMs: number, stateId: string) => {
+    rcvd += 1
+    acked = rcvd
+    const window = rwndOf(rcvd, read)
+    const caption =
+      window === 0
+        ? `数据 ${rcvd} 到达。已收 ${rcvd}，已读 ${read}，缓存已满，接收窗口变为 0。`
+        : `数据 ${rcvd} 到达。已收未读 ${rcvd - read}，接收窗口变为 ${window}。`
+    push(
+      atMs,
+      caption,
+      window === 0 ? 'l09-flow-zero' : stateId,
+      window === 0 ? '缓存填满，通告零窗口。发送方必须停止发送。' : `数据 ${rcvd} 进入接收缓存，窗口通告 ${window}。`,
     )
-  } else {
-    rows.push(
-      { atMs: 3800, rcvd: 4, read: 3, sent: 5, acked: 3, caption: '应用持续读取，窗口保持非零。', stateId: 'l09-flow-open', event: '非零窗口下继续发送。' },
-      { atMs: 5200, rcvd: 5, read: 4, sent: 6, acked: 4, caption: '已读边界前移，缓存占用下降。', stateId: 'l09-flow-open', event: '应用读取使接收窗口增大。' },
-      { atMs: 7000, rcvd: 6, read: 6, sent: 7, acked: 6, caption: '缓存被读空，窗口回到 4。', stateId: 'l09-flow-open', event: '接收缓存读空。' },
-      { atMs: 9000, rcvd: 7, read: 7, sent: 8, acked: 7, caption: '流量控制让发送速度跟上接收方读取速度。', stateId: 'l09-flow-open', event: '发送与读取保持平衡。' },
+    flights.push({
+      id: `a${rcvd}`,
+      label: `ACK 窗口=${window}`,
+      startMs: atMs,
+      endMs: atMs + FLIGHT,
+      fromLeft: false,
+      lane: 2,
+    })
+    if (window === 0 && zeroAt === null) zeroAt = atMs
+    return { window, ackArrives: atMs + FLIGHT }
+  }
+
+  const doRead = (atMs: number, stateId: string) => {
+    if (read >= rcvd) return
+    read += 1
+    const window = rwndOf(rcvd, read)
+    push(
+      atMs,
+      `应用读走 1 段。已读边界前移到 ${read}，接收窗口变为 ${window}。`,
+      stateId,
+      `应用读取后，已读边界前移，接收窗口为 ${window}。`,
     )
   }
-  return rows
+
+  // Open the connection with a few paced segments, reading on the chosen interval.
+  let cursor = 400
+  for (let i = 0; i < 3; i += 1) {
+    const arrival = sendData(cursor, 'l09-flow-open')
+    while (nextRead < arrival && nextRead < pauseAt) {
+      doRead(nextRead, 'l09-flow-open')
+      nextRead += params.readEveryMs
+    }
+    arrive(arrival, 'l09-flow-open')
+    cursor = arrival + 200
+    while (nextRead <= cursor && nextRead < pauseAt) {
+      doRead(nextRead, 'l09-flow-open')
+      nextRead += params.readEveryMs
+    }
+  }
+
+  if (params.pauseReads) {
+    push(pauseAt, `应用暂停读取。已读停在 ${read}，后续到达的数据会占满缓存。`, 'l09-flow-open', '应用暂停从接收缓存读取。')
+    cursor = pauseAt + 200
+    while (rwndOf(rcvd, read) > 0) {
+      const arrival = sendData(cursor, 'l09-flow-open')
+      const result = arrive(arrival, 'l09-flow-open')
+      cursor = result.ackArrives + 160
+      if (result.window === 0) {
+        zeroAckArrived = true
+        push(result.ackArrives, '发送方收到零窗口通告，停止发送。坚持定时器开始计时。', 'l09-flow-zero', '坚持定时器启动。')
+        probeAt = result.ackArrives + 1600
+        flights.push({
+          id: 'probe',
+          label: '零窗口探测',
+          startMs: probeAt,
+          endMs: probeAt + FLIGHT,
+          fromLeft: true,
+          lane: 0,
+        })
+        push(probeAt, '坚持定时器超时，发送零窗口探测。此时画布上的接收窗口仍为 0。', 'l09-flow-probe', '发出零窗口探测，序号为上一段最后一个字节。')
+        const probeAckAt = probeAt + FLIGHT
+        flights.push({
+          id: 'probe-ack',
+          label: '探测响应 窗口=0',
+          startMs: probeAckAt,
+          endMs: probeAckAt + FLIGHT,
+          fromLeft: false,
+          lane: 2,
+        })
+        push(probeAckAt, '探测响应仍通告窗口 0。坚持定时器重新启动。', 'l09-flow-probe', '接收方响应探测，窗口仍为 0。')
+        probeSent = true
+        break
+      }
+    }
+    if (!probeSent || !zeroAckArrived || zeroAt === null || probeAt === null) {
+      throw new Error('pause path must advertise a zero window before the probe')
+    }
+    reopenAt = resumeAt
+    if (reopenAt <= probeAt + FLIGHT * 2) reopenAt = probeAt + FLIGHT * 2 + 800
+    while (read < rcvd - 1) {
+      read += 1
+    }
+    const window = rwndOf(rcvd, read)
+    push(reopenAt, `应用恢复读取。已读边界前移到 ${read}，接收窗口重新打开为 ${window}。`, 'l09-flow-reopen', '应用读走数据，接收方通告非零窗口。')
+    flights.push({
+      id: 'win',
+      label: `窗口更新=${window}`,
+      startMs: reopenAt,
+      endMs: reopenAt + FLIGHT,
+      fromLeft: false,
+      lane: 2,
+    })
+    const sendAt = reopenAt + FLIGHT + 120
+    const arrival = sendData(sendAt, 'l09-flow-reopen')
+    arrive(arrival, 'l09-flow-reopen')
+    doRead(arrival + 240, 'l09-flow-reopen')
+    const durationMs = arrival + FLIGHT + 800
+    return { durationMs, samples, flights, zeroAt, probeAt, reopenAt }
+  }
+
+  // Keep reading so the window stays open and both edges slide forward.
+  for (let i = 0; i < 4; i += 1) {
+    while (nextRead <= cursor) {
+      doRead(nextRead, 'l09-flow-open')
+      nextRead += params.readEveryMs
+    }
+    if (rwndOf(rcvd, read) === 0) {
+      doRead(cursor, 'l09-flow-open')
+    }
+    const arrival = sendData(cursor, 'l09-flow-open')
+    while (nextRead < arrival) {
+      doRead(nextRead, 'l09-flow-open')
+      nextRead += params.readEveryMs
+    }
+    arrive(arrival, 'l09-flow-open')
+    cursor = arrival + 240
+  }
+  while (read < rcvd) {
+    doRead(cursor, 'l09-flow-open')
+    cursor += Math.max(300, Math.round(params.readEveryMs / 2))
+  }
+  push(cursor, '缓存被读空，窗口回到 4。流量控制让发送速度跟上读取速度。', 'l09-flow-open', '接收缓存读空。')
+  return { durationMs: cursor + 600, samples, flights, zeroAt, probeAt, reopenAt }
 }
 
 function currentSample(rows: Sample[], timeMs: number): Sample {
@@ -75,58 +224,44 @@ function currentSample(rows: Sample[], timeMs: number): Sample {
   return current
 }
 
-function flights(params: FlowParams): FlightSpec[] {
-  const list: FlightSpec[] = [
-    { id: 'd1', label: '数据 1', startMs: 400, endMs: 1100, fromLeft: true, lane: 0 },
-    { id: 'a1', label: 'ACK 窗口=3', startMs: 1200, endMs: 1900, fromLeft: false, lane: 1 },
-    { id: 'd2', label: '数据 2', startMs: 1300, endMs: 2000, fromLeft: true, lane: 0 },
-    { id: 'd3', label: '数据 3', startMs: 2100, endMs: 2800, fromLeft: true, lane: 2 },
-    { id: 'a2', label: 'ACK 窗口更新', startMs: 2900, endMs: 3600, fromLeft: false, lane: 1 },
-  ]
-  if (params.pauseReads) {
-    list.push(
-      { id: 'd4', label: '数据 4', startMs: 3000, endMs: 3600, fromLeft: true, lane: 0 },
-      { id: 'z', label: 'ACK 窗口=0', startMs: 3700, endMs: 4400, fromLeft: false, lane: 1 },
-      { id: 'probe', label: '零窗口探测', startMs: 6200, endMs: 6900, fromLeft: true, lane: 0 },
-      { id: 'probe-ack', label: '探测响应 窗口=0', startMs: 7000, endMs: 7700, fromLeft: false, lane: 1 },
-      { id: 'win', label: '窗口更新=2', startMs: 8600, endMs: 9300, fromLeft: false, lane: 1 },
-      { id: 'd5', label: '数据 5', startMs: 9400, endMs: 10100, fromLeft: true, lane: 0 },
-    )
-  } else {
-    list.push(
-      { id: 'd4', label: '数据 4', startMs: 3200, endMs: 3900, fromLeft: true, lane: 0 },
-      { id: 'd5', label: '数据 5', startMs: 4300, endMs: 5000, fromLeft: true, lane: 2 },
-      { id: 'a5', label: 'ACK 窗口=3', startMs: 5200, endMs: 5900, fromLeft: false, lane: 1 },
-      { id: 'd6', label: '数据 6', startMs: 6400, endMs: 7100, fromLeft: true, lane: 0 },
-    )
-  }
-  return list
-}
-
-export function flowDuration(): number {
-  return DURATION
+export function flowDuration(params: FlowParams = { readEveryMs: 800, pauseReads: true }): number {
+  return build(params).durationMs
 }
 
 export function flowScene(params: FlowParams, timeMs: number): FlowScene {
-  const rows = samples(params)
-  const sample = currentSample(rows, timeMs)
+  const built = build(params)
+  const sample = currentSample(built.samples, timeMs)
   const used = Math.max(0, sample.rcvd - sample.read)
-  const rwnd = Math.max(0, BUFFER - used)
+  const rwnd = rwndOf(sample.rcvd, sample.read)
   let timerText: string | null = null
   let timerRatio: number | null = null
-  if (params.pauseReads && timeMs >= 4600 && timeMs < 6200) {
-    const elapsed = timeMs - 4600
-    timerText = `坚持定时器 ${(elapsed / 1000).toFixed(1)} / 1.6 秒`
-    timerRatio = Math.min(1, elapsed / 1600)
+  if (built.probeAt !== null && built.zeroAt !== null) {
+    const timerStart = built.samples.find((row) => row.event === '坚持定时器启动。')?.atMs
+    if (timerStart !== undefined && timeMs >= timerStart && timeMs < built.probeAt) {
+      const span = built.probeAt - timerStart
+      const elapsed = timeMs - timerStart
+      timerText = `坚持定时器 ${(elapsed / 1000).toFixed(1)} / ${(span / 1000).toFixed(1)} 秒`
+      timerRatio = Math.min(1, elapsed / span)
+    }
+    const secondStart = built.probeAt + FLIGHT
+    if (built.reopenAt !== null && timeMs >= secondStart && timeMs < built.reopenAt && rwnd === 0) {
+      const span = built.reopenAt - secondStart
+      const elapsed = timeMs - secondStart
+      timerText = `坚持定时器 ${(elapsed / 1000).toFixed(1)} / ${(span / 1000).toFixed(1)} 秒`
+      timerRatio = Math.min(1, elapsed / Math.max(1, span))
+    }
   }
-  if (params.pauseReads && timeMs >= 7200 && timeMs < 8600) {
-    const elapsed = timeMs - 7200
-    timerText = `坚持定时器 ${(elapsed / 1000).toFixed(1)} / 1.4 秒`
-    timerRatio = Math.min(1, elapsed / 1400)
-  }
+  const stateId =
+    built.probeAt !== null && timeMs >= built.probeAt
+      ? built.reopenAt !== null && timeMs >= built.reopenAt
+        ? 'l09-flow-reopen'
+        : 'l09-flow-probe'
+      : rwnd === 0
+        ? 'l09-flow-zero'
+        : sample.stateId
   return {
-    durationMs: DURATION,
-    stateId: sample.stateId,
+    durationMs: built.durationMs,
+    stateId,
     caption: sample.caption,
     senderNote: `已发送 ${sample.sent}，已确认 ${sample.acked}`,
     receiverNote: `已收 ${sample.rcvd}，已读 ${sample.read}`,
@@ -135,15 +270,12 @@ export function flowScene(params: FlowParams, timeMs: number): FlowScene {
     rwnd,
     lastRead: sample.read,
     lastRcvd: sample.rcvd,
-    packets: flights(params).map((flight) => flightView(flight, timeMs, 72)),
+    packets: built.flights.map((flight) => flightView(flight, timeMs, 78)),
     timerText,
     timerRatio,
-    events: rows
-      .filter((row) => row.event && row.atMs <= timeMs)
-      .map((row, index) => ({ id: `f${index}`, text: row.event ?? '' })),
+    events: eventsUntil(
+      built.samples.filter((row) => row.event).map((row) => ({ atMs: row.atMs, text: row.event ?? '' })),
+      timeMs,
+    ).map((row, index) => ({ id: `f${index}`, text: row.text })),
   }
-}
-
-export function flowEventsReady(timeMs: number): boolean {
-  return eventsUntil([{ atMs: 0 }], timeMs).length === 1
 }

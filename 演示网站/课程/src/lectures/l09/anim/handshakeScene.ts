@@ -144,86 +144,134 @@ function threeWay(timeMs: number, lostAck: boolean): HandshakeScene {
 }
 
 function twoFail(timeMs: number): HandshakeScene {
-  const durationMs = 9000
+  const durationMs = 11200
   const flights: FlightSpec[] = [
-    { id: 'req1', label: '连接请求 Seq=x', startMs: 200, endMs: 2800, fromLeft: true, lane: 0 },
-    { id: 'req2', label: '重传请求 Seq=x', startMs: 1800, endMs: 2700, fromLeft: true, lane: 1 },
-    { id: 'acc', label: '同意连接', startMs: 2900, endMs: 3800, fromLeft: false, lane: 0 },
-    { id: 'data', label: 'data(x+1)', startMs: 4000, endMs: 4900, fromLeft: true, lane: 1 },
+    { id: 'req1', label: '旧请求 Seq=x', startMs: 300, endMs: 8600, fromLeft: true, lane: 0 },
+    { id: 'req2', label: '重传请求 Seq=x', startMs: 2000, endMs: 3000, fromLeft: true, lane: 1 },
+    { id: 'acc', label: '同意连接', startMs: 3200, endMs: 4200, fromLeft: false, lane: 1 },
+    { id: 'data', label: 'data(x+1)', startMs: 4400, endMs: 5400, fromLeft: true, lane: 1 },
+    { id: 'old-acc', label: '误发同意连接', startMs: 9000, endMs: 10000, fromLeft: false, lane: 1 },
   ]
   const marks: Mark[] = [
-    { atMs: 200, text: '两次握手：客户发出连接请求，该请求被延迟。' },
-    { atMs: 1800, text: '客户超时，重传连接请求。' },
-    { atMs: 2700, text: '重传请求先到达，服务器进入已建立。' },
-    { atMs: 3800, text: '客户收到同意，连接建立并发送数据。' },
-    { atMs: 5200, text: '客户结束连接。服务器随后忘记这次连接。' },
-    { atMs: 2800, text: '被延迟的旧请求这时才到达。' },
-    { atMs: 5600, text: '服务器把旧请求当成新连接，再次进入已建立。两次握手失败。' },
+    { atMs: 300, text: '两次握手：客户发出连接请求 Seq=x，该请求在网络中被延迟。' },
+    { atMs: 2000, text: '客户超时，重传连接请求 Seq=x。旧请求仍在路上。' },
+    { atMs: 3000, text: '重传请求先到达。服务器进入已建立，并发送同意连接。' },
+    { atMs: 4200, text: '客户收到同意，连接建立。' },
+    { atMs: 5400, text: 'data(x+1) 到达，连接 x 完成。' },
+    { atMs: 6200, text: '客户结束连接。' },
+    { atMs: 7200, text: '服务器忘记连接 x。' },
+    { atMs: 8600, text: '被延迟的旧请求这时才到达。' },
+    { atMs: 10000, text: '服务器把旧请求当成新连接并再次建立。客户已经离开，两次握手失败。' },
   ]
-  let clientState = timeMs < 200 ? 'CLOSED' : timeMs < 3800 ? '等待' : timeMs < 5200 ? 'ESTAB' : 'CLOSED'
-  let serverState = timeMs < 2700 ? 'LISTEN' : timeMs < 5400 ? 'ESTAB' : 'ESTAB'
-  if (timeMs >= 5200 && timeMs < 5600) serverState = '已释放'
-  let caption = '两次握手：请求可能延迟或重传。'
+
+  let clientState = 'CLOSED'
+  let serverState = 'LISTEN'
+  let caption = '两次握手：请求可能被延迟，也可能被重传。'
   let stateId = 'l09-two-start'
-  if (timeMs >= 2800 && timeMs < 5600) caption = '旧请求仍在路上。重传已经让双方建立了连接。'
-  if (timeMs >= 5200) caption = '客户已经结束。延迟的旧请求随后到达。'
-  if (timeMs >= 5600) {
-    caption = '服务器因旧请求再次建立连接。客户并不在线，两次握手失败。'
-    stateId = 'l09-two-fail'
+  if (timeMs >= 300) {
+    clientState = '等待'
+    caption = '客户发出连接请求。该请求被延迟，尚未到达服务器。'
+  }
+  if (timeMs >= 2000) caption = '客户超时并重传。被延迟的旧请求仍在路上。'
+  if (timeMs >= 3000) {
+    serverState = 'ESTAB'
+    caption = '重传请求先到达。服务器进入已建立，发回同意连接。旧请求仍未到达。'
+  }
+  if (timeMs >= 4200) {
+    clientState = 'ESTAB'
+    caption = '客户收到同意，连接建立。旧请求仍在延迟途中。'
+  }
+  if (timeMs >= 4400 && timeMs < 5400) caption = '客户发送 data(x+1)。旧请求仍在路上。'
+  if (timeMs >= 5400) caption = '服务器接收数据，连接 x 完成。旧请求仍未到达。'
+  if (timeMs >= 6200) {
+    clientState = 'CLOSED'
+    caption = '客户已经结束连接。服务器尚未忘记这次连接，旧请求仍在路上。'
+  }
+  if (timeMs >= 7200) {
+    serverState = '已释放'
+    caption = '服务器已忘记连接 x。延迟的旧请求仍在路上，尚未到达。'
+  }
+  if (timeMs >= 8600) {
     serverState = '误建连接'
     clientState = 'CLOSED'
+    caption = '旧请求这时才到达。服务器把它当成新连接，再次进入已建立。'
+    stateId = 'l09-two-fail'
   }
+  if (timeMs >= 10000) {
+    caption = '服务器误发同意连接。客户已经离开，两次握手失败。'
+  }
+  const clock = timer(timeMs, 300, 1700, 2000)
   return pack(durationMs, timeMs, flights, marks, {
     stateId,
     caption,
     clientState,
     serverState,
     clientNote: '两次握手没有第三次确认',
-    serverNote: '只确认了客户的请求',
+    serverNote: timeMs >= 7200 && timeMs < 8600 ? '连接记录已删除' : '只看到客户的请求',
+    ...clock,
   })
 }
 
 function oldSyn(timeMs: number): HandshakeScene {
-  const base = threeWay(Math.min(timeMs, 3600), false)
-  const durationMs = 8200
+  const durationMs = 8600
   const flights: FlightSpec[] = [
     { id: 'syn', label: 'SYN Seq=100', startMs: 300, endMs: 1200, fromLeft: true, lane: 0 },
     { id: 'synack', label: 'SYNACK Seq=400 Ack=101', startMs: 1400, endMs: 2300, fromLeft: false, lane: 1 },
-    { id: 'ack', label: 'ACK Ack=401', startMs: 2500, endMs: 3400, fromLeft: true, lane: 0 },
-    { id: 'old', label: '旧 SYN Seq=20', startMs: 4200, endMs: 5400, fromLeft: true, lane: 2 },
-    { id: 'synack-old', label: 'SYNACK Ack=21', startMs: 5600, endMs: 6500, fromLeft: false, lane: 1 },
-    { id: 'rst', label: '拒绝：确认序号不符', startMs: 6700, endMs: 7600, fromLeft: true, lane: 0 },
+    { id: 'ack', label: 'ACK Ack=401', startMs: 4600, endMs: 5600, fromLeft: true, lane: 0 },
+    { id: 'old', label: '旧 SYN Seq=20', startMs: 2800, endMs: 3800, fromLeft: true, lane: 2 },
+    { id: 'synack-old', label: 'SYNACK Ack=21', startMs: 4000, endMs: 5000, fromLeft: false, lane: 1 },
+    { id: 'rst', label: '拒绝：确认号不符', startMs: 5200, endMs: 6200, fromLeft: true, lane: 2 },
   ]
   const marks: Mark[] = [
-    ...base.events.map((event, index) => ({ atMs: [0, 300, 1200, 1400, 2300, 3400][index] ?? 3400, text: event.text })),
-    { atMs: 4200, text: '一个延迟的旧 SYN 到达。序号是旧连接的 20。' },
-    { atMs: 5400, text: '服务器按三次握手回复 SYNACK，确认号 21。' },
-    { atMs: 6500, text: '客户发现这不是当前连接的序号，拒绝这次旧请求。' },
-    { atMs: 7600, text: '服务器收不到正确确认，最终丢弃半连接。旧 SYN 不能误建连接。' },
+    { atMs: 300, text: '客户发送 SYN Seq=100，进入 SYN_SENT。' },
+    { atMs: 1200, text: '服务器收到 SYN，进入 SYN_RCVD，尚未收到第三次确认。' },
+    { atMs: 1400, text: '服务器发送 SYNACK，Seq=400，Ack=101。' },
+    { atMs: 2300, text: '客户收到 SYNACK，进入 ESTAB，第三次 ACK 尚未发出。' },
+    { atMs: 2800, text: '延迟的旧 SYN Seq=20 开始到达途中。服务器仍停在 SYN_RCVD。' },
+    { atMs: 3800, text: '旧 SYN 到达。服务器仍在 SYN_RCVD，没有退回，也没有进入 ESTAB。' },
+    { atMs: 4000, text: '服务器按旧序号回复 SYNACK Ack=21。' },
+    { atMs: 5000, text: '客户发现确认号不是当前连接的 401，拒绝这次旧确认。' },
+    { atMs: 5600, text: '当前连接的 ACK Ack=401 到达，服务器这才进入 ESTAB。' },
+    { atMs: 7000, text: '旧半连接被丢弃。课件第 15 页的情形发生在服务器仍处于 SYN_RCVD 时。' },
   ]
-  if (timeMs < 3600) return { ...threeWay(timeMs, false), durationMs }
-  let caption = '当前连接已建立。延迟的旧 SYN 正在路上。'
-  let stateId = 'l09-hs-estab'
-  let serverState = 'ESTAB'
-  let clientState = 'ESTAB'
-  if (timeMs >= 5400) {
-    serverState = 'SYN_RCVD'
-    caption = '旧 SYN 到达，服务器发出 SYNACK。当前连接仍保留。'
-    stateId = 'l09-old-syn'
+
+  let clientState = 'CLOSED'
+  let serverState = 'LISTEN'
+  let caption = '准备演示：旧 SYN 到达时，服务器仍停在 SYN_RCVD。'
+  let stateId = 'l09-old-syn'
+  if (timeMs >= 300) {
+    clientState = 'SYN_SENT'
+    caption = '客户发送 SYN。服务器仍在 LISTEN。'
   }
-  if (timeMs >= 6500) caption = '客户拒绝错误确认号。三次握手避免了两次握手的误建连接。'
-  if (timeMs >= 7600) {
+  if (timeMs >= 1200) {
+    serverState = 'SYN_RCVD'
+    caption = '服务器收到当前 SYN，进入 SYN_RCVD。第三次确认还没有到达。'
+  }
+  if (timeMs >= 1400) caption = 'SYNACK 正在返回。服务器保持 SYN_RCVD。'
+  if (timeMs >= 2300) {
+    clientState = 'ESTAB'
+    caption = '客户已收到 SYNACK。服务器仍在 SYN_RCVD，等待第三次 ACK。'
+  }
+  if (timeMs >= 2800 && timeMs < 3800) caption = '旧 SYN 正在路上。服务器仍停在 SYN_RCVD。'
+  if (timeMs >= 3800) {
+    caption = '旧 SYN 到达。服务器仍是 SYN_RCVD，状态没有退回，也还没有建立当前连接。'
+  }
+  if (timeMs >= 4000 && timeMs < 5000) caption = '服务器对旧 SYN 回复 Ack=21。当前连接的确认仍未到达。'
+  if (timeMs >= 5000 && timeMs < 5600) caption = '客户拒绝错误确认号。服务器仍在等待当前连接的 ACK。'
+  if (timeMs >= 5600) {
     serverState = 'ESTAB'
-    caption = '旧半连接被丢弃。原连接保持 ESTAB。'
+    caption = '当前连接的 ACK 到达，服务器进入 ESTAB。旧 SYN 没有把已确认的连接改回去。'
     stateId = 'l09-old-syn-rejected'
   }
+  if (timeMs >= 7000) caption = '旧请求被拒绝。三次握手避免了服务器在未确认客户时误建连接。'
+
   return pack(durationMs, timeMs, flights, marks, {
     stateId,
     caption,
     clientState,
     serverState,
-    clientNote: '当前序号 100',
-    serverNote: timeMs >= 5400 && timeMs < 7600 ? '半连接等待确认' : '当前序号 400',
+    clientNote: timeMs >= 2300 ? '当前序号 100' : '初始序号 100',
+    serverNote: serverState === 'SYN_RCVD' ? '仍在等待第三次确认' : '当前序号 400',
   })
 }
 
@@ -328,9 +376,9 @@ export function handshakeDuration(scenario: HandshakeScenario): number {
     case 'lost-ack':
       return 8200
     case 'two-fail':
-      return 9000
+      return 11200
     case 'old-syn':
-      return 8200
+      return 8600
     case 'close':
       return 7600
     case 'fin-loss':

@@ -26,7 +26,7 @@ export function HostsCanvas({
   footer,
 }: HostsCanvasProps) {
   return (
-    <svg viewBox="0 0 720 340" role="img" aria-label="主机之间的报文动画">
+    <svg viewBox="0 0 720 360" role="img" aria-label="主机之间的报文动画">
       <rect x="16" y="24" width="150" height="150" rx="10" fill="#e6f4ff" stroke="#1677ff" />
       <rect x="554" y="24" width="150" height="150" rx="10" fill="#f6ffed" stroke="#389e0d" />
       <text className="lecture-svg-label" x="91" y="52" textAnchor="middle" fontWeight="700">
@@ -47,12 +47,12 @@ export function HostsCanvas({
       <text className="lecture-svg-small" x="629" y="114" textAnchor="middle">
         {rightNote}
       </text>
-      <line x1="166" y1="100" x2="554" y2="100" stroke="#91caff" strokeWidth="3" />
-      <line x1="166" y1="150" x2="554" y2="150" stroke="#b7eb8f" strokeWidth="3" />
-      <text className="lecture-svg-small" x="360" y="92" textAnchor="middle">
+      <line x1="166" y1="108" x2="554" y2="108" stroke="#91caff" strokeWidth="3" />
+      <line x1="166" y1="168" x2="554" y2="168" stroke="#b7eb8f" strokeWidth="3" />
+      <text className="lecture-svg-small" x="176" y="214">
         去程
       </text>
-      <text className="lecture-svg-small" x="360" y="168" textAnchor="middle">
+      <text className="lecture-svg-small" x="214" y="214">
         回程
       </text>
       {packets
@@ -75,14 +75,14 @@ export function HostsCanvas({
         ))}
       {timerText && timerRatio !== null ? (
         <g>
-          <text className="lecture-svg-label" x="24" y="214">
+          <text className="lecture-svg-label" x="280" y="214">
             {timerText}
           </text>
-          <rect x="24" y="224" width="280" height="16" rx="4" fill="#f0f0f0" stroke="#8c8c8c" />
-          <rect x="24" y="224" width={280 * Math.min(1, timerRatio)} height="16" rx="4" fill="#fa8c16" />
+          <rect x="280" y="224" width="280" height="16" rx="4" fill="#f0f0f0" stroke="#8c8c8c" />
+          <rect x="280" y="224" width={280 * Math.min(1, timerRatio)} height="16" rx="4" fill="#fa8c16" />
         </g>
       ) : null}
-      <text className="lecture-svg-label" x="24" y="280">
+      <text className="lecture-svg-label" x="24" y="300">
         {footer}
       </text>
     </svg>

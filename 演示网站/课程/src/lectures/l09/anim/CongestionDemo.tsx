@@ -23,16 +23,16 @@ export function CongestionDemo({ onState }: { onState: (stateId: string) => void
 
   const chart = useMemo(() => {
     const maxT = Math.max(durationMs, 1)
-    const maxW = Math.max(8, ...scene.points.map((point) => point.cwnd))
-    const coords = scene.points.map((point) => {
+    const maxW = 12
+    const visible = scene.points.filter((point) => point.t <= player.timeMs)
+    const coords = visible.map((point) => {
       const x = 40 + (point.t / maxT) * 640
       const y = 150 - (point.cwnd / maxW) * 110
       return `${x},${y}`
     })
-    const visible = scene.points.filter((point) => point.t <= player.timeMs)
     const last = visible.at(-1) ?? scene.points[0]
     const cursorX = 40 + (player.timeMs / maxT) * 640
-    const cursorY = 150 - ((last?.cwnd ?? 1) / maxW) * 110
+    const cursorY = 150 - ((last?.cwnd ?? scene.cwnd) / maxW) * 110
     return { coords: coords.join(' '), cursorX, cursorY, maxW }
   }, [durationMs, player.timeMs, scene.points])
 
