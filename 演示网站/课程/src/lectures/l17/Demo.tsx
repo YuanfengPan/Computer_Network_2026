@@ -241,13 +241,13 @@ function AlohaCanvas({
       <text x="16" y="292" fontSize="14" fill="#10233d">
         {overlapping
           ? '两帧在信道上重叠，冲突帧被破坏，稍后重传。'
-          : collide && t < overlapAt
-            ? t < (frames[0]?.start ?? 0)
-              ? '第二台站点已准备发送，但还没有帧进入信道。'
-              : '站点 A 的帧正在信道上。站点 B 尚未发送，所以还没有冲突。'
-            : collide
-              ? '两帧的发送时间错开，这一次没有重叠。'
-              : '只有站点 A 发送，这一帧可以成功到达。'}
+          : t < (frames[0]?.start ?? 0)
+            ? '站点 A 的帧还没有进入信道。'
+            : collide && t < overlapAt
+              ? '站点 A 的帧正在信道上。站点 B 尚未发送，所以还没有冲突。'
+              : collide
+                ? '两帧的发送时间错开，这一次没有重叠。'
+                : '站点 A 的帧已经进入信道，这一帧可以成功到达。'}
       </text>
     </svg>
   )
@@ -405,9 +405,11 @@ function captionFor(scene: L17Scene, timeMs: number, durationMs: number, collide
     return '发送串是 101000110101110。接收方再除以 G，余数为 0 则通过校验。'
   }
   if (scene === 'aloha') {
-    if (!collide) return '只有一个站点发送，帧沿信道移动并成功到达。'
+    const aStart = slotted ? 0.08 : 0.15
+    if (t < aStart) return '站点 A 的帧还没有进入信道。'
+    if (!collide) return '站点 A 的帧已经进入信道，这一帧可以成功到达。'
     const overlapAt = slotted ? 0.08 : 0.34
-    if (t < overlapAt) return '站点 A 已在发送。站点 B 的帧还没有进入信道，冲突要等两帧同时出现才会发生。'
+    if (t < overlapAt) return '站点 A 的帧已经进入信道。站点 B 的帧还没有进入信道，冲突要等两帧同时出现才会发生。'
     return slotted
       ? '两帧在同一个时隙起点重叠，冲突帧被破坏。'
       : '站点 B 的帧进入信道后与 A 重叠，冲突帧被破坏。'
@@ -432,7 +434,7 @@ function eventsFor(scene: L17Scene, timeMs: number, durationMs: number, collide:
     items.push({ id: 'c2', text: '模 2 除法得到余数 01110', at: 0.7 })
     items.push({ id: 'c3', text: '接收方再次模 2 除并检查余数', at: 0.82 })
   } else if (scene === 'aloha') {
-    items.push({ id: 'a1', text: '站点 A 把帧送上信道', at: 0.16 })
+    items.push({ id: 'a1', text: '站点 A 把帧送上信道', at: slotted ? 0.08 : 0.15 })
     if (collide) items.push({ id: 'a2', text: '站点 B 的帧与 A 重叠，发生冲突', at: slotted ? 0.08 : 0.34 })
     else items.push({ id: 'a3', text: '站点 A 的帧成功走完信道', at: 0.6 })
   } else {
