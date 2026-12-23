@@ -1,0 +1,79 @@
+.lecture-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lecture-practice {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.lecture-question {
+  border-top: 1px solid #f0f0f0;
+  padding: 16px 0;
+}
+
+.lecture-question:first-of-type {
+  border-top: 0;
+  padding-top: 8px;
+}
+
+.lecture-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.lecture-options .ant-radio-wrapper,
+.lecture-options .ant-checkbox-wrapper {
+  align-items: flex-start;
+  white-space: normal;
+  line-height: 1.5;
+}
+
+.lecture-order {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.lecture-order-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.lecture-order-row span {
+  flex: 1;
+  min-width: 0;
+}
+
+.lecture-result {
+  margin-top: 8px;
+}
+
+.lecture-params {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  align-items: center;
+}
+
+.lecture-svg text {
+  font-family: "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
+}
+
+@media (max-width: 767px) {
+  .lecture-practice {
+    padding: 12px;
+  }
+
+  .lecture-order-row {
+    flex-wrap: wrap;
+  }
+}
