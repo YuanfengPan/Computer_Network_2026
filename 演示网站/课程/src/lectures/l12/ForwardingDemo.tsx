@@ -64,7 +64,7 @@ export function ForwardingDemo({ onState }: { onState: (state: string) => void }
       return 'l12-hol-start'
     }
     if (chosen.miss && timeMs >= 4200) return 'l12-dropped'
-    if (timeMs >= 11200) return 'l12-forwarded'
+    if (timeMs >= 11000) return 'l12-forwarded'
     if (timeMs >= 4600) return 'l12-in-fabric'
     if (timeMs >= 4000) return 'l12-matched'
     if (timeMs >= 1400) return 'l12-matching'
@@ -93,7 +93,7 @@ export function ForwardingDemo({ onState }: { onState: (state: string) => void }
           ? lerp(200, 360, cross)
           : lerp(360, 528, leave)
   const packetY = chosen.miss || timeMs < 4600 ? inputY : timeMs < 8000 ? lerp(inputY, outputY, cross) : outputY
-  const ttl = timeMs >= 11200 && !chosen.miss && !hol ? 62 : 63
+  const ttl = timeMs >= 4000 && !chosen.miss && !hol ? 62 : 63
   const showPacket = hol ? false : !(chosen.miss && drop >= 1)
   const highlightPort = !hol && lookup >= 1 && !chosen.miss ? chosen.port : hol && timeMs >= 4200 && timeMs < 9800 ? 2 : -1
 
@@ -117,12 +117,12 @@ export function ForwardingDemo({ onState }: { onState: (state: string) => void }
         : timeMs < 4000
           ? `正在做最长前缀匹配。目的地址 ${chosen.bits} 命中后选择输出端口 ${chosen.port}。`
           : timeMs < 4600
-            ? `最长前缀匹配完成，输出端口 ${chosen.port} 已被选中，分组尚未进入交换结构。`
-            : timeMs < 10000
-              ? `分组仍在交换结构中，正前往输出端口 ${chosen.port}。离开输出端口时 TTL 才减 1。`
-              : timeMs < 11200
-                ? `分组已离开交换结构，正在进入输出端口 ${chosen.port}。到达输出端口时 TTL 才减 1。`
-                : `分组已到达输出端口 ${chosen.port}。TTL 由 63 变为 ${ttl}，链路层封装已更新。`
+            ? `最长前缀匹配完成，输出端口 ${chosen.port} 已被选中。查询成功后 TTL 已由 63 减为 62，分组尚未进入交换结构。`
+            : timeMs < 10500
+              ? `分组仍在交换结构中，正前往输出端口 ${chosen.port}。TTL 已是 62。`
+              : timeMs < 11000
+                ? `分组已离开交换结构，正在进入输出端口 ${chosen.port}。TTL 保持 62。`
+                : `分组已到达输出端口 ${chosen.port}。输出端口完成链路层封装并发送，TTL 为 62。`
 
   const events = hol
     ? eventsUpTo(timeMs, [
@@ -132,13 +132,25 @@ export function ForwardingDemo({ onState }: { onState: (state: string) => void }
         { at: 4200, id: 'h4', text: '输出端口 2 忙碌，绿色分组遭遇排头阻塞' },
         { at: 9800, id: 'h5', text: '队头红色分组离开后，绿色分组开始前往输出端口 0' },
       ])
-    : eventsUpTo(timeMs, [
-        { at: 200, id: 'e1', text: '数据报进入输入端口 1' },
-        { at: 1600, id: 'e2', text: '输入端口查询转发表' },
-        { at: 4000, id: 'e3', text: chosen.miss ? '最长前缀匹配失败' : `最长前缀匹配选择端口 ${chosen.port}` },
-        { at: chosen.miss ? 4000 : 4600, id: 'e4', text: chosen.miss ? '丢弃数据报' : '分组进入交换结构' },
-        { at: chosen.miss ? 10400 : 11200, id: 'e5', text: chosen.miss ? '输入队列恢复空闲' : 'TTL 减 1，分组到达输出端口' },
-      ])
+    : eventsUpTo(
+        timeMs,
+        chosen.miss
+          ? [
+              { at: 200, id: 'e1', text: '数据报进入输入端口 1' },
+              { at: 1600, id: 'e2', text: '输入端口查询转发表' },
+              { at: 4000, id: 'e3', text: '最长前缀匹配失败' },
+              { at: 4000, id: 'e4', text: '丢弃数据报' },
+              { at: 10400, id: 'e5', text: '输入队列恢复空闲' },
+            ]
+          : [
+              { at: 200, id: 'e1', text: '数据报进入输入端口 1' },
+              { at: 1600, id: 'e2', text: '输入端口查询转发表' },
+              { at: 4000, id: 'e3', text: `最长前缀匹配选择端口 ${chosen.port}` },
+              { at: 4000, id: 'e4', text: 'TTL 减 1，重算首部校验和' },
+              { at: 4600, id: 'e5', text: '分组进入交换结构' },
+              { at: 11000, id: 'e6', text: `输出端口 ${chosen.port} 完成链路层封装并发送` },
+            ],
+      )
 
   return (
     <PlayerShell
