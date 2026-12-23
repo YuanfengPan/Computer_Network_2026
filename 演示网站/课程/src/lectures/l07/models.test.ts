@@ -24,9 +24,20 @@ describe('lecture 07 models', () => {
   })
 
   it('drops datagrams sent to a port with no socket', () => {
-    const view = demuxView(6000, 'udp', 9999, false)
+    const view = demuxView(6200, 'udp', 9999, false)
     expect(view.stateId).toBe('l07-drop-9999')
     expect(view.packets.every((item) => item.dropped)).toBe(true)
+    expect(view.packets.map((item) => item.label)).toEqual(['9157至9999 ×', '5775至9999 ×'])
+    expect(view.packets.every((item) => item.x + 66 < 516)).toBe(true)
+  })
+
+  it('matches the slide process and port assignment', () => {
+    const view = demuxView(0, 'udp', 6428, false)
+    expect(view.sockets.map((item) => `${item.title} ${item.portLabel}`)).toEqual([
+      '进程 P3 UDP 6428',
+      '进程 P1 UDP 5775',
+      '进程 P4 UDP 9157',
+    ])
   })
 
   it('moves packets while time advances and keeps the same x when time is unchanged', () => {

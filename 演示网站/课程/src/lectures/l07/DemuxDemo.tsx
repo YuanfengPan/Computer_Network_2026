@@ -63,10 +63,10 @@ export function DemuxDemo({
             发送主机
           </text>
           <text x="28" y="80" fontSize="15" fill="#1f1f1f">
-            进程甲 端口 9157
+            进程 P4 端口 9157
           </text>
           <text x="28" y="108" fontSize="15" fill="#1f1f1f">
-            进程乙 端口 5775
+            进程 P1 端口 5775
           </text>
           <text x="28" y="150" fontSize="14" fill="#434343">
             {view.senderNote}
@@ -81,9 +81,9 @@ export function DemuxDemo({
           {view.packets.map((packet) => (
             <g key={packet.id} data-packet-id={packet.id} data-packet-x={packet.x.toFixed(2)}>
               <rect
-                x={packet.x - 54}
+                x={packet.x - 66}
                 y={packet.y - 15}
-                width="108"
+                width="132"
                 height="28"
                 rx="6"
                 fill={packet.dropped ? '#fff1f0' : '#fff7e6'}

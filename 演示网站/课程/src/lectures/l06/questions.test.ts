@@ -28,6 +28,19 @@ describe('lecture 06 questions', () => {
     ).toBe(false)
   })
 
+  it('ties at least four questions to a demo state', () => {
+    const bound = questions06.filter((item) => item.kind === 'diagram')
+    expect(bound.length).toBeGreaterThanOrEqual(4)
+    expect(bound.map((item) => (item.kind === 'diagram' ? item.boundState : ''))).toEqual(
+      expect.arrayContaining([
+        'l06-tcp-accept-returned',
+        'l06-udp-no-socket',
+        'l06-tcp-accept-blocked',
+        'l06-udp-server-got',
+      ]),
+    )
+  })
+
   it('binds the accept diagram question to the demo state', () => {
     const question = questions06.find((item) => item.id === 'l06-q5')
     expect(

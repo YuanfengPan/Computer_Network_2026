@@ -98,9 +98,9 @@ function SocketCanvas({
       {view.packets.map((item) => (
         <g key={item.id} data-packet-id={item.id} data-packet-x={item.x.toFixed(2)}>
           <rect
-            x={item.x - 58}
+            x={item.x - 74}
             y={item.y - 16}
-            width="116"
+            width="148"
             height="30"
             rx="6"
             fill={toneFill(item.tone)}

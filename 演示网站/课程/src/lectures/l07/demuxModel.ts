@@ -31,8 +31,10 @@ export interface DemuxView {
 }
 
 const DURATION = 10000
-const START_X = 210
-const END_X = 500
+const START_X = 280
+const END_X = 418
+const DROP_X = 418
+const DELIVER_X = 430
 
 function lerp(timeMs: number, t0: number, t1: number): number {
   if (timeMs <= t0) return START_X
@@ -75,7 +77,7 @@ function udpView(timeMs: number, destPort: DestPort): DemuxView {
       return {
         id,
         label: `${srcPort}至${destPort} ×`,
-        x: END_X,
+        x: DROP_X,
         y,
         destPort,
         srcPort,
@@ -87,7 +89,7 @@ function udpView(timeMs: number, destPort: DestPort): DemuxView {
       return {
         id,
         label: `${srcPort}至${destPort}`,
-        x: 430,
+        x: DELIVER_X,
         y: id === 'udp-a' ? 118 : 198,
         destPort,
         srcPort,
@@ -115,22 +117,22 @@ function udpView(timeMs: number, destPort: DestPort): DemuxView {
   const delivered = timeMs >= 5000
   const sockets: SocketBox[] = [
     {
-      id: 'sock-5775',
-      title: '进程 P4',
-      portLabel: 'UDP 5775',
-      status: delivered && target?.id === 'sock-5775' ? '收到 2 个报文' : '等待',
-      active: delivered && target?.id === 'sock-5775',
-    },
-    {
       id: 'sock-6428',
-      title: '进程 P1',
+      title: '进程 P3',
       portLabel: 'UDP 6428',
       status: delivered && target?.id === 'sock-6428' ? '收到 2 个报文' : '等待',
       active: delivered && target?.id === 'sock-6428',
     },
     {
+      id: 'sock-5775',
+      title: '进程 P1',
+      portLabel: 'UDP 5775',
+      status: delivered && target?.id === 'sock-5775' ? '收到 2 个报文' : '等待',
+      active: delivered && target?.id === 'sock-5775',
+    },
+    {
       id: 'sock-9157',
-      title: '进程 P3',
+      title: '进程 P4',
       portLabel: 'UDP 9157',
       status: delivered && target?.id === 'sock-9157' ? '收到 2 个报文' : '等待',
       active: delivered && target?.id === 'sock-9157',
@@ -186,7 +188,7 @@ function tcpView(timeMs: number, sameClientPort: boolean): DemuxView {
     packets.push({
       id,
       label: `${srcPort}至80`,
-      x: arrived ? 455 : lerp(timeMs, t0, t1),
+      x: arrived ? DELIVER_X : lerp(timeMs, t0, t1),
       y,
       destPort: 80,
       srcPort,

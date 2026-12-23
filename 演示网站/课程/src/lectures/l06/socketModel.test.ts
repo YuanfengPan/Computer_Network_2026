@@ -19,6 +19,19 @@ describe('socketView', () => {
     expect(view.stateId).toBe('l06-udp-no-socket')
     expect(view.packets.some((item) => item.dropped)).toBe(true)
     expect(view.server.port).not.toBe('8000')
+    expect(view.client.port).toBe('45000')
+    const dropped = view.packets.find((item) => item.dropped)
+    expect(dropped!.x + 74).toBeLessThan(488)
+    expect(dropped!.label).toContain('hello 到8000')
+  })
+
+  it('keeps assigned client ports inside the slide range', () => {
+    const udp = socketView(7000, 'udp', 'none')
+    const second = socketView(14200, 'tcp', 'second-client')
+    expect(Number(udp.client.port)).toBeGreaterThanOrEqual(1024)
+    expect(Number(udp.client.port)).toBeLessThanOrEqual(50000)
+    expect(Number(second.client.port)).toBeGreaterThanOrEqual(1024)
+    expect(Number(second.client.port)).toBeLessThanOrEqual(50000)
   })
 
   it('returns a new connection descriptor after TCP accept', () => {
@@ -31,6 +44,8 @@ describe('socketView', () => {
     const view = socketView(5800, 'tcp', 'connect-before-listen')
     expect(view.stateId).toBe('l06-tcp-connect-refused')
     expect(view.client.status).toBe('连接失败')
+    const dropped = view.packets.find((item) => item.dropped)
+    expect(dropped!.x + 74).toBeLessThan(488)
   })
 
   it('keeps durations positive', () => {

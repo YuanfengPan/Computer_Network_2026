@@ -104,7 +104,7 @@ export default function Lecture07Page() {
         <section>
           <Title level={3}>复用与分用</Title>
           <Paragraph className="l07-demo-note">
-            默认目的端口 6428，对应课件例子中的服务器端口。改成 5775 或 9157，报文会进入另一个套接字；改成 9999 则丢弃。切到 TCP 后，目的端口同为 80，交付改看源端口。
+            课件第 13 页：进程 P3 绑定 6428，进程 P1 绑定 5775，进程 P4 绑定 9157。默认目的端口 6428，两个报文都进入 P3。改成 5775 或 9157，报文会进入另一个套接字；改成 9999 则丢弃。切到 TCP 后，目的端口同为 80，交付改看源端口。
           </Paragraph>
           <DemuxDemo
             mode={mode}

@@ -148,31 +148,27 @@ export const questions06: Question[] = [
   {
     id: 'l06-q8',
     lectureId: '06',
-    kind: 'short',
-    stem: '结合课件和 TCP 演示：accept 返回之后，监听描述符和连接描述符分别做什么？为什么多个客户可以共用服务器端口 8000？',
-    autoGrade: true,
-    points: [
-      {
-        id: 'listen',
-        label: '监听描述符继续等待后续连接',
-        keywordGroups: [['监听', 'listen', 'listenfd'], ['继续', '仍然', '留着', '等待']],
-      },
-      {
-        id: 'conn',
-        label: '连接描述符服务当前客户',
-        keywordGroups: [['连接', 'connfd', '新的描述符', '新描述符'], ['客户', '读写', 'read', 'write', '回音']],
-      },
-      {
-        id: 'tuple',
-        label: '用四元组区分共用端口的连接',
-        keywordGroups: [['四元组', '源IP', '源端口'], ['区分', '辨别']],
-      },
-    ],
-    reference:
-      'accept 返回新的连接描述符，服务器在这个描述符上和当前客户读写回音。监听描述符继续等待下一个客户。多个连接可以共用监听时的端口号，系统用源 IP、源端口、目的 IP、目的端口这四元组区分连接。即使提前关闭监听描述符，已经建立的连接也不受影响。',
+    kind: 'diagram',
+    stem: '把演示保持在“UDP 回音 / 正常 bind”，播放到服务器 recvfrom 已经返回、状态为 l06-udp-server-got。根据这一刻画面上的客户端口作答。',
+    boundState: 'l06-udp-server-got',
     explanation:
-      '第 23 页说明服务器维护 1 个监听套接字和多个连接套接字。第 33 页说明多个连接共用监听端口，并用四元组区分。',
-    source: { ...source, pages: '第 23、33 页' },
+      '第 9、18 页：客户通常不 bind，操作系统在 1024～50000 之间分配端口。服务器 recvfrom 得到客户地址后，把回音发回这个端口。演示里这一刻客户地址显示为 45000，落在课件给出的范围内。',
+    source: { ...source, pages: '第 9、18 页' },
     examTag: '重点',
+    inner: {
+      id: 'l06-q8-inner',
+      lectureId: '06',
+      kind: 'single',
+      stem: '这一刻服务器要把回音发往哪里？',
+      options: [
+        { id: 'A', text: '发回服务器自己的端口 8000' },
+        { id: 'B', text: '发回画面上的客户端口 45000' },
+        { id: 'C', text: '发往一个超出 1024～50000 的临时端口' },
+        { id: 'D', text: 'UDP 没有客户地址，回音只能广播' },
+      ],
+      answer: 'B',
+      explanation: 'recvfrom 记下客户地址。画面上的客户端口是 45000，回音发回这个端口。',
+      source: { ...source, pages: '第 9、18 页' },
+    },
   },
 ]
