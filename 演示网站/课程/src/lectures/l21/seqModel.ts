@@ -34,6 +34,14 @@ const SEND_X = 150
 const RECV_X = 640
 const TIMEOUT_AT = 9000
 const TIMER_START = 4300
+const RETX_VISIBLE_UNTIL = 11800
+
+function laneY(index: number, size: number): number {
+  const top = 186
+  const bottom = 318
+  if (size <= 1) return (top + bottom) / 2
+  return top + (index * (bottom - top)) / (size - 1)
+}
 
 function mod(value: number, seqCount: number): number {
   return ((value % seqCount) + seqCount) % seqCount
@@ -74,7 +82,7 @@ export function seqView(timeMs: number, protocol: SeqProtocol, windowSize: numbe
   const dataFlights = Array.from({ length: size }, (_, index) => {
     const t0 = 800 + index * 700
     const t1 = t0 + 1600
-    return { seq: mod(index, count), t0, t1, y: 200 + index * 40 }
+    return { seq: mod(index, count), t0, t1, y: laneY(index, size) }
   })
 
   for (const item of dataFlights) {
@@ -94,17 +102,17 @@ export function seqView(timeMs: number, protocol: SeqProtocol, windowSize: numbe
   const ackFlights = Array.from({ length: size }, (_, index) => {
     const t0 = 2800 + index * 700
     const t1 = t0 + 1500
-    return { seq: mod(index, count), t0, t1, y: 200 + index * 40 }
+    return { seq: mod(index, count), t0, t1, y: laneY(index, size) }
   })
 
   ackFlights.forEach((item, index) => {
-    if (clamped >= item.t0 && clamped < TIMEOUT_AT) {
+    if (clamped >= item.t0 && clamped < RETX_VISIBLE_UNTIL) {
       const p = Math.min(1, (clamped - item.t0) / (item.t1 - item.t0))
       const lost = clamped >= 4300
       packets.push({
         id: `ack-${item.seq}`,
         label: lost ? `ACK ${item.seq} ×` : `ACK ${item.seq}`,
-        x: lost ? RECV_X - 70 - index * 8 : RECV_X - (RECV_X - SEND_X) * p,
+        x: lost ? RECV_X - 78 - index * 6 : RECV_X - (RECV_X - SEND_X) * p,
         y: item.y,
         lost,
       })
@@ -117,16 +125,24 @@ export function seqView(timeMs: number, protocol: SeqProtocol, windowSize: numbe
     events.push({ id: 'timeout', text: '计时器到期，发送方重传', at: TIMEOUT_AT })
     const retx = protocol === 'gbn' ? windowSeqs(0, size, count) : [0]
     retx.forEach((seq, index) => {
-      const t0 = TIMEOUT_AT + 400 + index * 500
+      const t0 = TIMEOUT_AT + index * 280
       const t1 = t0 + 1800
-      if (clamped >= t0) {
+      if (clamped >= t0 && clamped < RETX_VISIBLE_UNTIL) {
         const p = Math.min(1, (clamped - t0) / (t1 - t0))
         const arrived = clamped >= t1
         packets.push({
           id: `retx-${seq}`,
           label: arrived && protocol === 'sr' && !feasible ? `重传 ${seq} 误收` : `重传 ${seq}`,
-          x: SEND_X + (RECV_X - SEND_X) * p,
-          y: 196 + index * 36,
+          x: SEND_X + (RECV_X - 220 - SEND_X) * p,
+          y: laneY(index, Math.max(retx.length, 1)),
+          lost: false,
+        })
+      } else if (clamped >= t1 && clamped >= RETX_VISIBLE_UNTIL) {
+        packets.push({
+          id: `retx-${seq}`,
+          label: protocol === 'sr' && !feasible ? `重传 ${seq} 误收` : `重传 ${seq}`,
+          x: RECV_X - 220,
+          y: laneY(index, Math.max(retx.length, 1)),
           lost: false,
         })
       }

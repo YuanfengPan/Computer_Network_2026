@@ -46,4 +46,42 @@ describe('lecture 20 visit model', () => {
     expect(later.packets[0]?.x).not.toBe(early.packets[0]?.x)
     expect(later.clockLabel).not.toBe(early.clockLabel)
   })
+
+  it('keeps subtitles, host state, and the event log on the same in-flight moment', () => {
+    const discover = visitView(2500, 'full')
+    expect(discover.packets.some((packet) => packet.id === 'discover-2')).toBe(true)
+    expect(discover.caption).not.toContain('路由器收到')
+    expect(discover.events.at(-1)?.text).toContain('Discover')
+
+    const ack = visitView(12800, 'full')
+    expect(ack.packets.some((packet) => packet.id === 'ack-2')).toBe(true)
+    expect(ack.hostLines.join(' ')).toContain('等待 Request / ACK')
+    expect(ack.caption).not.toContain('主机收到 DHCP ACK')
+    expect(ack.caption).toContain('尚未收到')
+    expect(ack.events.at(-1)?.text).toContain('正在交给主机')
+
+    const arp = visitView(19800, 'full')
+    expect(arp.packets.some((packet) => packet.id === 'arp-r-2')).toBe(true)
+    expect(arp.hostLines.join(' ')).toContain('网关 MAC：未知')
+    expect(arp.caption).not.toContain('主机记下网关 MAC')
+    expect(arp.events.at(-1)?.text).toContain('正在交给主机')
+
+    const synack = visitView(39800, 'full')
+    expect(synack.packets.some((packet) => packet.id === 'synack-3')).toBe(true)
+    expect(synack.caption).not.toContain('主机收到 SYNACK')
+    expect(synack.caption).toContain('尚未收到')
+    expect(synack.events.at(-1)?.text).toContain('正在交给主机')
+  })
+
+  it('keeps the arriving DNS query off the router text', () => {
+    const view = visitView(26600, 'full')
+    const packet = view.packets.find((item) => item.id === 'dns-q-3')
+    expect(packet).toBeTruthy()
+    const left = (packet?.x ?? 0) - 92
+    const right = (packet?.x ?? 0) + 92
+    const top = (packet?.y ?? 0) - 22
+    const bottom = (packet?.y ?? 0) + 18
+    const overlapsRouter = left < 630 && right > 450 && top < 198 && bottom > 48
+    expect(overlapsRouter).toBe(false)
+  })
 })

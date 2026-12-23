@@ -104,9 +104,9 @@ export const questions20: Question[] = [
     stem: 'HTTP 请求发出之前，TCP 连接如何建立？请按课件写出三次握手的报文顺序。',
     autoGrade: true,
     points: [
-      { id: 'syn', label: '主机发送 SYN', keywordGroups: [['SYN', 'syn']] },
-      { id: 'synack', label: '服务器返回 SYNACK', keywordGroups: [['SYNACK', 'SYN+ACK', 'synack']] },
-      { id: 'ack', label: '主机再发送 ACK', keywordGroups: [['ACK', 'ack']] },
+      { id: 'syn', label: '主机发送 SYN', keywordGroups: [['主机发送 SYN', '主机发送SYN', '主机发送 TCP SYN', '发送 TCP SYN']] },
+      { id: 'synack', label: '服务器返回 SYNACK', keywordGroups: [['返回 SYNACK', '返回SYNACK', '返回 TCP SYNACK', '服务器返回 SYNACK']] },
+      { id: 'ack', label: '主机再发送 ACK', keywordGroups: [['再发送 ACK', '再发送ACK', '主机再发送 ACK', '主机发送 ACK', '第三次握手']] },
     ],
     reference: '主机发送 TCP SYN，Web 服务器返回 TCP SYNACK，主机再发送 ACK。主机发送 ACK 后，TCP 连接成功建立，然后才发送 HTTP 请求。',
     explanation: '第 7 页：主机发送 TCP SYN，服务器返回 SYNACK，主机发送 ACK 后连接成功建立。',

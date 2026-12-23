@@ -67,8 +67,11 @@ export function VisitDemo({
           <line x1={SWITCH.x} y1="300" x2={SWITCH.x} y2={SWITCH.y} stroke="#8aa4bb" strokeWidth="3" />
           <line x1={ROUTER.x} y1="300" x2={ROUTER.x} y2={ROUTER.y} stroke="#8aa4bb" strokeWidth="3" />
           <line x1={HOST.x} y1={HOST.y} x2={ROUTER.x} y2={ROUTER.y} stroke="#8aa4bb" strokeWidth="3" />
-          <line x1="630" y1="120" x2="742" y2="84" stroke="#8aa4bb" strokeWidth="3" />
-          <line x1="630" y1="160" x2="742" y2="239" stroke="#8aa4bb" strokeWidth="3" />
+          <line x1={ROUTER.x} y1="198" x2={ROUTER.x} y2={ROUTER.y} stroke="#8aa4bb" strokeWidth="3" />
+          <line x1={ROUTER.x} y1={ROUTER.y} x2="700" y2={ROUTER.y} stroke="#8aa4bb" strokeWidth="3" />
+          <line x1="700" y1={ROUTER.y} x2="700" y2="278" stroke="#8aa4bb" strokeWidth="3" />
+          <line x1="700" y1="278" x2="742" y2="239" stroke="#8aa4bb" strokeWidth="3" />
+          <line x1="700" y1="278" x2="742" y2="120" stroke="#8aa4bb" strokeWidth="3" />
 
           <rect x="20" y="48" width="200" height="188" rx="10" fill="#fff" stroke="#0f3d68" strokeWidth="2" />
           <text x="120" y="72" textAnchor="middle" fontSize="16" fontWeight="700" fill="#0f3d68">
@@ -184,7 +187,7 @@ export function VisitDemo({
             {view.clockLabel} · 暂停后分组和时钟都停在当前时刻
           </text>
           <text x="20" y="610" fontSize="13" fill="#434343">
-            窄屏请左右滑动。分组走在设备下方的通道上，名称和主机状态保持可读。
+            窄屏请左右滑动。分组走在设备下方的通道上，不覆盖路由器文字。名称和主机状态保持可读。
           </text>
           <text x="20" y="632" fontSize="13" fill="#434343">
             颜色不是唯一标记：丢失分组带 ×，已显示页面会写出“页面已显示”。

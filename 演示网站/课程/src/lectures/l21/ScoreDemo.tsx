@@ -45,15 +45,15 @@ export function ScoreDemo({
       onReset={player.reset}
       canvas={
         <svg
-          viewBox="0 0 960 520"
+          viewBox="0 0 960 600"
           width={960}
-          height={520}
+          height={600}
           role="img"
           aria-label="答题给分对照动画"
           data-demo-state={view.stateId}
           data-time-ms={Math.round(player.timeMs)}
         >
-          <rect x="0" y="0" width="960" height="520" fill="#f7fbff" />
+          <rect x="0" y="0" width="960" height="600" fill="#f7fbff" />
           <text x="24" y="32" fontSize="16" fontWeight="700" fill="#0f3d68">
             {view.clockLabel}
           </text>
@@ -107,18 +107,21 @@ export function ScoreDemo({
 
           {view.chips.map((chip) => (
             <g key={chip.id} data-chip-x={chip.x.toFixed(2)}>
-              <rect x={chip.x - 70} y={chip.y + 340} width="140" height="28" rx="6" fill="#e6f4ff" stroke="#0f3d68" />
-              <text x={chip.x} y={chip.y + 359} textAnchor="middle" fontSize="13" fontWeight="700" fill="#0f3d68">
+              <rect x={chip.x - 70} y={chip.y + 368} width="140" height="26" rx="6" fill="#e6f4ff" stroke="#0f3d68" />
+              <text x={chip.x} y={chip.y + 386} textAnchor="middle" fontSize="13" fontWeight="700" fill="#0f3d68">
                 {chip.label}
               </text>
             </g>
           ))}
 
-          <text x="24" y="470" fontSize="14" fill="#1f1f1f">
+          <text x="24" y="512" fontSize="14" fill="#1f1f1f">
             得分牌从中间飞向当前评阅的答卷。暂停后得分牌和时钟停住。
           </text>
-          <text x="24" y="496" fontSize="13" fill="#434343">
+          <text x="24" y="538" fontSize="13" fill="#434343">
             当前评阅：{focus === 'complete' ? '完整推理' : '缺步骤'}。切换评阅对象会改变这一侧的最终得分。
+          </text>
+          <text x="24" y="564" fontSize="13" fill="#434343">
+            得分牌停在答卷下方的空位里，不覆盖画布说明。
           </text>
         </svg>
       }

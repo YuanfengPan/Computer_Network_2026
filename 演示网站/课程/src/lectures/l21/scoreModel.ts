@@ -238,7 +238,7 @@ export function scoreView(timeMs: number, scene: ScoreScene, focus: AnswerFocus)
         id: `${beat.stateId}-chip`,
         label: beat.chip ?? '',
         x: 470 + (targetX - 470) * local,
-        y: 36 + index * 28,
+        y: index * 30,
       }
     })
 
