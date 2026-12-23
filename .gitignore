@@ -3,3 +3,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 _stage_upload.py
+node_modules/
+dist/
