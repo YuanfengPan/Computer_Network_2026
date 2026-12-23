@@ -194,6 +194,8 @@ function AlohaCanvas({
 }) {
   const frames = slotted ? slottedAlohaFrames(collide) : pureAlohaFrames(collide, 0.34)
   const t = timeMs / durationMs
+  const overlapAt = frames.length > 1 ? Math.max(...frames.map((frame) => frame.start)) : Number.POSITIVE_INFINITY
+  const overlapping = collide && frames.some((frame) => frame.collided) && t >= overlapAt
   return (
     <svg className="lecture-svg" viewBox="0 0 720 320" role="img" aria-label="ALOHA 冲突" data-demo="aloha" data-time={Math.round(timeMs)}>
       <rect width="720" height="320" fill="#f7fbff" />
@@ -222,9 +224,9 @@ function AlohaCanvas({
       </text>
       {frames.map((frame) => {
         const local = (t - frame.start) / (frame.end - frame.start)
-        const visible = t >= frame.start && (frame.collided ? t <= 0.92 : t <= frame.end + 0.08)
+        const visible = t >= frame.start && (frame.collided && overlapping ? t <= 0.92 : t <= frame.end + 0.08)
         if (!visible) return null
-        const crashed = frame.collided && local > 0.35
+        const crashed = overlapping && frame.collided
         const x = crashed ? (frame.station === 'A' ? 300 : 356) : lerp(100, 560, Math.min(1, local))
         const y = frame.station === 'A' ? 96 : 154
         return (
@@ -237,11 +239,15 @@ function AlohaCanvas({
         )
       })}
       <text x="16" y="292" fontSize="14" fill="#10233d">
-        {frames.some((frame) => frame.collided) && t > 0.5
+        {overlapping
           ? '两帧在信道上重叠，冲突帧被破坏，稍后重传。'
-          : collide
-            ? '第二台站点已准备发送。'
-            : '只有站点 A 发送，这一帧可以成功到达。'}
+          : collide && t < overlapAt
+            ? t < (frames[0]?.start ?? 0)
+              ? '第二台站点已准备发送，但还没有帧进入信道。'
+              : '站点 A 的帧正在信道上。站点 B 尚未发送，所以还没有冲突。'
+            : collide
+              ? '两帧的发送时间错开，这一次没有重叠。'
+              : '只有站点 A 发送，这一帧可以成功到达。'}
       </text>
     </svg>
   )
@@ -385,7 +391,7 @@ function CsmaCanvas({
   )
 }
 
-function captionFor(scene: L17Scene, timeMs: number, durationMs: number, collide: boolean, flipBit: boolean): string {
+function captionFor(scene: L17Scene, timeMs: number, durationMs: number, collide: boolean, flipBit: boolean, slotted: boolean): string {
   const t = timeMs / durationMs
   if (scene === 'stuff') {
     if (t < 0.2) return '发送方从左到右检查载荷。连续出现 5 个 1 时，插入一个 0，避免载荷里出现定界符 01111110。'
@@ -400,7 +406,11 @@ function captionFor(scene: L17Scene, timeMs: number, durationMs: number, collide
   }
   if (scene === 'aloha') {
     if (!collide) return '只有一个站点发送，帧沿信道移动并成功到达。'
-    return t < 0.45 ? '两个站点的帧先后进入信道。' : '两帧重叠，冲突帧被破坏。时隙 ALOHA 把冲突限制在同一个时隙起点。'
+    const overlapAt = slotted ? 0.08 : 0.34
+    if (t < overlapAt) return '站点 A 已在发送。站点 B 的帧还没有进入信道，冲突要等两帧同时出现才会发生。'
+    return slotted
+      ? '两帧在同一个时隙起点重叠，冲突帧被破坏。'
+      : '站点 B 的帧进入信道后与 A 重叠，冲突帧被破坏。'
   }
   if (!collide) return '站点 A 侦听到空闲后发送，并在发送过程中继续侦听。'
   if (t < 0.46) return '传播时延让站点 B 没能及时听到 A，双方都把帧送上总线。'
@@ -409,7 +419,7 @@ function captionFor(scene: L17Scene, timeMs: number, durationMs: number, collide
   return '退避结束，站点回到先听后发。'
 }
 
-function eventsFor(scene: L17Scene, timeMs: number, durationMs: number, collide: boolean) {
+function eventsFor(scene: L17Scene, timeMs: number, durationMs: number, collide: boolean, slotted: boolean) {
   const t = timeMs / durationMs
   const items: { id: string; text: string; at: number }[] = []
   if (scene === 'stuff') {
@@ -423,7 +433,7 @@ function eventsFor(scene: L17Scene, timeMs: number, durationMs: number, collide:
     items.push({ id: 'c3', text: '接收方再次模 2 除并检查余数', at: 0.82 })
   } else if (scene === 'aloha') {
     items.push({ id: 'a1', text: '站点 A 把帧送上信道', at: 0.16 })
-    if (collide) items.push({ id: 'a2', text: '站点 B 的帧与 A 重叠，发生冲突', at: 0.42 })
+    if (collide) items.push({ id: 'a2', text: '站点 B 的帧与 A 重叠，发生冲突', at: slotted ? 0.08 : 0.34 })
     else items.push({ id: 'a3', text: '站点 A 的帧成功走完信道', at: 0.6 })
   } else {
     items.push({ id: 'd1', text: '站点先侦听信道', at: 0.04 })
@@ -487,13 +497,13 @@ export function Lecture17Demo({ onState }: { onState: (stateId: string) => void 
   return (
     <PlayerShell
       title="成帧、CRC 与冲突过程"
-      caption={captionFor(scene, player.timeMs, durationMs, collide, flipBit)}
+      caption={captionFor(scene, player.timeMs, durationMs, collide, flipBit, slotted)}
       playing={player.playing}
       canStep={player.canStep}
       timeMs={player.timeMs}
       durationMs={player.durationMs}
       canvas={canvas}
-      events={eventsFor(scene, player.timeMs, durationMs, collide)}
+      events={eventsFor(scene, player.timeMs, durationMs, collide, slotted)}
       onPlay={player.play}
       onPause={player.pause}
       onStep={player.step}

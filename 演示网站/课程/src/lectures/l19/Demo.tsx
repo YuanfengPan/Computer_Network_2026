@@ -179,7 +179,8 @@ function MobileCanvas({ timeMs, durationMs, away }: { timeMs: number; durationMs
   const from = positions[Math.min(segment, positions.length - 1)]
   const toX = !away ? 520 : segment === 0 ? 220 : segment === 1 ? 400 : 560
   const x = Math.min(524, lerp(from[0], toX, hop))
-  const dest = !away ? MOBILE.permanent : t < 0.33 ? MOBILE.permanent : MOBILE.coa
+  const encapsulated = away && t >= 0.33 && t < 0.66
+  const dest = encapsulated ? MOBILE.coa : MOBILE.permanent
 
   return (
     <svg className="lecture-svg" viewBox="0 0 720 340" role="img" aria-label="间接路由" data-demo="mobile" data-time={Math.round(timeMs)} data-dest={dest}>
@@ -201,7 +202,7 @@ function MobileCanvas({ timeMs, durationMs, away }: { timeMs: number; durationMs
             目的 {dest}
           </text>
           <text x={x + 88} y="260" textAnchor="middle" fontSize="11" fill="#fff">
-            {away && t >= 0.33 && t < 0.7 ? '已封装' : '原始数据报'}
+            {encapsulated ? '已封装' : '原始数据报'}
           </text>
         </g>
       ) : null}
@@ -209,9 +210,9 @@ function MobileCanvas({ timeMs, durationMs, away }: { timeMs: number; durationMs
         {away
           ? t < 0.33
             ? '通信者仍把目的写成永久地址。'
-            : t < 0.7
+            : t < 0.66
               ? '归属代理截获报文，封装后发往转交地址。'
-              : '外部代理拆封，把报文交给移动主机。'
+              : '外部代理拆封，把报文交给移动主机。解封装后目的地址回到永久地址。'
           : '主机没有离开，归属代理不必转发。'}
       </text>
       <text x="16" y="324" fontSize="14" fill="#0f3d68">
@@ -232,9 +233,10 @@ function caption(scene: Scene, timeMs: number, durationMs: number, rts: boolean,
       ? '被动扫描依次是：AP 发信标，主机发关联请求，AP 回关联响应。'
       : '主动扫描依次是：主机广播探测请求，AP 回探测响应，然后才是关联请求和关联响应。'
   }
-  return away
-    ? '主机离开后，发往永久地址的报文由归属代理截获，再转到当前转交地址。'
-    : '关闭“主机已离开”时，同一份报文直接到达仍在归属网络中的主机。'
+  if (!away) return '关闭“主机已离开”时，同一份报文直接到达仍在归属网络中的主机。'
+  if (t < 0.33) return '通信者把报文发往永久地址 128.119.40.186。'
+  if (t < 0.66) return '归属代理截获报文，封装后把目的改成转交地址 79.129.13.2。'
+  return '外部代理拆封后，目的地址回到永久地址 128.119.40.186，再交给移动主机。'
 }
 
 function events(scene: Scene, timeMs: number, durationMs: number, rts: boolean, mode: AssocMode, away: boolean) {
@@ -269,7 +271,7 @@ export function lecture19State(scene: Scene, timeMs: number, durationMs: number,
   if (scene === 'hidden' && rts && t >= 0.28 && t < 0.4) return 'l19-rts-cts'
   if (scene === 'assoc' && mode === 'passive' && t >= 0.98) return 'l19-assoc-passive'
   if (scene === 'assoc' && mode === 'active' && t >= 0.98) return 'l19-assoc-active'
-  if (scene === 'mobile' && away && t >= 0.45 && t < 0.7) return 'l19-mobile-tunnel'
+  if (scene === 'mobile' && away && t >= 0.45 && t < 0.66) return 'l19-mobile-tunnel'
   if (scene === 'mobile' && away && t >= 0.98) return 'l19-mobile-delivered'
   return `l19-${scene}-running`
 }
