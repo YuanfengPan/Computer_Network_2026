@@ -73,8 +73,8 @@ export function ProtocolDemo({ onState }: { onState: (state: string) => void }) 
       if (timeMs >= 4500) return 'l13-frag-split'
       return 'l13-frag-start'
     }
-    if (timeMs >= 14000) return 'l13-trace-done'
-    if (timeMs >= 7000) return 'l13-trace-hop2'
+    if (timeMs >= 13000) return 'l13-trace-done'
+    if (timeMs >= 5400) return 'l13-trace-hop2'
     return 'l13-trace-hop1'
   }, [dropOffer, scene, timeMs])
 
@@ -84,48 +84,53 @@ export function ProtocolDemo({ onState }: { onState: (state: string) => void }) 
 
   const caption = (() => {
     if (scene === 'dhcp') {
-      if (dropOffer && timeMs >= 4500) return 'DHCP Offer 在途中丢失。客户收不到地址，事务停在等待提供报文，地址表仍为空。'
-      if (timeMs < 3000) return '新主机从 UDP 68 广播 DHCP Discover。源 IP 为 0.0.0.0，目的 IP 为 255.255.255.255。'
-      if (timeMs < 6500) return 'DHCP 服务器 223.1.2.5 发出 Offer，提议地址 223.1.2.4，并带上默认路由器、DNS 和掩码。'
-      if (timeMs < 10000) return '客户广播 DHCP Request，声明接受 223.1.2.4。'
+      if (dropOffer && timeMs >= 5200) return 'DHCP Offer 在途中丢失。客户收不到地址，事务停在等待提供报文，地址表仍为空。'
+      if (dropOffer && timeMs >= 3200) return 'DHCP 服务器发出 Offer，该报文正在途中，尚未到达客户。'
+      if (timeMs < 3200) return '新主机从 UDP 68 广播 DHCP Discover。源 IP 为 0.0.0.0，目的 IP 为 255.255.255.255。'
+      if (timeMs < 6800) return 'DHCP 服务器 223.1.2.5 发出 Offer，提议地址 223.1.2.4，并带上默认路由器、DNS 和掩码。'
+      if (timeMs < 10400) return '客户广播 DHCP Request，声明接受 223.1.2.4。'
+      if (timeMs < 12000) return '服务器发出 DHCP ACK，地址 223.1.2.4 正在送往客户。'
       return '服务器发出 DHCP ACK。客户地址表现在写入 223.1.2.4。'
     }
     if (scene === 'arp') {
-      if (timeMs < 3500) return '主机 A 209.0.0.5 的 ARP 表没有 B 的映射，于是广播 ARP 请求。'
-      if (timeMs < 7500) return '局域网上的主机都收到请求。只有 209.0.0.6 单播回复自己的 MAC 08-00-2B-00-EE-0A。'
+      if (timeMs < 4200) return '主机 A 209.0.0.5 的 ARP 表没有 B 的映射，于是广播 ARP 请求。'
+      if (timeMs < 8600) return '局域网上的主机都收到请求。只有 209.0.0.6 单播回复自己的 MAC 08-00-2B-00-EE-0A。'
       return 'A 把 B 的 IP 与 MAC 写入 ARP 表，随后可直接封装数据帧。'
     }
     if (scene === 'nat') {
-      if (timeMs < 4000) return '内网主机发出数据报，源为 10.0.0.1:3345，目的为 128.119.40.186:80。'
-      if (timeMs < 8000) return 'NAT 把源改写为 138.76.29.7:5001，并写入转换表。'
-      if (timeMs < 11500) return '返回数据报目的为 138.76.29.7:5001，NAT 按表还原。'
+      if (timeMs < 4200) return '内网主机发出数据报，源为 10.0.0.1:3345，目的为 128.119.40.186:80。'
+      if (timeMs < 8200) return 'NAT 把源改写为 138.76.29.7:5001，并写入转换表。'
+      if (timeMs < 11200) return '返回数据报正在送回 NAT，目的仍是 138.76.29.7:5001。'
       return '返回数据报的目的已改回 10.0.0.1:3345，内网主机收到响应。'
     }
     if (scene === 'frag') {
-      if (timeMs < 3000) return '原始数据报数据部分 3800 字节，标识相同，准备按链路 MTU 分片。'
-      if (timeMs < 8000) return '分成三片：偏移 0、175、350。前两片 MF=1，最后一片 MF=0。'
+      if (timeMs < 3600) return '原始数据报数据部分 3800 字节，标识相同，准备按链路 MTU 分片。'
+      if (timeMs < 10000) return '分成三片：偏移 0、175、350。前两片 MF=1，最后一片 MF=0。'
       return '三片到达目的端，按标识和片偏移重组。IPv4 只在目的端重组。'
     }
-    if (timeMs < 4000) return '源发送 TTL=1 的 UDP 探测。第一跳路由器把 TTL 减到 0，丢弃并返回 ICMP 超时。'
-    if (timeMs < 9000) return '源发送 TTL=2 的探测。第二跳返回 ICMP 超时，源由此知道第二跳地址。'
-    if (timeMs < 13000) return '探测到达目的主机。目的返回 ICMP 端口不可达，Traceroute 停止。'
-    return '路径上各跳地址已经根据 ICMP 报文的源 IP 记录下来。同一跳课件会探测 3 次，这里画出第 1 次。'
+    if (timeMs < 3600) return '源正在发送 TTL=1 的 UDP 探测。第一跳稍后会把 TTL 减到 0。'
+    if (timeMs < 5400) return '第一跳路由器把 TTL 减到 0，丢弃探测，并返回 ICMP 超时。'
+    if (timeMs < 8600) return '源正在发送 TTL=2 的探测。第二跳稍后处理这次探测。'
+    if (timeMs < 10400) return '第二跳返回 ICMP 超时，源由此知道第二跳地址。'
+    if (timeMs < 13000) return '源正在发送 TTL=3 的探测，探测尚未得到目的主机的回复。'
+    return '目的主机返回 ICMP 端口不可达，Traceroute 停止。同一跳课件会探测 3 次，这里画出第 1 次。'
   })()
 
   const events = (() => {
     if (scene === 'dhcp') {
       const items = [
         { at: 400, id: 'd1', text: '客户广播 DHCP Discover，事务 ID 654' },
-        { at: 3600, id: 'd2', text: dropOffer ? 'Offer 丢失，客户未获得地址' : '服务器 Offer：yiaddr 223.1.2.4' },
-        { at: 7200, id: 'd3', text: dropOffer ? '客户继续等待，未发送 Request' : '客户广播 DHCP Request，事务 ID 655' },
-        { at: 11000, id: 'd4', text: dropOffer ? '地址表仍为空' : '服务器 DHCP ACK，客户写入地址' },
+        { at: 3200, id: 'd2', text: dropOffer ? '服务器发出 Offer' : '服务器 Offer：yiaddr 223.1.2.4' },
+        { at: dropOffer ? 5200 : 6800, id: 'd3', text: dropOffer ? 'Offer 丢失，客户未获得地址' : '客户广播 DHCP Request，事务 ID 655' },
+        { at: dropOffer ? 5200 : 10400, id: 'd4', text: dropOffer ? '地址表仍为空' : '服务器发出 DHCP ACK' },
+        { at: 12000, id: 'd5', text: '客户写入地址 223.1.2.4' },
       ]
-      return eventsUpTo(timeMs, dropOffer ? items.slice(0, 2) : items)
+      return eventsUpTo(timeMs, dropOffer ? items.slice(0, 4) : items)
     }
     if (scene === 'arp') {
       return eventsUpTo(timeMs, [
         { at: 400, id: 'a1', text: 'A 广播 ARP 请求：谁是 209.0.0.6' },
-        { at: 4000, id: 'a2', text: 'B 单播 ARP 响应，带上自己的 MAC' },
+        { at: 4200, id: 'a2', text: 'B 单播 ARP 响应，带上自己的 MAC' },
         { at: 8600, id: 'a3', text: 'A 的 ARP 表新增 209.0.0.6 的映射' },
       ])
     }
@@ -133,22 +138,24 @@ export function ProtocolDemo({ onState }: { onState: (state: string) => void }) 
       return eventsUpTo(timeMs, [
         { at: 400, id: 'n1', text: '内网发出 10.0.0.1:3345 → 128.119.40.186:80' },
         { at: 4200, id: 'n2', text: 'NAT 表新增 138.76.29.7:5001 ↔ 10.0.0.1:3345' },
-        { at: 8600, id: 'n3', text: '返回分组到达 NAT，按表改回内网地址' },
+        { at: 8200, id: 'n3', text: '返回分组到达 NAT，开始按表改回内网地址' },
+        { at: 11200, id: 'n4', text: '返回数据报的目的已改回 10.0.0.1:3345' },
       ])
     }
     if (scene === 'frag') {
       return eventsUpTo(timeMs, [
         { at: 400, id: 'f1', text: '原始数据报 3800 字节进入较小 MTU 的链路' },
         { at: 3600, id: 'f2', text: '生成三片，标识相同，偏移 0 / 175 / 350' },
-        { at: 9000, id: 'f3', text: '目的端收齐三片并重组' },
+        { at: 10000, id: 'f3', text: '目的端收齐三片并重组' },
       ])
     }
     return eventsUpTo(timeMs, [
       { at: 400, id: 't1', text: '发出 TTL=1 探测' },
-      { at: 3200, id: 't2', text: '第 1 跳返回 ICMP 超时' },
-      { at: 5600, id: 't3', text: '发出 TTL=2 探测' },
-      { at: 8400, id: 't4', text: '第 2 跳返回 ICMP 超时' },
-      { at: 11000, id: 't5', text: '探测到达目的，返回端口不可达' },
+      { at: 3600, id: 't2', text: '第 1 跳返回 ICMP 超时' },
+      { at: 5400, id: 't3', text: '发出 TTL=2 探测' },
+      { at: 8600, id: 't4', text: '第 2 跳返回 ICMP 超时' },
+      { at: 10400, id: 't5', text: '发出 TTL=3 探测' },
+      { at: 13000, id: 't6', text: '目的返回端口不可达' },
     ])
   })()
 

@@ -93,7 +93,7 @@ export function ForwardingDemo({ onState }: { onState: (state: string) => void }
           ? lerp(200, 360, cross)
           : lerp(360, 528, leave)
   const packetY = chosen.miss || timeMs < 4600 ? inputY : timeMs < 8000 ? lerp(inputY, outputY, cross) : outputY
-  const ttl = timeMs >= 8000 && !chosen.miss && !hol ? 62 : 63
+  const ttl = timeMs >= 10400 && !chosen.miss && !hol ? 62 : 63
   const showPacket = hol ? false : !(chosen.miss && drop >= 1)
   const highlightPort = !hol && lookup >= 1 && !chosen.miss ? chosen.port : hol && timeMs >= 4200 && timeMs < 9800 ? 2 : -1
 
@@ -114,13 +114,13 @@ export function ForwardingDemo({ onState }: { onState: (state: string) => void }
         : '查询失败，路由器丢弃该数据报，分组不再进入交换结构。'
       : timeMs < 1400
         ? '数据报到达输入端口 1，链路层解封装后读取目的地址。'
-          : timeMs < 4000
+        : timeMs < 4000
           ? `正在做最长前缀匹配。目的地址 ${chosen.bits} 命中后选择输出端口 ${chosen.port}。`
           : timeMs < 4600
             ? `最长前缀匹配完成，输出端口 ${chosen.port} 已被选中，分组尚未进入交换结构。`
-          : timeMs < 8000
-            ? `分组经纵横式交换结构前往输出端口 ${chosen.port}。TTL 将在转发时减 1。`
-            : `分组已从输出端口 ${chosen.port} 发出。TTL 由 63 变为 ${ttl}，链路层封装已更新。`
+            : timeMs < 10400
+              ? `分组仍在交换结构中，正前往输出端口 ${chosen.port}。离开输出端口时 TTL 才减 1。`
+              : `分组已从输出端口 ${chosen.port} 发出。TTL 由 63 变为 ${ttl}，链路层封装已更新。`
 
   const events = hol
     ? eventsUpTo(timeMs, [
@@ -133,9 +133,9 @@ export function ForwardingDemo({ onState }: { onState: (state: string) => void }
     : eventsUpTo(timeMs, [
         { at: 200, id: 'e1', text: '数据报进入输入端口 1' },
         { at: 1600, id: 'e2', text: '输入端口查询转发表' },
-        { at: 3000, id: 'e3', text: chosen.miss ? '最长前缀匹配失败' : `最长前缀匹配选择端口 ${chosen.port}` },
-        { at: 4200, id: 'e4', text: chosen.miss ? '丢弃数据报' : '分组进入交换结构' },
-        { at: 7800, id: 'e5', text: chosen.miss ? '输入队列恢复空闲' : 'TTL 减 1，从输出端口发出' },
+        { at: 4000, id: 'e3', text: chosen.miss ? '最长前缀匹配失败' : `最长前缀匹配选择端口 ${chosen.port}` },
+        { at: chosen.miss ? 4000 : 4600, id: 'e4', text: chosen.miss ? '丢弃数据报' : '分组进入交换结构' },
+        { at: 10400, id: 'e5', text: chosen.miss ? '输入队列恢复空闲' : 'TTL 减 1，从输出端口发出' },
       ])
 
   return (
