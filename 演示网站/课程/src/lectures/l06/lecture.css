@@ -1,0 +1,71 @@
+.l06-page .l06-demo-note,
+.l07-page .l07-demo-note {
+  margin: 0 0 8px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.l06-controls,
+.l07-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+}
+
+.l06-controls .ant-segmented,
+.l07-controls .ant-segmented {
+  max-width: 100%;
+}
+
+.l06-practice .ant-btn,
+.l07-practice .ant-btn {
+  min-height: 40px;
+}
+
+.l06-practice,
+.l07-practice {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.l06-practice .ant-radio-wrapper,
+.l06-practice .ant-checkbox-wrapper,
+.l07-practice .ant-radio-wrapper,
+.l07-practice .ant-checkbox-wrapper {
+  display: flex;
+  align-items: flex-start;
+  white-space: normal;
+  margin-inline-end: 0;
+  line-height: 1.5;
+}
+
+.l06-order-list,
+.l07-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.l06-order-row,
+.l07-order-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.l06-order-row span,
+.l07-order-row span {
+  flex: 1 1 160px;
+  font-size: 15px;
+}
+
+@media (max-width: 767px) {
+  .l06-practice,
+  .l07-practice {
+    padding: 12px;
+  }
+}

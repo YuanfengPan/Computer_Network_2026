@@ -1,0 +1,54 @@
+.l07-page .l07-demo-note {
+  margin: 0 0 8px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.l07-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  max-width: 100%;
+}
+
+.l07-controls .ant-segmented {
+  max-width: 100%;
+}
+
+.l07-practice .ant-btn {
+  min-height: 40px;
+}
+
+.l07-practice {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.l07-practice .ant-radio-wrapper,
+.l07-practice .ant-checkbox-wrapper {
+  display: flex;
+  align-items: flex-start;
+  white-space: normal;
+  margin-inline-end: 0;
+  line-height: 1.5;
+}
+
+.l07-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.l07-question + .l07-question {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 16px;
+}
+
+@media (max-width: 767px) {
+  .l07-practice {
+    padding: 12px;
+  }
+}
