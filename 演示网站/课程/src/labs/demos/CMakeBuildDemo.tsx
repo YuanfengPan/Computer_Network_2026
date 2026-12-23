@@ -44,7 +44,7 @@ export function CMakeBuildDemo() {
   const current = steps[from]
   const next = steps[Math.min(steps.length - 1, from + 1)]
   const project = CMAKE_PROJECTS[projectId]
-  const shown = frac > 0.55 ? next : current
+  const shown = current
   const tokenFrom = STAGES[Math.min(current.stage, STAGES.length - 1)]
   const tokenTo = STAGES[Math.min(next.stage, STAGES.length - 1)]
   const tokenX = tokenFrom.x + (tokenTo.x - tokenFrom.x) * frac + BOX_W / 2
@@ -64,7 +64,7 @@ export function CMakeBuildDemo() {
   return (
     <PlayerShell
       title="CMake 从 CMakeLists.txt 到可执行文件"
-      caption={frac > 0.08 && from < steps.length - 1 ? next.caption : current.caption}
+      caption={current.caption}
       playing={player.playing}
       canStep={player.canStep}
       timeMs={player.timeMs}

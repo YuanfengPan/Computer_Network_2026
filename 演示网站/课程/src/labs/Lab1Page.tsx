@@ -19,7 +19,7 @@ export default function Lab1Page() {
       extraLinks={[
         { to: '/labs/socket', label: 'Socket 实验' },
         { to: '/lectures/06', label: '第 06 讲' },
-        { to: '/lectures/07', label: '第 07 讲 TCP 与 UDP' },
+        { to: '/lectures/07', label: '第 07 讲 基本概念与 UDP' },
         { to: '/labs', label: '返回实验总览' },
       ]}
     >

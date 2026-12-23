@@ -16,8 +16,7 @@ export function GitMergeDemo() {
   const player = useStepPlayer(steps.length, GIT_INTERVAL_MS)
   const { from, frac } = stepBlend(player.timeMs, GIT_INTERVAL_MS, steps.length - 1)
   const current = steps[from]
-  const next = steps[Math.min(steps.length - 1, from + 1)]
-  const shown = frac > 0.55 ? next : current
+  const shown = current
 
   useEffect(() => {
     player.reset()
@@ -31,6 +30,13 @@ export function GitMergeDemo() {
 
   const mainNode = nodeById(shown.mainAt) ?? GIT_NODES[0]
   const goodbyeNode = shown.goodbyeAt ? nodeById(shown.goodbyeAt) : null
+  const labelsShareCommit = Boolean(goodbyeNode && shown.goodbyeAt === shown.mainAt)
+  const mainLabelX = labelsShareCommit ? mainNode.x - 34 : mainNode.x
+  const goodbyeLabelX = goodbyeNode
+    ? labelsShareCommit
+      ? goodbyeNode.x + 42
+      : goodbyeNode.x
+    : 0
   const mergeFrom = nodeById('goodbye')
   const mergeTo = nodeById('merge')
   const mergeProgress = shown.merged ? 1 : shown.merging ? Math.max(frac, 0.2) : 0
@@ -42,7 +48,7 @@ export function GitMergeDemo() {
   return (
     <PlayerShell
       title="Git 分支与合并"
-      caption={frac > 0.08 && from < steps.length - 1 ? next.caption : current.caption}
+      caption={current.caption}
       playing={player.playing}
       canStep={player.canStep}
       timeMs={player.timeMs}
@@ -93,15 +99,15 @@ export function GitMergeDemo() {
             </g>
           ))}
           <g>
-            <rect x={mainNode.x - 28} y={mainNode.y - 40} width="56" height="20" rx="4" fill="#0f3d68" />
-            <text x={mainNode.x} y={mainNode.y - 26} fontSize="12" fill="#fff" textAnchor="middle">
+            <rect x={mainLabelX - 28} y={mainNode.y - 40} width="56" height="20" rx="4" fill="#0f3d68" />
+            <text x={mainLabelX} y={mainNode.y - 26} fontSize="12" fill="#fff" textAnchor="middle">
               main
             </text>
           </g>
           {goodbyeNode ? (
             <g>
               <rect
-                x={goodbyeNode.x - 36}
+                x={goodbyeLabelX - 36}
                 y={goodbyeNode.y - 40}
                 width="72"
                 height="20"
@@ -109,7 +115,7 @@ export function GitMergeDemo() {
                 fill="#8a5a00"
               />
               <text
-                x={goodbyeNode.x}
+                x={goodbyeLabelX}
                 y={goodbyeNode.y - 26}
                 fontSize="12"
                 fill="#fff"
