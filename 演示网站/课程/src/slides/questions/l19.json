@@ -1,36 +1,36 @@
 [
   {
     "page": 1,
-    "stem": "关于本讲封面「计算机网络-2026年秋数据链路层（3）无线网络」，下列哪些信息与这一页画面一致？",
+    "stem": "本讲封面印出的课程名称、教师姓名、联系邮箱是什么？",
     "options": [
       {
         "id": "A",
-        "text": "页面给出联系邮箱 huangqun@pku.edu.cn"
+        "text": "教师姓名：黄群"
       },
       {
         "id": "B",
-        "text": "本页标题是「计算机网络-2026年秋数据链路层（3）无线网络」"
+        "text": "课程名称：计算机网络-2026年秋数据链路层（3）无线网络"
       },
       {
         "id": "C",
-        "text": "页面写出教师姓名黄群"
+        "text": "课程名称：计算机网络-2025年秋数据链路层（3）无线网络"
       },
       {
         "id": "D",
-        "text": "本页标题是「期末考试成绩分布」"
+        "text": "联系邮箱：huangqun@pku.edu.cn"
       }
     ],
     "answers": [
       "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "本页是讲次封面，标题为「计算机网络-2026年秋数据链路层（3）无线网络」。页面同时给出教师姓名或联系邮箱。",
-    "quote": "授课教师：黄群"
+    "explanation": "封面印出的课程名称是「计算机网络-2026年秋数据链路层（3）无线网络」。",
+    "quote": "计算机网络-2026年秋数据链路层（3）无线网络"
   },
   {
     "page": 2,
-    "stem": "关于「计算机网络-2026年秋数据链路层（3）无…」这一页目录，下列哪些条目被列在目录中？",
+    "stem": "本讲目录列出了哪些章节或主题？",
     "options": [
       {
         "id": "A",
@@ -38,28 +38,28 @@
       },
       {
         "id": "B",
-        "text": "编译器寄存器分配"
-      },
-      {
-        "id": "C",
         "text": "无线链路特征与多路访问"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "无线网络简介"
+      },
+      {
+        "id": "D",
+        "text": "801.11无线局域网"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "explanation": "依据该页内容：无线网络简介；无线链路特征与多路访问；802.11无线局域网。",
     "quote": "无线网络简介"
   },
   {
     "page": 3,
-    "stem": "关于「无线网络」，本页给出了下列哪些说法？",
+    "stem": "无线网络包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -67,113 +67,113 @@
       },
       {
         "id": "B",
-        "text": "GSMA-State-of-Mobile-Internet-Connectivity-Report-2020.pdf"
+        "text": "GSMA-State-of-Mobile-Internet-Connectivity-Report-2019.pdf"
       },
       {
         "id": "C",
-        "text": "GSMA-State-of-Mobile-Internet-Connectivity-Report-2017.pdf"
+        "text": "GSMA-State-of-Mobile-Internet-Connectivity-Report-2020.pdf"
       },
       {
         "id": "D",
-        "text": "Number of mobile devices worldwide 2020-2025 | Statista"
+        "text": "• Number of mobile devices worldwide 2020-2025 | Statista"
       }
     ],
     "answers": [
       "A",
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「无线网络」。与页面一致的内容包括：GSMA-State-of-Mobile-Internet-Connectivity-Report-2020.pdf；Number of mobile devices worldwide 2020-2025 | Statista。",
+    "explanation": "依据该页内容：GSMA-State-of-Mobile-Internet-Connectivity-Report-2020.pdf；• Number of mobile devices worldwide 2020-2025 | Statista；截至2020年，全球已有40亿移动联网用户，150亿移动设备。",
     "quote": "GSMA-State-of-Mobile-Internet-Connectivity-Report-2020.pdf"
   },
   {
     "page": 4,
-    "stem": "关于「组成无线网络的元素」，本页图中画出了哪些部分？",
+    "stem": "组成无线网络的元素包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "图中只有一台没有网络基础设施的孤立打印机"
+        "text": "没有infrastructure"
       },
       {
         "id": "B",
-        "text": "图中有无线主机和基站，并连接到标为 network infrastructure 的部分"
+        "text": "network"
       },
       {
         "id": "C",
-        "text": "页面标题是「组成无线网络的元素」"
+        "text": "infrastructure"
       },
       {
         "id": "D",
-        "text": "本页给出了TCP报文段首部格式"
+        "text": "不是infrastructure"
       }
     ],
     "answers": [
       "B",
       "C"
     ],
-    "explanation": "本页标题为「组成无线网络的元素」，图中画出无线主机、基站和 network infrastructure。",
-    "quote": "组成无线网络的元素"
-  },
-  {
-    "page": 5,
-    "stem": "关于「组成无线网络的元素」，本页给出了下列哪些说法？",
-    "options": [
-      {
-        "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
-      },
-      {
-        "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "C",
-        "text": "例：笔记本电脑，智能手机"
-      },
-      {
-        "id": "D",
-        "text": "infrastructure"
-      }
-    ],
-    "answers": [
-      "C",
-      "D"
-    ],
-    "explanation": "本页主题是「组成无线网络的元素」。与页面一致的内容包括：infrastructure；例：笔记本电脑，智能手机。",
+    "explanation": "依据该页内容：infrastructure；network。",
     "quote": "infrastructure"
   },
   {
-    "page": 6,
-    "stem": "关于「组成无线网络的元素」，本页给出了下列哪些说法？",
+    "page": 5,
+    "stem": "组成无线网络的元素包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "主要功能：中继（relay）"
+        "text": "例：笔记本电脑，智能手机"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "infrastructure"
       },
       {
         "id": "C",
-        "text": "例：无线信号塔，WiFi接入点"
+        "text": "无线并不意味着移动"
       },
       {
         "id": "D",
-        "text": "在有线网络与无线主机之间互相传输报文"
+        "text": "例：不是笔记本电脑，智能手机"
       }
     ],
     "answers": [
       "A",
-      "C",
+      "B",
+      "C"
+    ],
+    "explanation": "依据该页内容：例：笔记本电脑，智能手机；infrastructure；无线并不意味着移动。",
+    "quote": "例：笔记本电脑，智能手机"
+  },
+  {
+    "page": 6,
+    "stem": "组成无线网络的元素中的主要功能、例分别是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "没有主要功能：中继（relay）"
+      },
+      {
+        "id": "B",
+        "text": "主要功能：中继（relay）"
+      },
+      {
+        "id": "C",
+        "text": "主要功能：不是中继（relay）"
+      },
+      {
+        "id": "D",
+        "text": "例：无线信号塔，WiFi接入点"
+      }
+    ],
+    "answers": [
+      "B",
       "D"
     ],
-    "explanation": "本页主题是「组成无线网络的元素」。与页面一致的内容包括：在有线网络与无线主机之间互相传输报文；例：无线信号塔，WiFi接入点。",
-    "quote": "在有线网络与无线主机之间互相传输报文"
+    "explanation": "依据该页内容：主要功能：中继（relay）；例：无线信号塔，WiFi接入点。",
+    "quote": "主要功能：中继（relay）"
   },
   {
     "page": 7,
-    "stem": "关于「组成无线网络的元素」，本页给出了下列哪些说法？",
+    "stem": "组成无线网络的元素包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -181,35 +181,36 @@
       },
       {
         "id": "B",
-        "text": "有些场景下也用于连接其他网络设备（如交换机与路由器）"
+        "text": "各类链路传输速率，支持距离差异很大"
       },
       {
         "id": "C",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "不需要多路访问控制，以协调各个主机对链路的访问"
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "有些场景下也用于连接其他网络设备（如交换机与路由器）"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "D"
     ],
-    "explanation": "本页主题是「组成无线网络的元素」。与页面一致的内容包括：有些场景下也用于连接其他网络设备（如交换机与路由器）；需要多路访问控制，以协调各个主机对链路的访问。",
+    "explanation": "依据该页内容：有些场景下也用于连接其他网络设备（如交换机与路由器）；需要多路访问控制，以协调各个主机对链路的访问；各类链路传输速率，支持距离差异很大。",
     "quote": "有些场景下也用于连接其他网络设备（如交换机与路由器）"
   },
   {
     "page": 8,
-    "stem": "关于「部分无线链路的特征」，本页给出了下列哪些说法？",
+    "stem": "部分无线链路的特征包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "2.5G: UMTS/WCDMA, CDMA2000"
+        "text": "2G: IS-95, CDMA, GSM"
       },
       {
         "id": "B",
-        "text": "5.5G: UMTS/WCDMA, CDMA2000"
+        "text": "2.5G: UMTS/WCDMA, CDMA2000"
       },
       {
         "id": "C",
@@ -217,19 +218,20 @@
       },
       {
         "id": "D",
-        "text": "6G: UMTS/WCDMA-HSPDA, CDMA2000-1xEVDO"
+        "text": "4G: UMTS/WCDMA-HSPDA, CDMA2000-1xEVDO"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「部分无线链路的特征」。与页面一致的内容包括：3G: UMTS/WCDMA-HSPDA, CDMA2000-1xEVDO；2.5G: UMTS/WCDMA, CDMA2000。",
+    "explanation": "依据该页内容：3G: UMTS/WCDMA-HSPDA, CDMA2000-1xEVDO；2.5G: UMTS/WCDMA, CDMA2000；2G: IS-95, CDMA, GSM。",
     "quote": "3G: UMTS/WCDMA-HSPDA, CDMA2000-1xEVDO"
   },
   {
     "page": 9,
-    "stem": "关于「无线网络的分类」，本页给出了下列哪些说法？",
+    "stem": "无线网络的分类中的类型1、特点分别是什么？",
     "options": [
       {
         "id": "A",
@@ -237,27 +239,27 @@
       },
       {
         "id": "B",
-        "text": "类型4：基于基础设施的无线网络"
+        "text": "类型1：不是基于基础设施的无线网络"
       },
       {
         "id": "C",
-        "text": "切换（handoff）问题: 设备移动，导致所连接的基站发生变化"
+        "text": "类型2：基于基础设施的无线网络"
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "特点：使用基站连向更大的网络"
       }
     ],
     "answers": [
       "A",
-      "C"
+      "D"
     ],
-    "explanation": "本页主题是「无线网络的分类」。与页面一致的内容包括：切换（handoff）问题: 设备移动，导致所连接的基站发生变化；类型1：基于基础设施的无线网络。",
-    "quote": "切换（handoff）问题: 设备移动，导致所连接的基站发生变化"
+    "explanation": "依据该页内容：类型1：基于基础设施的无线网络；特点：使用基站连向更大的网络。",
+    "quote": "类型1：基于基础设施的无线网络"
   },
   {
     "page": 10,
-    "stem": "关于「无线网络的分类」，本页给出了下列哪些说法？",
+    "stem": "无线网络的分类包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -265,27 +267,28 @@
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "C",
         "text": "节点只能在无线链路的覆盖范围内互相连接"
       },
       {
+        "id": "C",
+        "text": "节点自我组织成一个网络"
+      },
+      {
         "id": "D",
-        "text": "类型5：自组织网络"
+        "text": "类型3：自组织网络"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「无线网络的分类」。与页面一致的内容包括：节点只能在无线链路的覆盖范围内互相连接；类型2：自组织网络。",
-    "quote": "节点只能在无线链路的覆盖范围内互相连接"
+    "explanation": "依据该页内容：类型2：自组织网络；节点只能在无线链路的覆盖范围内互相连接；节点自我组织成一个网络。",
+    "quote": "类型2：自组织网络"
   },
   {
     "page": 11,
-    "stem": "关于「无线网络的分类」，本页给出了下列哪些说法？",
+    "stem": "无线网络的分类包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -293,11 +296,11 @@
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "还可以根据数据报文是否经过多个无线链路分类"
       },
       {
         "id": "C",
-        "text": "还可以根据数据报文是否经过多个无线链路分类"
+        "text": "没有wireless mesh networks）"
       },
       {
         "id": "D",
@@ -306,19 +309,19 @@
     ],
     "answers": [
       "A",
-      "C",
+      "B",
       "D"
     ],
-    "explanation": "本页主题是「无线网络的分类」。与页面一致的内容包括：wireless mesh networks）；还可以根据数据报文是否经过多个无线链路分类。",
+    "explanation": "依据该页内容：wireless mesh networks）；还可以根据数据报文是否经过多个无线链路分类；（无线自组织网络MANET，。",
     "quote": "wireless mesh networks）"
   },
   {
     "page": 12,
-    "stem": "关于「无线网络的核心问题」，本页给出了下列哪些说法？",
+    "stem": "无线网络的核心问题指出了哪些问题或原因？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "移动（mobility）：处理主机所连基站发生的变动"
       },
       {
         "id": "B",
@@ -326,7 +329,7 @@
       },
       {
         "id": "C",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "无线（wireless)：不是如何通过无线链路进行数据传输"
       },
       {
         "id": "D",
@@ -334,23 +337,24 @@
       }
     ],
     "answers": [
+      "A",
       "B",
       "D"
     ],
-    "explanation": "本页主题是「无线网络的核心问题」。与页面一致的内容包括：需要根据无线链路物理特性，考虑差错控制、多路访问控制等功能；无线（wireless)：如何通过无线链路进行数据传输。",
-    "quote": "需要根据无线链路物理特性，考虑差错控制、多路访问控制等功能"
+    "explanation": "依据该页内容：无线（wireless)：如何通过无线链路进行数据传输；移动（mobility）：处理主机所连基站发生的变动；需要根据无线链路物理特性，考虑差错控制、多路访问控制等功能。",
+    "quote": "无线（wireless)：如何通过无线链路进行数据传输"
   },
   {
     "page": 13,
-    "stem": "关于「计算机网络-2026年秋数据链路层（3）无…」这一页目录，下列哪些条目被列在目录中？",
+    "stem": "本讲目录列出了哪些章节或主题？",
     "options": [
       {
         "id": "A",
-        "text": "无线网络简介"
+        "text": "801.11无线局域网"
       },
       {
         "id": "B",
-        "text": "编译器寄存器分配"
+        "text": "无线网络简介"
       },
       {
         "id": "C",
@@ -362,141 +366,141 @@
       }
     ],
     "answers": [
-      "A",
+      "B",
       "C",
       "D"
     ],
-    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "explanation": "依据该页内容：无线网络简介；无线链路特征与多路访问；802.11无线局域网。",
     "quote": "无线网络简介"
   },
   {
     "page": 14,
-    "stem": "关于「无线链路特征」，本页给出了下列哪些说法？",
+    "stem": "无线链路特征中的如、多路径传播分别是什么？",
     "options": [
       {
         "id": "A",
+        "text": "如：3.4GHz 无线LAN与2.4GHz 无线电话"
+      },
+      {
+        "id": "B",
         "text": "如：2.4GHz 无线LAN与2.4GHz 无线电话"
       },
       {
-        "id": "B",
-        "text": "如：5.4GHz 无线LAN与2.4GHz 无线电话"
-      },
-      {
         "id": "C",
-        "text": "即使自由空间中，随着距离增加也会衰减（称为路径损耗 path loss）"
+        "text": "多路径传播：电磁波反射后，通过不同路径到达接收端"
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "如：不是2.4GHz 无线LAN与2.4GHz 无线电话"
       }
     ],
     "answers": [
-      "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「无线链路特征」。与页面一致的内容包括：即使自由空间中，随着距离增加也会衰减（称为路径损耗 path loss）；如：2.4GHz 无线LAN与2.4GHz 无线电话。",
-    "quote": "即使自由空间中，随着距离增加也会衰减（称为路径损耗 path loss）"
+    "explanation": "依据该页内容：如：2.4GHz 无线LAN与2.4GHz 无线电话；多路径传播：电磁波反射后，通过不同路径到达接收端。",
+    "quote": "如：2.4GHz 无线LAN与2.4GHz 无线电话"
   },
   {
     "page": 15,
-    "stem": "关于「无线链路特征」，本页给出了下列哪些说法？",
+    "stem": "无线链路特征中的单位、物理层、给定物理层分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "信噪比（signal-to-noise ratio，SNR）：收到信息强度与噪声强度的相对值"
+        "text": "单位：分贝"
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "比特差错率（BER）：接收方收到的错误比特的比例"
       },
       {
         "id": "C",
-        "text": "给定物理层：增加传输功率 -> 增加SNR -> 降低BER"
+        "text": "物理层：不同传输速率、不同BER vs SNR"
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "单位：不是分贝"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「无线链路特征」。与页面一致的内容包括：信噪比（signal-to-noise ratio，SNR）：收到信息强度与噪声强度的相对值；给定物理层：增加传输功率 -> 增加SNR -> 降低BER。",
-    "quote": "信噪比（signal-to-noise ratio，SNR）：收到信息强度与噪声强度的相对值"
+    "explanation": "依据该页内容：单位：分贝；比特差错率（BER）：接收方收到的错误比特的比例；物理层：不同传输速率、不同BER vs SNR。",
+    "quote": "单位：分贝"
   },
   {
     "page": 16,
-    "stem": "关于「无线链路中的多路访问问题」，本页给出了下列哪些说法？",
+    "stem": "无线链路中的多路访问问题中的问题1、问题2分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "相比于有线链路，无线链路有更复杂问题"
+        "text": "问题1：隐藏终端"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "问题2：隐藏终端"
       },
       {
         "id": "C",
-        "text": "A与C之间存在障碍，无法听到对方存在"
+        "text": "问题2：信号衰减"
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "问题1：不是隐藏终端"
       }
     ],
     "answers": [
       "A",
       "C"
     ],
-    "explanation": "本页主题是「无线链路中的多路访问问题」。与页面一致的内容包括：相比于有线链路，无线链路有更复杂问题；A与C之间存在障碍，无法听到对方存在。",
-    "quote": "相比于有线链路，无线链路有更复杂问题"
+    "explanation": "依据该页内容：问题1：隐藏终端；问题2：信号衰减。",
+    "quote": "问题1：隐藏终端"
   },
   {
     "page": 17,
-    "stem": "关于「无线链路中的多路访问问题」，本页给出了下列哪些说法？",
+    "stem": "无线链路中的多路访问问题中的问题1、问题2分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "“听不见！”“说话声音这么小声还想CSMA/CD?”"
+        "text": "问题1：隐藏终端"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "问题2：隐藏终端"
       },
       {
         "id": "C",
-        "text": "相比于有线链路，无线链路有更复杂问题"
+        "text": "问题2：信号衰减"
       },
       {
         "id": "D",
-        "text": "隐藏终端与信号衰减的影响：无法实现“边发边听”"
+        "text": "问题1：不是隐藏终端"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "本页主题是「无线链路中的多路访问问题」。与页面一致的内容包括：“听不见！”“说话声音这么小声还想CSMA/CD?”；隐藏终端与信号衰减的影响：无法实现“边发边听”。",
-    "quote": "“听不见！”“说话声音这么小声还想CSMA/CD?”"
+    "explanation": "依据该页内容：问题1：隐藏终端；问题2：信号衰减。",
+    "quote": "问题1：隐藏终端"
   },
   {
     "page": 18,
-    "stem": "关于「无线网络的多路访问」，本页给出了下列哪些说法？",
+    "stem": "无线网络的多路访问中的信道划分、ALOHA类、CSMA类分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "信道划分:TDMA、FDMA、基于编码（CDMA）随机访问"
       },
       {
         "id": "B",
-        "text": "CSMA类：非持续CSMA、4-持续CSMA、p-持续CSMA、CSMA/CD、CSMA/CA（WiFi中使用）"
+        "text": "CSMA类：非持续CSMA、1-持续CSMA、p-持续CSMA、CSMA/CD、CSMA/CA（WiFi中使用）"
       },
       {
         "id": "C",
-        "text": "CSMA类：非持续CSMA、1-持续CSMA、p-持续CSMA、CSMA/CD、CSMA/CA（WiFi中使用）"
+        "text": "信道划分：不是TDMA、FDMA、基于编码（CDMA）随机访问"
       },
       {
         "id": "D",
@@ -504,43 +508,45 @@
       }
     ],
     "answers": [
-      "C",
+      "A",
+      "B",
       "D"
     ],
-    "explanation": "本页主题是「无线网络的多路访问」。与页面一致的内容包括：CSMA类：非持续CSMA、1-持续CSMA、p-持续CSMA、CSMA/CD、CSMA/CA（WiFi中使用）；ALOHA类：纯ALOHA、时隙ALOHA。",
-    "quote": "CSMA类：非持续CSMA、1-持续CSMA、p-持续CSMA、CSMA/CD、CSMA/CA（WiFi中使用）"
+    "explanation": "依据该页内容：信道划分:TDMA、FDMA、基于编码（CDMA）随机访问；ALOHA类：纯ALOHA、时隙ALOHA；CSMA类：非持续CSMA、1-持续CSMA、p-持续CSMA、CSMA/CD、CSMA/CA（WiFi中使用）。",
+    "quote": "ALOHA类：纯ALOHA、时隙ALOHA"
   },
   {
     "page": 19,
-    "stem": "关于「码分复用 Code Division Multiple Acces…」，本页给出了下列哪些说法？",
+    "stem": "码分复用 Code Division Multiple…包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "B",
         "text": "每个用户拥有各自的编码机制（称为码片 code chipping）"
       },
       {
+        "id": "B",
+        "text": "解码结果 = （收到的编码数据 · 发送者码片序列）/ M"
+      },
+      {
         "id": "C",
-        "text": "码分复用 Code Division Multiple Access (CDMA)"
+        "text": "没有本质上将所有可能编码的集合划分给用户"
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "通过编码机制的设计，尽量减少干扰的影响（称为编码正交性）"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "本页主题是「码分复用 Code Division Multiple Acces…」。与页面一致的内容包括：码分复用 Code Division Multiple Access (CDMA)；每个用户拥有各自的编码机制（称为码片 code chipping）。",
-    "quote": "码分复用 Code Division Multiple Access (CDMA)"
+    "explanation": "依据该页内容：每个用户拥有各自的编码机制（称为码片 code chipping）；解码结果 = （收到的编码数据 · 发送者码片序列）/ M；通过编码机制的设计，尽量减少干扰的影响（称为编码正交性）。",
+    "quote": "每个用户拥有各自的编码机制（称为码片 code chipping）"
   },
   {
     "page": 20,
-    "stem": "关于「CDMA例子」，本页给出了下列哪些说法？",
+    "stem": "CDMA例子这道题要求说明什么？",
     "options": [
       {
         "id": "A",
@@ -548,7 +554,7 @@
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "Zi,m= di.cm"
       },
       {
         "id": "C",
@@ -556,23 +562,24 @@
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "信道输出：不是Zi,m"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「CDMA例子」。与页面一致的内容包括：Di = S Zi,m.cm；信道输出：Zi,m。",
-    "quote": "Di = S Zi,m.cm"
+    "explanation": "依据该页内容：信道输出：Zi,m；Di = S Zi,m.cm；Zi,m= di.cm。",
+    "quote": "信道输出：Zi,m"
   },
   {
     "page": 21,
-    "stem": "关于「CDMA：2个发送者」，本页给出了下列哪些说法？",
+    "stem": "CDMA：2个发送者包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "使用发送者4的码片序列解码，得到发送者1发出的比特数据"
+        "text": "发送者 1"
       },
       {
         "id": "B",
@@ -580,7 +587,7 @@
       },
       {
         "id": "C",
-        "text": "干扰：5个发送者编码后的向量相加"
+        "text": "干扰：3个发送者编码后的向量相加"
       },
       {
         "id": "D",
@@ -588,43 +595,45 @@
       }
     ],
     "answers": [
+      "A",
       "B",
       "D"
     ],
-    "explanation": "本页主题是「CDMA：2个发送者」。与页面一致的内容包括：使用发送者1的码片序列解码，得到发送者1发出的比特数据；干扰：2个发送者编码后的向量相加。",
-    "quote": "使用发送者1的码片序列解码，得到发送者1发出的比特数据"
+    "explanation": "依据该页内容：干扰：2个发送者编码后的向量相加；使用发送者1的码片序列解码，得到发送者1发出的比特数据；发送者 1。",
+    "quote": "干扰：2个发送者编码后的向量相加"
   },
   {
     "page": 22,
-    "stem": "关于「CDMA」，本页给出了下列哪些说法？",
+    "stem": "CDMA包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "扩频通信通常有两大类：不是一种是直接序列扩频DSSS (Direct Sequence Spread Spectrum)，如CDMA使用码片序列就是这一类另一种是跳频扩频FHSS"
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "扩频技术：发明于二战，最初目的是避开敌方监听信息"
       },
       {
         "id": "C",
-        "text": "一种是直接序列扩频DSSS (Direct Sequence Spread Spectrum)，如CDMA使用码片序列就是这一类"
+        "text": "扩频通信通常有两大类：一种是直接序列扩频DSSS (Direct Sequence Spread Spectrum)，如CDMA使用码片序列就是这一类另一种是跳频扩频FHSS"
       },
       {
         "id": "D",
-        "text": "另一种是跳频扩频FHSS (Frequency Hopping Spread Spectrum)，"
+        "text": "扩频技术2位发明人之一：海蒂·拉玛"
       }
     ],
     "answers": [
+      "B",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「CDMA」。与页面一致的内容包括：一种是直接序列扩频DSSS (Direct Sequence Spread Spectrum)，如CDMA使用码片序列就是这一类；另一种是跳频扩频FHSS (Frequency Hopping Spread Spectrum)，。",
-    "quote": "一种是直接序列扩频DSSS (Direct Sequence Spread Spectrum)，如CDMA使用码片序列就是这一类"
+    "explanation": "依据该页内容：扩频通信通常有两大类：一种是直接序列扩频DSSS (Direct Sequence Spread Spectrum)，如CDMA使用码片序列就是这一类另一种是跳频扩频FHSS ；扩频技术：发明于二战，最初目的是避开敌方监听信息；扩频技术2位发明人之一：海蒂·拉玛。",
+    "quote": "扩频技术：发明于二战，最初目的是避开敌方监听信息"
   },
   {
     "page": 23,
-    "stem": "关于「计算机网络-2026年秋数据链路层（3）无…」这一页目录，下列哪些条目被列在目录中？",
+    "stem": "本讲目录列出了哪些章节或主题？",
     "options": [
       {
         "id": "A",
@@ -632,7 +641,7 @@
       },
       {
         "id": "B",
-        "text": "编译器寄存器分配"
+        "text": "801.11无线局域网"
       },
       {
         "id": "C",
@@ -648,12 +657,12 @@
       "C",
       "D"
     ],
-    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "explanation": "依据该页内容：无线网络简介；无线链路特征与多路访问；802.11无线局域网。",
     "quote": "无线网络简介"
   },
   {
     "page": 24,
-    "stem": "关于「IEEE 802.11无线局域网（又称WiFi）」，本页给出了下列哪些说法？",
+    "stem": "IEEE 802.11无线局域网（又称WiFi）包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -661,11 +670,11 @@
       },
       {
         "id": "B",
-        "text": "799.11ac: 多天线MIMO物理层"
+        "text": "802.11n: 多天线MIMO物理层"
       },
       {
         "id": "C",
-        "text": "所有都使用 CSMA/CA 进行多路访问控制"
+        "text": "物理层：不是直接序列扩频（direct sequence spread spectrum, DSSS)"
       },
       {
         "id": "D",
@@ -674,55 +683,55 @@
     ],
     "answers": [
       "A",
-      "C",
+      "B",
       "D"
     ],
-    "explanation": "本页主题是「IEEE 802.11无线局域网（又称WiFi）」。与页面一致的内容包括：物理层：直接序列扩频（direct sequence spread spectrum, DSSS)；所有都使用 CSMA/CA 进行多路访问控制。",
+    "explanation": "依据该页内容：物理层：直接序列扩频（direct sequence spread spectrum, DSSS)；802.11ac: 多天线MIMO物理层；802.11n: 多天线MIMO物理层。",
     "quote": "物理层：直接序列扩频（direct sequence spread spectrum, DSSS)"
   },
   {
     "page": 25,
-    "stem": "关于「无线局域网架构」，本页给出了下列哪些说法？",
+    "stem": "无线局域网架构中的基本服务集包含、自组织模式分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "基本服务集包含：不是无线主机"
       },
       {
         "id": "B",
-        "text": "接入点（access point, AP): 基站的角色"
+        "text": "没有基本服务集包含:无线主机"
       },
       {
         "id": "C",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "基本服务集包含:无线主机"
       },
       {
         "id": "D",
-        "text": "网络由基本服务集（Basic Service Set, BSS) 组成"
+        "text": "自组织模式: 只有无线主机"
       }
     ],
     "answers": [
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「无线局域网架构」。与页面一致的内容包括：网络由基本服务集（Basic Service Set, BSS) 组成；接入点（access point, AP): 基站的角色。",
-    "quote": "网络由基本服务集（Basic Service Set, BSS) 组成"
+    "explanation": "依据该页内容：基本服务集包含:无线主机；自组织模式: 只有无线主机。",
+    "quote": "自组织模式: 只有无线主机"
   },
   {
     "page": 26,
-    "stem": "关于「信道与关联」，本页给出了下列哪些说法？",
+    "stem": "信道与关联提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
-        "text": "799.11b频段范围 2.4GHz-2.485GHz spectrum，被划分为11个信道"
+        "text": "冲突不可避免：不是不同的AP可能选择相同信道、信道可能重叠"
       },
       {
         "id": "B",
-        "text": "802.11b频段范围 2.4GHz-2.485GHz spectrum，被划分为11个信道"
+        "text": "冲突不可避免：不同的AP可能选择相同信道、信道可能重叠"
       },
       {
         "id": "C",
-        "text": "AP周期性发送信标帧（beacon frame），包含AP的SSID与MAC地址"
+        "text": "802.11b频段范围 2.4GHz-2.485GHz spectrum，被划分为11个信道"
       },
       {
         "id": "D",
@@ -734,45 +743,44 @@
       "C",
       "D"
     ],
-    "explanation": "本页主题是「信道与关联」。与页面一致的内容包括：802.11b频段范围 2.4GHz-2.485GHz spectrum，被划分为11个信道；每个无线主机在能够发送或接收网络层数据之前，必须与一个AP关联（association)。",
-    "quote": "802.11b频段范围 2.4GHz-2.485GHz spectrum，被划分为11个信道"
+    "explanation": "依据该页内容：冲突不可避免：不同的AP可能选择相同信道、信道可能重叠；802.11b频段范围 2.4GHz-2.485GHz spectrum，被划分为11个信道；每个无线主机在能够发送或接收网络层数据之前，必须与一个AP关联（association)。",
+    "quote": "冲突不可避免：不同的AP可能选择相同信道、信道可能重叠"
   },
   {
     "page": 27,
-    "stem": "关于「信道与关联：被动扫描与主动扫描」，本页给出了下列哪些说法？",
+    "stem": "信道与关联：被动扫描与主动扫描中的被动扫描、主动扫描分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "被选择的AP向H1回复关联相应帧"
+        "text": "被动扫描:AP发送信标帧H1向选择的AP发送关联响应帧被选择的AP向H1回复关联相应帧AP 2AP 1H1BBS 2BBS 1"
       },
       {
         "id": "B",
-        "text": "除了监听信标帧（被动扫描），主机也可以主动扫描"
+        "text": "被动扫描:AP发送信标帧H1向选择的AP发送关联请求帧被选择的AP向H1回复关联相应帧AP 2AP 1H1BBS 2BBS 1"
       },
       {
         "id": "C",
-        "text": "被选择的AP向H4回复关联相应帧"
+        "text": "被动扫描:AP发送信标帧H2向选择的AP发送关联请求帧被选择的AP向H1回复关联相应帧AP 2AP 1H1BBS 2BBS 1"
       },
       {
         "id": "D",
-        "text": "H1向选择的AP发送关联请求帧"
+        "text": "主动扫描:H1广播探测请求帧AP返回探测响应帧H1向选择的AP发送关联请求帧被选择的AP向H1回复关联相应帧"
       }
     ],
     "answers": [
-      "A",
       "B",
       "D"
     ],
-    "explanation": "本页主题是「信道与关联：被动扫描与主动扫描」。与页面一致的内容包括：除了监听信标帧（被动扫描），主机也可以主动扫描；被选择的AP向H1回复关联相应帧。",
-    "quote": "除了监听信标帧（被动扫描），主机也可以主动扫描"
+    "explanation": "依据该页内容：被动扫描:AP发送信标帧H1向选择的AP发送关联请求帧被选择的AP向H1回复关联相应帧AP 2AP 1H1BBS 2BBS 1；主动扫描:H1广播探测请求帧AP返回探测响应帧H1向选择的AP发送关联请求帧被选择的AP向H1回复关联相应帧。",
+    "quote": "被动扫描:AP发送信标帧H1向选择的AP发送关联请求帧被选择的AP向H1回复关联相应帧AP 2AP 1H1BBS 2BBS 1"
   },
   {
     "page": 28,
-    "stem": "关于「多路访问控制」，本页给出了下列哪些说法？",
+    "stem": "多路访问控制中的目标、难点1、难点2分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "发送时不再进行冲突检测（有别于以太网CSMA/CD）"
+        "text": "难点1：隐藏终端"
       },
       {
         "id": "B",
@@ -780,11 +788,11 @@
       },
       {
         "id": "C",
-        "text": "CSMA/CA（collision avoidance）：发送前就尽量避免冲突"
+        "text": "难点2：信号衰减"
       },
       {
         "id": "D",
-        "text": "目标：避免冲突，即防止多于4个站点同时在信道内传输数据"
+        "text": "目标：避免冲突，即防止多于2个站点同时在信道内传输数据"
       }
     ],
     "answers": [
@@ -792,12 +800,12 @@
       "B",
       "C"
     ],
-    "explanation": "本页主题是「多路访问控制」。与页面一致的内容包括：CSMA/CA（collision avoidance）：发送前就尽量避免冲突；目标：避免冲突，即防止多于1个站点同时在信道内传输数据。",
-    "quote": "CSMA/CA（collision avoidance）：发送前就尽量避免冲突"
+    "explanation": "依据该页内容：目标：避免冲突，即防止多于1个站点同时在信道内传输数据；难点1：隐藏终端；难点2：信号衰减。",
+    "quote": "目标：避免冲突，即防止多于1个站点同时在信道内传输数据"
   },
   {
     "page": 29,
-    "stem": "关于「CSMA/CA」，本页给出了下列哪些说法？",
+    "stem": "CSMA/CA包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -805,67 +813,68 @@
       },
       {
         "id": "B",
-        "text": "2 如果发送前检测到信道忙，则选择一个随机值作为计时器"
+        "text": "- 如果收到1个正确的帧，等到SIFS时间后，发送ACK"
       },
       {
         "id": "C",
-        "text": "若未收到ACK，进入步骤5准备重传，并且使用更大的随机值"
+        "text": "2 如果发送前检测到信道忙，则选择一个随机值作为计时器"
       },
       {
         "id": "D",
-        "text": "5 如果发送前检测到信道忙，则选择一个随机值作为计时器"
+        "text": "若未收到ACK，进入步骤3准备重传，并且使用更大的随机值"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「CSMA/CA」。与页面一致的内容包括：若未收到ACK，进入步骤2准备重传，并且使用更大的随机值；2 如果发送前检测到信道忙，则选择一个随机值作为计时器。",
+    "explanation": "依据该页内容：若未收到ACK，进入步骤2准备重传，并且使用更大的随机值；- 如果收到1个正确的帧，等到SIFS时间后，发送ACK；2 如果发送前检测到信道忙，则选择一个随机值作为计时器。",
     "quote": "若未收到ACK，进入步骤2准备重传，并且使用更大的随机值"
   },
   {
     "page": 30,
-    "stem": "关于「CSMA/CA：采用倒计时的原因」，本页给出了下列哪些说法？",
+    "stem": "CSMA/CA：采用倒计时的原因中的CSMA/CD、CSMA/CA分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "没有CSMA/CD：一旦空闲，立刻发送"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "CSMA/CD：一旦空闲，立刻发送"
       },
       {
         "id": "C",
-        "text": "防止某个帧传输结束时，多个发送者马上发送冲突"
+        "text": "CSMA/CA：一旦空闲，递减计时器"
       },
       {
         "id": "D",
-        "text": "CSMA/CA：一旦空闲，递减计时器"
+        "text": "CSMA/CD：不是一旦空闲，立刻发送"
       }
     ],
     "answers": [
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「CSMA/CA：采用倒计时的原因」。与页面一致的内容包括：防止某个帧传输结束时，多个发送者马上发送冲突；CSMA/CA：一旦空闲，递减计时器。",
-    "quote": "防止某个帧传输结束时，多个发送者马上发送冲突"
+    "explanation": "依据该页内容：CSMA/CD：一旦空闲，立刻发送；CSMA/CA：一旦空闲，递减计时器。",
+    "quote": "CSMA/CD：一旦空闲，立刻发送"
   },
   {
     "page": 31,
-    "stem": "关于「802.11：预约机制」，本页给出了下列哪些说法？",
+    "stem": "802.11：预约机制中的核心思想、步骤1、代价可以接受分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "步骤5：基站广播CTS（clear-to-send）消息，作为对RTS的回复"
+        "text": "核心思想：允许发送者“预约保留”信道，而不是随机访问"
       },
       {
         "id": "B",
-        "text": "步骤4：发送者先使用CSMA/CA发送一个小报文RTS（request-to-send）给基站"
+        "text": "代价可以接受：RTS很小"
       },
       {
         "id": "C",
-        "text": "步骤2：基站广播CTS（clear-to-send）消息，作为对RTS的回复"
+        "text": "核心思想：禁止发送者“预约保留”信道，而不是随机访问"
       },
       {
         "id": "D",
@@ -873,51 +882,53 @@
       }
     ],
     "answers": [
-      "C",
+      "A",
+      "B",
       "D"
     ],
-    "explanation": "本页主题是「802.11：预约机制」。与页面一致的内容包括：步骤1：发送者先使用CSMA/CA发送一个小报文RTS（request-to-send）给基站；步骤2：基站广播CTS（clear-to-send）消息，作为对RTS的回复。",
-    "quote": "步骤1：发送者先使用CSMA/CA发送一个小报文RTS（request-to-send）给基站"
+    "explanation": "依据该页内容：核心思想：允许发送者“预约保留”信道，而不是随机访问；步骤1：发送者先使用CSMA/CA发送一个小报文RTS（request-to-send）给基站；代价可以接受：RTS很小。",
+    "quote": "核心思想：允许发送者“预约保留”信道，而不是随机访问"
   },
   {
     "page": 32,
-    "stem": "关于「802.11：预约机制」，本页给出了下列哪些说法？",
+    "stem": "802.11：预约机制的含义或要点是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "B",
         "text": "发送RTS与DATA前，等待DIFS时间"
       },
       {
+        "id": "B",
+        "text": "发送CTS与ACK前，等待SIFS时间"
+      },
+      {
         "id": "C",
-        "text": "reservation collision"
+        "text": "没有reservation collision"
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "reservation collision"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "本页主题是「802.11：预约机制」。与页面一致的内容包括：reservation collision；发送RTS与DATA前，等待DIFS时间。",
+    "explanation": "依据该页内容：reservation collision；发送RTS与DATA前，等待DIFS时间；发送CTS与ACK前，等待SIFS时间。",
     "quote": "reservation collision"
   },
   {
     "page": 33,
-    "stem": "关于「802.11帧：地址字段」，本页给出了下列哪些说法？",
+    "stem": "802.11帧：地址字段中的地址 2、地址 1、地址 3分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "地址 3: AP所连的路由器接口MAC地址"
+        "text": "地址 1: 局域网内接收方无线主机"
       },
       {
         "id": "B",
-        "text": "地址 5: 发送方无线主机或AP的MAC地址"
+        "text": "地址 3: AP所连的路由器接口MAC地址"
       },
       {
         "id": "C",
@@ -925,47 +936,49 @@
       },
       {
         "id": "D",
-        "text": "地址 6: AP所连的路由器接口MAC地址"
+        "text": "地址 2: 接收方无线主机或AP的MAC地址"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「802.11帧：地址字段」。与页面一致的内容包括：地址 2: 发送方无线主机或AP的MAC地址；地址 3: AP所连的路由器接口MAC地址。",
+    "explanation": "依据该页内容：地址 2: 发送方无线主机或AP的MAC地址；地址 1: 局域网内接收方无线主机；地址 3: AP所连的路由器接口MAC地址。",
     "quote": "地址 2: 发送方无线主机或AP的MAC地址"
   },
   {
     "page": 34,
-    "stem": "关于「802.11帧：地址字段」，本页给出了下列哪些说法？",
+    "stem": "802.11帧：地址字段由哪些字段或组成部分构成？",
     "options": [
       {
         "id": "A",
-        "text": "R1 MAC addr H1 MAC addr"
+        "text": "802.3 帧（以太网帧）"
       },
       {
         "id": "B",
-        "text": "R4 MAC addr H1 MAC addr"
+        "text": "R1 MAC addr H1 MAC addr"
       },
       {
         "id": "C",
-        "text": "AP MAC addr H4 MAC addr R1 MAC addr"
+        "text": "AP MAC addr H1 MAC addr R1 MAC addr"
       },
       {
         "id": "D",
-        "text": "AP MAC addr H1 MAC addr R1 MAC addr"
+        "text": "AP MAC addr H2 MAC addr R1 MAC addr"
       }
     ],
     "answers": [
       "A",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「802.11帧：地址字段」。与页面一致的内容包括：AP MAC addr H1 MAC addr R1 MAC addr；R1 MAC addr H1 MAC addr。",
+    "explanation": "依据该页内容：AP MAC addr H1 MAC addr R1 MAC addr；R1 MAC addr H1 MAC addr；802.3 帧（以太网帧）。",
     "quote": "AP MAC addr H1 MAC addr R1 MAC addr"
   },
   {
     "page": 35,
-    "stem": "关于「802.11帧：其他字段」，本页给出了下列哪些说法？",
+    "stem": "802.11帧：其他字段由哪些字段或组成部分构成？",
     "options": [
       {
         "id": "A",
@@ -973,11 +986,11 @@
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "没有预约的传输时间 (RTS/CTS)"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "帧序列号(可靠传输)"
       },
       {
         "id": "D",
@@ -986,14 +999,15 @@
     ],
     "answers": [
       "A",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「802.11帧：其他字段」。与页面一致的内容包括：帧类型 (RTS, CTS, ACK, data)；预约的传输时间 (RTS/CTS)。",
+    "explanation": "依据该页内容：帧类型 (RTS, CTS, ACK, data)；预约的传输时间 (RTS/CTS)；帧序列号(可靠传输)。",
     "quote": "帧类型 (RTS, CTS, ACK, data)"
   },
   {
     "page": 36,
-    "stem": "关于「同一子网下的移动」，本页给出了下列哪些说法？",
+    "stem": "同一子网下的移动提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
@@ -1001,67 +1015,69 @@
       },
       {
         "id": "B",
-        "text": "H4从基本服务集BBS 1移动到基本服务集BBS 2"
+        "text": "交换机：通过逆向学习，知道H1连向哪个端口"
       },
       {
         "id": "C",
-        "text": "BBS 1与BBS 2属于同一子网，其AP连到同一交换机不同端口"
+        "text": "交换机：通过逆向学习，知道H2连向哪个端口"
       },
       {
         "id": "D",
-        "text": "BBS 4与BBS 2属于同一子网，其AP连到同一交换机不同端口"
+        "text": "BBS 1与BBS 2属于同一子网，其AP连到同一交换机不同端口"
       }
     ],
     "answers": [
       "A",
-      "C"
+      "B",
+      "D"
     ],
-    "explanation": "本页主题是「同一子网下的移动」。与页面一致的内容包括：BBS 1与BBS 2属于同一子网，其AP连到同一交换机不同端口；H1从基本服务集BBS 1移动到基本服务集BBS 2。",
-    "quote": "BBS 1与BBS 2属于同一子网，其AP连到同一交换机不同端口"
+    "explanation": "依据该页内容：交换机：通过逆向学习，知道H1连向哪个端口；BBS 1与BBS 2属于同一子网，其AP连到同一交换机不同端口；H1从基本服务集BBS 1移动到基本服务集BBS 2。",
+    "quote": "交换机：通过逆向学习，知道H1连向哪个端口"
   },
   {
     "page": 37,
-    "stem": "关于「802.11其他功能」，本页给出了下列哪些说法？",
+    "stem": "802.11其他功能包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "5. 当BER超过一定阈值 -> 选择有更低传输速率但BER也更低的物理层方案"
+        "text": "根据无线主机的移动，信噪比SNR发生变化"
       },
       {
         "id": "B",
-        "text": "4. 主机远离基站 -> SNR 降低 -> BER 上升"
-      },
-      {
-        "id": "C",
         "text": "1. 主机远离基站 -> SNR 降低 -> BER 上升"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "2. 当BER超过一定阈值 -> 选择有更低传输速率但BER也更低的物理层方案"
+      },
+      {
+        "id": "D",
+        "text": "3. 当BER超过一定阈值 -> 选择有更低传输速率但BER也更低的物理层方案"
       }
     ],
     "answers": [
-      "C",
-      "D"
+      "A",
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「802.11其他功能」。与页面一致的内容包括：2. 当BER超过一定阈值 -> 选择有更低传输速率但BER也更低的物理层方案；1. 主机远离基站 -> SNR 降低 -> BER 上升。",
+    "explanation": "依据该页内容：2. 当BER超过一定阈值 -> 选择有更低传输速率但BER也更低的物理层方案；1. 主机远离基站 -> SNR 降低 -> BER 上升；根据无线主机的移动，信噪比SNR发生变化。",
     "quote": "2. 当BER超过一定阈值 -> 选择有更低传输速率但BER也更低的物理层方案"
   },
   {
     "page": 38,
-    "stem": "关于「802.11其他功能」，本页给出了下列哪些说法？",
+    "stem": "802.11其他功能中的功率管理、问题、AP分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "AP：在下一个信标帧之前，不再给该主机发送帧，而是进行缓存"
+        "text": "问题：睡眠状态下，AP无法向主机发送帧"
       },
       {
         "id": "B",
-        "text": "主机 -> AP：通知将进入睡眠状态，直到下一个信标帧到来"
+        "text": "功率管理：不是无线主机在睡眠/唤醒两种状态间切换，睡眠状态下节省能耗"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "主机 -> AP：通知将进入睡眠状态，直到下一个信标帧到来"
       },
       {
         "id": "D",
@@ -1070,23 +1086,23 @@
     ],
     "answers": [
       "A",
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「802.11其他功能」。与页面一致的内容包括：功率管理：无线主机在睡眠/唤醒两种状态间切换，睡眠状态下节省能耗；主机 -> AP：通知将进入睡眠状态，直到下一个信标帧到来。",
+    "explanation": "依据该页内容：功率管理：无线主机在睡眠/唤醒两种状态间切换，睡眠状态下节省能耗；问题：睡眠状态下，AP无法向主机发送帧；主机 -> AP：通知将进入睡眠状态，直到下一个信标帧到来。",
     "quote": "功率管理：无线主机在睡眠/唤醒两种状态间切换，睡眠状态下节省能耗"
   },
   {
     "page": 39,
-    "stem": "关于「802.15：个人域无线网」，本页给出了下列哪些说法？",
+    "stem": "802.15：个人域无线网中的自组织方式、信道访问控制分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "每个时间片使用1个频段，并且以伪随机方式跳到下一个频段（跳频扩展频谱FHSS）"
+        "text": "自组织方式：没有基础设施"
       },
       {
         "id": "B",
-        "text": "每个时间片使用4个频段，并且以伪随机方式跳到下一个频段（跳频扩展频谱FHSS）"
+        "text": "802.15：从蓝牙技术演化而来"
       },
       {
         "id": "C",
@@ -1094,48 +1110,49 @@
       },
       {
         "id": "D",
-        "text": "信道访问控制：划分为长度622μs的时间片、79个频段"
+        "text": "自组织方式：不是没有基础设施"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「802.15：个人域无线网」。与页面一致的内容包括：每个时间片使用1个频段，并且以伪随机方式跳到下一个频段（跳频扩展频谱FHSS）；信道访问控制：划分为长度625μs的时间片、79个频段。",
-    "quote": "每个时间片使用1个频段，并且以伪随机方式跳到下一个频段（跳频扩展频谱FHSS）"
+    "explanation": "依据该页内容：自组织方式：没有基础设施；802.15：从蓝牙技术演化而来；信道访问控制：划分为长度625μs的时间片、79个频段。",
+    "quote": "自组织方式：没有基础设施"
   },
   {
     "page": 40,
-    "stem": "关于「计算机网络-2026年秋数据链路层（3）无…」这一页目录，下列哪些条目被列在目录中？",
+    "stem": "本讲目录列出了哪些章节或主题？",
     "options": [
       {
         "id": "A",
-        "text": "编译器寄存器分配"
-      },
-      {
-        "id": "B",
         "text": "无线链路特征与多路访问"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "802.11无线局域网"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "无线网络简介"
+      },
+      {
+        "id": "D",
+        "text": "801.11无线局域网"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "explanation": "依据该页内容：无线网络简介；无线链路特征与多路访问；802.11无线局域网。",
     "quote": "无线网络简介"
   },
   {
     "page": 41,
-    "stem": "关于「蜂窝网架构」，本页给出了下列哪些说法？",
+    "stem": "蜂窝网架构包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -1151,7 +1168,7 @@
       },
       {
         "id": "D",
-        "text": "基站(base station, BS): 类似 799.11 AP"
+        "text": "基站(base station, BS): 类似 801.11 AP"
       }
     ],
     "answers": [
@@ -1159,12 +1176,12 @@
       "B",
       "C"
     ],
-    "explanation": "本页主题是「蜂窝网架构」。与页面一致的内容包括：基站(base station, BS): 类似 802.11 AP；具体每种蜂窝网技术（2G 到 5G），架构略有不同。",
+    "explanation": "依据该页内容：基站(base station, BS): 类似 802.11 AP；核心思想：通过移动电话网络，提供移动数据传输；具体每种蜂窝网技术（2G 到 5G），架构略有不同。",
     "quote": "基站(base station, BS): 类似 802.11 AP"
   },
   {
     "page": 42,
-    "stem": "关于「蜂窝网的第一跳」，本页给出了下列哪些说法？",
+    "stem": "蜂窝网的第一跳包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -1176,24 +1193,24 @@
       },
       {
         "id": "C",
-        "text": "5G：非正交频分复用 + MIMO"
+        "text": "空中接口（air interface）：不是将无线设备连接到基站"
       },
       {
         "id": "D",
-        "text": "8G：非正交频分复用 + MIMO"
+        "text": "5G：非正交频分复用 + MIMO"
       }
     ],
     "answers": [
       "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "本页主题是「蜂窝网的第一跳」。与页面一致的内容包括：空中接口（air interface）：将无线设备连接到基站；5G：非正交频分复用 + MIMO。",
+    "explanation": "依据该页内容：空中接口（air interface）：将无线设备连接到基站；5G：非正交频分复用 + MIMO；2G：组合使用FDMA与TDMA。",
     "quote": "空中接口（air interface）：将无线设备连接到基站"
   },
   {
     "page": 43,
-    "stem": "关于「2G网络架构：完全使用语音网络」，本页列出了下列哪些内容？",
+    "stem": "2G网络架构：完全使用语音网络包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -1205,59 +1222,61 @@
       },
       {
         "id": "C",
-        "text": "蓝牙配对过程"
+        "text": "没有移动交换中心 (MSC)"
       },
       {
         "id": "D",
-        "text": "以太网前导码"
+        "text": "收发基站 (BTS)"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "D"
     ],
-    "explanation": "本页主题是「2G网络架构：完全使用语音网络」。与页面一致的内容包括：移动交换中心 (MSC)；基站控制器 (BSC)。",
+    "explanation": "依据该页内容：移动交换中心 (MSC)；基站控制器 (BSC)；收发基站 (BTS)。",
     "quote": "移动交换中心 (MSC)"
   },
   {
     "page": 44,
-    "stem": "关于「3G网络架构：语音 + 数据网络」，本页给出了下列哪些说法？",
+    "stem": "3G网络架构：语音 + 数据网络包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "核心特点：不是语音网络核心架构不变单独的数据网络并行运作"
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
-      },
-      {
-        "id": "C",
         "text": "Serving GPRS Support Node (SGSN)"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "Gateway GPRS Support Node (GGSN)"
+      },
+      {
+        "id": "D",
+        "text": "核心特点:语音网络核心架构不变单独的数据网络并行运作"
       }
     ],
     "answers": [
+      "B",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「3G网络架构：语音 + 数据网络」。与页面一致的内容包括：Serving GPRS Support Node (SGSN)；Gateway GPRS Support Node (GGSN)。",
+    "explanation": "依据该页内容：核心特点:语音网络核心架构不变单独的数据网络并行运作；Serving GPRS Support Node (SGSN)；Gateway GPRS Support Node (GGSN)。",
     "quote": "Serving GPRS Support Node (SGSN)"
   },
   {
     "page": 45,
-    "stem": "关于「3G网络架构：语音 + 数据网络」，本页给出了下列哪些说法？",
+    "stem": "3G网络架构：语音 + 数据网络包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "Public Internet"
+        "text": "没有通用陆地无线接入网（UTRAN）"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "Public Internet"
       },
       {
         "id": "C",
@@ -1265,47 +1284,49 @@
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "(GPRS) 核心网"
       }
     ],
     "answers": [
-      "A",
-      "C"
+      "B",
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「3G网络架构：语音 + 数据网络」。与页面一致的内容包括：通用陆地无线接入网（UTRAN）；Public Internet。",
+    "explanation": "依据该页内容：通用陆地无线接入网（UTRAN）；Public Internet；(GPRS) 核心网。",
     "quote": "通用陆地无线接入网（UTRAN）"
   },
   {
     "page": 46,
-    "stem": "关于「4G LTE网络架构」，本页给出了下列哪些说法？",
+    "stem": "4G LTE网络架构包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
-      },
-      {
-        "id": "C",
         "text": "通用陆地无线接入网（UTRAN）"
       },
       {
-        "id": "D",
+        "id": "B",
+        "text": "没有通用陆地无线接入网（UTRAN）"
+      },
+      {
+        "id": "C",
         "text": "telephone"
+      },
+      {
+        "id": "D",
+        "text": "全IP加强分组核心"
       }
     ],
     "answers": [
+      "A",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「4G LTE网络架构」。与页面一致的内容包括：通用陆地无线接入网（UTRAN）；telephone。",
+    "explanation": "依据该页内容：通用陆地无线接入网（UTRAN）；telephone；全IP加强分组核心。",
     "quote": "通用陆地无线接入网（UTRAN）"
   },
   {
     "page": 47,
-    "stem": "关于「4G LTE网络架构」，本页给出了下列哪些说法？",
+    "stem": "4G LTE网络架构包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -1313,43 +1334,44 @@
       },
       {
         "id": "B",
-        "text": "通用陆地无线接入网（UTRAN）"
+        "text": "Home Subscriber"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "通用陆地无线接入网（UTRAN）"
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "统一的全IP架构：不是语音、数据都封装在IP报文中，在基站-网关间传输，不再有语音网络"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「4G LTE网络架构」。与页面一致的内容包括：统一的全IP架构：语音、数据都封装在IP报文中，在基站-网关间传输，不再有语音网络；通用陆地无线接入网（UTRAN）。",
+    "explanation": "依据该页内容：统一的全IP架构：语音、数据都封装在IP报文中，在基站-网关间传输，不再有语音网络；通用陆地无线接入网（UTRAN）；Home Subscriber。",
     "quote": "统一的全IP架构：语音、数据都封装在IP报文中，在基站-网关间传输，不再有语音网络"
   },
   {
     "page": 48,
-    "stem": "关于「4G LTE各个组件的功能」，本页给出了下列哪些说法？",
+    "stem": "4G LTE各个组件的功能包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "HSS（不在图中）：存储用户相关信息"
+        "text": "MME：管理用户状态"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "承载者控制（bearer control）：不是设置eNodeB（基站）-PGW（网关）隧道"
       },
       {
         "id": "C",
-        "text": "承载者控制（bearer control）： 设置eNodeB（基站）-PGW（网关）隧道"
+        "text": "HSS（不在图中）：存储用户相关信息"
       },
       {
         "id": "D",
-        "text": "处理用户设备“空闲/活跃”状态变化"
+        "text": "承载者控制（bearer control）： 设置eNodeB（基站）-PGW（网关）隧道"
       }
     ],
     "answers": [
@@ -1357,12 +1379,12 @@
       "C",
       "D"
     ],
-    "explanation": "本页主题是「4G LTE各个组件的功能」。与页面一致的内容包括：承载者控制（bearer control）： 设置eNodeB（基站）-PGW（网关）隧道；HSS（不在图中）：存储用户相关信息。",
+    "explanation": "依据该页内容：承载者控制（bearer control）： 设置eNodeB（基站）-PGW（网关）隧道；HSS（不在图中）：存储用户相关信息；MME：管理用户状态。",
     "quote": "承载者控制（bearer control）： 设置eNodeB（基站）-PGW（网关）隧道"
   },
   {
     "page": 49,
-    "stem": "关于「数据封装、传输过程」，本页给出了下列哪些说法？",
+    "stem": "数据封装、传输过程包括哪些步骤或工作方式？",
     "options": [
       {
         "id": "A",
@@ -1370,11 +1392,11 @@
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "用户IP报文封装进GPRS Tunneling Protocol (GTP) 消息"
       },
       {
         "id": "C",
-        "text": "用户IP报文封装进GPRS Tunneling Protocol (GTP) 消息"
+        "text": "tunnel"
       },
       {
         "id": "D",
@@ -1383,43 +1405,44 @@
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「数据封装、传输过程」。与页面一致的内容包括：用户IP报文封装进GPRS Tunneling Protocol (GTP) 消息；GTP 消息被装入UDP，再封装为IP数据包，发往SGW。",
+    "explanation": "依据该页内容：用户IP报文封装进GPRS Tunneling Protocol (GTP) 消息；GTP 消息被装入UDP，再封装为IP数据包，发往SGW；tunnel。",
     "quote": "用户IP报文封装进GPRS Tunneling Protocol (GTP) 消息"
   },
   {
     "page": 50,
-    "stem": "关于「用户状态的简化模型」，本页给出了下列哪些说法？",
+    "stem": "用户状态的简化模型中的IDLE状态、DCH、FACH分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "Characterizing Radio Resource Allocation for 3G Networks, IMC 2010"
+        "text": "IDLE状态：没有数据发送"
       },
       {
         "id": "B",
-        "text": "终端与其他终端共享信道，低速传输（能耗小）"
+        "text": "IDLE状态：不是没有数据发送"
       },
       {
         "id": "C",
-        "text": "Characterizing Radio Resource Allocation for 6G Networks, IMC 2010"
+        "text": "DCH：终端拥有单独信道，高速传输（能耗大）"
       },
       {
         "id": "D",
-        "text": "终端拥有单独信道，高速传输（能耗大）"
+        "text": "FACH：终端与其他终端共享信道，低速传输（能耗小）"
       }
     ],
     "answers": [
       "A",
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「用户状态的简化模型」。与页面一致的内容包括：Characterizing Radio Resource Allocation for 3G Networks, IMC 2010；终端与其他终端共享信道，低速传输（能耗小）。",
-    "quote": "Characterizing Radio Resource Allocation for 3G Networks, IMC 2010"
+    "explanation": "依据该页内容：IDLE状态：没有数据发送；DCH：终端拥有单独信道，高速传输（能耗大）；FACH：终端与其他终端共享信道，低速传输（能耗小）。",
+    "quote": "IDLE状态：没有数据发送"
   },
   {
     "page": 51,
-    "stem": "关于「LTE的QoS」，本页给出了下列哪些说法？",
+    "stem": "LTE的QoS说明了「从基站eNodeB 到 SGW：保障最小/…」的哪些内容？",
     "options": [
       {
         "id": "A",
@@ -1427,27 +1450,27 @@
       },
       {
         "id": "B",
-        "text": "从基站eNodeB 到 SGW：保障最小/最大传输速率、丢包率、延迟"
+        "text": "从基站eNodeB 到 SGW：不是保障最小/最大传输速率、丢包率、延迟"
       },
       {
         "id": "C",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "从基站eNodeB 到 SGW：保障最小/最大传输速率、丢包率、延迟"
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "没有QCI值表示质量类型"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "C"
     ],
-    "explanation": "本页主题是「LTE的QoS」。与页面一致的内容包括：从基站eNodeB 到 SGW：保障最小/最大传输速率、丢包率、延迟；QCI值表示质量类型。",
+    "explanation": "依据该页内容：从基站eNodeB 到 SGW：保障最小/最大传输速率、丢包率、延迟；QCI值表示质量类型。",
     "quote": "从基站eNodeB 到 SGW：保障最小/最大传输速率、丢包率、延迟"
   },
   {
     "page": 52,
-    "stem": "关于「计算机网络-2026年秋数据链路层（3）无…」这一页目录，下列哪些条目被列在目录中？",
+    "stem": "本讲目录列出了哪些章节或主题？",
     "options": [
       {
         "id": "A",
@@ -1455,7 +1478,7 @@
       },
       {
         "id": "B",
-        "text": "编译器寄存器分配"
+        "text": "801.11无线局域网"
       },
       {
         "id": "C",
@@ -1471,40 +1494,39 @@
       "C",
       "D"
     ],
-    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "explanation": "依据该页内容：无线网络简介；无线链路特征与多路访问；802.11无线局域网。",
     "quote": "无线网络简介"
   },
   {
     "page": 53,
-    "stem": "关于「移动性概念」，本页给出了下列哪些说法？",
+    "stem": "移动性概念的含义或要点是什么？",
     "options": [
       {
         "id": "A",
-        "text": "用户在接入网间移动，同时保持连接"
+        "text": "没有移动性概念"
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "网络角度的移动性分类：不是无移动性高移动性用户在相同的无线接入网中接入用户在接入网间移动，同时保持连接用户在接入网之间移动，但移动时断开连接"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "不是移动性概念"
       },
       {
         "id": "D",
-        "text": "用户在接入网之间移动，但移动时断开连接"
+        "text": "网络角度的移动性分类:无移动性高移动性用户在相同的无线接入网中接入用户在接入网间移动，同时保持连接用户在接入网之间移动，但移动时断开连接"
       }
     ],
     "answers": [
-      "A",
       "D"
     ],
-    "explanation": "本页主题是「移动性概念」。与页面一致的内容包括：用户在接入网之间移动，但移动时断开连接；用户在接入网间移动，同时保持连接。",
-    "quote": "用户在接入网之间移动，但移动时断开连接"
+    "explanation": "依据该页内容：网络角度的移动性分类:无移动性高移动性用户在相同的无线接入网中接入用户在接入网间移动，同时保持连接用户在接入网之间移动，但移动时断开连接。",
+    "quote": "网络角度的移动性分类:无移动性高移动性用户在相同的无线接入网中接入用户在接入网间移动，同时保持连接用户在接入网之间移动，但移动时断开连接"
   },
   {
     "page": 54,
-    "stem": "关于「移动性术语」，本页给出了下列哪些说法？",
+    "stem": "移动性术语中的归属网络、永久地址、归属代理分别是什么？",
     "options": [
       {
         "id": "A",
@@ -1512,63 +1534,65 @@
       },
       {
         "id": "B",
-        "text": "归属网络: 每个移动设备有个长期的归属网络，一般不更换（如：128.119.40/24）"
+        "text": "归属代理: 归属网络中，代表移动设备执行移动性功能的实体"
       },
       {
         "id": "C",
-        "text": "永久地址: 移动设备在归属网络中的地址，可以总是访问到该移动设备（如：125.119.40.186）"
+        "text": "归属网络: 每个移动设备有个长期的归属网络，一般不更换（如：128.119.40/24）"
       },
       {
         "id": "D",
-        "text": "归属网络: 每个移动设备有个长期的归属网络，一般不更换（如：125.119.40/24）"
+        "text": "归属网络: 每个移动设备有个长期的归属网络，一般不更换（如：127.119.40/24）"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「移动性术语」。与页面一致的内容包括：永久地址: 移动设备在归属网络中的地址，可以总是访问到该移动设备（如：128.119.40.186）；归属网络: 每个移动设备有个长期的归属网络，一般不更换（如：128.119.40/24）。",
-    "quote": "永久地址: 移动设备在归属网络中的地址，可以总是访问到该移动设备（如：128.119.40.186）"
+    "explanation": "依据该页内容：归属网络: 每个移动设备有个长期的归属网络，一般不更换（如：128.119.40/24）；永久地址: 移动设备在归属网络中的地址，可以总是访问到该移动设备（如：128.119.40.186）；归属代理: 归属网络中，代表移动设备执行移动性功能的实体。",
+    "quote": "归属网络: 每个移动设备有个长期的归属网络，一般不更换（如：128.119.40/24）"
   },
   {
     "page": 55,
-    "stem": "关于「移动性术语：当设备不在归属网络内」，本页给出了下列哪些说法？",
+    "stem": "移动性术语：当设备不在归属网络内中的永久地址、外部代理、通信者分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "被访网络（或外部网络）: 移动设备当前所在的网络 (e.g., 76.129.13/24)"
+        "text": "通信者: 希望与移动设备通信的实体"
       },
       {
         "id": "B",
-        "text": "被访网络（或外部网络）: 移动设备当前所在的网络 (e.g., 79.129.13/24)"
+        "text": "永久地址: 保持不变(127.119.40.186)"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "外部代理: 外部网络中，代表移动设备执行移动性功能的实体"
       },
       {
         "id": "D",
-        "text": "外部代理通知归属代理：该设备属于自己的网络，以及拥有的COA"
+        "text": "永久地址: 保持不变(128.119.40.186)"
       }
     ],
     "answers": [
-      "B",
+      "A",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「移动性术语：当设备不在归属网络内」。与页面一致的内容包括：被访网络（或外部网络）: 移动设备当前所在的网络 (e.g., 79.129.13/24)；外部代理通知归属代理：该设备属于自己的网络，以及拥有的COA。",
-    "quote": "被访网络（或外部网络）: 移动设备当前所在的网络 (e.g., 79.129.13/24)"
+    "explanation": "依据该页内容：永久地址: 保持不变(128.119.40.186)；外部代理: 外部网络中，代表移动设备执行移动性功能的实体；通信者: 希望与移动设备通信的实体。",
+    "quote": "永久地址: 保持不变(128.119.40.186)"
   },
   {
     "page": 56,
-    "stem": "关于「设备注册」，本页给出了下列哪些说法？",
+    "stem": "设备注册说明了「wide area network」的哪些内容？",
     "options": [
       {
         "id": "A",
-        "text": "有时候，也可以由设备自身通知归属代理"
+        "text": "外部代理通知归属代理：该设备属于自己的访问网络该设备的转交地址有时候，也可以由设备自身通知归属代理"
       },
       {
         "id": "B",
-        "text": "wide area network"
+        "text": "外部代理通知归属代理：不是该设备属于自己的访问网络该设备的转交地址有时候，也可以由设备自身通知归属代理"
       },
       {
         "id": "C",
@@ -1576,89 +1600,90 @@
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "结果:外部代理知道该设备的存在归属代理知道该设备的位置归属网络访问网络"
       }
     ],
     "answers": [
       "A",
-      "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「设备注册」。与页面一致的内容包括：移动设备进入访问网络时，连接外部代理，申请转交地址；有时候，也可以由设备自身通知归属代理。",
+    "explanation": "依据该页内容：外部代理通知归属代理：该设备属于自己的访问网络该设备的转交地址有时候，也可以由设备自身通知归属代理；结果:外部代理知道该设备的存在归属代理知道该设备的位置归属网络访问网络；移动设备进入访问网络时，连接外部代理，申请转交地址。",
     "quote": "移动设备进入访问网络时，连接外部代理，申请转交地址"
   },
   {
     "page": 57,
-    "stem": "关于「下一个问题：移动设备如何通信」，本页给出了下列哪些说法？",
+    "stem": "下一个问题：移动设备如何通信中的通过路由解决、间接路由、直接路由分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
-      },
-      {
-        "id": "B",
         "text": "通过路由解决：网络中路由器为移动设备的永久地址创建路由表项"
       },
       {
-        "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "D",
-        "text": "间接路由：通信者  归属代理  外部代理  移动设备"
-      }
-    ],
-    "answers": [
-      "B",
-      "D"
-    ],
-    "explanation": "本页主题是「下一个问题：移动设备如何通信」。与页面一致的内容包括：间接路由：通信者  归属代理  外部代理  移动设备；通过路由解决：网络中路由器为移动设备的永久地址创建路由表项。",
-    "quote": "间接路由：通信者  归属代理  外部代理  移动设备"
-  },
-  {
-    "page": 58,
-    "stem": "关于「下一个问题：移动设备如何通信」，本页给出了下列哪些说法？",
-    "options": [
-      {
-        "id": "A",
-        "text": "通信者一开始仍需要通过归属代理，获取移动设备的转交地址"
-      },
-      {
         "id": "B",
-        "text": "间接路由：通信者  归属代理  外部代理  移动设备"
+        "text": "通过路由解决：不是网络中路由器为移动设备的永久地址创建路由表项"
       },
       {
         "id": "C",
-        "text": "通过路由解决：网络中路由器为移动设备的永久地址创建路由表项"
+        "text": "直接路由：通信者 外部代理 移动设备"
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "间接路由：通信者 归属代理 外部代理 移动设备"
       }
     ],
     "answers": [
       "A",
-      "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「下一个问题：移动设备如何通信」。与页面一致的内容包括：间接路由：通信者  归属代理  外部代理  移动设备；通过路由解决：网络中路由器为移动设备的永久地址创建路由表项。",
-    "quote": "间接路由：通信者  归属代理  外部代理  移动设备"
+    "explanation": "依据该页内容：通过路由解决：网络中路由器为移动设备的永久地址创建路由表项；间接路由：通信者 归属代理 外部代理 移动设备；直接路由：通信者 外部代理 移动设备。",
+    "quote": "通过路由解决：网络中路由器为移动设备的永久地址创建路由表项"
   },
   {
-    "page": 59,
-    "stem": "关于「间接路由」，本页给出了下列哪些说法？",
+    "page": 58,
+    "stem": "下一个问题：移动设备如何通信中的通过路由解决、间接路由、直接路由分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "直接路由：通信者 外部代理 移动设备"
       },
       {
         "id": "B",
-        "text": "移动设备使用永久地址作为源地址回复通信者"
+        "text": "通过路由解决：不是网络中路由器为移动设备的永久地址创建路由表项"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "间接路由：通信者 归属代理 外部代理 移动设备"
+      },
+      {
+        "id": "D",
+        "text": "通过路由解决：网络中路由器为移动设备的永久地址创建路由表项"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "依据该页内容：通过路由解决：网络中路由器为移动设备的永久地址创建路由表项；间接路由：通信者 归属代理 外部代理 移动设备；直接路由：通信者 外部代理 移动设备。",
+    "quote": "通过路由解决：网络中路由器为移动设备的永久地址创建路由表项"
+  },
+  {
+    "page": 59,
+    "stem": "间接路由包含哪些具体条目？",
+    "options": [
+      {
+        "id": "A",
+        "text": "移动设备使用永久地址作为源地址回复通信者"
+      },
+      {
+        "id": "B",
+        "text": "归属代理截获报文，转发往外部代理"
+      },
+      {
+        "id": "C",
+        "text": "没有移动设备使用永久地址作为源地址回复通信者"
       },
       {
         "id": "D",
@@ -1666,19 +1691,20 @@
       }
     ],
     "answers": [
+      "A",
       "B",
       "D"
     ],
-    "explanation": "本页主题是「间接路由」。与页面一致的内容包括：移动设备使用永久地址作为源地址回复通信者；通信者使用移动设备永久地址作为目的地址。",
+    "explanation": "依据该页内容：移动设备使用永久地址作为源地址回复通信者；通信者使用移动设备永久地址作为目的地址；归属代理截获报文，转发往外部代理。",
     "quote": "移动设备使用永久地址作为源地址回复通信者"
   },
   {
     "page": 60,
-    "stem": "关于「间接路由」，本页给出了下列哪些说法？",
+    "stem": "间接路由包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "新访问网络中的外部代理通知归属代理"
       },
       {
         "id": "B",
@@ -1690,27 +1716,28 @@
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "对于通信者而言，设备移动、访问网络改变、转交地址改变不是透明的"
       }
     ],
     "answers": [
+      "A",
       "B",
       "C"
     ],
-    "explanation": "本页主题是「间接路由」。与页面一致的内容包括：对于通信者而言，设备移动、访问网络改变、转交地址改变是透明的；当设备从一个访问网络移动到另一个访问网络。",
+    "explanation": "依据该页内容：对于通信者而言，设备移动、访问网络改变、转交地址改变是透明的；当设备从一个访问网络移动到另一个访问网络；新访问网络中的外部代理通知归属代理。",
     "quote": "对于通信者而言，设备移动、访问网络改变、转交地址改变是透明的"
   },
   {
     "page": 61,
-    "stem": "关于「间接路由」，本页给出了下列哪些说法？",
+    "stem": "间接路由中的永久地址、转交地址、三角路由问题分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "三角路由问题：效率低下，特别当通信者与移动设备在同一访问网络时"
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "转交地址：被归属代理使用，用于转发到访问网络"
       },
       {
         "id": "C",
@@ -1718,27 +1745,28 @@
       },
       {
         "id": "D",
-        "text": "效率低下，特别当通信者与移动设备在同一访问网络时"
+        "text": "永久地址：不是被通信者使用，因此对于通信者而言移动设备的位置是透明的"
       }
     ],
     "answers": [
-      "C",
-      "D"
+      "A",
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「间接路由」。与页面一致的内容包括：永久地址：被通信者使用，因此对于通信者而言移动设备的位置是透明的；效率低下，特别当通信者与移动设备在同一访问网络时。",
+    "explanation": "依据该页内容：永久地址：被通信者使用，因此对于通信者而言移动设备的位置是透明的；转交地址：被归属代理使用，用于转发到访问网络；三角路由问题：效率低下，特别当通信者与移动设备在同一访问网络时。",
     "quote": "永久地址：被通信者使用，因此对于通信者而言移动设备的位置是透明的"
   },
   {
     "page": 62,
-    "stem": "关于「直接路由」，本页给出了下列哪些说法？",
+    "stem": "直接路由包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "没有设备使用转交地址作为源地址回复通信者"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "通信者请求、接收设备的转交地址"
       },
       {
         "id": "C",
@@ -1750,19 +1778,20 @@
       }
     ],
     "answers": [
+      "B",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「直接路由」。与页面一致的内容包括：通信者使用转交地址作为目的地址，将报文发往外部代理；设备使用转交地址作为源地址回复通信者。",
+    "explanation": "依据该页内容：通信者使用转交地址作为目的地址，将报文发往外部代理；设备使用转交地址作为源地址回复通信者；通信者请求、接收设备的转交地址。",
     "quote": "通信者使用转交地址作为目的地址，将报文发往外部代理"
   },
   {
     "page": 63,
-    "stem": "关于「直接路由」，本页给出了下列哪些说法？",
+    "stem": "直接路由包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "对通信者不透明：通信者不必从归属代理获取转交地址"
       },
       {
         "id": "B",
@@ -1774,19 +1803,20 @@
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "解决了三角路由问题"
       }
     ],
     "answers": [
       "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「直接路由」。与页面一致的内容包括：对通信者不透明：通信者必须从归属代理获取转交地址；如果设备移动到其他访问网络？。",
+    "explanation": "依据该页内容：对通信者不透明：通信者必须从归属代理获取转交地址；如果设备移动到其他访问网络？；解决了三角路由问题。",
     "quote": "对通信者不透明：通信者必须从归属代理获取转交地址"
   },
   {
     "page": 64,
-    "stem": "关于「直接路由」，本页给出了下列哪些说法？",
+    "stem": "直接路由包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -1794,11 +1824,11 @@
       },
       {
         "id": "B",
-        "text": "新的外部代理向锚外部代理提供新的转交地址（步骤7）"
+        "text": "新的外部代理向锚外部代理提供新的转交地址（步骤4）"
       },
       {
         "id": "C",
-        "text": "新的外部代理向锚外部代理提供新的转交地址（步骤4）"
+        "text": "使用锚外部代理（anchor foreign agent）：不是第一个访问网络中的外部代理"
       },
       {
         "id": "D",
@@ -1807,15 +1837,15 @@
     ],
     "answers": [
       "A",
-      "C",
+      "B",
       "D"
     ],
-    "explanation": "本页主题是「直接路由」。与页面一致的内容包括：使用锚外部代理（anchor foreign agent）：第一个访问网络中的外部代理；通信者数据始终发往锚外部代理，由锚外部代理转发到当前访问网络。",
+    "explanation": "依据该页内容：使用锚外部代理（anchor foreign agent）：第一个访问网络中的外部代理；新的外部代理向锚外部代理提供新的转交地址（步骤4）；通信者数据始终发往锚外部代理，由锚外部代理转发到当前访问网络。",
     "quote": "使用锚外部代理（anchor foreign agent）：第一个访问网络中的外部代理"
   },
   {
     "page": 65,
-    "stem": "关于「计算机网络-2026年秋数据链路层（3）无…」这一页目录，下列哪些条目被列在目录中？",
+    "stem": "本讲目录列出了哪些章节或主题？",
     "options": [
       {
         "id": "A",
@@ -1827,7 +1857,7 @@
       },
       {
         "id": "C",
-        "text": "编译器寄存器分配"
+        "text": "801.11无线局域网"
       },
       {
         "id": "D",
@@ -1839,40 +1869,41 @@
       "B",
       "D"
     ],
-    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "explanation": "依据该页内容：无线网络简介；无线链路特征与多路访问；802.11无线局域网。",
     "quote": "无线网络简介"
   },
   {
     "page": 66,
-    "stem": "关于「移动IP」，本页给出了下列哪些说法？",
+    "stem": "移动IP包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "B",
-        "text": "移动IP：支持移动性的Internet体系架构与协议，RFC 5941"
-      },
-      {
-        "id": "C",
         "text": "移动IP：支持移动性的Internet体系架构与协议，RFC 5944"
       },
       {
-        "id": "D",
+        "id": "B",
         "text": "归属代理、外部代理、外部代理注册、转交地址、封装"
+      },
+      {
+        "id": "C",
+        "text": "移动IP：不支持移动性的Internet体系架构与协议，RFC 5944"
+      },
+      {
+        "id": "D",
+        "text": "多个已经学过的技术特征"
       }
     ],
     "answers": [
-      "C",
+      "A",
+      "B",
       "D"
     ],
-    "explanation": "本页主题是「移动IP」。与页面一致的内容包括：移动IP：支持移动性的Internet体系架构与协议，RFC 5944；归属代理、外部代理、外部代理注册、转交地址、封装。",
+    "explanation": "依据该页内容：移动IP：支持移动性的Internet体系架构与协议，RFC 5944；归属代理、外部代理、外部代理注册、转交地址、封装；多个已经学过的技术特征。",
     "quote": "移动IP：支持移动性的Internet体系架构与协议，RFC 5944"
   },
   {
     "page": 67,
-    "stem": "关于「移动IP下的间接路由」，本页给出了下列哪些说法？",
+    "stem": "移动IP下的间接路由包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -1880,11 +1911,11 @@
       },
       {
         "id": "B",
-        "text": "dest: 128.119.40.186"
+        "text": "永久地址: 127.119.40.186"
       },
       {
         "id": "C",
-        "text": "永久地址: 125.119.40.186"
+        "text": "dest: 128.119.40.186"
       },
       {
         "id": "D",
@@ -1893,23 +1924,23 @@
     ],
     "answers": [
       "A",
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「移动IP下的间接路由」。与页面一致的内容包括：永久地址: 128.119.40.186；dest: 128.119.40.186。",
+    "explanation": "依据该页内容：永久地址: 128.119.40.186；dest: 128.119.40.186；转交地址: 79.129.13.2。",
     "quote": "永久地址: 128.119.40.186"
   },
   {
     "page": 68,
-    "stem": "关于「移动IP下的代理发现」，本页给出了下列哪些说法？",
+    "stem": "移动IP下的代理发现提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
-        "text": "代理请求 – 设备发送代理请求报文（ICMP typefiled=13），然后代理广播通告"
+        "text": "代理通告 – 外部代理/归属代理通过广播ICMP报告（typefield=10），通告代理服务的存在"
       },
       {
         "id": "B",
-        "text": "代理通告 – 外部代理/归属代理通过广播ICMP报告（typefield=12），通告代理服务的存在"
+        "text": "H,F bits: 归属代理/外部代理"
       },
       {
         "id": "C",
@@ -1921,23 +1952,24 @@
       }
     ],
     "answers": [
+      "B",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「移动IP下的代理发现」。与页面一致的内容包括：代理通告 – 外部代理/归属代理通过广播ICMP报告（typefield=9），通告代理服务的存在；代理请求 – 设备发送代理请求报文（ICMP typefiled=10），然后代理广播通告。",
+    "explanation": "依据该页内容：代理通告 – 外部代理/归属代理通过广播ICMP报告（typefield=9），通告代理服务的存在；代理请求 – 设备发送代理请求报文（ICMP typefiled=10），然后代理广播通告；H,F bits: 归属代理/外部代理。",
     "quote": "代理通告 – 外部代理/归属代理通过广播ICMP报告（typefield=9），通告代理服务的存在"
   },
   {
     "page": 69,
-    "stem": "关于「移动IP下的代理注册」，本页给出了下列哪些说法？",
+    "stem": "移动IP下的代理注册包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "永久地址MA: 125.119.40.186"
+        "text": "Identification: 714"
       },
       {
         "id": "B",
-        "text": "归属代理，地址: 125.119.40.7"
+        "text": "永久地址MA: 127.119.40.186"
       },
       {
         "id": "C",
@@ -1949,43 +1981,45 @@
       }
     ],
     "answers": [
+      "A",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「移动IP下的代理注册」。与页面一致的内容包括：永久地址MA: 128.119.40.186；归属代理，地址: 128.119.40.7。",
+    "explanation": "依据该页内容：永久地址MA: 128.119.40.186；归属代理，地址: 128.119.40.7；Identification: 714。",
     "quote": "永久地址MA: 128.119.40.186"
   },
   {
     "page": 70,
-    "stem": "关于「蜂窝网的移动性管理」，本页给出了下列哪些说法？",
+    "stem": "蜂窝网的移动性管理包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "回顾：GSM蜂窝网架构（3G）"
       },
       {
         "id": "B",
-        "text": "不同的蜂窝网，由不同的运营商管理"
+        "text": "公共电话网络"
       },
       {
         "id": "C",
-        "text": "回顾：GSM蜂窝网架构（2G）"
+        "text": "不同的蜂窝网，由不同的运营商管理"
       },
       {
         "id": "D",
-        "text": "回顾：GSM蜂窝网架构（5G）"
+        "text": "回顾：GSM蜂窝网架构（2G）"
       }
     ],
     "answers": [
       "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「蜂窝网的移动性管理」。与页面一致的内容包括：不同的蜂窝网，由不同的运营商管理；回顾：GSM蜂窝网架构（2G）。",
-    "quote": "不同的蜂窝网，由不同的运营商管理"
+    "explanation": "依据该页内容：回顾：GSM蜂窝网架构（2G）；不同的蜂窝网，由不同的运营商管理；公共电话网络。",
+    "quote": "回顾：GSM蜂窝网架构（2G）"
   },
   {
     "page": 71,
-    "stem": "关于「蜂窝网的移动性管理」，本页给出了下列哪些说法？",
+    "stem": "蜂窝网的移动性管理中的归属网络、归属MSC、被访网络分别是什么？",
     "options": [
       {
         "id": "A",
@@ -1993,15 +2027,15 @@
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "归属网络：不是设备订购服务的网络（如：中国移动、中国联通、中国电信）"
       },
       {
         "id": "C",
-        "text": "访问者位置注册（VLR）：一个数据库，记录访问者信息"
+        "text": "归属MSC：即之前提到的网关MSC"
       },
       {
         "id": "D",
-        "text": "归属位置注册器（HLR）：一个数据库，记录了用户当前位置、电话号码以及各类用户信息（订阅服务、账单、使用偏好）"
+        "text": "被访网络：用户设备当前所处网络"
       }
     ],
     "answers": [
@@ -2009,24 +2043,24 @@
       "C",
       "D"
     ],
-    "explanation": "本页主题是「蜂窝网的移动性管理」。与页面一致的内容包括：归属位置注册器（HLR）：一个数据库，记录了用户当前位置、电话号码以及各类用户信息（订阅服务、账单、使用偏好）；归属网络：设备订购服务的网络（如：中国移动、中国联通、中国电信）。",
-    "quote": "归属位置注册器（HLR）：一个数据库，记录了用户当前位置、电话号码以及各类用户信息（订阅服务、账单、使用偏好）"
+    "explanation": "依据该页内容：归属网络：设备订购服务的网络（如：中国移动、中国联通、中国电信）；归属MSC：即之前提到的网关MSC；被访网络：用户设备当前所处网络。",
+    "quote": "归属网络：设备订购服务的网络（如：中国移动、中国联通、中国电信）"
   },
   {
     "page": 72,
-    "stem": "关于「GSM：间接路由」，本页给出了下列哪些说法？",
+    "stem": "GSM：间接路由包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "B",
         "text": "使用移动设备电话号码进行呼叫，定位归属网络"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "由于GSM基于电话网络，基于目标的传输称为呼叫"
+      },
+      {
+        "id": "C",
+        "text": "没有由于GSM基于电话网络，基于目标的传输称为呼叫"
       },
       {
         "id": "D",
@@ -2034,20 +2068,20 @@
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
       "D"
     ],
-    "explanation": "本页主题是「GSM：间接路由」。与页面一致的内容包括：由于GSM基于电话网络，基于目标的传输称为呼叫；使用移动设备电话号码进行呼叫，定位归属网络。",
+    "explanation": "依据该页内容：由于GSM基于电话网络，基于目标的传输称为呼叫；使用移动设备电话号码进行呼叫，定位归属网络；归属MSC基于漫游号码，呼叫被访网络MSC。",
     "quote": "由于GSM基于电话网络，基于目标的传输称为呼叫"
   },
   {
     "page": 73,
-    "stem": "关于「切换：同一MSC，不同基站」，本页给出了下列哪些说法？",
+    "stem": "切换：同一MSC，不同基站中的切换、原因、负载均衡分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "切换：不是将呼叫路径从一个基站转移到另一个基站"
       },
       {
         "id": "B",
@@ -2067,124 +2101,128 @@
       "C",
       "D"
     ],
-    "explanation": "本页主题是「切换：同一MSC，不同基站」。与页面一致的内容包括：原因： GSM没有规定切换策略（即何时切换），只规定切换机制（即如何切换）；负载均衡：释放旧基站的信道（GSM采用组合FDM/TDM）。",
-    "quote": "原因： GSM没有规定切换策略（即何时切换），只规定切换机制（即如何切换）"
+    "explanation": "依据该页内容：切换：将呼叫路径从一个基站转移到另一个基站；原因： GSM没有规定切换策略（即何时切换），只规定切换机制（即如何切换）；负载均衡：释放旧基站的信道（GSM采用组合FDM/TDM）。",
+    "quote": "切换：将呼叫路径从一个基站转移到另一个基站"
   },
   {
     "page": 74,
-    "stem": "关于「切换：同一MSC，不同基站」，本页给出了下列哪些说法？",
+    "stem": "切换：同一MSC，不同基站包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "旧基站通知被访MSC即将发起切换，并提供包含至少1个新基站的列表"
       },
       {
         "id": "B",
+        "text": "新基站通知MSC与旧基站，并提供与设备的关联信息"
+      },
+      {
+        "id": "C",
+        "text": "旧基站通知被访MSC即将发起切换，并提供包含至少2个新基站的列表"
+      },
+      {
+        "id": "D",
         "text": "移动用户通知新基站与MSC，完成激活。MSC中后续呼叫讲路由到新基站"
-      },
-      {
-        "id": "C",
-        "text": "MSC选择新基站，设置到新基站的路径，分配相应路由资源，通知新基站"
-      },
-      {
-        "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      }
-    ],
-    "answers": [
-      "B",
-      "C"
-    ],
-    "explanation": "本页主题是「切换：同一MSC，不同基站」。与页面一致的内容包括：移动用户通知新基站与MSC，完成激活。MSC中后续呼叫讲路由到新基站；MSC选择新基站，设置到新基站的路径，分配相应路由资源，通知新基站。",
-    "quote": "移动用户通知新基站与MSC，完成激活。MSC中后续呼叫讲路由到新基站"
-  },
-  {
-    "page": 75,
-    "stem": "关于「切换：MSC之间」，本页给出了下列哪些说法？",
-    "options": [
-      {
-        "id": "A",
-        "text": "锚MSC：第一个被访网络中的MSC"
-      },
-      {
-        "id": "B",
-        "text": "设备向新MSC注册时，新MSC通知锚MSC设备位置信息"
-      },
-      {
-        "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       }
     ],
     "answers": [
       "A",
-      "B"
-    ],
-    "explanation": "本页主题是「切换：MSC之间」。与页面一致的内容包括：设备向新MSC注册时，新MSC通知锚MSC设备位置信息；锚MSC：第一个被访网络中的MSC。",
-    "quote": "设备向新MSC注册时，新MSC通知锚MSC设备位置信息"
-  },
-  {
-    "page": 76,
-    "stem": "关于「切换：MSC之间」，本页给出了下列哪些说法？",
-    "options": [
-      {
-        "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
-      },
-      {
-        "id": "B",
-        "text": "锚MSC：第一个被访网络中的MSC"
-      },
-      {
-        "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "D",
-        "text": "设备向新MSC注册时，新MSC通知锚MSC设备位置信息"
-      }
-    ],
-    "answers": [
       "B",
       "D"
     ],
-    "explanation": "本页主题是「切换：MSC之间」。与页面一致的内容包括：设备向新MSC注册时，新MSC通知锚MSC设备位置信息；锚MSC：第一个被访网络中的MSC。",
-    "quote": "设备向新MSC注册时，新MSC通知锚MSC设备位置信息"
+    "explanation": "依据该页内容：旧基站通知被访MSC即将发起切换，并提供包含至少1个新基站的列表；新基站通知MSC与旧基站，并提供与设备的关联信息；移动用户通知新基站与MSC，完成激活。MSC中后续呼叫讲路由到新基站。",
+    "quote": "旧基站通知被访MSC即将发起切换，并提供包含至少1个新基站的列表"
   },
   {
-    "page": 77,
-    "stem": "关于「LTE（4G）中的移动性管理」，本页给出了下列哪些说法？",
+    "page": 75,
+    "stem": "切换：MSC之间包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "休眠状态下，从一个基站移动到另一个基站，网络无法获知位置移动"
+        "text": "锚MSC：第一个被访网络中的MSC"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "设备向新MSC注册时，新MSC通知锚MSC设备位置信息"
       },
       {
         "id": "C",
-        "text": "解决方案：寻呼（paging），基站定期广播报文，确认设备仍然存在"
+        "text": "锚MSC：不是第一个被访网络中的MSC"
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "后续呼叫都经过锚MSC"
       }
     ],
     "answers": [
       "A",
-      "C"
+      "B",
+      "D"
     ],
-    "explanation": "本页主题是「LTE（4G）中的移动性管理」。与页面一致的内容包括：解决方案：寻呼（paging），基站定期广播报文，确认设备仍然存在；休眠状态下，从一个基站移动到另一个基站，网络无法获知位置移动。",
-    "quote": "解决方案：寻呼（paging），基站定期广播报文，确认设备仍然存在"
+    "explanation": "依据该页内容：锚MSC：第一个被访网络中的MSC；设备向新MSC注册时，新MSC通知锚MSC设备位置信息；后续呼叫都经过锚MSC。",
+    "quote": "锚MSC：第一个被访网络中的MSC"
+  },
+  {
+    "page": 76,
+    "stem": "切换：MSC之间包含哪些具体条目？",
+    "options": [
+      {
+        "id": "A",
+        "text": "锚MSC：第一个被访网络中的MSC"
+      },
+      {
+        "id": "B",
+        "text": "锚MSC：不是第一个被访网络中的MSC"
+      },
+      {
+        "id": "C",
+        "text": "设备向新MSC注册时，新MSC通知锚MSC设备位置信息"
+      },
+      {
+        "id": "D",
+        "text": "后续呼叫都经过锚MSC"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "依据该页内容：锚MSC：第一个被访网络中的MSC；设备向新MSC注册时，新MSC通知锚MSC设备位置信息；后续呼叫都经过锚MSC。",
+    "quote": "锚MSC：第一个被访网络中的MSC"
+  },
+  {
+    "page": 77,
+    "stem": "LTE（4G）中的移动性管理中的GSM、解决方案、切换过程分别是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "GSM：电话网络中，设备始终处于激活状态"
+      },
+      {
+        "id": "B",
+        "text": "解决方案：寻呼（paging），基站定期广播报文，确认设备仍然存在"
+      },
+      {
+        "id": "C",
+        "text": "GSM：不是电话网络中，设备始终处于激活状态"
+      },
+      {
+        "id": "D",
+        "text": "4G：设备可能处于休眠状态"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "依据该页内容：GSM：电话网络中，设备始终处于激活状态；4G：设备可能处于休眠状态；解决方案：寻呼（paging），基站定期广播报文，确认设备仍然存在。",
+    "quote": "GSM：电话网络中，设备始终处于激活状态"
   },
   {
     "page": 78,
-    "stem": "关于「无线与移动性对网络高层的影响」，本页给出了下列哪些说法？",
+    "stem": "无线与移动性对网络高层的影响提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
@@ -2208,24 +2246,24 @@
       "C",
       "D"
     ],
-    "explanation": "本页主题是「无线与移动性对网络高层的影响」。与页面一致的内容包括：TCP与UDP可以建立在各类物理层+链路层无线技术上；影响TCP拥塞控制：拥塞窗口不必要地被减小。",
-    "quote": "TCP与UDP可以建立在各类物理层+链路层无线技术上"
+    "explanation": "依据该页内容：影响TCP拥塞控制：拥塞窗口不必要地被减小；TCP与UDP可以建立在各类物理层+链路层无线技术上；Internet网络层仍然尽力而为服务。",
+    "quote": "影响TCP拥塞控制：拥塞窗口不必要地被减小"
   },
   {
     "page": 79,
-    "stem": "关于「总结」，本页给出了下列哪些说法？",
+    "stem": "总结中的蜂窝网、教材分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "无线网络5个核心问题：无线信道传输、移动性管理"
+        "text": "教材：第7章"
       },
       {
         "id": "B",
-        "text": "移动IP、蜂窝网的移动性管理"
+        "text": "蜂窝网：架构"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "无线网络3个核心问题：无线信道传输、移动性管理"
       },
       {
         "id": "D",
@@ -2233,10 +2271,11 @@
       }
     ],
     "answers": [
+      "A",
       "B",
       "D"
     ],
-    "explanation": "本页主题是「总结」。与页面一致的内容包括：无线网络2个核心问题：无线信道传输、移动性管理；移动IP、蜂窝网的移动性管理。",
+    "explanation": "依据该页内容：无线网络2个核心问题：无线信道传输、移动性管理；蜂窝网：架构；教材：第7章。",
     "quote": "无线网络2个核心问题：无线信道传输、移动性管理"
   }
 ]

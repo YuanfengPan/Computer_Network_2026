@@ -1,36 +1,36 @@
 [
   {
     "page": 1,
-    "stem": "关于本讲封面「计算机网络-2026年秋Socket编程入门」，下列哪些信息与这一页画面一致？",
+    "stem": "本讲封面印出的课程名称、教师姓名、联系邮箱是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页标题是「期末考试成绩分布」"
+        "text": "课程名称：计算机网络-2026年秋Socket编程入门"
       },
       {
         "id": "B",
-        "text": "本页标题是「计算机网络-2026年秋Socket编程入门」"
+        "text": "联系邮箱：huangqun@pku.edu.cn"
       },
       {
         "id": "C",
-        "text": "页面给出联系邮箱 huangqun@pku.edu.cn"
+        "text": "教师姓名：黄群"
       },
       {
         "id": "D",
-        "text": "页面写出教师姓名黄群"
+        "text": "课程名称：计算机网络-2025年秋Socket编程入门"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "本页是讲次封面，标题为「计算机网络-2026年秋Socket编程入门」。页面同时给出教师姓名或联系邮箱。",
-    "quote": "授课教师：黄群"
+    "explanation": "封面印出的课程名称是「计算机网络-2026年秋Socket编程入门」。",
+    "quote": "计算机网络-2026年秋Socket编程入门"
   },
   {
     "page": 2,
-    "stem": "关于「创建一个网络应用」，本页给出了下列哪些说法？",
+    "stem": "创建一个网络应用包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -38,72 +38,15 @@
       },
       {
         "id": "B",
-        "text": "P5P架构的程序类似：每个程序既有客户端功能，又有服务器端功能"
+        "text": "目标：学习如何在程序中创建套接字，进行数据收发"
       },
       {
         "id": "C",
+        "text": "P2P架构的程序类似：每个程序既有服务器功能，又有服务器端功能"
+      },
+      {
+        "id": "D",
         "text": "Socket(套接字)：程序间调用网络发送/接收数据的接口"
-      },
-      {
-        "id": "D",
-        "text": "两个程序可以运行在不同的端系统上，并通过网络进行通信"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "本页主题是「创建一个网络应用」。与页面一致的内容包括：P2P架构的程序类似：每个程序既有客户端功能，又有服务器端功能；Socket(套接字)：程序间调用网络发送/接收数据的接口。",
-    "quote": "P2P架构的程序类似：每个程序既有客户端功能，又有服务器端功能"
-  },
-  {
-    "page": 3,
-    "stem": "关于「样例程序：回音服务」，本页给出了下列哪些说法？",
-    "options": [
-      {
-        "id": "A",
-        "text": "客户程序从键盘读入一行字符（数据），发送给服务器"
-      },
-      {
-        "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "C",
-        "text": "服务器接收数据，然后将收到的数据回送给客户"
-      },
-      {
-        "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
-      }
-    ],
-    "answers": [
-      "A",
-      "C"
-    ],
-    "explanation": "本页主题是「样例程序：回音服务」。与页面一致的内容包括：客户程序从键盘读入一行字符（数据），发送给服务器；服务器接收数据，然后将收到的数据回送给客户。",
-    "quote": "客户程序从键盘读入一行字符（数据），发送给服务器"
-  },
-  {
-    "page": 4,
-    "stem": "关于「应用编程接口：socket API」，本页给出了下列哪些说法？",
-    "options": [
-      {
-        "id": "A",
-        "text": "应用可以通过socket API调用两种传输服务:"
-      },
-      {
-        "id": "B",
-        "text": "Socket API于1981年在BSD UNIX 4.1中引入，此后成为编写因特网程序的标准接口"
-      },
-      {
-        "id": "C",
-        "text": "Socket API于1978年在BSD UNIX 4.1中引入，此后成为编写因特网程序的标准接口"
-      },
-      {
-        "id": "D",
-        "text": "客户总是主动发起通信的一方，服务器始终在等待客户的服务请求到来"
       }
     ],
     "answers": [
@@ -111,16 +54,74 @@
       "B",
       "D"
     ],
-    "explanation": "本页主题是「应用编程接口：socket API」。与页面一致的内容包括：Socket API于1981年在BSD UNIX 4.1中引入，此后成为编写因特网程序的标准接口；客户总是主动发起通信的一方，服务器始终在等待客户的服务请求到来。",
-    "quote": "Socket API于1981年在BSD UNIX 4.1中引入，此后成为编写因特网程序的标准接口"
+    "explanation": "依据该页内容：P2P架构的程序类似：每个程序既有客户端功能，又有服务器端功能；Socket(套接字)：程序间调用网络发送/接收数据的接口；目标：学习如何在程序中创建套接字，进行数据收发。",
+    "quote": "P2P架构的程序类似：每个程序既有客户端功能，又有服务器端功能"
   },
   {
-    "page": 5,
-    "stem": "关于「使用socket: 套接字描述符」，本页给出了下列哪些说法？",
+    "page": 3,
+    "stem": "样例程序：回音服务提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "客户程序从键盘读入一行字符（数据），发送给服务器"
+      },
+      {
+        "id": "B",
+        "text": "客户程序从键盘读入一行字符（数据），发送给客户端"
+      },
+      {
+        "id": "C",
+        "text": "服务器接收数据，然后将收到的数据回送给客户"
+      },
+      {
+        "id": "D",
+        "text": "客户接收回送的数据，在屏幕上显示出来"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "依据该页内容：客户程序从键盘读入一行字符（数据），发送给服务器；服务器接收数据，然后将收到的数据回送给客户；客户接收回送的数据，在屏幕上显示出来。",
+    "quote": "客户程序从键盘读入一行字符（数据），发送给服务器"
+  },
+  {
+    "page": 4,
+    "stem": "应用编程接口：socket API中的不可靠的数据报服务、可靠的字节流服务分别是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "不可靠的数据报服务：由UDP协议实现"
+      },
+      {
+        "id": "B",
+        "text": "采用客户-服务器模式：客户总是主动发起通信的一方，服务器始终在等待客户的服务请求到来"
+      },
+      {
+        "id": "C",
+        "text": "可靠的字节流服务：由TCP协议实现"
+      },
+      {
+        "id": "D",
+        "text": "采用客户-客户端模式：客户总是主动发起通信的一方，服务器始终在等待客户的服务请求到来"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "依据该页内容：采用客户-服务器模式：客户总是主动发起通信的一方，服务器始终在等待客户的服务请求到来；不可靠的数据报服务：由UDP协议实现；可靠的字节流服务：由TCP协议实现。",
+    "quote": "不可靠的数据报服务：由UDP协议实现"
+  },
+  {
+    "page": 5,
+    "stem": "使用socket: 套接字描述符包含哪些具体条目？",
+    "options": [
+      {
+        "id": "A",
+        "text": "read从描述符fd中读取(接收)长度为返回值的字节数至buf中"
       },
       {
         "id": "B",
@@ -132,23 +133,24 @@
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "使用socket：不是套接字描述符"
       }
     ],
     "answers": [
+      "A",
       "B",
       "C"
     ],
-    "explanation": "本页主题是「使用socket: 套接字描述符」。与页面一致的内容包括：int write(int fd, void *buf, size_t count);；int read(int fd, void *buf, size_t count);。",
+    "explanation": "依据该页内容：int write(int fd, void *buf, size_t count);；int read(int fd, void *buf, size_t count);；read从描述符fd中读取(接收)长度为返回值的字节数至buf中。",
     "quote": "int write(int fd, void *buf, size_t count);"
   },
   {
     "page": 6,
-    "stem": "关于「问题」，本页给出了下列哪些说法？",
+    "stem": "问题指出了哪些问题或原因？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "如：网络通信类型（TCP、UDP）自身主机IP地址"
       },
       {
         "id": "B",
@@ -160,56 +162,57 @@
       },
       {
         "id": "D",
-        "text": "仅仅read与write函数还不够"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "本页主题是「问题」。与页面一致的内容包括：应用程序区分（当主机有多个网络应用）：设置端口；读写操作前，需要对套接字描述符进行设置。",
-    "quote": "应用程序区分（当主机有多个网络应用）：设置端口"
-  },
-  {
-    "page": 7,
-    "stem": "关于「进程如何标识自己」，本页给出了下列哪些说法？",
-    "options": [
-      {
-        "id": "A",
-        "text": "回答：不能！因为同一个主机上可能运行着许多进程"
-      },
-      {
-        "id": "B",
-        "text": "回答：能够！因为同一个主机上可能运行着许多进程"
-      },
-      {
-        "id": "C",
-        "text": "每个进程需要一个标识，以便其它进程能够找到它"
-      },
-      {
-        "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "如：不是网络通信类型（TCP、UDP）自身主机IP地址"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「进程如何标识自己」。与页面一致的内容包括：回答：不能！因为同一个主机上可能运行着许多进程；每个进程需要一个标识，以便其它进程能够找到它。",
-    "quote": "回答：不能！因为同一个主机上可能运行着许多进程"
+    "explanation": "依据该页内容：如：网络通信类型（TCP、UDP）自身主机IP地址；应用程序区分（当主机有多个网络应用）：设置端口；读写操作前，需要对套接字描述符进行设置。",
+    "quote": "应用程序区分（当主机有多个网络应用）：设置端口"
   },
   {
-    "page": 8,
-    "stem": "关于「创建套接字：socket()」，本页给出了下列哪些说法？",
+    "page": 7,
+    "stem": "进程如何标识自己中的问题、回答分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "/* Returns file descriptor or -1 on error (sets errno) */"
+        "text": "因此，进程标识包括：主机地址 +与该进程关联的端口号"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "回答：不能！因为同一个主机上可能运行着许多进程"
+      },
+      {
+        "id": "C",
+        "text": "问题：不是可以用进程所在主机的地址来标识进程吗？"
+      },
+      {
+        "id": "D",
+        "text": "问题：可以用进程所在主机的地址来标识进程吗？"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "依据该页内容：问题：可以用进程所在主机的地址来标识进程吗？；回答：不能！因为同一个主机上可能运行着许多进程；因此，进程标识包括：主机地址 +与该进程关联的端口号。",
+    "quote": "问题：可以用进程所在主机的地址来标识进程吗？"
+  },
+  {
+    "page": 8,
+    "stem": "创建套接字：socket()说明了「客户或服务器调用socket()创建本地套…」的哪些内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "type指明应用层协议：SOCK_STREAM代表TCP字节流SOCK_DGRAM代表UDP数据报"
+      },
+      {
+        "id": "B",
+        "text": "/* Returns file descriptor or -1 on error (sets errno) */"
       },
       {
         "id": "C",
@@ -217,133 +220,136 @@
       },
       {
         "id": "D",
-        "text": "/* Returns file descriptor or -4 on error (sets errno) */"
+        "text": "type指明传输层协议：SOCK_STREAM代表TCP字节流SOCK_DGRAM代表UDP数据报"
       }
     ],
     "answers": [
-      "A",
-      "C"
+      "B",
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「创建套接字：socket()」。与页面一致的内容包括：/* Returns file descriptor or -1 on error (sets errno) */；int domain, /* AF_UNIX, AF_INET, etc. */。",
+    "explanation": "依据该页内容：type指明传输层协议：SOCK_STREAM代表TCP字节流SOCK_DGRAM代表UDP数据报；/* Returns file descriptor or -1 on error (sets errno) */；int domain, /* AF_UNIX, AF_INET, etc. */。",
     "quote": "/* Returns file descriptor or -1 on error (sets errno) */"
   },
   {
     "page": 9,
-    "stem": "关于「绑定套接字地址：bind()」，本页给出了下列哪些说法？",
+    "stem": "绑定套接字地址：bind()包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "提醒：地址 = 本地IP + 进程端口号"
       },
       {
         "id": "B",
-        "text": "用来将服务器本地套接字地址sa与描述符socket_fd绑定"
+        "text": "/* Returns 1 if OK or -1 on error (sets errno) */"
       },
       {
         "id": "C",
-        "text": "/* Returns 3 if OK or -1 on error (sets errno) */"
+        "text": "/* Returns 0 if OK or -1 on error (sets errno) */"
       },
       {
         "id": "D",
-        "text": "/* Returns 0 if OK or -1 on error (sets errno) */"
+        "text": "参数：存储地址的数据结构"
       }
     ],
     "answers": [
-      "B",
+      "A",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「绑定套接字地址：bind()」。与页面一致的内容包括：/* Returns 0 if OK or -1 on error (sets errno) */；用来将服务器本地套接字地址sa与描述符socket_fd绑定。",
+    "explanation": "依据该页内容：/* Returns 0 if OK or -1 on error (sets errno) */；提醒：地址 = 本地IP + 进程端口号；参数：存储地址的数据结构。",
     "quote": "/* Returns 0 if OK or -1 on error (sets errno) */"
   },
   {
     "page": 10,
-    "stem": "关于「绑定套接字地址：通用地址」，本页给出了下列哪些说法？",
+    "stem": "绑定套接字地址：通用地址包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "u_short sa_family; /*type of address，5 bytes*/"
+        "text": "sa_family是2字节的地址家族，一般是“AF_xxx”形式的常量，常用地址类"
       },
       {
         "id": "B",
-        "text": "char sa_data[14]; /*value of address，14 bytes*/"
+        "text": "char sa_data[15]; /*value of address，14 bytes*/"
       },
       {
         "id": "C",
-        "text": "u_short sa_family; /*type of address，2 bytes*/"
+        "text": "char sa_data[14]; /*value of address，14 bytes*/"
       },
       {
         "id": "D",
-        "text": "char sa_data[17]; /*value of address，14 bytes*/"
+        "text": "u_short sa_family; /*type of address，2 bytes*/"
       }
     ],
     "answers": [
-      "B",
-      "C"
+      "A",
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「绑定套接字地址：通用地址」。与页面一致的内容包括：char sa_data[14]; /*value of address，14 bytes*/；u_short sa_family; /*type of address，2 bytes*/。",
+    "explanation": "依据该页内容：char sa_data[14]; /*value of address，14 bytes*/；u_short sa_family; /*type of address，2 bytes*/；sa_family是2字节的地址家族，一般是“AF_xxx”形式的常量，常用地址类。",
     "quote": "char sa_data[14]; /*value of address，14 bytes*/"
   },
   {
     "page": 11,
-    "stem": "关于「绑定套接字地址：IPv4地址」，本页给出了下列哪些说法？",
+    "stem": "绑定套接字地址：IPv4地址包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "struct sockaddr_in是专门描述IPv7套接字地址的结构，可以当作struct sockaddr的一个“子类”"
+        "text": "sin_family：AF_INET(IPv4)，编程时实际使用的地址类型"
       },
       {
         "id": "B",
-        "text": "struct sockaddr_in { //struct to hold an address"
-      },
-      {
-        "id": "C",
         "text": "struct sockaddr_in是专门描述IPv4套接字地址的结构，可以当作struct sockaddr的一个“子类”"
       },
       {
+        "id": "C",
+        "text": "in_port_t sin_port; //protocol port number: uint17_t, 2 bytes"
+      },
+      {
         "id": "D",
-        "text": "sa_family_t sin_family; //always AF_INET，2 bytes"
+        "text": "in_port_t sin_port; //protocol port number: uint16_t, 2 bytes"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
       "D"
     ],
-    "explanation": "本页主题是「绑定套接字地址：IPv4地址」。与页面一致的内容包括：struct sockaddr_in是专门描述IPv4套接字地址的结构，可以当作struct sockaddr的一个“子类”；struct sockaddr_in { //struct to hold an address。",
-    "quote": "struct sockaddr_in是专门描述IPv4套接字地址的结构，可以当作struct sockaddr的一个“子类”"
+    "explanation": "依据该页内容：in_port_t sin_port; //protocol port number: uint16_t, 2 bytes；struct sockaddr_in是专门描述IPv4套接字地址的结构，可以当作struct sockaddr的一个“子类”；sin_family：AF_INET(IPv4)，编程时实际使用的地址类型。",
+    "quote": "in_port_t sin_port; //protocol port number: uint16_t, 2 bytes"
   },
   {
     "page": 12,
-    "stem": "关于「struct sockaddr 与 struct sockaddr…」，本页给出了下列哪些说法？",
+    "stem": "struct sockaddr 与 struct so…中的优点、缺点、用户分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "优点：无论何种类型的网络地址，都能统一处理，简化了操作系统实现"
       },
       {
         "id": "B",
-        "text": "调用socket API时，强制转换为 struct sockaddr （统一接口）"
+        "text": "缺点：sa_data是一个14字节的二进制数组，用户不好设置"
       },
       {
         "id": "C",
-        "text": "Linux系统（包括socket API)使用 struct sockaddr"
+        "text": "用户：使用 struct sockaddr_in 进行初始化（更结构化）调用socket API时，强制转换为 struct sockaddr （统一接口）"
       },
       {
         "id": "D",
-        "text": "struct sockaddr 可以看作是 struct sockaddr_in 的“父类”"
+        "text": "优点：不是无论何种类型的网络地址，都能统一处理，简化了操作系统实现"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "本页主题是「struct sockaddr 与 struct sockaddr…」。与页面一致的内容包括：struct sockaddr 可以看作是 struct sockaddr_in 的“父类”；调用socket API时，强制转换为 struct sockaddr （统一接口）。",
-    "quote": "struct sockaddr 可以看作是 struct sockaddr_in 的“父类”"
+    "explanation": "依据该页内容：优点：无论何种类型的网络地址，都能统一处理，简化了操作系统实现；缺点：sa_data是一个14字节的二进制数组，用户不好设置；用户：使用 struct sockaddr_in 进行初始化（更结构化）调用socket API时，强制转换为 struct sockaddr （统一接口）。",
+    "quote": "优点：无论何种类型的网络地址，都能统一处理，简化了操作系统实现"
   },
   {
     "page": 13,
-    "stem": "关于「关闭套接字：close()」，本页给出了下列哪些说法？",
+    "stem": "关闭套接字：close()包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -351,141 +357,143 @@
       },
       {
         "id": "B",
-        "text": "调用close()会引起为此描述符分配的资源被内核释放"
+        "text": "当实参fd为TCP套接字描述符时：调用close()会引起本地进程向远程进程发送关闭连接的消息连接关闭后释放资源"
       },
       {
         "id": "C",
-        "text": "调用close()会引起本地进程向远程进程发送关闭连接的消息"
+        "text": "当实参fd为UDP套接字描述符时：调用close()会引起本地进程向远程进程发送关闭连接的消息连接关闭后释放资源"
       },
       {
         "id": "D",
-        "text": "/* Returns 3 if OK or -1 on error */"
+        "text": "当实参fd为UDP套接字描述符时：调用close()会引起为此描述符分配的资源被内核释放"
       }
     ],
     "answers": [
       "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "本页主题是「关闭套接字：close()」。与页面一致的内容包括：/* Returns 0 if OK or -1 on error */；调用close()会引起本地进程向远程进程发送关闭连接的消息。",
+    "explanation": "依据该页内容：当实参fd为TCP套接字描述符时：调用close()会引起本地进程向远程进程发送关闭连接的消息连接关闭后释放资源；当实参fd为UDP套接字描述符时：调用close()会引起为此描述符分配的资源被内核释放；/* Returns 0 if OK or -1 on error */。",
     "quote": "/* Returns 0 if OK or -1 on error */"
   },
   {
     "page": 14,
-    "stem": "关于「UDP与TCP的Socket API」，本页给出了下列哪些说法？",
+    "stem": "UDP与TCP的Socket API中的UDP、TCP分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "TCP：无连接，在收发数据前，还需要建立连接（收发完成后，也需要关闭）"
+        "text": "UDP：无连接，可以直接用fd收发数据，无需拆除连接"
       },
       {
         "id": "B",
-        "text": "sendto时，直接在参数里指定目标，不用管目标是否接受数据（无连接）"
-      },
-      {
-        "id": "C",
         "text": "TCP：面向连接，在收发数据前，还需要建立连接（收发完成后，也需要关闭）"
       },
       {
+        "id": "C",
+        "text": "UDP：面向连接，可以直接用fd收发数据，无需建立连接"
+      },
+      {
         "id": "D",
-        "text": "fd可以被bind绑定到某个“本机IP+端口”组成的地址，也可以没有绑定（系统分配端口）"
+        "text": "UDP：无连接，可以直接用fd收发数据，无需建立连接"
       }
     ],
     "answers": [
       "B",
-      "C",
       "D"
     ],
-    "explanation": "本页主题是「UDP与TCP的Socket API」。与页面一致的内容包括：fd可以被bind绑定到某个“本机IP+端口”组成的地址，也可以没有绑定（系统分配端口）；TCP：面向连接，在收发数据前，还需要建立连接（收发完成后，也需要关闭）。",
-    "quote": "fd可以被bind绑定到某个“本机IP+端口”组成的地址，也可以没有绑定（系统分配端口）"
+    "explanation": "依据该页内容：UDP：无连接，可以直接用fd收发数据，无需建立连接；TCP：面向连接，在收发数据前，还需要建立连接（收发完成后，也需要关闭）。",
+    "quote": "UDP：无连接，可以直接用fd收发数据，无需建立连接"
   },
   {
     "page": 15,
-    "stem": "关于「UDP的发送与接收函数」，本页给出了下列哪些说法？",
+    "stem": "UDP的发送与接收函数包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "/*Return number of bytes written if OK or -1 on error*/"
+        "text": "客户或服务器调用sendto()发送数据：数据在buff中，长度为nbytes字节对方通信进程的地址在to中"
       },
       {
         "id": "B",
-        "text": "/*Return number of bytes written if OK or -4 on error*/"
+        "text": "/*Return number of bytes written if OK or -1 on error*/"
       },
       {
         "id": "C",
-        "text": "/*Return number of bytes read if OK or -1 on error*/"
+        "text": "客户或服务器调用recvfrom()接收数据：收到的数据放在buff中对方通信进程的地址在from中#include <sys/socket.h>ssize_t recvfro"
       },
       {
         "id": "D",
-        "text": "/*Return number of bytes read if OK or -4 on error*/"
+        "text": "客户或客户端调用recvfrom()接收数据：收到的数据放在buff中对方通信进程的地址在from中#include <sys/socket.h>ssize_t recvfro"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "本页主题是「UDP的发送与接收函数」。与页面一致的内容包括：/*Return number of bytes written if OK or -1 on error*/；/*Return number of bytes read if OK or -1 on error*/。",
+    "explanation": "依据该页内容：客户或服务器调用recvfrom()接收数据：收到的数据放在buff中对方通信进程的地址在from中#include <sys/socket.h>ssize_t recvfro；客户或服务器调用sendto()发送数据：数据在buff中，长度为nbytes字节对方通信进程的地址在to中；/*Return number of bytes written if OK or -1 on error*/。",
     "quote": "/*Return number of bytes written if OK or -1 on error*/"
   },
   {
     "page": 16,
-    "stem": "关于「UDP的发送与接收函数」，本页给出了下列哪些说法？",
+    "stem": "UDP的发送与接收函数包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "/*Return number of bytes read if OK or -4 on error*/"
+        "text": "客户或客户端调用recvfrom()接收数据：收到的数据放在buff中对方通信进程的地址在from中#include <sys/socket.h>ssize_t recvfro"
       },
       {
         "id": "B",
-        "text": "/*Return number of bytes read if OK or -1 on error*/"
-      },
-      {
-        "id": "C",
         "text": "/*Return number of bytes written if OK or -1 on error*/"
       },
       {
+        "id": "C",
+        "text": "客户或服务器调用sendto()发送数据：数据在buff中，长度为nbytes字节对方通信进程的地址在to中"
+      },
+      {
         "id": "D",
-        "text": "/*Return number of bytes written if OK or -4 on error*/"
+        "text": "客户或服务器调用recvfrom()接收数据：收到的数据放在buff中对方通信进程的地址在from中#include <sys/socket.h>ssize_t recvfro"
       }
     ],
     "answers": [
       "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「UDP的发送与接收函数」。与页面一致的内容包括：/*Return number of bytes written if OK or -1 on error*/；/*Return number of bytes read if OK or -1 on error*/。",
+    "explanation": "依据该页内容：客户或服务器调用recvfrom()接收数据：收到的数据放在buff中对方通信进程的地址在from中#include <sys/socket.h>ssize_t recvfro；客户或服务器调用sendto()发送数据：数据在buff中，长度为nbytes字节对方通信进程的地址在to中；/*Return number of bytes written if OK or -1 on error*/。",
     "quote": "/*Return number of bytes written if OK or -1 on error*/"
   },
   {
     "page": 17,
-    "stem": "关于「基于UDP的套接字通信流程」，本页给出了下列哪些说法？",
+    "stem": "基于UDP的套接字通信流程包括哪些步骤或工作方式？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "While(true)"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "C",
         "text": "recvfrom收到的消息可以来自不同的客户端；"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "sendto即为一次服务，返回后继续为下个客户端服务"
+      },
+      {
+        "id": "D",
+        "text": "sendto即为一次服务，返回后继续为下个服务器服务"
       }
     ],
     "answers": [
-      "C",
-      "D"
+      "A",
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「基于UDP的套接字通信流程」。与页面一致的内容包括：sendto即为一次服务，返回后继续为下个客户端服务；recvfrom收到的消息可以来自不同的客户端；。",
+    "explanation": "依据该页内容：sendto即为一次服务，返回后继续为下个客户端服务；recvfrom收到的消息可以来自不同的客户端；；While(true)。",
     "quote": "sendto即为一次服务，返回后继续为下个客户端服务"
   },
   {
     "page": 18,
-    "stem": "关于「UDP回音服务器代码：main」，本页给出了下列哪些说法？",
+    "stem": "UDP回音服务器代码：main包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -493,27 +501,28 @@
       },
       {
         "id": "B",
-        "text": "10 servaddr.sin_port = htons(SERV_PORT); // predefined SERV_PORT 80…"
+        "text": "11 servaddr.sin_port = htons(SERV_PORT); // predefined SERV_PORT 8000"
       },
       {
         "id": "C",
-        "text": "13 servaddr.sin_port = htons(SERV_PORT); // predefined SERV_PORT 80…"
+        "text": "10 servaddr.sin_port = htons(SERV_PORT); // predefined SERV_PORT 8000"
       },
       {
         "id": "D",
-        "text": "15 bind(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
+        "text": "16 n = recvfrom(sockfd, mesg, MAXLINE, 0, cliaddr, &len);"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「UDP回音服务器代码：main」。与页面一致的内容包括：10 servaddr.sin_port = htons(SERV_PORT); // predefined SERV_PORT 8000；12 bind(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));。",
+    "explanation": "依据该页内容：10 servaddr.sin_port = htons(SERV_PORT); // predefined SERV_PORT 8000；12 bind(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));；16 n = recvfrom(sockfd, mesg, MAXLINE, 0, cliaddr, &len);。",
     "quote": "10 servaddr.sin_port = htons(SERV_PORT); // predefined SERV_PORT 8000"
   },
   {
     "page": 19,
-    "stem": "关于「UDP回音客户端代码：Part 1」，本页给出了下列哪些说法？",
+    "stem": "UDP回音客户端代码：Part 1包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -521,27 +530,28 @@
       },
       {
         "id": "B",
-        "text": "4 char sendline[MAXLINE], recvline[MAXLINE + 1]; 5 if (argc != 2){"
+        "text": "12 inet_pton(AF_INET, argv[1], &servaddr.sin_addr);"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "fprintf(stderr, %s\\n, \"usage：不是echoCli <IPaddress>\");"
       },
       {
         "id": "D",
-        "text": "7 char sendline[MAXLINE], recvline[MAXLINE + 1]; 5 if (argc != 2){"
+        "text": "4 char sendline[MAXLINE], recvline[MAXLINE + 1]; 5 if (argc != 2){"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "D"
     ],
-    "explanation": "本页主题是「UDP回音客户端代码：Part 1」。与页面一致的内容包括：4 char sendline[MAXLINE], recvline[MAXLINE + 1]; 5 if (argc != 2){；fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");。",
-    "quote": "4 char sendline[MAXLINE], recvline[MAXLINE + 1]; 5 if (argc != 2){"
+    "explanation": "依据该页内容：fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");；4 char sendline[MAXLINE], recvline[MAXLINE + 1]; 5 if (argc != 2){；12 inet_pton(AF_INET, argv[1], &servaddr.sin_addr);。",
+    "quote": "fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
   },
   {
     "page": 20,
-    "stem": "关于「UDP回音客户端代码：Part 2」，本页给出了下列哪些说法？",
+    "stem": "UDP回音客户端代码：Part 2包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -549,86 +559,88 @@
       },
       {
         "id": "B",
-        "text": "17 while (fgets(sendline, MAXLINE, stdin) != NULL) {"
+        "text": "16 n = recvfrom(sockfd, recvline, MAXLINE, 0, NULL, NULL);"
       },
       {
         "id": "C",
-        "text": "15 sendto(sockfd, sendline, strlen(sendline), 0,"
+        "text": "17 n = recvfrom(sockfd, recvline, MAXLINE, 0, NULL, NULL);"
       },
       {
         "id": "D",
-        "text": "18 sendto(sockfd, sendline, strlen(sendline), 0,"
+        "text": "15 sendto(sockfd, sendline, strlen(sendline), 0,"
       }
     ],
     "answers": [
       "A",
-      "C"
+      "B",
+      "D"
     ],
-    "explanation": "本页主题是「UDP回音客户端代码：Part 2」。与页面一致的内容包括：14 while (fgets(sendline, MAXLINE, stdin) != NULL) {；15 sendto(sockfd, sendline, strlen(sendline), 0,。",
-    "quote": "14 while (fgets(sendline, MAXLINE, stdin) != NULL) {"
+    "explanation": "依据该页内容：16 n = recvfrom(sockfd, recvline, MAXLINE, 0, NULL, NULL);；14 while (fgets(sendline, MAXLINE, stdin) != NULL) {；15 sendto(sockfd, sendline, strlen(sendline), 0,。",
+    "quote": "16 n = recvfrom(sockfd, recvline, MAXLINE, 0, NULL, NULL);"
   },
   {
     "page": 21,
-    "stem": "关于「Warning：样例代码没有考虑sendto与recvfrom返回值」，根据本页实际展示的内容，下列哪些说法正确？",
+    "stem": "这一节课件的标题是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "Warning：样例代码没有考虑sendto与recvfrom返回值"
       },
       {
         "id": "B",
-        "text": "本页标题是「Warning：样例代码没有考虑sendto与recvfrom返回值」"
+        "text": "没有Warning：样例代码没有考虑sen…"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "Warning：不是样例代码没有考虑sendto与recvfrom返回值"
       }
     ],
     "answers": [
-      "B"
+      "A"
     ],
-    "explanation": "本页可直接确认的内容较少，题目只核对本页标题和画面上实际出现的文字。",
+    "explanation": "依据该页内容：Warning：样例代码没有考虑sendto与recvfrom返回值。",
     "quote": "Warning：样例代码没有考虑sendto与recvfrom返回值"
   },
   {
     "page": 22,
-    "stem": "关于「TCP套接字：面向连接」，本页给出了下列哪些说法？",
+    "stem": "TCP套接字：面向连接包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "发送端UDP将要发送的字节序列从管道的一端（套接字）送入"
+        "text": "使用TCP套接字编程时，需要建立连接"
       },
       {
         "id": "B",
-        "text": "发送端TCP将要发送的字节序列从管道的一端（套接字）送入"
+        "text": "variables"
       },
       {
         "id": "C",
-        "text": "可将TCP连接想像成一对套接字之间的一条封闭管道："
+        "text": "可将TCP连接想像成一对套接字之间的一条封闭管道：发送端TCP将要发送的字节序列从管道的一端（套接字）送入接收端TCP从管道的另一端（套接字）取出字节序列在管道中传输的字节不丢"
       },
       {
         "id": "D",
-        "text": "可将UDP连接想像成一对套接字之间的一条封闭管道："
+        "text": "可将UDP连接想像成一对套接字之间的一条封闭管道：发送端TCP将要发送的字节序列从管道的一端（套接字）送入接收端TCP从管道的另一端（套接字）取出字节序列在管道中传输的字节不丢"
       }
     ],
     "answers": [
+      "A",
       "B",
       "C"
     ],
-    "explanation": "本页主题是「TCP套接字：面向连接」。与页面一致的内容包括：发送端TCP将要发送的字节序列从管道的一端（套接字）送入；可将TCP连接想像成一对套接字之间的一条封闭管道：。",
-    "quote": "发送端TCP将要发送的字节序列从管道的一端（套接字）送入"
+    "explanation": "依据该页内容：可将TCP连接想像成一对套接字之间的一条封闭管道：发送端TCP将要发送的字节序列从管道的一端（套接字）送入接收端TCP从管道的另一端（套接字）取出字节序列在管道中传输的字节不丢；使用TCP套接字编程时，需要建立连接；variables。",
+    "quote": "使用TCP套接字编程时，需要建立连接"
   },
   {
     "page": 23,
-    "stem": "关于「服务器端：监听新连接请求」，本页给出了下列哪些说法？",
+    "stem": "服务器端：监听新连接请求包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "监听套接字上可以继续等待：若给每个连接套接字分配一个进程，服务进程继续监听，则禁止服务器同时服务多个客户（并发模式）也可以使用原服务进程处理所有连接套接字（循环模式）该客户服务"
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "监听套接字上可以继续等待：若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户（并发模式）也可以使用原服务进程处理所有连接套接字（循环模式）该客户服务"
       },
       {
         "id": "C",
@@ -636,19 +648,20 @@
       },
       {
         "id": "D",
-        "text": "若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户（并发模式）"
+        "text": "服务器进程维护多个套接字，包括1个监听套接字+多个连接套接字"
       }
     ],
     "answers": [
+      "B",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「服务器端：监听新连接请求」。与页面一致的内容包括：若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户（并发模式）；服务器收到连接请求后，系统自动创建一个临时套接字（称连接套接字），与客户进程通信。",
-    "quote": "若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户（并发模式）"
+    "explanation": "依据该页内容：监听套接字上可以继续等待：若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户（并发模式）也可以使用原服务进程处理所有连接套接字（循环模式）该客户服务；服务器进程维护多个套接字，包括1个监听套接字+多个连接套接字；服务器收到连接请求后，系统自动创建一个临时套接字（称连接套接字），与客户进程通信。",
+    "quote": "服务器进程维护多个套接字，包括1个监听套接字+多个连接套接字"
   },
   {
     "page": 24,
-    "stem": "关于「建立连接：connect()」，本页给出了下列哪些说法？",
+    "stem": "建立连接：connect()包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -656,31 +669,32 @@
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "/* Returns 0 or -1 on error */"
       },
       {
         "id": "C",
-        "text": "socklen_t *addrlen); /* address struct length */"
+        "text": "/* Returns 1 or -1 on error */"
       },
       {
         "id": "D",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "socklen_t *addrlen); /* address struct length */"
       }
     ],
     "answers": [
       "A",
-      "C"
+      "B",
+      "D"
     ],
-    "explanation": "本页主题是「建立连接：connect()」。与页面一致的内容包括：const struct sockaddr *servaddr, /* server address */；socklen_t *addrlen); /* address struct length */。",
+    "explanation": "依据该页内容：const struct sockaddr *servaddr, /* server address */；socklen_t *addrlen); /* address struct length */；/* Returns 0 or -1 on error */。",
     "quote": "const struct sockaddr *servaddr, /* server address */"
   },
   {
     "page": 25,
-    "stem": "关于「TCP服务器监听套接字：listen()」，本页给出了下列哪些说法？",
+    "stem": "TCP服务器监听套接字：listen()包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "/* Returns 1 if OK or -1 on error */"
       },
       {
         "id": "B",
@@ -692,19 +706,20 @@
       },
       {
         "id": "D",
-        "text": "/* Returns 3 if OK or -1 on error */"
+        "text": "#include <sys/socket.h>"
       }
     ],
     "answers": [
       "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "本页主题是「TCP服务器监听套接字：listen()」。与页面一致的内容包括：int backlog;) //maximum connection queue length；/* Returns 0 if OK or -1 on error */。",
+    "explanation": "依据该页内容：int backlog;) //maximum connection queue length；/* Returns 0 if OK or -1 on error */；#include <sys/socket.h>。",
     "quote": "int backlog;) //maximum connection queue length"
   },
   {
     "page": 26,
-    "stem": "关于「TCP套接字接收连接请求：accept()」，本页给出了下列哪些说法？",
+    "stem": "TCP套接字接收连接请求：accept()提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
@@ -712,11 +727,11 @@
       },
       {
         "id": "B",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "/* Returns file descriptor or -2 on error */"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "/* Returns file descriptor or -1 on error */"
       },
       {
         "id": "D",
@@ -725,26 +740,27 @@
     ],
     "answers": [
       "A",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「TCP套接字接收连接请求：accept()」。与页面一致的内容包括：socklen_t *addrlen); /* address struct length */；struct sockaddre *cliaddr, /* client address */。",
+    "explanation": "依据该页内容：socklen_t *addrlen); /* address struct length */；struct sockaddre *cliaddr, /* client address */；/* Returns file descriptor or -1 on error */。",
     "quote": "socklen_t *addrlen); /* address struct length */"
   },
   {
     "page": 27,
-    "stem": "关于「基于TCP的套接字通信流程」，本页给出了下列哪些说法？",
+    "stem": "基于TCP的套接字通信流程包括哪些步骤或工作方式？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "结束服务，继续为下个服务器服务"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "结束服务，继续为下个客户端服务"
       },
       {
         "id": "C",
-        "text": "结束服务，继续为下个客户端服务"
+        "text": "同时输出至标准输出"
       },
       {
         "id": "D",
@@ -752,15 +768,16 @@
       }
     ],
     "answers": [
+      "B",
       "C",
       "D"
     ],
-    "explanation": "本页主题是「基于TCP的套接字通信流程」。与页面一致的内容包括：结束服务，继续为下个客户端服务；while(true)。",
+    "explanation": "依据该页内容：结束服务，继续为下个客户端服务；while(true)；同时输出至标准输出。",
     "quote": "结束服务，继续为下个客户端服务"
   },
   {
     "page": 28,
-    "stem": "关于「TCP回音服务端代码：main」，本页给出了下列哪些说法？",
+    "stem": "TCP回音服务端代码：main提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
@@ -768,11 +785,11 @@
       },
       {
         "id": "B",
-        "text": "11 bind(listenfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
+        "text": "17 connfd = accept(listenfd, (struct sockaddr *) &cliaddr, &clilen);"
       },
       {
         "id": "C",
-        "text": "14 bind(listenfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
+        "text": "11 bind(listenfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
       },
       {
         "id": "D",
@@ -781,72 +798,73 @@
     ],
     "answers": [
       "A",
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「TCP回音服务端代码：main」。与页面一致的内容包括：11 bind(listenfd, (struct sockaddr *) &servaddr, sizeof(servaddr));；16 connfd = accept(listenfd, (struct sockaddr *) &cliaddr, &clilen);。",
-    "quote": "11 bind(listenfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
+    "explanation": "依据该页内容：16 connfd = accept(listenfd, (struct sockaddr *) &cliaddr, &clilen);；11 bind(listenfd, (struct sockaddr *) &servaddr, sizeof(servaddr));；9 servaddr.sin_addr.s_addr = htonl(INADDR_ANY);。",
+    "quote": "16 connfd = accept(listenfd, (struct sockaddr *) &cliaddr, &clilen);"
   },
   {
     "page": 29,
-    "stem": "关于「服务端通过sockfd提供回音服务」，本页给出了下列哪些说法？",
+    "stem": "服务端通过sockfd提供回音服务提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
-        "text": "8 write(sockfd, buf, n);9 if (n < 0 && errno == EINTR)"
+        "text": "10 goto again; //soft interrupt, try again"
       },
       {
         "id": "B",
-        "text": "11 write(sockfd, buf, n);9 if (n < 0 && errno == EINTR)"
+        "text": "56 again:7 while ( (n = read(sockfd, buf, MAXLINE)) > 0)8 write(sockfd, buf, n)"
       },
       {
         "id": "C",
-        "text": "10 while ( (n = read(sockfd, buf, MAXLINE)) > 0)"
+        "text": "1 void str_echo(int sockfd)"
       },
       {
         "id": "D",
-        "text": "7 while ( (n = read(sockfd, buf, MAXLINE)) > 0)"
+        "text": "57 again:7 while ( (n = read(sockfd, buf, MAXLINE)) > 0)8 write(sockfd, buf, n)"
       }
     ],
     "answers": [
       "A",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「服务端通过sockfd提供回音服务」。与页面一致的内容包括：8 write(sockfd, buf, n);9 if (n < 0 && errno == EINTR)；7 while ( (n = read(sockfd, buf, MAXLINE)) > 0)。",
-    "quote": "8 write(sockfd, buf, n);9 if (n < 0 && errno == EINTR)"
+    "explanation": "依据该页内容：56 again:7 while ( (n = read(sockfd, buf, MAXLINE)) > 0)8 write(sockfd, buf, n)；10 goto again; //soft interrupt, try again；1 void str_echo(int sockfd)。",
+    "quote": "10 goto again; //soft interrupt, try again"
   },
   {
     "page": 30,
-    "stem": "关于「回音客户端代码：main」，本页给出了下列哪些说法？",
+    "stem": "回音客户端代码：main包含哪些具体条目？",
     "options": [
       {
         "id": "A",
-        "text": "9 fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
-      },
-      {
-        "id": "B",
         "text": "15 connect(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "6 fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "14 inet_pton(AF_INET, argv[1], &servaddr.sin_addr);"
+      },
+      {
+        "id": "D",
+        "text": "7 fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "本页主题是「回音客户端代码：main」。与页面一致的内容包括：6 fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");；14 inet_pton(AF_INET, argv[1], &servaddr.sin_addr);。",
+    "explanation": "依据该页内容：6 fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");；15 connect(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));；14 inet_pton(AF_INET, argv[1], &servaddr.sin_addr);。",
     "quote": "6 fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
   },
   {
     "page": 31,
-    "stem": "关于「客户端通过sockfd获得回音服务」，本页给出了下列哪些说法？",
+    "stem": "客户端通过sockfd获得回音服务提供或涉及哪些服务？",
     "options": [
       {
         "id": "A",
@@ -854,54 +872,51 @@
       },
       {
         "id": "B",
-        "text": "7 5 while (fgets(sendline, MAXLINE, fp) != NULL) {"
+        "text": "10 fprintf(stderr, %s\\n, “server terminated prematurely”);"
       },
       {
         "id": "C",
-        "text": "12 fprintf(stderr, %s\\n, “server terminated prematurely”);"
+        "text": "9 fprintf(stderr, %s\\n, “server terminated prematurely”);"
       },
       {
         "id": "D",
-        "text": "9 fprintf(stderr, %s\\n, “server terminated prematurely”);"
+        "text": "3 char sendline[MAXLINE], recvline[MAXLINE];"
       }
     ],
     "answers": [
       "A",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「客户端通过sockfd获得回音服务」。与页面一致的内容包括：4 5 while (fgets(sendline, MAXLINE, fp) != NULL) {；9 fprintf(stderr, %s\\n, “server terminated prematurely”);。",
-    "quote": "4 5 while (fgets(sendline, MAXLINE, fp) != NULL) {"
+    "explanation": "依据该页内容：9 fprintf(stderr, %s\\n, “server terminated prematurely”);；4 5 while (fgets(sendline, MAXLINE, fp) != NULL) {；3 char sendline[MAXLINE], recvline[MAXLINE];。",
+    "quote": "9 fprintf(stderr, %s\\n, “server terminated prematurely”);"
   },
   {
     "page": 32,
-    "stem": "关于「Warning」，本页给出了下列哪些说法？",
+    "stem": "这一节课件的标题是什么？",
     "options": [
       {
         "id": "A",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "Warning：不是read与write的返回实际接收/发送字节数（可能小于期望值）"
       },
       {
         "id": "B",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
-      },
-      {
-        "id": "C",
         "text": "Warning：read与write的返回实际接收/发送字节数（可能大于期望值）"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "Warning：read与write的返回实际接收/发送字节数（可能小于期望值）"
       }
     ],
     "answers": [
-      "D"
+      "C"
     ],
-    "explanation": "本页主题是「Warning」。与页面一致的内容包括：Warning：read与write的返回实际接收/发送字节数（可能小于期望值）。",
+    "explanation": "依据该页内容：Warning：read与write的返回实际接收/发送字节数（可能小于期望值）。",
     "quote": "Warning：read与write的返回实际接收/发送字节数（可能小于期望值）"
   },
   {
     "page": 33,
-    "stem": "关于「比较：bind, listen, accept」，本页给出了下列哪些说法？",
+    "stem": "比较：bind, listen, accept比较了哪些工作方式或差异？",
     "options": [
       {
         "id": "A",
@@ -909,39 +924,40 @@
       },
       {
         "id": "B",
-        "text": "多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号"
+        "text": "listen：监听某个端口上是否有连接请求"
       },
       {
         "id": "C",
-        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+        "text": "多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号"
       },
       {
         "id": "D",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "listen：监听某个端口上是否有连接响应"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "本页主题是「比较：bind, listen, accept」。与页面一致的内容包括：多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号；系统内部用“源IP地址，源端口号，目的IP地址，目的端口号”区分连接。",
-    "quote": "多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号"
+    "explanation": "依据该页内容：listen：监听某个端口上是否有连接请求；多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号；系统内部用“源IP地址，源端口号，目的IP地址，目的端口号”区分连接。",
+    "quote": "listen：监听某个端口上是否有连接请求"
   },
   {
     "page": 34,
-    "stem": "关于「比较：read/write, send/recv, sendto/…」，本页给出了下列哪些说法？",
+    "stem": "比较：read/write, send/recv, s…比较了哪些工作方式或差异？",
     "options": [
       {
         "id": "A",
-        "text": "TCP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源"
+        "text": "int recv(int sockfd,void *buf,int len,int flags)"
       },
       {
         "id": "B",
-        "text": "int recv(int sockfd,void *buf,int len,int flags);int send(int sockf…"
+        "text": "send/recv：不是针对网络程序，加入第四个参数进行控制"
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "send/recv: 针对网络程序，加入第四个参数进行控制"
       },
       {
         "id": "D",
@@ -949,15 +965,16 @@
       }
     ],
     "answers": [
-      "B",
+      "A",
+      "C",
       "D"
     ],
-    "explanation": "本页主题是「比较：read/write, send/recv, sendto/…」。与页面一致的内容包括：int recv(int sockfd,void *buf,int len,int flags);int send(int sockfd,void *buf,int len,int flags);；UDP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源。",
-    "quote": "int recv(int sockfd,void *buf,int len,int flags);int send(int sockfd,void *buf,…"
+    "explanation": "依据该页内容：int recv(int sockfd,void *buf,int len,int flags)；send/recv: 针对网络程序，加入第四个参数进行控制；UDP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源。",
+    "quote": "int recv(int sockfd,void *buf,int len,int flags)"
   },
   {
     "page": 35,
-    "stem": "关于「总结」，本页给出了下列哪些说法？",
+    "stem": "总结包含哪些具体条目？",
     "options": [
       {
         "id": "A",
@@ -969,7 +986,7 @@
       },
       {
         "id": "C",
-        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+        "text": "I/O多路复用：不是同时处理多个套接字描述符（select, poll, epoll…）"
       },
       {
         "id": "D",
@@ -981,7 +998,7 @@
       "B",
       "D"
     ],
-    "explanation": "本页主题是「总结」。与页面一致的内容包括：I/O多路复用：同时处理多个套接字描述符（select, poll, epoll…）；在线手册：Linux man pages (die.net)。",
+    "explanation": "依据该页内容：I/O多路复用：同时处理多个套接字描述符（select, poll, epoll…）；在线手册：Linux man pages (die.net)；Socket编程：通过套接字描述符fd进行收发数据。",
     "quote": "I/O多路复用：同时处理多个套接字描述符（select, poll, epoll…）"
   }
 ]

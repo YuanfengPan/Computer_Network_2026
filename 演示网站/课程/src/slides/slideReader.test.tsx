@@ -6,9 +6,8 @@ import type { SlideQuestion } from './types'
 
 const questionModules = import.meta.glob<{ default: SlideQuestion[] }>('./questions/l*.json', { eager: true })
 
-const VAGUE_STEM = /写明了|关于本页，下列说法正确的是|本页课件的标题是下列哪一项/
-const NAMED_TOPIC = /「.+」|目录|封面|考试|新闻|演示|距离向量|拥塞控制|GBN|名词解释|问答|证明题|无线主机|MIME|可靠传输|课程/
-const META_OPTION = /本页认为|与所列内容相反|量子退火|量子线路布局/
+const VAGUE_STEM = /写明了|本页给出了下列哪些|本页标出了哪些|下列哪些说法|与这一页画面一致|关于本页，下列说法正确的是|本页课件的标题是下列哪一项|列出或说明的内容/
+const STOCK_DISTRACTOR = /以太网最小帧长64字节的推导步骤|以外的另一取值|与课件相反|的相反主题|的准备阶段/
 
 function questionsForLecture(lectureId: string): SlideQuestion[] {
   return questionModules[`./questions/l${lectureId}.json`]?.default ?? []
@@ -49,21 +48,25 @@ describe('slide decks', () => {
         }
         expect(question.stem.length).toBeGreaterThan(10)
         expect(question.stem).not.toMatch(VAGUE_STEM)
-        expect(question.stem).toMatch(NAMED_TOPIC)
+        expect(question.stem.endsWith('？') || question.stem.endsWith('?')).toBe(true)
         expect(question.explanation.length).toBeGreaterThan(4)
         expect(question.quote.length).toBeGreaterThan(0)
         for (const option of question.options) {
           expect(option.text.length).toBeGreaterThan(1)
-          expect(option.text).not.toMatch(META_OPTION)
+          expect(option.text).not.toMatch(STOCK_DISTRACTOR)
         }
         if (question.answers.length > 1) multi += 1
       }
     }
     expect(Object.keys(questionModules)).toHaveLength(21)
     expect(multi).toBeGreaterThan(100)
-    expect(questionsForLecture('01')[1].stem).toContain('课程信息')
-    expect(questionsForLecture('03')[42].stem).toContain('HTTP1.0')
+    expect(questionsForLecture('01')[1].stem).toBe('本课程的办公房间和联系邮箱是哪些？')
+    expect(questionsForLecture('01')[2].stem).toBe('本讲要求学生掌握的内容包括哪些？')
+    expect(questionsForLecture('03')[42].stem).toBe('用 HTTP/1.0 打开一个页面时，本页写出的连接过程包括哪些？')
+    expect(questionsForLecture('08')[1].stem).toBe('TCP 为通信双方的应用进程提供哪些服务？')
     expect(questionsForLecture('08')[2].stem).toContain('可靠传输')
+    expect(questionsForLecture('01')[3].stem).toContain('主教材')
+    expect(questionsForLecture('01')[1].options.map((option) => option.text).join(' ')).toContain('理科1号楼1808')
   })
 })
 
