@@ -1,0 +1,1802 @@
+[
+  {
+    "page": 1,
+    "stem": "本页「计算机网络-2026年秋网络层（5）网络层增强技术」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extranet VPN（企业扩展虚拟网）"
+      },
+      {
+        "id": "B",
+        "text": "分段头，包含类似IPv4分片处理信息：片偏移、“更多段”标志、标识符"
+      },
+      {
+        "id": "C",
+        "text": "huangqun@pku.edu.cn"
+      },
+      {
+        "id": "D",
+        "text": "属于同一个VPN的报文（MPLS VPN中）"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「计算机网络-2026年秋网络层（5）网络层增强技术」。这一页写有：huangqun@pku.edu.cn。",
+    "quote": "huangqun@pku.edu.cn"
+  },
+  {
+    "page": 2,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optional TLV Objects: 全局参数"
+      },
+      {
+        "id": "B",
+        "text": "线性规划计算量大，难以支持大型网络"
+      },
+      {
+        "id": "C",
+        "text": "H1 发送给 H2 的所有分组都沿着同一条虚电路传送"
+      },
+      {
+        "id": "D",
+        "text": "Segment Routing与SRv6"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：Segment Routing与SRv6。",
+    "quote": "Segment Routing与SRv6"
+  },
+  {
+    "page": 3,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "流量整形(traffic shaping)：其作用是限制流出某一网络的某一连接的流量与突发，使这类报文以比较均匀的速度向外发送"
+      },
+      {
+        "id": "B",
+        "text": "QoS相关技术针对各种业务的不同需求，为其提供端到端的服务质量保证"
+      },
+      {
+        "id": "C",
+        "text": "IPv6（Internet Protocol version 6）是IETF设计用于替代IPv4的下一代协议"
+      },
+      {
+        "id": "D",
+        "text": "虚电路是逻辑连接，建立在Internet分组交换之上"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：IPv6（Internet Protocol version 6）是IETF设计用于替代IPv4的下一代协议。",
+    "quote": "IPv6（Internet Protocol version 6）是IETF设计用于替代IPv4的下一代协议"
+  },
+  {
+    "page": 4,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "跨地区集群之间：IPv6-in-IPv4隧道"
+      },
+      {
+        "id": "B",
+        "text": "简化方法：每个x前面的0可省略，可把连续的值为0的x表示为“::”, 且“::”只能出现1次"
+      },
+      {
+        "id": "C",
+        "text": "ISP网关必须支持隧道的承载协议"
+      },
+      {
+        "id": "D",
+        "text": "VPN指利用公用网络架设专用网络的远程访问技术"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：简化方法：每个x前面的0可省略，可把连续的值为0的x表示为“::”, 且“::”只能出现1次。",
+    "quote": "简化方法：每个x前面的0可省略，可把连续的值为0的x表示为“::”, 且“::”只能出现1次"
+  },
+  {
+    "page": 5,
+    "stem": "本页「IPv6头部」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "每个分组有源地址和目的地址"
+      },
+      {
+        "id": "B",
+        "text": "流标签：20bit，标识同一个数据流"
+      },
+      {
+        "id": "C",
+        "text": "用标签区分VPN A与VPN B的数据，与各自IP地址无关"
+      },
+      {
+        "id": "D",
+        "text": "回环地址（::1/128），表示节点自己，不分配，类似IPv4中的127.0.0.1"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「IPv6头部」。这一页写有：流标签：20bit，标识同一个数据流。",
+    "quote": "流标签：20bit，标识同一个数据流"
+  },
+  {
+    "page": 6,
+    "stem": "本页「IPv6头部」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "7.7.7.7/32"
+      },
+      {
+        "id": "B",
+        "text": "VPLS：Virtual Private LAN Segment"
+      },
+      {
+        "id": "C",
+        "text": "6.6.6.6/32"
+      },
+      {
+        "id": "D",
+        "text": "源地址： 128bit ，标识该报文的源地址"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「IPv6头部」。这一页写有：源地址： 128bit ，标识该报文的源地址。",
+    "quote": "源地址： 128bit ，标识该报文的源地址"
+  },
+  {
+    "page": 7,
+    "stem": "本页「IPv6头部字段分析」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPv6分片机制"
+      },
+      {
+        "id": "B",
+        "text": "Intranet VPN（企业内部虚拟网）"
+      },
+      {
+        "id": "C",
+        "text": "IPv6 header fields"
+      },
+      {
+        "id": "D",
+        "text": "通知主机重新选择正确的下一跳地址（针对某个目的IPv6地址）"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv6头部字段分析」。这一页写有：IPv6分片机制。",
+    "quote": "IPv6分片机制"
+  },
+  {
+    "page": 8,
+    "stem": "本页「IPv6扩展头」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPv6报文可承载多个扩展头"
+      },
+      {
+        "id": "B",
+        "text": "路由可扩展性，避免路由表膨胀（消耗转发资源 ）"
+      },
+      {
+        "id": "C",
+        "text": "目的IP地址匹配了一个特定前缀的报文"
+      },
+      {
+        "id": "D",
+        "text": "SRH （段路由头）是 Routing Header (RFC8200)的一种，Next Header = 43; Routing Type …"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv6扩展头」。这一页写有：IPv6报文可承载多个扩展头。",
+    "quote": "IPv6报文可承载多个扩展头"
+  },
+  {
+    "page": 9,
+    "stem": "本页「IPv6地址及配置」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "DHCPv6（IPv6动态主机配置协议）"
+      },
+      {
+        "id": "B",
+        "text": "80年代末-90年代：研究人员和工业应用认为电路交换更好"
+      },
+      {
+        "id": "C",
+        "text": "令牌桶算法工作原理：产生令牌：周期性的以速率r向令牌桶中增加令牌，桶中的令牌不断增多。如果桶中令牌数已到达上限，则丢弃多余令牌"
+      },
+      {
+        "id": "D",
+        "text": "Last Entry"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv6地址及配置」。这一页写有：DHCPv6（IPv6动态主机配置协议）。",
+    "quote": "DHCPv6（IPv6动态主机配置协议）"
+  },
+  {
+    "page": 10,
+    "stem": "本页「IPv6 ICMP改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPv6提供新版本ICMP协议，提供新功能"
+      },
+      {
+        "id": "B",
+        "text": "Next Header = 43"
+      },
+      {
+        "id": "C",
+        "text": "属于某特定组的组播报文"
+      },
+      {
+        "id": "D",
+        "text": "交换是指标签的交换，MPLS 报文交换和转发是基于标签的"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv6 ICMP改进」。这一页写有：IPv6提供新版本ICMP协议，提供新功能。",
+    "quote": "IPv6提供新版本ICMP协议，提供新功能"
+  },
+  {
+    "page": 11,
+    "stem": "本页「IPv6路由协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "优先级调度（Priority Scheduling）"
+      },
+      {
+        "id": "B",
+        "text": "使用路由器的链路本地IPv6地址作为源地址，发送路由更新信息"
+      },
+      {
+        "id": "C",
+        "text": "VLL：Virtual Leased Lines"
+      },
+      {
+        "id": "D",
+        "text": "不同的Type值和Code值表示不同的消息"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「IPv6路由协议」。这一页写有：使用路由器的链路本地IPv6地址作为源地址，发送路由更新信息。",
+    "quote": "使用路由器的链路本地IPv6地址作为源地址，发送路由更新信息"
+  },
+  {
+    "page": 12,
+    "stem": "本页「IPv4到IPv6迁移及过渡技术」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internet"
+      },
+      {
+        "id": "B",
+        "text": "IPv4/IPv6过渡技术的关键要素"
+      },
+      {
+        "id": "C",
+        "text": "将一种网络的数据包作为另一种网络的数据载荷进行封装"
+      },
+      {
+        "id": "D",
+        "text": "B-to-C:IPv6 inside IPv4"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「IPv4到IPv6迁移及过渡技术」。这一页写有：IPv4/IPv6过渡技术的关键要素。",
+    "quote": "IPv4/IPv6过渡技术的关键要素"
+  },
+  {
+    "page": 13,
+    "stem": "本页「隧道技术」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "面向连接的服务第三阶段：释放连接"
+      },
+      {
+        "id": "B",
+        "text": "VLL：Virtual Leased Lines"
+      },
+      {
+        "id": "C",
+        "text": "隧道技术：2个相同类型网络的设备，跨越中间异构类型网络进行通信"
+      },
+      {
+        "id": "D",
+        "text": "漏桶最多可以容纳b个字节。如果数据包到达的时候漏桶已经满了，那么数据包应被丢弃"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「隧道技术」。这一页写有：隧道技术：2个相同类型网络的设备，跨越中间异构类型网络进行通信。",
+    "quote": "隧道技术：2个相同类型网络的设备，跨越中间异构类型网络进行通信"
+  },
+  {
+    "page": 14,
+    "stem": "本页「IPv6-in-IPv4 隧道」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "L2TP协议，链路层隧道"
+      },
+      {
+        "id": "B",
+        "text": "在有限的带宽资源下，QoS技术允许不同的流量不平等地竞争网络资源，语音、视频和重要的数据应用在网络设备中可以优先得到服务"
+      },
+      {
+        "id": "C",
+        "text": "physical view:IPv4"
+      },
+      {
+        "id": "D",
+        "text": "MPLS又称为2.5层协议"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「IPv6-in-IPv4 隧道」。这一页写有：physical view:IPv4。",
+    "quote": "physical view:IPv4"
+  },
+  {
+    "page": 15,
+    "stem": "本页「IPv6-in-IPv4 隧道」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "缺乏路径规划能力"
+      },
+      {
+        "id": "B",
+        "text": "路径权重 (流量分配):, : 将需要传输的流量 分配至 里的各个路径上的比例值"
+      },
+      {
+        "id": "C",
+        "text": "B-to-C:IPv6 inside IPv4"
+      },
+      {
+        "id": "D",
+        "text": "现有Internet：无连接的分组交换服务"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「IPv6-in-IPv4 隧道」。这一页写有：B-to-C:IPv6 inside IPv4。",
+    "quote": "B-to-C:IPv6 inside IPv4"
+  },
+  {
+    "page": 16,
+    "stem": "本页「IPv6-in-IPv4 隧道」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "流量类型：8bit，区分数据包的服务类别或优先级"
+      },
+      {
+        "id": "B",
+        "text": "报文长度在传输途中增大导致分片问题"
+      },
+      {
+        "id": "C",
+        "text": "draft-ietf-6man-segment-routing-header-xx, IPv6 Segment Routing Header …"
+      },
+      {
+        "id": "D",
+        "text": "IPv6设计了专门的分片扩展头，分片字段不存在IPv6头部中"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「IPv6-in-IPv4 隧道」。这一页写有：报文长度在传输途中增大导致分片问题。",
+    "quote": "报文长度在传输途中增大导致分片问题"
+  },
+  {
+    "page": 17,
+    "stem": "本页「IPv4/IPv6翻译」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "部分协议有差异(DNS、FTP)，"
+      },
+      {
+        "id": "B",
+        "text": "漏桶算法原理：到达的数据包被放在缓冲区（漏桶）中"
+      },
+      {
+        "id": "C",
+        "text": "面向连接的虚电路"
+      },
+      {
+        "id": "D",
+        "text": "当分组离开 MPLS 域时，MPLS 出口路由器把分组的标签去除。后续按照一般IP分组的转发方法进行转发"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv4/IPv6翻译」。这一页写有：部分协议有差异(DNS、FTP)，。",
+    "quote": "部分协议有差异(DNS、FTP)，"
+  },
+  {
+    "page": 18,
+    "stem": "本页「IPv6的应用」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.2.2.2/32"
+      },
+      {
+        "id": "B",
+        "text": "每个分组有源地址和目的地址"
+      },
+      {
+        "id": "C",
+        "text": "全局单播地址，其它地址"
+      },
+      {
+        "id": "D",
+        "text": "需要相当长的时间进行部署、应用"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「IPv6的应用」。这一页写有：需要相当长的时间进行部署、应用。",
+    "quote": "需要相当长的时间进行部署、应用"
+  },
+  {
+    "page": 19,
+    "stem": "本页「实际案例Google B4：SDN + IPv6」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "网络路径:: 到 可选路径集合（第一阶段计算结果）"
+      },
+      {
+        "id": "B",
+        "text": "分布式计算，网络资源非最优化"
+      },
+      {
+        "id": "C",
+        "text": "IPv6地址配置方式"
+      },
+      {
+        "id": "D",
+        "text": "集群内部：完全IPv6"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「实际案例Google B4：SDN + IPv6」。这一页写有：集群内部：完全IPv6。",
+    "quote": "集群内部：完全IPv6"
+  },
+  {
+    "page": 20,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Segment Routing与SRv6"
+      },
+      {
+        "id": "B",
+        "text": "请求地址前缀和其他信息，用于节点的自动配置"
+      },
+      {
+        "id": "C",
+        "text": "通常需要线性规划、网络流算法"
+      },
+      {
+        "id": "D",
+        "text": "去除“首部校验和”（传输层校验会涉及伪头部信息），提升转发速度"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：Segment Routing与SRv6。",
+    "quote": "Segment Routing与SRv6"
+  },
+  {
+    "page": 21,
+    "stem": "本页「网络层服务类型」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "基于Internet仍有技术提供不同类型的服务"
+      },
+      {
+        "id": "B",
+        "text": "Function"
+      },
+      {
+        "id": "C",
+        "text": "多个目标难以兼容"
+      },
+      {
+        "id": "D",
+        "text": "VPLS：Virtual Private LAN Segment"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「网络层服务类型」。这一页写有：基于Internet仍有技术提供不同类型的服务。",
+    "quote": "基于Internet仍有技术提供不同类型的服务"
+  },
+  {
+    "page": 22,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "在 MPLS 域的入口处，给每一个 IP 数据报加上标签，然后对加上标记的 IP 数据报用硬件进行转发"
+      },
+      {
+        "id": "B",
+        "text": "漏桶算法（Leaky Bucket Algorithm）：平滑网络上的突发流量"
+      },
+      {
+        "id": "C",
+        "text": "Segment Routing与SRv6"
+      },
+      {
+        "id": "D",
+        "text": "172.16.0.0/20"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：Segment Routing与SRv6。",
+    "quote": "Segment Routing与SRv6"
+  },
+  {
+    "page": 23,
+    "stem": "本页「虚电路」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Function"
+      },
+      {
+        "id": "B",
+        "text": "IPv6地址配置方式"
+      },
+      {
+        "id": "C",
+        "text": "虚电路表示这只是一条逻辑上的连接，分组都沿着这条逻辑连接按照存储转发方式传送，而并不是真正建立了一条物理连接"
+      },
+      {
+        "id": "D",
+        "text": "隧道技术：2个相同类型网络的设备，跨越中间异构类型网络进行通信"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「虚电路」。这一页写有：虚电路表示这只是一条逻辑上的连接，分组都沿着这条逻辑连接按照存储转发方式传送，而并不是真正建立了一条物理连接。",
+    "quote": "虚电路表示这只是一条逻辑上的连接，分组都沿着这条逻辑连接按照存储转发方式传送，而并不是真正建立了一条物理连接"
+  },
+  {
+    "page": 24,
+    "stem": "本页「虚电路的目标」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "H1 发送给 H2 的所有分组都沿着同一条虚电路传送"
+      },
+      {
+        "id": "B",
+        "text": "Optional TLV Objects (variable)"
+      },
+      {
+        "id": "C",
+        "text": "源地址： 128bit ，标识该报文的源地址"
+      },
+      {
+        "id": "D",
+        "text": "Optional TLV Objects: 全局参数"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「虚电路的目标」。这一页写有：H1 发送给 H2 的所有分组都沿着同一条虚电路传送。",
+    "quote": "H1 发送给 H2 的所有分组都沿着同一条虚电路传送"
+  },
+  {
+    "page": 25,
+    "stem": "本页「面向连接的虚电路」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "虚电路（virtual circuit）：面向连接的方法"
+      },
+      {
+        "id": "B",
+        "text": "有相同QoS策略的报文"
+      },
+      {
+        "id": "C",
+        "text": "流量整形：漏桶算法、令牌桶算法"
+      },
+      {
+        "id": "D",
+        "text": "特点2：（预留资源）逐节点建立或拆除流的状态和资源预留状态，根据QoS进行路由"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「面向连接的虚电路」。这一页写有：虚电路（virtual circuit）：面向连接的方法。",
+    "quote": "虚电路（virtual circuit）：面向连接的方法"
+  },
+  {
+    "page": 26,
+    "stem": "本页「虚电路转发策略」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Segment Routing与SRv6"
+      },
+      {
+        "id": "B",
+        "text": "虚电路的转发策略：虚电路转发决策基于分组标签，即虚电路号"
+      },
+      {
+        "id": "C",
+        "text": "交换是指标签的交换，MPLS 报文交换和转发是基于标签的"
+      },
+      {
+        "id": "D",
+        "text": "面向连接不一定保证可靠传输，链路中的任何一个环节都有可能失效"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「虚电路转发策略」。这一页写有：虚电路的转发策略：虚电路转发决策基于分组标签，即虚电路号。",
+    "quote": "虚电路的转发策略：虚电路转发决策基于分组标签，即虚电路号"
+  },
+  {
+    "page": 27,
+    "stem": "本页「网络层」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "面向连接的服务第一阶段：建立连接"
+      },
+      {
+        "id": "B",
+        "text": "标签仅仅在两个LSR 之间才有意义"
+      },
+      {
+        "id": "C",
+        "text": "请求地址前缀和其他信息，用于节点的自动配置"
+      },
+      {
+        "id": "D",
+        "text": "SSH隧道，HTTPS隧道"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「网络层」。这一页写有：面向连接的服务第一阶段：建立连接。",
+    "quote": "面向连接的服务第一阶段：建立连接"
+  },
+  {
+    "page": 28,
+    "stem": "本页「网络层」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "面向连接的服务第二阶段：发送数据"
+      },
+      {
+        "id": "B",
+        "text": "逐跳选项头，转发路径上每个节点都需检查该扩展头的信息"
+      },
+      {
+        "id": "C",
+        "text": "B-to-C:IPv6 inside IPv4"
+      },
+      {
+        "id": "D",
+        "text": "初始动机：应付“32-bit地址空间耗尽”问题（CIDR和NAT都无法从根本上解决地址短缺问题），增加地址空间"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「网络层」。这一页写有：面向连接的服务第二阶段：发送数据。",
+    "quote": "面向连接的服务第二阶段：发送数据"
+  },
+  {
+    "page": 29,
+    "stem": "本页「网络层」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "判断是否通过：输入数据包经过令牌桶时存在两种可能：当桶中的令牌数量可以满足数据包对令牌的需求，则将数据包输出"
+      },
+      {
+        "id": "B",
+        "text": "面向连接的服务第三阶段：释放连接"
+      },
+      {
+        "id": "C",
+        "text": "虚电路仍有使用（MPLS，租用专线等）"
+      },
+      {
+        "id": "D",
+        "text": "通知主机重新选择正确的下一跳地址（针对某个目的IPv6地址）"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「网络层」。这一页写有：面向连接的服务第三阶段：释放连接。",
+    "quote": "面向连接的服务第三阶段：释放连接"
+  },
+  {
+    "page": 30,
+    "stem": "本页「虚电路与数据报网络的比较」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "简化头部，加快处理与转发"
+      },
+      {
+        "id": "B",
+        "text": "可靠通信由主机保证"
+      },
+      {
+        "id": "C",
+        "text": "属于同一个VPN的报文（MPLS VPN中）"
+      },
+      {
+        "id": "D",
+        "text": "优先服务小任务（小流）"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「虚电路与数据报网络的比较」。这一页写有：可靠通信由主机保证。",
+    "quote": "可靠通信由主机保证"
+  },
+  {
+    "page": 31,
+    "stem": "本页「虚电路与数据报网络的发展历史」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "认为语音/电视直播将成为互联网真正的杀手级应用"
+      },
+      {
+        "id": "B",
+        "text": "MP-BGP(Multi-Protocol BGP)，RFC 4760，支持多种网络层协议（IPv6和IPX）"
+      },
+      {
+        "id": "C",
+        "text": "MPLS又称为2.5层协议"
+      },
+      {
+        "id": "D",
+        "text": "版本：4bit，协议版本号，值为6"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「虚电路与数据报网络的发展历史」。这一页写有：认为语音/电视直播将成为互联网真正的杀手级应用。",
+    "quote": "认为语音/电视直播将成为互联网真正的杀手级应用"
+  },
+  {
+    "page": 32,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Segment Routing与SRv6"
+      },
+      {
+        "id": "B",
+        "text": "6.6.6.6/32"
+      },
+      {
+        "id": "C",
+        "text": "OSPFv3 for IPv6，RFC 5340，适应IPv6网络"
+      },
+      {
+        "id": "D",
+        "text": "不超过每条边的容量"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：Segment Routing与SRv6。",
+    "quote": "Segment Routing与SRv6"
+  },
+  {
+    "page": 33,
+    "stem": "本页「标签交换和MPLS-概述」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "MPLS (MultiProtocol Label Switching)全称是多协议标签交换"
+      },
+      {
+        "id": "B",
+        "text": "通常需要线性规划、网络流算法"
+      },
+      {
+        "id": "C",
+        "text": "缺乏负载分担能力"
+      },
+      {
+        "id": "D",
+        "text": "在IP报头的8位区分服务字段（DS字段）中使用6位区分服务码点（DSCP）进行分组分类，指明分组的类型"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「标签交换和MPLS-概述」。这一页写有：MPLS (MultiProtocol Label Switching)全称是多协议标签交换。",
+    "quote": "MPLS (MultiProtocol Label Switching)全称是多协议标签交换"
+  },
+  {
+    "page": 34,
+    "stem": "本页「MPLS报文结构」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "交换是指标签的交换，MPLS 报文交换和转发是基于标签的"
+      },
+      {
+        "id": "B",
+        "text": "MPLS 的上层可以采用多种协议，例如：IP，IPv6、IPX"
+      },
+      {
+        "id": "C",
+        "text": "数据包从漏桶中发出，以常量速率（r字节/秒）注入网络，因此平滑了突发流量"
+      },
+      {
+        "id": "D",
+        "text": "虚电路是逻辑连接，建立在Internet分组交换之上"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「MPLS报文结构」。这一页写有：MPLS 的上层可以采用多种协议，例如：IP，IPv6、IPX。",
+    "quote": "MPLS 的上层可以采用多种协议，例如：IP，IPv6、IPX"
+  },
+  {
+    "page": 35,
+    "stem": "本页「MPLS核心要素」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "类似于IPv4中的ARP应答报文，对NS消息进行响应"
+      },
+      {
+        "id": "B",
+        "text": "面向连接服务：电路交换"
+      },
+      {
+        "id": "C",
+        "text": "类似IP路由协议"
+      },
+      {
+        "id": "D",
+        "text": "公共网络上看到的被隧道封装后的数据报"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「MPLS核心要素」。这一页写有：类似IP路由协议。",
+    "quote": "类似IP路由协议"
+  },
+  {
+    "page": 36,
+    "stem": "本页「MPLS基本操作」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "FTP（命令名称变化，内嵌IP地址）"
+      },
+      {
+        "id": "B",
+        "text": "传输层隧道VPN（SSL、TLS）"
+      },
+      {
+        "id": "C",
+        "text": "当分组离开 MPLS 域时，MPLS 出口路由器把分组的标签去除。后续按照一般IP分组的转发方法进行转发"
+      },
+      {
+        "id": "D",
+        "text": "可指向下一个扩展头类型"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「MPLS基本操作」。这一页写有：当分组离开 MPLS 域时，MPLS 出口路由器把分组的标签去除。后续按照一般IP分组的转发方法进行转发。",
+    "quote": "当分组离开 MPLS 域时，MPLS 出口路由器把分组的标签去除。后续按照一般IP分组的转发方法进行转发"
+  },
+  {
+    "page": 37,
+    "stem": "本页「MPLS标签」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "最大化满足“源-目的”传输需求"
+      },
+      {
+        "id": "B",
+        "text": "标签仅仅在两个LSR 之间才有意义"
+      },
+      {
+        "id": "C",
+        "text": "TCP隧道，UDP隧道"
+      },
+      {
+        "id": "D",
+        "text": "VPLS：Virtual Private LAN Segment"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「MPLS标签」。这一页写有：标签仅仅在两个LSR 之间才有意义。",
+    "quote": "标签仅仅在两个LSR 之间才有意义"
+  },
+  {
+    "page": 38,
+    "stem": "本页「MPLS工作过程」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "教材：4.3.5(IPv6)、6.5（MPLS）、8.7.1（VPN内容）"
+      },
+      {
+        "id": "B",
+        "text": "VPN对数据机密性和完整性的保护"
+      },
+      {
+        "id": "C",
+        "text": "逐跳选项头，转发路径上每个节点都需检查该扩展头的信息"
+      },
+      {
+        "id": "D",
+        "text": "MPLS Domain"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「MPLS工作过程」。这一页写有：MPLS Domain。",
+    "quote": "MPLS Domain"
+  },
+  {
+    "page": 39,
+    "stem": "本页「MPLS转发等价类」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "通常对一个FEC分配唯一的标签"
+      },
+      {
+        "id": "B",
+        "text": "10.1.1.4/30"
+      },
+      {
+        "id": "C",
+        "text": "BGP连接可以是IPv4或IPv6，报文内可传递其它网络协议的路由信息"
+      },
+      {
+        "id": "D",
+        "text": "Source Address"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「MPLS转发等价类」。这一页写有：通常对一个FEC分配唯一的标签。",
+    "quote": "通常对一个FEC分配唯一的标签"
+  },
+  {
+    "page": 40,
+    "stem": "本页「MPLS应用：VPN」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Access VPN（远程访问虚拟网）"
+      },
+      {
+        "id": "B",
+        "text": "10.1.1.0/30"
+      },
+      {
+        "id": "C",
+        "text": "面向连接的虚电路"
+      },
+      {
+        "id": "D",
+        "text": "CE：客户网络内与MPLS直接相连的路由器"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「MPLS应用：VPN」。这一页写有：CE：客户网络内与MPLS直接相连的路由器。",
+    "quote": "CE：客户网络内与MPLS直接相连的路由器"
+  },
+  {
+    "page": 41,
+    "stem": "本页课件的标题是下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "类似于IPv4中的ARP请求报文，获取邻居的链路层地址，验证邻居可达，重复地址检测"
+      },
+      {
+        "id": "B",
+        "text": "简化前地址，2001:0DA8:0000:0000:200C:0000:0000:00A5"
+      },
+      {
+        "id": "C",
+        "text": "MPLS应用：流量工程"
+      },
+      {
+        "id": "D",
+        "text": "路由头，指明转发途中需经过哪些节点（源路由）"
+      }
+    ],
+    "answer": "C",
+    "explanation": "这一页课件的标题是「MPLS应用：流量工程」。",
+    "quote": "MPLS应用：流量工程"
+  },
+  {
+    "page": 42,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Segment Routing与SRv6"
+      },
+      {
+        "id": "B",
+        "text": "Segment(指令)是一个128 bit 的值，它通常由3 个部分组成"
+      },
+      {
+        "id": "C",
+        "text": "内嵌IP地址的其它应用层协议"
+      },
+      {
+        "id": "D",
+        "text": "虚电路和电路交换的连接只是类似，但并不完全相同"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：Segment Routing与SRv6。",
+    "quote": "Segment Routing与SRv6"
+  },
+  {
+    "page": 43,
+    "stem": "本页「VPN的技术背景」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "通过加密与认证机制，保持逻辑上的隔离"
+      },
+      {
+        "id": "B",
+        "text": "沿着支持负载分担的最短路径"
+      },
+      {
+        "id": "C",
+        "text": "令牌桶算法工作原理：产生令牌：周期性的以速率r向令牌桶中增加令牌，桶中的令牌不断增多。如果桶中令牌数已到达上限，则丢弃多余令牌"
+      },
+      {
+        "id": "D",
+        "text": "目的地址(隧道终点)：194.4.5.6"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「VPN的技术背景」。这一页写有：通过加密与认证机制，保持逻辑上的隔离。",
+    "quote": "通过加密与认证机制，保持逻辑上的隔离"
+  },
+  {
+    "page": 44,
+    "stem": "本页「VPN的原理」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "所有相邻的支持MPLS技术的路由器构成的区域"
+      },
+      {
+        "id": "B",
+        "text": "途中分片与重组对传输性能影响较大"
+      },
+      {
+        "id": "C",
+        "text": "VPN指利用公用网络架设专用网络的远程访问技术"
+      },
+      {
+        "id": "D",
+        "text": "被安全封装的从 X 到 Y 的内部数据报"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「VPN的原理」。这一页写有：VPN指利用公用网络架设专用网络的远程访问技术。",
+    "quote": "VPN指利用公用网络架设专用网络的远程访问技术"
+  },
+  {
+    "page": 45,
+    "stem": "本页「VPN的实现」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "下一个首部：8bit ，IPv6报头后的协议类型，可能是TCP/UDP/ICMP等，也可能是扩展头"
+      },
+      {
+        "id": "B",
+        "text": "源地址(隧道起点)：125.1.2.3"
+      },
+      {
+        "id": "C",
+        "text": "IP Header"
+      },
+      {
+        "id": "D",
+        "text": "经典 SDN：有扩展性问题：表项复杂，数量庞大"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「VPN的实现」。这一页写有：源地址(隧道起点)：125.1.2.3。",
+    "quote": "源地址(隧道起点)：125.1.2.3"
+  },
+  {
+    "page": 46,
+    "stem": "本页「VPN的安全性」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "面向连接不一定保证可靠传输，链路中的任何一个环节都有可能失效"
+      },
+      {
+        "id": "B",
+        "text": "MPLS Header"
+      },
+      {
+        "id": "C",
+        "text": "其它应用层协议翻译"
+      },
+      {
+        "id": "D",
+        "text": "数据在这一段是加密的"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「VPN的安全性」。这一页写有：数据在这一段是加密的。",
+    "quote": "数据在这一段是加密的"
+  },
+  {
+    "page": 47,
+    "stem": "本页「VPN的安全性」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "对原始数据包进行加密"
+      },
+      {
+        "id": "B",
+        "text": "路由头，指明转发途中需经过哪些节点（源路由）"
+      },
+      {
+        "id": "C",
+        "text": "返回地址前缀（IPv6地址自动配置）和其他配置信息"
+      },
+      {
+        "id": "D",
+        "text": "类似于IPv4中的ARP请求报文，获取邻居的链路层地址，验证邻居可达，重复地址检测"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「VPN的安全性」。这一页写有：对原始数据包进行加密。",
+    "quote": "对原始数据包进行加密"
+  },
+  {
+    "page": 48,
+    "stem": "本页「VPN的其他实现方式」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "特点1：（面向连接）基于资源预留协议RSVP，在主机间建立传输流的连接"
+      },
+      {
+        "id": "B",
+        "text": "MPLS 设计初衷为了提升查找速度"
+      },
+      {
+        "id": "C",
+        "text": "结合可靠传输技术，保证所发送的分组无差错按序到达终点"
+      },
+      {
+        "id": "D",
+        "text": "传输层隧道VPN（SSL、TLS）"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「VPN的其他实现方式」。这一页写有：传输层隧道VPN（SSL、TLS）。",
+    "quote": "传输层隧道VPN（SSL、TLS）"
+  },
+  {
+    "page": 49,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "对原始数据包进行加密"
+      },
+      {
+        "id": "B",
+        "text": "Segment Routing与SRv6"
+      },
+      {
+        "id": "C",
+        "text": "ICMPv6重新设计了类型值和代码值"
+      },
+      {
+        "id": "D",
+        "text": "高性能：收敛只需要更新头结点"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：Segment Routing与SRv6。",
+    "quote": "Segment Routing与SRv6"
+  },
+  {
+    "page": 50,
+    "stem": "本页「网络服务质量」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "虚电路表示这只是一条逻辑上的连接，分组都沿着这条逻辑连接按照存储转发方式传送，而并不是真正建立了一条物理连接"
+      },
+      {
+        "id": "B",
+        "text": "IPv6地址空间数量约为3*1038"
+      },
+      {
+        "id": "C",
+        "text": "什么是网络服务质量？（QoS, Quality of Service）"
+      },
+      {
+        "id": "D",
+        "text": "SSH隧道，HTTPS隧道"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「网络服务质量」。这一页写有：什么是网络服务质量？（QoS, Quality of Service）。",
+    "quote": "什么是网络服务质量？（QoS, Quality of Service）"
+  },
+  {
+    "page": 51,
+    "stem": "本页「网络服务质量」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "沿着支持负载分担的最短路径"
+      },
+      {
+        "id": "B",
+        "text": "简化后地址，2001:DA8:0000:0000:200C::A5"
+      },
+      {
+        "id": "C",
+        "text": "IPv6地址空间数量约为3*1038"
+      },
+      {
+        "id": "D",
+        "text": "常用的网络服务质量机制"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「网络服务质量」。这一页写有：常用的网络服务质量机制。",
+    "quote": "常用的网络服务质量机制"
+  },
+  {
+    "page": 52,
+    "stem": "本页「数据包调度」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "加权公平队列算法（Weighted Fair Queueing）"
+      },
+      {
+        "id": "B",
+        "text": "10.1.1.8/30"
+      },
+      {
+        "id": "C",
+        "text": "人们重新编写应用程序以适应网络（应用程序并不需要保证带宽)"
+      },
+      {
+        "id": "D",
+        "text": "特点2：（预留资源）逐节点建立或拆除流的状态和资源预留状态，根据QoS进行路由"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「数据包调度」。这一页写有：加权公平队列算法（Weighted Fair Queueing）。",
+    "quote": "加权公平队列算法（Weighted Fair Queueing）"
+  },
+  {
+    "page": 53,
+    "stem": "本页「数据包调度」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "报文长度在传输途中增大导致分片问题"
+      },
+      {
+        "id": "B",
+        "text": "理想调度：shortest job first"
+      },
+      {
+        "id": "C",
+        "text": "位 20 3 1 8"
+      },
+      {
+        "id": "D",
+        "text": "公共网络上看到的被隧道封装后的数据报"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「数据包调度」。这一页写有：理想调度：shortest job first。",
+    "quote": "理想调度：shortest job first"
+  },
+  {
+    "page": 54,
+    "stem": "本页「流量工程」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "隧道技术：2个相同类型网络的设备，跨越中间异构类型网络进行通信"
+      },
+      {
+        "id": "B",
+        "text": "公共网络上看到的被隧道封装后的数据报"
+      },
+      {
+        "id": "C",
+        "text": "虚拟专用LAN 网段"
+      },
+      {
+        "id": "D",
+        "text": "通常需要线性规划、网络流算法"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「流量工程」。这一页写有：通常需要线性规划、网络流算法。",
+    "quote": "通常需要线性规划、网络流算法"
+  },
+  {
+    "page": 55,
+    "stem": "本页「流量工程」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "MPLS 设计初衷为了提升查找速度"
+      },
+      {
+        "id": "B",
+        "text": "TCP隧道，UDP隧道"
+      },
+      {
+        "id": "C",
+        "text": "现代流量工程通常分为2个阶段：路径选择 + 流量分配"
+      },
+      {
+        "id": "D",
+        "text": "有相同QoS策略的报文"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「流量工程」。这一页写有：现代流量工程通常分为2个阶段：路径选择 + 流量分配。",
+    "quote": "现代流量工程通常分为2个阶段：路径选择 + 流量分配"
+  },
+  {
+    "page": 56,
+    "stem": "本页「流量工程：路径选择」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "一阶段路径选择：k-最短路，链路互不相交最短路，Oblivious Routing"
+      },
+      {
+        "id": "B",
+        "text": "每个分组有源地址和目的地址"
+      },
+      {
+        "id": "C",
+        "text": "先来先服务FCFS（First-Come First-Serve）"
+      },
+      {
+        "id": "D",
+        "text": "IP 数 据 部 分"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「流量工程：路径选择」。这一页写有：一阶段路径选择：k-最短路，链路互不相交最短路，Oblivious Routing。",
+    "quote": "一阶段路径选择：k-最短路，链路互不相交最短路，Oblivious Routing"
+  },
+  {
+    "page": 57,
+    "stem": "本页「流量工程：流量分配（线性规划）」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "网络路径:: 到 可选路径集合（第一阶段计算结果）"
+      },
+      {
+        "id": "B",
+        "text": "综合服务（IntServ：Integrated Services）"
+      },
+      {
+        "id": "C",
+        "text": "MPLS 主要有以下三个方面的应用"
+      },
+      {
+        "id": "D",
+        "text": "10.1.1.0/30"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「流量工程：流量分配（线性规划）」。这一页写有：网络路径:: 到 可选路径集合（第一阶段计算结果）。",
+    "quote": "网络路径:: 到 可选路径集合（第一阶段计算结果）"
+  },
+  {
+    "page": 58,
+    "stem": "本页「流量工程：流量分配（线性规划）」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "数据在这一段是加密的"
+      },
+      {
+        "id": "B",
+        "text": "当分组离开 MPLS 域时，MPLS 出口路由器把分组的标签去除。后续按照一般IP分组的转发方法进行转发"
+      },
+      {
+        "id": "C",
+        "text": "路由头，指明转发途中需经过哪些节点（源路由）"
+      },
+      {
+        "id": "D",
+        "text": "约束条件：为每个“源-目的”分配的总比例值不超过1"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「流量工程：流量分配（线性规划）」。这一页写有：约束条件：为每个“源-目的”分配的总比例值不超过1。",
+    "quote": "约束条件：为每个“源-目的”分配的总比例值不超过1"
+  },
+  {
+    "page": 59,
+    "stem": "本页「流量工程：流量分配（线性规划）」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPv6提供新版本ICMP协议，提供新功能"
+      },
+      {
+        "id": "B",
+        "text": "是“网络路径 -> 非负值”的映射"
+      },
+      {
+        "id": "C",
+        "text": "优化目标：最小化最大链路利用率"
+      },
+      {
+        "id": "D",
+        "text": "集群内部：完全IPv6"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「流量工程：流量分配（线性规划）」。这一页写有：优化目标：最小化最大链路利用率。",
+    "quote": "优化目标：最小化最大链路利用率"
+  },
+  {
+    "page": 60,
+    "stem": "本页「流量工程：线性规划方法局限」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "huangqun@pku.edu.cn"
+      },
+      {
+        "id": "B",
+        "text": "多个目标难以兼容"
+      },
+      {
+        "id": "C",
+        "text": "4.4.4.4/32"
+      },
+      {
+        "id": "D",
+        "text": "基于Internet仍有技术提供不同类型的服务"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「流量工程：线性规划方法局限」。这一页写有：多个目标难以兼容。",
+    "quote": "多个目标难以兼容"
+  },
+  {
+    "page": 61,
+    "stem": "本页「流量整形」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "外部数据报的数据部分"
+      },
+      {
+        "id": "B",
+        "text": "IPv6头部长度固定40字节"
+      },
+      {
+        "id": "C",
+        "text": "交换是指标签的交换，MPLS 报文交换和转发是基于标签的"
+      },
+      {
+        "id": "D",
+        "text": "漏桶算法（Leaky Bucket Algorithm）：平滑网络上的突发流量"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「流量整形」。这一页写有：漏桶算法（Leaky Bucket Algorithm）：平滑网络上的突发流量。",
+    "quote": "漏桶算法（Leaky Bucket Algorithm）：平滑网络上的突发流量"
+  },
+  {
+    "page": 62,
+    "stem": "本页「流量整形：漏桶算法」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "漏桶最多可以容纳b个字节。如果数据包到达的时候漏桶已经满了，那么数据包应被丢弃"
+      },
+      {
+        "id": "B",
+        "text": "不超过每条边的容量"
+      },
+      {
+        "id": "C",
+        "text": "MP-BGP(Multi-Protocol BGP)，RFC 4760，支持多种网络层协议（IPv6和IPX）"
+      },
+      {
+        "id": "D",
+        "text": "70-80年代：分组交换"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「流量整形：漏桶算法」。这一页写有：漏桶最多可以容纳b个字节。如果数据包到达的时候漏桶已经满了，那么数据包应被丢弃。",
+    "quote": "漏桶最多可以容纳b个字节。如果数据包到达的时候漏桶已经满了，那么数据包应被丢弃"
+  },
+  {
+    "page": 63,
+    "stem": "本页「流量整形：令牌桶算法」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "判断是否通过：输入数据包经过令牌桶时存在两种可能：当桶中的令牌数量可以满足数据包对令牌的需求，则将数据包输出"
+      },
+      {
+        "id": "B",
+        "text": "全球数据中心流量工程：SDN规划、管理"
+      },
+      {
+        "id": "C",
+        "text": "失效结点可能丢失分组，但可以选其他路径"
+      },
+      {
+        "id": "D",
+        "text": "特点2：（预留资源）逐节点建立或拆除流的状态和资源预留状态，根据QoS进行路由"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「流量整形：令牌桶算法」。这一页写有：判断是否通过：输入数据包经过令牌桶时存在两种可能：当桶中的令牌数量可以满足数据包对令牌的需求，则将数据包输出。",
+    "quote": "判断是否通过：输入数据包经过令牌桶时存在两种可能：当桶中的令牌数量可以满足数据包对令牌的需求，则将数据包输出"
+  },
+  {
+    "page": 64,
+    "stem": "本页「综合服务」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "特点2：（预留资源）逐节点建立或拆除流的状态和资源预留状态，根据QoS进行路由"
+      },
+      {
+        "id": "B",
+        "text": "源结点在报文中压入有序Segment列表"
+      },
+      {
+        "id": "C",
+        "text": "不需要提前建立连接"
+      },
+      {
+        "id": "D",
+        "text": "传输层隧道VPN（SSL、TLS）"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「综合服务」。这一页写有：特点2：（预留资源）逐节点建立或拆除流的状态和资源预留状态，根据QoS进行路由。",
+    "quote": "特点2：（预留资源）逐节点建立或拆除流的状态和资源预留状态，根据QoS进行路由"
+  },
+  {
+    "page": 65,
+    "stem": "本页「区分服务」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "对原始数据包进行加密"
+      },
+      {
+        "id": "B",
+        "text": "区分服务（DiffServ：Differentiated services）"
+      },
+      {
+        "id": "C",
+        "text": "虚电路和电路交换的连接只是类似，但并不完全相同"
+      },
+      {
+        "id": "D",
+        "text": "公共网络上看到的被隧道封装后的数据报"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「区分服务」。这一页写有：区分服务（DiffServ：Differentiated services）。",
+    "quote": "区分服务（DiffServ：Differentiated services）"
+  },
+  {
+    "page": 66,
+    "stem": "本页「IPv6协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "可靠性问题，单点故障"
+      },
+      {
+        "id": "B",
+        "text": "例：Information-Agnostic Flow Scheduling for Commodity Data Centers，2015"
+      },
+      {
+        "id": "C",
+        "text": "172.16.0.3"
+      },
+      {
+        "id": "D",
+        "text": "Segment Routing与SRv6"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「IPv6协议」。这一页写有：Segment Routing与SRv6。",
+    "quote": "Segment Routing与SRv6"
+  },
+  {
+    "page": 67,
+    "stem": "本页「SR背景：现有网络层技术遇到瓶颈」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "最大化满足“源-目的”传输需求"
+      },
+      {
+        "id": "B",
+        "text": "安全性、隧道与加密、数据验证、用户验证、防火墙与攻击检测"
+      },
+      {
+        "id": "C",
+        "text": "分布式计算，网络资源非最优化"
+      },
+      {
+        "id": "D",
+        "text": "特点2：（预留资源）逐节点建立或拆除流的状态和资源预留状态，根据QoS进行路由"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「SR背景：现有网络层技术遇到瓶颈」。这一页写有：分布式计算，网络资源非最优化。",
+    "quote": "分布式计算，网络资源非最优化"
+  },
+  {
+    "page": 68,
+    "stem": "本页「SR背景：SDN不是万能良药」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "高性能：收敛只需要更新头结点"
+      },
+      {
+        "id": "B",
+        "text": "安全性、隧道与加密、数据验证、用户验证、防火墙与攻击检测"
+      },
+      {
+        "id": "C",
+        "text": "不允许传输途中分片(fragmentation)"
+      },
+      {
+        "id": "D",
+        "text": "虚电路的转发策略：虚电路转发决策基于分组标签，即虚电路号"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「SR背景：SDN不是万能良药」。这一页写有：高性能：收敛只需要更新头结点。",
+    "quote": "高性能：收敛只需要更新头结点"
+  },
+  {
+    "page": 69,
+    "stem": "本页「SR原理：源路由技术」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "4.4.4.4/32"
+      },
+      {
+        "id": "B",
+        "text": "位 20 3 1 8"
+      },
+      {
+        "id": "C",
+        "text": "A-to-B:IPv6"
+      },
+      {
+        "id": "D",
+        "text": "每个扩展头都包含“下一个首部”字段（IPv6首部固定字段也有）"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「SR原理：源路由技术」。这一页写有：4.4.4.4/32。",
+    "quote": "4.4.4.4/32"
+  },
+  {
+    "page": 70,
+    "stem": "本页「SRv6 报文格式」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "性能问题，网络故障涉及海量的表项更新"
+      },
+      {
+        "id": "B",
+        "text": "RFC 8200, Internet Protocol, Version 6 (IPv6) Specification"
+      },
+      {
+        "id": "C",
+        "text": "尽量保证端到端透明原则"
+      },
+      {
+        "id": "D",
+        "text": "传输层隧道VPN（SSL、TLS）"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「SRv6 报文格式」。这一页写有：RFC 8200, Internet Protocol, Version 6 (IPv6) Specification。",
+    "quote": "RFC 8200, Internet Protocol, Version 6 (IPv6) Specification"
+  },
+  {
+    "page": 71,
+    "stem": "本页「SRv6 Segment」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Function"
+      },
+      {
+        "id": "B",
+        "text": "输入流量依赖经验（如：历史数据）"
+      },
+      {
+        "id": "C",
+        "text": "10.2.0.0/24"
+      },
+      {
+        "id": "D",
+        "text": "目的地址： 128bit ，标识该报文的目的地址"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「SRv6 Segment」。这一页写有：Function。",
+    "quote": "Function"
+  },
+  {
+    "page": 72,
+    "stem": "本页「总结」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "区分服务（DiffServ：Differentiated services）"
+      },
+      {
+        "id": "B",
+        "text": "去除分片字段：“标识”“标志”“片偏移”，移至扩展头（分段头）"
+      },
+      {
+        "id": "C",
+        "text": "ISP网关必须支持隧道的承载协议"
+      },
+      {
+        "id": "D",
+        "text": "教材：4.3.5(IPv6)、6.5（MPLS）、8.7.1（VPN内容）"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「总结」。这一页写有：教材：4.3.5(IPv6)、6.5（MPLS）、8.7.1（VPN内容）。",
+    "quote": "教材：4.3.5(IPv6)、6.5（MPLS）、8.7.1（VPN内容）"
+  }
+]

@@ -218,6 +218,82 @@ body {
   background: #fff;
 }
 
+.slide-reader {
+  margin: 0 auto 20px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  max-width: 1100px;
+  overflow-x: hidden;
+}
+
+.slide-reader-stage {
+  touch-action: pan-y;
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.slide-reader-image-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.slide-reader-image-button img,
+.slide-reader-zoom img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.slide-reader-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.slide-reader-controls .ant-btn {
+  min-height: 40px;
+  min-width: 88px;
+}
+
+.slide-reader-page {
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.slide-question {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.slide-reader-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.slide-reader-zoom img {
+  width: min(1100px, 100%);
+  max-height: 92vh;
+  object-fit: contain;
+  background: #fff;
+}
+
 @media (max-width: 767px) {
   .course-header-title {
     font-size: 15px;
@@ -258,5 +334,13 @@ body {
   .player-shell-synced .player-canvas-stage svg {
     width: 720px;
     max-width: none;
+  }
+
+  .slide-reader {
+    padding: 10px;
+  }
+
+  .slide-reader-controls .ant-btn {
+    flex: 1 1 96px;
   }
 }
