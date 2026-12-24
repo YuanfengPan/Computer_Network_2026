@@ -729,7 +729,7 @@
     "options": [
       {
         "id": "A",
-        "text": "snkpkt = make_pkt(data, checksum)的第1种误读"
+        "text": "接收端把 snkpkt 直接当成已经校验正确的数据，不再生成确认"
       },
       {
         "id": "B",
