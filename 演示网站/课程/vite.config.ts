@@ -3,11 +3,12 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vitest/config'
 
 // GitHub Pages project sites are served under /<repo>/.
-// Local `vite` stays at `/`; production builds default to the Pages path.
+// Local `vite` stays at `/`. Production builds and `vite preview` use the Pages path,
+// because preview serves the already-built files whose asset URLs include that base.
 const pagesBase = '/Computer_Network_2026/'
 
-export default defineConfig(({ command }) => ({
-  base: command === 'build' ? pagesBase : '/',
+export default defineConfig(({ command, isPreview }) => ({
+  base: command === 'build' || isPreview ? pagesBase : '/',
   plugins: [react()],
   resolve: {
     alias: {
