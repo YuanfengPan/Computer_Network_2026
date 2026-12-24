@@ -91,8 +91,8 @@ function QuestionForm({
         <Alert
           type="info"
           showIcon
-          title={`本题绑定演示状态：${question.boundState}`}
-          description="请先操作上方演示，再提交。状态不一致时判题器会要求先把演示做到指定状态。"
+          title="本题对照当前演示画面"
+          description="请先操作上方演示，再提交。画面还没到题目要求时，本题不计分。"
         />
         <QuestionForm
           question={question.inner}
@@ -344,8 +344,6 @@ export function PracticePanel({
     (item) => !item.details.some((line) => line.includes('状态不一致')),
   ).length
 
-  const boundState = question.kind === 'diagram' ? question.boundState : demoState
-
   const submit = () => {
     const payload: Submission =
       question.kind === 'diagram' && submission.kind === 'diagram'
@@ -381,8 +379,7 @@ export function PracticePanel({
       `}</style>
       <Title level={3}>本讲练习</Title>
       <Paragraph>
-        共 {questions.length} 题。提交前不显示答案。读图题要先把演示做到题目写明的状态。当前演示状态：
-        <Text code>{demoState}</Text>
+        共 {questions.length} 题。提交前不显示答案。读图题要先把演示做到题目写明的状态。步骤题在播放区里核对当前这一步，这里保留本讲复习题。
       </Paragraph>
       <Progress percent={Math.round((answered / questions.length) * 100)} />
       <Steps size="small" current={index} items={stepItems} style={{ margin: '16px 0' }} />
@@ -394,7 +391,7 @@ export function PracticePanel({
         {index + 1}. {question.stem}
       </Paragraph>
       {question.kind === 'diagram' ? (
-        <Paragraph type="secondary">需要状态 {boundState}</Paragraph>
+        <Paragraph type="secondary">请先把上方演示做到本题要求的结束或指定画面，再提交。</Paragraph>
       ) : null}
       <Form layout="vertical">
         <QuestionForm

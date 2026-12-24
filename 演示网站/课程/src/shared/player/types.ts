@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import type { SlideCue } from './cue'
 
 export interface PlayerEvent {
   id: string
@@ -19,4 +20,7 @@ export interface PlayerShellProps {
   onPause: () => void
   onStep: () => void
   onReset: () => void
+  slide?: SlideCue
+  stepId?: string
+  stepQuestion?: ReactNode
 }

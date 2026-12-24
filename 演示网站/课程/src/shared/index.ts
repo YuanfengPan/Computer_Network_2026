@@ -1,5 +1,5 @@
-export { PlayerShell, useStepPlayer, useTimelinePlayer } from './player'
-export type { PlayerEvent, PlayerShellProps, TimelineState } from './player'
+export { PlayerShell, cueAt, cueCoverageErrors, useStepPlayer, useTimelinePlayer } from './player'
+export type { PlayerEvent, PlayerShellProps, SlideCue, TimedCue, TimelineState } from './player'
 export {
   checkAnswer,
   matchesAccepted,
@@ -11,9 +11,13 @@ export {
 export type {
   CheckResult,
   CoursewareSource,
+  DiagramQuestion,
   Question,
   QuestionKind,
+  SingleQuestion,
   Submission,
+  TextQuestion,
+  TrueFalseQuestion,
 } from './checker'
 export { UnfinishedPage } from './pages/UnfinishedPage'
 export { rememberLecture, readLastLectureId } from './progress'

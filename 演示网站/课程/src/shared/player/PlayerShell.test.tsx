@@ -27,4 +27,32 @@ describe('PlayerShell', () => {
     expect(screen.getByText(/已暂停，画面停在这一刻/)).toBeTruthy()
     expect(screen.getByText(/当前时刻 0.6 秒/)).toBeTruthy()
   })
+
+  it('shows the current slide and step question from the same shell moment', () => {
+    render(
+      <PlayerShell
+        title="同步播放"
+        caption="正在发出 GET /index.html。"
+        playing={false}
+        canStep
+        timeMs={1200}
+        durationMs={7500}
+        canvas={<div>画布</div>}
+        events={[]}
+        slide={{ page: 43, src: '/slides/l03/page-43.png', alt: 'HTTP1.0执行过程' }}
+        stepId="v10-o0-get"
+        stepQuestion={<div>这一请求在取哪个对象？</div>}
+        onPlay={vi.fn()}
+        onPause={vi.fn()}
+        onStep={vi.fn()}
+        onReset={vi.fn()}
+      />,
+    )
+
+    expect(screen.getByText('第 43 页 · 点按可放大')).toBeTruthy()
+    expect(screen.getByAltText('HTTP1.0执行过程').getAttribute('data-slide-page')).toBe('43')
+    expect(screen.getByText('正在发出 GET /index.html。')).toBeTruthy()
+    expect(screen.getByText('这一请求在取哪个对象？')).toBeTruthy()
+    expect(screen.getByText(/已暂停，画面停在这一刻/)).toBeTruthy()
+  })
 })

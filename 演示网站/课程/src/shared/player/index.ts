@@ -10,5 +10,7 @@ export {
   stepTimeline,
   timelineProgress,
 } from './timeline'
+export { cueAt, cueCoverageErrors } from './cue'
+export type { SlideCue, TimedCue } from './cue'
 export type { TimelineState } from './timeline'
 export type { PlayerEvent, PlayerShellProps } from './types'
