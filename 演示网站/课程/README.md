@@ -33,4 +33,10 @@ npm run preview
 - `src/lectures/l01/` … `l21/`：各讲页面。后续切片替换本目录中的占位
 - `src/labs/`、`src/review/`、`src/practice/`：实验、复习、练习占位
 
-后续切片只改自己的目录，不改路由表和 `package.json`。生产构建的 `base` 留到发布切片再定。
+后续切片只改自己的目录，不改路由表和 `package.json`。
+
+## GitHub Pages
+
+生产构建的 `base` 是 `/Computer_Network_2026/`，与项目站点地址 `https://yuanfengpan.github.io/Computer_Network_2026/` 一致。`npm run dev` 仍从 `/` 提供服务。`npm run preview` 按同一 Pages 路径提供已构建文件，预览时打开 `http://localhost:4173/Computer_Network_2026/`。
+
+仓库根目录的 GitHub Actions 工作流会安装依赖、跑测试、构建本目录，并把 `dist` 发布到 GitHub Pages。发布前需要仓库管理员在 Settings → Pages 里把 Source 设为 GitHub Actions。GitHub Pages 不会把未知路径回退到 `index.html`，工作流会把构建后的 `index.html` 复制为 `404.html`，这样手机直接打开 `/lectures/01` 这类地址也能进入课程站点。
