@@ -1,0 +1,1377 @@
+[
+  {
+    "page": 1,
+    "stem": "本页「计算机网络-2026年秋传输层（4）：新型拥塞控制」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长(甚至超时)"
+      },
+      {
+        "id": "B",
+        "text": "通过ACK和SACK信息，发送方就可以确定接收方具体没有收到的数据就是从ACK到最大SACK信息之间的那些空洞的序号"
+      },
+      {
+        "id": "C",
+        "text": "huangqun@pku.edu.cn"
+      },
+      {
+        "id": "D",
+        "text": "Don’t Mark"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「计算机网络-2026年秋传输层（4）：新型拥塞控制」。这一页写有：huangqun@pku.edu.cn。",
+    "quote": "huangqun@pku.edu.cn"
+  },
+  {
+    "page": 2,
+    "stem": "本页课件的标题是下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Congestion Control Algorithms"
+      },
+      {
+        "id": "B",
+        "text": "Linux 2.6 (RFC 3390) CWND depends on MSS"
+      },
+      {
+        "id": "C",
+        "text": "当sender收到了3个重复ACK，进入快速恢复模式，重传最古老的未确认包"
+      },
+      {
+        "id": "D",
+        "text": "3个重复ACK：快速恢复"
+      }
+    ],
+    "answer": "A",
+    "explanation": "这一页课件的标题是「Congestion Control Algorithms」。",
+    "quote": "Congestion Control Algorithms"
+  },
+  {
+    "page": 3,
+    "stem": "本页课件的标题是下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP Tahoe（1986年进入BSD Unix，1988年论文发表）"
+      },
+      {
+        "id": "B",
+        "text": "Congestion Control Algorithms"
+      },
+      {
+        "id": "C",
+        "text": "观察报文是否能正常传输"
+      },
+      {
+        "id": "D",
+        "text": "Right Edge of 1st Block"
+      }
+    ],
+    "answer": "B",
+    "explanation": "这一页课件的标题是「Congestion Control Algorithms」。",
+    "quote": "Congestion Control Algorithms"
+  },
+  {
+    "page": 4,
+    "stem": "本页课件的标题是下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "拥塞控制至今仍是研究热点"
+      },
+      {
+        "id": "B",
+        "text": "不再根据RTT间隔来确定调整窗口的时机，避免了RTT不公平问题"
+      },
+      {
+        "id": "C",
+        "text": "数据中心内部有一类经典的通信模式-Partition/Aggregate"
+      },
+      {
+        "id": "D",
+        "text": "由于队列长度较短，也减少了包在队列中的排队时延"
+      }
+    ],
+    "answer": "A",
+    "explanation": "这一页课件的标题是「拥塞控制至今仍是研究热点」。",
+    "quote": "拥塞控制至今仍是研究热点"
+  },
+  {
+    "page": 5,
+    "stem": "本页「拥塞控制的2个核心要素」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "慢启动只占据TCP很小部分，大部分拥塞控制技术关注拥塞避免与快速恢复"
+      },
+      {
+        "id": "B",
+        "text": "if (no packet losses)"
+      },
+      {
+        "id": "C",
+        "text": "慢启动阶段的主要优化目标：CWND的初始化"
+      },
+      {
+        "id": "D",
+        "text": "BBR的反对者：流氓算法！"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「拥塞控制的2个核心要素」。这一页写有：慢启动只占据TCP很小部分，大部分拥塞控制技术关注拥塞避免与快速恢复。",
+    "quote": "慢启动只占据TCP很小部分，大部分拥塞控制技术关注拥塞避免与快速恢复"
+  },
+  {
+    "page": 6,
+    "stem": "本页课件的标题是下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Conservative Loss Recovery Algorithm Based on Selective Acknowledgmen…"
+      },
+      {
+        "id": "B",
+        "text": "3. Buffer Pressure"
+      },
+      {
+        "id": "C",
+        "text": "inc = Smin;"
+      },
+      {
+        "id": "D",
+        "text": "端系统观察什么：检测拥塞"
+      }
+    ],
+    "answer": "D",
+    "explanation": "这一页课件的标题是「端系统观察什么：检测拥塞」。",
+    "quote": "端系统观察什么：检测拥塞"
+  },
+  {
+    "page": 7,
+    "stem": "本页「端系统改变什么：响应拥塞」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Conservative Loss Recovery Algorithm Based on Selective Acknowledgmen…"
+      },
+      {
+        "id": "B",
+        "text": "增加速率（每次一点点）"
+      },
+      {
+        "id": "C",
+        "text": "Right Edge of nth Block"
+      },
+      {
+        "id": "D",
+        "text": "交换机的不同端口通常共享同一块缓冲区，即使长流和短流通过不同的端口，短流通过的端口也会出现缓冲区不足的问题"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「端系统改变什么：响应拥塞」。这一页写有：增加速率（每次一点点）。",
+    "quote": "增加速率（每次一点点）"
+  },
+  {
+    "page": 8,
+    "stem": "本页「经典TCP: TCP Tahoe & TCP Reno」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "BBR已实现在Linux 4.9中"
+      },
+      {
+        "id": "B",
+        "text": "Tahoe 算法的基本思想"
+      },
+      {
+        "id": "C",
+        "text": "Left Edge of nth Block"
+      },
+      {
+        "id": "D",
+        "text": "... 保持低发送速率将影响"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「经典TCP: TCP Tahoe & TCP Reno」。这一页写有：Tahoe 算法的基本思想。",
+    "quote": "Tahoe 算法的基本思想"
+  },
+  {
+    "page": 9,
+    "stem": "本页「拥塞控制改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aggregator"
+      },
+      {
+        "id": "B",
+        "text": "SACK(选择重传)机制：一次性通知多个丢包"
+      },
+      {
+        "id": "C",
+        "text": "数据中心有大量吞吐敏感的长流，如文件传输、分布式机器学习中神经网络模型参数的传输等"
+      },
+      {
+        "id": "D",
+        "text": "TCP New Reno、SACK"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「拥塞控制改进」。这一页写有：TCP New Reno、SACK。",
+    "quote": "TCP New Reno、SACK"
+  },
+  {
+    "page": 10,
+    "stem": "本页「慢启动阶段」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "CWND = 1 MSS (Tahoe)"
+      },
+      {
+        "id": "B",
+        "text": "交换机的不同端口通常共享同一块缓冲区，即使长流和短流通过不同的端口，短流通过的端口也会出现缓冲区不足的问题"
+      },
+      {
+        "id": "C",
+        "text": "拥塞避免：线性增加"
+      },
+      {
+        "id": "D",
+        "text": "主要运用于无线网络"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「慢启动阶段」。这一页写有：CWND = 1 MSS (Tahoe)。",
+    "quote": "CWND = 1 MSS (Tahoe)"
+  },
+  {
+    "page": 11,
+    "stem": "本页「拥塞控制改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP Vegas、TCP Westwood"
+      },
+      {
+        "id": "B",
+        "text": "不再根据RTT间隔来确定调整窗口的时机，避免了RTT不公平问题"
+      },
+      {
+        "id": "C",
+        "text": "若经过三次发现投递率不再增长，说明已达到BtlBw，瓶颈链路处分组已开始排队"
+      },
+      {
+        "id": "D",
+        "text": "采用标记策略，使得发送端在丢包之前就感知到拥塞"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「拥塞控制改进」。这一页写有：TCP Vegas、TCP Westwood。",
+    "quote": "TCP Vegas、TCP Westwood"
+  },
+  {
+    "page": 12,
+    "stem": "本页「TCP New Reno」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP-CUBIC"
+      },
+      {
+        "id": "B",
+        "text": "如：网络带宽变大"
+      },
+      {
+        "id": "C",
+        "text": "通过ACK和SACK信息，发送方就可以确定接收方具体没有收到的数据就是从ACK到最大SACK信息之间的那些空洞的序号"
+      },
+      {
+        "id": "D",
+        "text": "一旦发现Partial ACK，sender就可以推理出有多个包被丢了"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「TCP New Reno」。这一页写有：一旦发现Partial ACK，sender就可以推理出有多个包被丢了。",
+    "quote": "一旦发现Partial ACK，sender就可以推理出有多个包被丢了"
+  },
+  {
+    "page": 13,
+    "stem": "本页「TCP New Reno例子」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "BBR的反对者：流氓算法！"
+      },
+      {
+        "id": "B",
+        "text": "2016年：V1版本发布"
+      },
+      {
+        "id": "C",
+        "text": "2017年：研究指出BBR对基于丢包的拥塞控制算法存在“霸凌”行为"
+      },
+      {
+        "id": "D",
+        "text": "参考：https://www.rfc-editor.org/rfc/rfc6582 （page 6)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「TCP New Reno例子」。这一页写有：参考：https://www.rfc-editor.org/rfc/rfc6582 （page 6)。",
+    "quote": "参考：https://www.rfc-editor.org/rfc/rfc6582 （page 6)"
+  },
+  {
+    "page": 14,
+    "stem": "本页「Selective Acknowledgments（S…」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "端系统观察什么：检测拥塞"
+      },
+      {
+        "id": "B",
+        "text": "TCP BIC（2004年论文）"
+      },
+      {
+        "id": "C",
+        "text": "SACK(选择重传)机制：一次性通知多个丢包"
+      },
+      {
+        "id": "D",
+        "text": "TCP Vegas（1995年论文）、TCP Westwood（2001年论文）"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「Selective Acknowledgments（SACK）」。这一页写有：SACK(选择重传)机制：一次性通知多个丢包。",
+    "quote": "SACK(选择重传)机制：一次性通知多个丢包"
+  },
+  {
+    "page": 15,
+    "stem": "本页「Selective Acknowledgments（S…」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "线性地减少cwnd"
+      },
+      {
+        "id": "B",
+        "text": "Left Edge表示已收到的不连续块的第一个序号，Right Edge表示已收到的不连续块的最后一个序号+1，即左闭右开区间"
+      },
+      {
+        "id": "C",
+        "text": "TCP BIC（2004年论文）"
+      },
+      {
+        "id": "D",
+        "text": "ECN Mark(1 bit)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「Selective Acknowledgments（SACK）」。这一页写有：Left Edge表示已收到的不连续块的第一个序号，Right Edge表示已收到的不连续块的最后一个序号+1，即左闭右开区间。",
+    "quote": "Left Edge表示已收到的不连续块的第一个序号，Right Edge表示已收到的不连续块的最后一个序号+1，即左闭右开区间"
+  },
+  {
+    "page": 16,
+    "stem": "本页「拥塞控制改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP Vegas、TCP Westwood"
+      },
+      {
+        "id": "B",
+        "text": "Inflight<=BDP"
+      },
+      {
+        "id": "C",
+        "text": "论文：BBR: Congestion-Based Congestion Control，2016"
+      },
+      {
+        "id": "D",
+        "text": "SACK(选择重传)机制：一次性通知多个丢包"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「拥塞控制改进」。这一页写有：TCP Vegas、TCP Westwood。",
+    "quote": "TCP Vegas、TCP Westwood"
+  },
+  {
+    "page": 17,
+    "stem": "本页「经典TCP拥塞控制的性能问题」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP Reno"
+      },
+      {
+        "id": "B",
+        "text": "当数据量持续增加到BDP + BufferSize时，就开始丢包"
+      },
+      {
+        "id": "C",
+        "text": "因此，一旦检测到拥塞不再存在"
+      },
+      {
+        "id": "D",
+        "text": "BIC采取了一种非常简单直接的方法：按照逼近Wmax的路径倒回去，即采用与之对称的方案"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「经典TCP拥塞控制的性能问题」。这一页写有：TCP Reno。",
+    "quote": "TCP Reno"
+  },
+  {
+    "page": 18,
+    "stem": "本页「TCP-BIC: Binary Increase Co…」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "端系统观察什么：检测拥塞"
+      },
+      {
+        "id": "B",
+        "text": "论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Netw…"
+      },
+      {
+        "id": "C",
+        "text": "The NewReno Modification to TCP’s Fast Recovery Algorithm，RFC 6582 (199…"
+      },
+      {
+        "id": "D",
+        "text": "单个BBR流与16个Cubic流共存"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「TCP-BIC: Binary Increase Congestion」。这一页写有：论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Networks， INFOCOM’ 04。",
+    "quote": "论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Networks， INFOCOM’ 04"
+  },
+  {
+    "page": 19,
+    "stem": "本页「二分查找过程」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "由于队列长度较短，也减少了包在队列中的排队时延"
+      },
+      {
+        "id": "B",
+        "text": "RTT10s未更新"
+      },
+      {
+        "id": "C",
+        "text": "如果丢包后将窗口乘性减到了W2后，成功收到重传报文的ACK，那么实际的窗口值应该在W2以上 (Wmin)"
+      },
+      {
+        "id": "D",
+        "text": "Wmin = cwnd;"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「二分查找过程」。这一页写有：如果丢包后将窗口乘性减到了W2后，成功收到重传报文的ACK，那么实际的窗口值应该在W2以上 (Wmin)。",
+    "quote": "如果丢包后将窗口乘性减到了W2后，成功收到重传报文的ACK，那么实际的窗口值应该在W2以上 (Wmin)"
+  },
+  {
+    "page": 20,
+    "stem": "本页「更新上下界：Smax与Smin」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "inc = (Wmin+Wmax)/2 - cwnd;"
+      },
+      {
+        "id": "B",
+        "text": "1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
+      },
+      {
+        "id": "C",
+        "text": "为什么发送data[17]？"
+      },
+      {
+        "id": "D",
+        "text": "如果实际吞吐量与期望吞吐量差别不大甚至更好"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「更新上下界：Smax与Smin」。这一页写有：inc = (Wmin+Wmax)/2 - cwnd;。",
+    "quote": "inc = (Wmin+Wmax)/2 - cwnd;"
+  },
+  {
+    "page": 21,
+    "stem": "本页「当cwnd超过WMAX」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到"
+      },
+      {
+        "id": "B",
+        "text": "目标：认为BDP是最优窗口大小"
+      },
+      {
+        "id": "C",
+        "text": "当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长(甚至超时)"
+      },
+      {
+        "id": "D",
+        "text": "如果RTT增大（发生排队），再减小发送速率，排空前一个RTT多发出来的包"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「当cwnd超过WMAX」。这一页写有：既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到。",
+    "quote": "既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到"
+  },
+  {
+    "page": 22,
+    "stem": "本页「TCP-BIC性能」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aggregate"
+      },
+      {
+        "id": "B",
+        "text": "论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Netw…"
+      },
+      {
+        "id": "C",
+        "text": "DCTCP的实现：只需30行左右的代码改动"
+      },
+      {
+        "id": "D",
+        "text": "当Wmax发生更新时以先慢后快的方式探测Wmax , 保证全过程拥塞窗口尽可能接近Wmax"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「TCP-BIC性能」。这一页写有：当Wmax发生更新时以先慢后快的方式探测Wmax , 保证全过程拥塞窗口尽可能接近Wmax。",
+    "quote": "当Wmax发生更新时以先慢后快的方式探测Wmax , 保证全过程拥塞窗口尽可能接近Wmax"
+  },
+  {
+    "page": 23,
+    "stem": "本页「BIC的不公平性」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "因此，一旦检测到拥塞不再存在"
+      },
+      {
+        "id": "B",
+        "text": "交换机中的队列长度：DCTCP能将队列长度稳定地维持在一个很低的水平"
+      },
+      {
+        "id": "C",
+        "text": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队分组，延迟较高"
+      },
+      {
+        "id": "D",
+        "text": "RTT较短的连接会更快到达满载窗口，占据更多的带宽，产生不公平性问题（RTT-fairness）"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「BIC的不公平性」。这一页写有：RTT较短的连接会更快到达满载窗口，占据更多的带宽，产生不公平性问题（RTT-fairness）。",
+    "quote": "RTT较短的连接会更快到达满载窗口，占据更多的带宽，产生不公平性问题（RTT-fairness）"
+  },
+  {
+    "page": 24,
+    "stem": "本页「拥塞控制改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "吞吐敏感的长流（1MB-50MB）"
+      },
+      {
+        "id": "B",
+        "text": "TCP New Reno、SACK"
+      },
+      {
+        "id": "C",
+        "text": "阴影部分表示信道带宽未被充分利用"
+      },
+      {
+        "id": "D",
+        "text": "端系统观察什么：检测拥塞"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「拥塞控制改进」。这一页写有：TCP New Reno、SACK。",
+    "quote": "TCP New Reno、SACK"
+  },
+  {
+    "page": 25,
+    "stem": "本页「Why CUBIC?」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "交换机中的队列长度：DCTCP能将队列长度稳定地维持在一个很低的水平"
+      },
+      {
+        "id": "B",
+        "text": "三次函数增长分为两个阶段：Steady State Behavior阶段：以凹函数增长逼近最近一次丢包时窗口"
+      },
+      {
+        "id": "C",
+        "text": "原因2：BIC容易导致不公平性"
+      },
+      {
+        "id": "D",
+        "text": "相比于传统TCP，BBR的目标更有优势"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「Why CUBIC?」。这一页写有：原因2：BIC容易导致不公平性。",
+    "quote": "原因2：BIC容易导致不公平性"
+  },
+  {
+    "page": 26,
+    "stem": "本页「TCP CUBIC」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "论文：TCP Westwood: Bandwidth Estimation for Enhanced Transport over Wirel…"
+      },
+      {
+        "id": "B",
+        "text": "目标：认为BDP + BtlneckBufSize是最优窗口大小"
+      },
+      {
+        "id": "C",
+        "text": "由于队列长度较短，也减少了包在队列中的排队时延"
+      },
+      {
+        "id": "D",
+        "text": "Linux 2.6.18之后，取代BIC算法"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「TCP CUBIC」。这一页写有：Linux 2.6.18之后，取代BIC算法。",
+    "quote": "Linux 2.6.18之后，取代BIC算法"
+  },
+  {
+    "page": 27,
+    "stem": "本页「TCP CUBIC」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Max probing阶段：以凸函数增长探测当前满载窗口"
+      },
+      {
+        "id": "B",
+        "text": "参考文献：Experimental evaluation of BBR congestion control, ICNP 2017"
+      },
+      {
+        "id": "C",
+        "text": "TCP New Reno（1995年）"
+      },
+      {
+        "id": "D",
+        "text": "增加速率（每次一点点）"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「TCP CUBIC」。这一页写有：Max probing阶段：以凸函数增长探测当前满载窗口。",
+    "quote": "Max probing阶段：以凸函数增长探测当前满载窗口"
+  },
+  {
+    "page": 28,
+    "stem": "本页「CUBIC算法曲线」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linux在采用CUBIC之前的默认算法"
+      },
+      {
+        "id": "B",
+        "text": "Congestion Control Algorithms"
+      },
+      {
+        "id": "C",
+        "text": "Sender 2"
+      },
+      {
+        "id": "D",
+        "text": "区间的宽度不再依赖于ACK"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「CUBIC算法曲线」。这一页写有：区间的宽度不再依赖于ACK。",
+    "quote": "区间的宽度不再依赖于ACK"
+  },
+  {
+    "page": 29,
+    "stem": "本页「拥塞控制改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "（也是通过Option字段）"
+      },
+      {
+        "id": "B",
+        "text": "TCP New Reno、SACK"
+      },
+      {
+        "id": "C",
+        "text": "在交换机上设置参数K"
+      },
+      {
+        "id": "D",
+        "text": "论文：Data Center TCP (DCTCP)，SIGCOMM 2010"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「拥塞控制改进」。这一页写有：TCP New Reno、SACK。",
+    "quote": "TCP New Reno、SACK"
+  },
+  {
+    "page": 30,
+    "stem": "本页「TCP Vegas」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "A Conservative Loss Recovery Algorithm Based on Selective Acknowledgmen…"
+      },
+      {
+        "id": "B",
+        "text": "核心思想是用RTT的值来影响拥塞窗口，而不是通过丢包"
+      },
+      {
+        "id": "C",
+        "text": "TCP Reno（1986年进入BSD Unix，1990年论文发表）"
+      },
+      {
+        "id": "D",
+        "text": "BBR的反对者：流氓算法！"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「TCP Vegas」。这一页写有：核心思想是用RTT的值来影响拥塞窗口，而不是通过丢包。",
+    "quote": "核心思想是用RTT的值来影响拥塞窗口，而不是通过丢包"
+  },
+  {
+    "page": 31,
+    "stem": "本页「TCP Westwood」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "如：网络带宽变大"
+      },
+      {
+        "id": "B",
+        "text": "核心思想：通过在发送端持续不断的检测ack的到达速率来进行带宽估计"
+      },
+      {
+        "id": "C",
+        "text": "Max probing阶段：以凸函数增长探测当前满载窗口"
+      },
+      {
+        "id": "D",
+        "text": "根据网络拥塞程度精细地减小发送窗口：一旦发现拥塞，发送窗口减至原窗口的（1-α/2），α 反映了拥塞程度"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「TCP Westwood」。这一页写有：核心思想：通过在发送端持续不断的检测ack的到达速率来进行带宽估计。",
+    "quote": "核心思想：通过在发送端持续不断的检测ack的到达速率来进行带宽估计"
+  },
+  {
+    "page": 32,
+    "stem": "本页「拥塞控制改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP New Reno、SACK"
+      },
+      {
+        "id": "B",
+        "text": "DCTCP维持了较低的队列长度，可以留出较大的缓冲区给突发流量"
+      },
+      {
+        "id": "C",
+        "text": "（事实上此时已经多发了数据）"
+      },
+      {
+        "id": "D",
+        "text": "2017年：研究指出BBR对基于丢包的拥塞控制算法存在“霸凌”行为"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「拥塞控制改进」。这一页写有：TCP New Reno、SACK。",
+    "quote": "TCP New Reno、SACK"
+  },
+  {
+    "page": 33,
+    "stem": "本页「拥塞与瓶颈链路带宽」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长(甚至超时)"
+      },
+      {
+        "id": "B",
+        "text": "Sender 2"
+      },
+      {
+        "id": "C",
+        "text": "TCP CUBIC（2006年进入Linux 2.6.19，2008年论文发表）"
+      },
+      {
+        "id": "D",
+        "text": "CWND = 1 MSS (Tahoe)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「拥塞与瓶颈链路带宽」。这一页写有：当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长(甚至超时)。",
+    "quote": "当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长(甚至超时)"
+  },
+  {
+    "page": 34,
+    "stem": "本页「BBR: Bottleneck Bandwidth a…」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "目标：认为BDP是最优窗口大小"
+      },
+      {
+        "id": "B",
+        "text": "因此，可以发送data[17]，但不能发data[18]"
+      },
+      {
+        "id": "C",
+        "text": "ECN Mark(1 bit)"
+      },
+      {
+        "id": "D",
+        "text": "Congestion Control Algorithms"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「BBR: Bottleneck Bandwidth and Round-trip propagation time」。这一页写有：目标：认为BDP是最优窗口大小。",
+    "quote": "目标：认为BDP是最优窗口大小"
+  },
+  {
+    "page": 35,
+    "stem": "本页「BBR: Bottleneck Bandwidth a…」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP-CUBIC"
+      },
+      {
+        "id": "B",
+        "text": "2. Queue Buildup"
+      },
+      {
+        "id": "C",
+        "text": "论文：BBR: Congestion-Based Congestion Control，2016"
+      },
+      {
+        "id": "D",
+        "text": "阴影部分表示信道带宽未被充分利用"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「BBR: Bottleneck Bandwidth and Round-trip propagation time」。这一页写有：论文：BBR: Congestion-Based Congestion Control，2016。",
+    "quote": "论文：BBR: Congestion-Based Congestion Control，2016"
+  },
+  {
+    "page": 36,
+    "stem": "本页「Max BW和min RTT不能同时被测得」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Worker 3"
+      },
+      {
+        "id": "B",
+        "text": "要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小"
+      },
+      {
+        "id": "C",
+        "text": "后面6个RTT使用更新后的估计带宽发送"
+      },
+      {
+        "id": "D",
+        "text": "Right Edge of 1st Block"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「Max BW和min RTT不能同时被测得」。这一页写有：要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小。",
+    "quote": "要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小"
+  },
+  {
+    "page": 37,
+    "stem": "本页「解决方案：BDP点的近似检测」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inflight<=BDP"
+      },
+      {
+        "id": "B",
+        "text": "TCP NewReno:重传data[1]前，已发数据data[0]-data[12]"
+      },
+      {
+        "id": "C",
+        "text": "如果实际吞吐量比我们的期望吞吐量要小很多"
+      },
+      {
+        "id": "D",
+        "text": "用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「解决方案：BDP点的近似检测」。这一页写有：用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP。",
+    "quote": "用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP"
+  },
+  {
+    "page": 38,
+    "stem": "本页「BDP检测：启动阶段（START_UP）」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Receiver"
+      },
+      {
+        "id": "B",
+        "text": "（事实上此时已经多发了数据）"
+      },
+      {
+        "id": "C",
+        "text": "但是，如果网络条件发生改变"
+      },
+      {
+        "id": "D",
+        "text": "Worker 2"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「BDP检测：启动阶段（START_UP）」。这一页写有：（事实上此时已经多发了数据）。",
+    "quote": "（事实上此时已经多发了数据）"
+  },
+  {
+    "page": 39,
+    "stem": "本页「BDP检测：排空阶段（DRAIN）」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "测得的RTprop作为基准，在瓶颈带宽探测阶段判断是否发生排队"
+      },
+      {
+        "id": "B",
+        "text": "指数降低发送速率（相当于是startup的逆过程），将多占的数据慢慢排空"
+      },
+      {
+        "id": "C",
+        "text": "SACK选项格式"
+      },
+      {
+        "id": "D",
+        "text": "RTT较短的连接会更快到达满载窗口，占据更多的带宽，产生不公平性问题（RTT-fairness）"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「BDP检测：排空阶段（DRAIN）」。这一页写有：指数降低发送速率（相当于是startup的逆过程），将多占的数据慢慢排空。",
+    "quote": "指数降低发送速率（相当于是startup的逆过程），将多占的数据慢慢排空"
+  },
+  {
+    "page": 40,
+    "stem": "本页「BDP检测：瓶颈带宽探测（PROBE_BW）」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽"
+      },
+      {
+        "id": "B",
+        "text": "主要运用于无线网络"
+      },
+      {
+        "id": "C",
+        "text": "Sender 1"
+      },
+      {
+        "id": "D",
+        "text": "BBR的反对者：流氓算法！"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「BDP检测：瓶颈带宽探测（PROBE_BW）」。这一页写有：进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽。",
+    "quote": "进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽"
+  },
+  {
+    "page": 41,
+    "stem": "本页「BDP检测：时延探测（PROBE_RTT）」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linux 2.6.18之后，取代BIC算法"
+      },
+      {
+        "id": "B",
+        "text": "在这段占200ms(全过程2%的时间内)，cwnd固定为4个包"
+      },
+      {
+        "id": "C",
+        "text": "Smax: Max Increment"
+      },
+      {
+        "id": "D",
+        "text": "if (inc > Smax)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「BDP检测：时延探测（PROBE_RTT）」。这一页写有：在这段占200ms(全过程2%的时间内)，cwnd固定为4个包。",
+    "quote": "在这段占200ms(全过程2%的时间内)，cwnd固定为4个包"
+  },
+  {
+    "page": 42,
+    "stem": "本页「BBR状态机」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "获知当前BDP，将cwnd往BDP调整"
+      },
+      {
+        "id": "B",
+        "text": "3个重复ACK：快速恢复"
+      },
+      {
+        "id": "C",
+        "text": "Right Edge of nth Block"
+      },
+      {
+        "id": "D",
+        "text": "带宽连续三次增长不超过25%"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「BBR状态机」。这一页写有：带宽连续三次增长不超过25%。",
+    "quote": "带宽连续三次增长不超过25%"
+  },
+  {
+    "page": 43,
+    "stem": "本页「演进与争议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACK驱动的查找：每经过一个RTT，若无丢包发生，便将窗口设置到Wmax和Wmin的中点，一直持续到接近Wmax"
+      },
+      {
+        "id": "B",
+        "text": "An Argument for Increasing TCP’s Initial Congestion Window, SIGCOMM CCR…"
+      },
+      {
+        "id": "C",
+        "text": "Left Edge of 1st Block"
+      },
+      {
+        "id": "D",
+        "text": "Model-Based Insights on the Performance, Fairness, and Stability of BBR…"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「演进与争议」。这一页写有：Model-Based Insights on the Performance, Fairness, and Stability of BBR, IMC 2022。",
+    "quote": "Model-Based Insights on the Performance, Fairness, and Stability of BBR, IMC 2022"
+  },
+  {
+    "page": 44,
+    "stem": "本页「演进与争议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "原因：遇到拥塞时，loss-based拥塞控制时选择退让，但BBR尽量攫取空出来的带宽"
+      },
+      {
+        "id": "B",
+        "text": "BBR已实现在Linux 4.9中"
+      },
+      {
+        "id": "C",
+        "text": "TCP Vegas（1995年论文）、TCP Westwood（2001年论文）"
+      },
+      {
+        "id": "D",
+        "text": "3个重复ACK：快速恢复"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「演进与争议」。这一页写有：原因：遇到拥塞时，loss-based拥塞控制时选择退让，但BBR尽量攫取空出来的带宽。",
+    "quote": "原因：遇到拥塞时，loss-based拥塞控制时选择退让，但BBR尽量攫取空出来的带宽"
+  },
+  {
+    "page": 45,
+    "stem": "本页「拥塞控制改进」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "想要同时做到这三点，传输层协议需要将缓冲区队列长度维持在一个较低的水平"
+      },
+      {
+        "id": "B",
+        "text": "TCP CUBIC"
+      },
+      {
+        "id": "C",
+        "text": "通过ACK和SACK信息，发送方就可以确定接收方具体没有收到的数据就是从ACK到最大SACK信息之间的那些空洞的序号"
+      },
+      {
+        "id": "D",
+        "text": "Right Edge of nth Block"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「拥塞控制改进」。这一页写有：TCP CUBIC。",
+    "quote": "TCP CUBIC"
+  },
+  {
+    "page": 46,
+    "stem": "本页「DCTCP：面向数据中心的TCP」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "if (no packet losses)"
+      },
+      {
+        "id": "B",
+        "text": "Linux 2.6.18之后，取代BIC算法"
+      },
+      {
+        "id": "C",
+        "text": "RFC 8257"
+      },
+      {
+        "id": "D",
+        "text": "在广域网中，性能比传统TCP明显提升"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「DCTCP：面向数据中心的TCP」。这一页写有：RFC 8257。",
+    "quote": "RFC 8257"
+  },
+  {
+    "page": 47,
+    "stem": "本页「数据中心的流量特点」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linux 2.6.18之后，取代BIC算法"
+      },
+      {
+        "id": "B",
+        "text": "RTprop：”发送端-接收端”整个路径往返时间"
+      },
+      {
+        "id": "C",
+        "text": "此外，还存在大量突发流量"
+      },
+      {
+        "id": "D",
+        "text": "C越大，探测到最大窗口的时间越短"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「数据中心的流量特点」。这一页写有：此外，还存在大量突发流量。",
+    "quote": "此外，还存在大量突发流量"
+  },
+  {
+    "page": 48,
+    "stem": "本页「数据中心的性能问题」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "由于缓冲区满，最后一个包被丢弃，需要重传"
+      },
+      {
+        "id": "B",
+        "text": "如果实际吞吐量比我们的期望吞吐量要小很多"
+      },
+      {
+        "id": "C",
+        "text": "数据中心内部有一类经典的通信模式-Partition/Aggregate"
+      },
+      {
+        "id": "D",
+        "text": "进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「数据中心的性能问题」。这一页写有：由于缓冲区满，最后一个包被丢弃，需要重传。",
+    "quote": "由于缓冲区满，最后一个包被丢弃，需要重传"
+  },
+  {
+    "page": 49,
+    "stem": "本页「数据中心的性能问题」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sender 2"
+      },
+      {
+        "id": "B",
+        "text": "当没有出现丢包时，慢慢地增加窗口大小，逐渐逼近吞吐量的上界"
+      },
+      {
+        "id": "C",
+        "text": "2019年：V2版本发布，声称解决“霸凌”现象"
+      },
+      {
+        "id": "D",
+        "text": "论文：CUBIC: A New TCP-friendly High-speed TCP Variant，SIGOPS 08"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「数据中心的性能问题」。这一页写有：Sender 2。",
+    "quote": "Sender 2"
+  },
+  {
+    "page": 50,
+    "stem": "本页「数据中心需要什么样的传输层协议」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "当sender收到了3个重复ACK，进入快速恢复模式，重传最古老的未确认包"
+      },
+      {
+        "id": "B",
+        "text": "RTT较短的连接会更快到达满载窗口，占据更多的带宽，产生不公平性问题（RTT-fairness）"
+      },
+      {
+        "id": "C",
+        "text": "数据中心有大量时延敏感的短流，如网页搜索等"
+      },
+      {
+        "id": "D",
+        "text": "每个RTT更新一次发送窗口"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「数据中心需要什么样的传输层协议」。这一页写有：数据中心有大量时延敏感的短流，如网页搜索等。",
+    "quote": "数据中心有大量时延敏感的短流，如网页搜索等"
+  },
+  {
+    "page": 51,
+    "stem": "本页「DCTCP核心思想」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "拥塞窗口成为距上次丢包的时间t 的函数"
+      },
+      {
+        "id": "B",
+        "text": "拥塞程度的衡量：ECN标记（explicit congestion notification）"
+      },
+      {
+        "id": "C",
+        "text": "Left Edge of 1st Block"
+      },
+      {
+        "id": "D",
+        "text": "核心原因：大量探测报文过度消耗网络设备缓冲区"
+      }
+    ],
+    "answer": "B",
+    "explanation": "本页标题为「DCTCP核心思想」。这一页写有：拥塞程度的衡量：ECN标记（explicit congestion notification）。",
+    "quote": "拥塞程度的衡量：ECN标记（explicit congestion notification）"
+  },
+  {
+    "page": 52,
+    "stem": "本页「DCTCP：发送端、接收端、交换机协作」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "每个RTT更新一次发送窗口"
+      },
+      {
+        "id": "B",
+        "text": "进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽"
+      },
+      {
+        "id": "C",
+        "text": "inc = Smin;"
+      },
+      {
+        "id": "D",
+        "text": "RTT10s未更新"
+      }
+    ],
+    "answer": "A",
+    "explanation": "本页标题为「DCTCP：发送端、接收端、交换机协作」。这一页写有：每个RTT更新一次发送窗口。",
+    "quote": "每个RTT更新一次发送窗口"
+  },
+  {
+    "page": 53,
+    "stem": "本页「DCTCP和TCP的比较」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACK驱动的查找：每经过一个RTT，若无丢包发生，便将窗口设置到Wmax和Wmin的中点，一直持续到接近Wmax"
+      },
+      {
+        "id": "B",
+        "text": "要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小"
+      },
+      {
+        "id": "C",
+        "text": "因此，DCTCP更适用于现代数据中心"
+      },
+      {
+        "id": "D",
+        "text": "核心思想是用RTT的值来影响拥塞窗口，而不是通过丢包"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「DCTCP和TCP的比较」。这一页写有：因此，DCTCP更适用于现代数据中心。",
+    "quote": "因此，DCTCP更适用于现代数据中心"
+  },
+  {
+    "page": 54,
+    "stem": "本页「为什么DCTCP能取得良好性能」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "增加速率（每次一点点）"
+      },
+      {
+        "id": "B",
+        "text": "用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP"
+      },
+      {
+        "id": "C",
+        "text": "但是，如果网络条件发生改变"
+      },
+      {
+        "id": "D",
+        "text": "采用标记策略，使得发送端在丢包之前就感知到拥塞"
+      }
+    ],
+    "answer": "D",
+    "explanation": "本页标题为「为什么DCTCP能取得良好性能」。这一页写有：采用标记策略，使得发送端在丢包之前就感知到拥塞。",
+    "quote": "采用标记策略，使得发送端在丢包之前就感知到拥塞"
+  },
+  {
+    "page": 55,
+    "stem": "本页「总结」写明了下列哪一项？",
+    "options": [
+      {
+        "id": "A",
+        "text": "inc = Smax;"
+      },
+      {
+        "id": "B",
+        "text": "长流和短流同时通过交换机的同一个端口时，由于长流占用较多的缓冲区空间，导致短流延迟增大，甚至丢包"
+      },
+      {
+        "id": "C",
+        "text": "TCP Vegas（1995年论文）、TCP Westwood（2001年论文）"
+      },
+      {
+        "id": "D",
+        "text": "指数降低发送速率（相当于是startup的逆过程），将多占的数据慢慢排空"
+      }
+    ],
+    "answer": "C",
+    "explanation": "本页标题为「总结」。这一页写有：TCP Vegas（1995年论文）、TCP Westwood（2001年论文）。",
+    "quote": "TCP Vegas（1995年论文）、TCP Westwood（2001年论文）"
+  }
+]
