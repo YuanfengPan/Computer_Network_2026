@@ -1,561 +1,69 @@
 [
   {
     "page": 1,
-    "stem": "本页「计算机网络-2026年秋」写明了下列哪一项？",
+    "stem": "关于本讲封面「计算机网络-2026年秋」，下列哪些信息与这一页画面一致？",
     "options": [
       {
         "id": "A",
-        "text": "南美洲岛国安圭拉的国家顶级域名增长"
+        "text": "本页标题是「期末考试成绩分布」"
       },
       {
         "id": "B",
-        "text": "huangqun@pku.edu.cn"
+        "text": "页面写出教师姓名黄群"
       },
       {
         "id": "C",
-        "text": "EXPN <SP> <string> <CRLF>"
+        "text": "本页标题是「计算机网络-2026年秋」"
       },
       {
         "id": "D",
-        "text": "每一个Internet服务提供者ISP(Internet Service Provider), 都至少有一个本地DNS服务器（又称递归服务器）…"
+        "text": "页面给出联系邮箱 huangqun@pku.edu.cn"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「计算机网络-2026年秋」。这一页写有：huangqun@pku.edu.cn。",
-    "quote": "huangqun@pku.edu.cn"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是讲次封面，标题为「计算机网络-2026年秋」。页面同时给出教师姓名或联系邮箱。",
+    "quote": "授课教师：黄群"
   },
   {
     "page": 2,
-    "stem": "本页「域名系统DNS」写明了下列哪一项？",
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
     "options": [
       {
         "id": "A",
-        "text": "几乎所有DNS流量都是基于UDP明文传输的"
+        "text": "域名系统服务"
       },
       {
         "id": "B",
-        "text": "域名解析与DNS协议"
+        "text": "域名服务器"
       },
       {
         "id": "C",
-        "text": "本地DNS服务器向更上层域名服务器可以采用递归查询，但一般优先采用迭代查询"
+        "text": "编译器寄存器分配"
       },
       {
         "id": "D",
-        "text": "资源数据（RDATA）"
+        "text": "域名系统DNS"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「域名系统DNS」。这一页写有：域名解析与DNS协议。",
-    "quote": "域名解析与DNS协议"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "域名系统DNS"
   },
   {
     "page": 3,
-    "stem": "本页「域名系统概述」写明了下列哪一项？",
+    "stem": "关于「域名系统概述」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
         "text": "DNS提供的是与网络层有关的功能，但以应用层技术的方式实现"
-      },
-      {
-        "id": "B",
-        "text": "当值为1(FormErr)时，表示报文格式错误，服务器不能理解请求的报文"
-      },
-      {
-        "id": "C",
-        "text": "POP3最小命令集"
-      },
-      {
-        "id": "D",
-        "text": ".gov.cn 政府"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「域名系统概述」。这一页写有：DNS提供的是与网络层有关的功能，但以应用层技术的方式实现。",
-    "quote": "DNS提供的是与网络层有关的功能，但以应用层技术的方式实现"
-  },
-  {
-    "page": 4,
-    "stem": "本页「一台主机可能有多个名字（别名），以便于记忆」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "一个域名对应多个IP"
-      },
-      {
-        "id": "B",
-        "text": "传输代理（邮件服务器）"
-      },
-      {
-        "id": "C",
-        "text": "也可以基于IP地址查询域名"
-      },
-      {
-        "id": "D",
-        "text": "管辖区的不同划分方法"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「一台主机可能有多个名字（别名），以便于记忆」。这一页写有：一个域名对应多个IP。",
-    "quote": "一个域名对应多个IP"
-  },
-  {
-    "page": 5,
-    "stem": "本页「历史」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "POP3 vs IMAPv4"
-      },
-      {
-        "id": "B",
-        "text": "典型域名：二级域名"
-      },
-      {
-        "id": "C",
-        "text": "hosts.txt文件的使用在当时表现不错"
-      },
-      {
-        "id": "D",
-        "text": "在DNSSEC的使用中"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「历史」。这一页写有：hosts.txt文件的使用在当时表现不错。",
-    "quote": "hosts.txt文件的使用在当时表现不错"
-  },
-  {
-    "page": 6,
-    "stem": "本页「中心化的DNS不可行」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "POP3最小命令集"
-      },
-      {
-        "id": "B",
-        "text": "读操作远大于写操作"
-      },
-      {
-        "id": "C",
-        "text": "当某一应用进程需要进行域名解析时，该应用进程将域名放在DNS请求报文发给本地DNS服务器"
-      },
-      {
-        "id": "D",
-        "text": "d. U Maryland College Park, MD"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「中心化的DNS不可行」。这一页写有：读操作远大于写操作。",
-    "quote": "读操作远大于写操作"
-  },
-  {
-    "page": 7,
-    "stem": "本页「逻辑结构：一个分布式数据库系统」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "数十亿条域名映射记录:尽管每条都很简单"
-      },
-      {
-        "id": "B",
-        "text": "典型域名：顶级域名"
-      },
-      {
-        "id": "C",
-        "text": "该树状结构又称域树(domain tree)"
-      },
-      {
-        "id": "D",
-        "text": "Internet的DNS：层次化、分布式数据库"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「逻辑结构：一个分布式数据库系统」。这一页写有：Internet的DNS：层次化、分布式数据库。",
-    "quote": "Internet的DNS：层次化、分布式数据库"
-  },
-  {
-    "page": 8,
-    "stem": "本页「Internet的域名结构」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "截至2020年，已注册有1200多个通用顶级域名"
-      },
-      {
-        "id": "B",
-        "text": "域名的结构由若干个分量组成，各分量之间用小数点(.)隔开，总长不超过255个字符"
-      },
-      {
-        "id": "C",
-        "text": "域名：DNS请求的域名"
-      },
-      {
-        "id": "D",
-        "text": "hosts.txt文件的使用在当时表现不错"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「Internet的域名结构」。这一页写有：域名的结构由若干个分量组成，各分量之间用小数点(.)隔开，总长不超过255个字符。",
-    "quote": "域名的结构由若干个分量组成，各分量之间用小数点(.)隔开，总长不超过255个字符"
-  },
-  {
-    "page": 9,
-    "stem": "本页「域名空间：层次结构」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3454、RFC3490、RFC3491、RFC3492)"
-      },
-      {
-        "id": "B",
-        "text": "Z：保留字段，在所有的请求和响应报文中，它的值必须为0"
-      },
-      {
-        "id": "C",
-        "text": "tsinghua"
-      },
-      {
-        "id": "D",
-        "text": "相关协议：SMTP、POP3、IMAP"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「域名空间：层次结构」。这一页写有：tsinghua。",
-    "quote": "tsinghua"
-  },
-  {
-    "page": 10,
-    "stem": "本页「典型域名：顶级域名」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "请求者后续发起新的查询"
-      },
-      {
-        "id": "B",
-        "text": "专用于Internet基础设施目的"
-      },
-      {
-        "id": "C",
-        "text": "用户代理（邮件客户端）"
-      },
-      {
-        "id": "D",
-        "text": "e. NASA Mt View, CA"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「典型域名：顶级域名」。这一页写有：专用于Internet基础设施目的。",
-    "quote": "专用于Internet基础设施目的"
-  },
-  {
-    "page": 11,
-    "stem": "本页「典型域名：顶级域名」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "j. Verisign, Dulles VA (69 other sites )"
-      },
-      {
-        "id": "B",
-        "text": "最简单的部署层次是只有一层本地域名字服务器，即三级域名字服务器"
-      },
-      {
-        "id": "C",
-        "text": "为保持高速缓存中的内容正确，域名服务器应为每项内容设置计时器并处理超时项目"
-      },
-      {
-        "id": "D",
-        "text": "也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3454、RFC3490、RFC3491、RFC3492)"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「典型域名：顶级域名」。这一页写有：也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3454、RFC3490、RFC3491、RFC3492)。",
-    "quote": "也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3454、RFC3490、RFC3491、RFC3492)"
-  },
-  {
-    "page": 12,
-    "stem": "本页「小国致富神话：特殊的国家顶级域名」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "cs.vu.nl. 7200 IN MX 10 mx2.surfmailfilter.nl."
-      },
-      {
-        "id": "B",
-        "text": "Webmail（HTTP）：基于Web的电子邮件"
-      },
-      {
-        "id": "C",
-        "text": "C: HELO crepes.fr"
-      },
-      {
-        "id": "D",
-        "text": "典型域名：顶级域名"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「小国致富神话：特殊的国家顶级域名」。这一页写有：典型域名：顶级域名。",
-    "quote": "典型域名：顶级域名"
-  },
-  {
-    "page": 13,
-    "stem": "本页「类别域名7个」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "C: HELO crepes.fr"
-      },
-      {
-        "id": "B",
-        "text": ".edu.cn 教育"
-      },
-      {
-        "id": "C",
-        "text": "例：由HTML和音频多个部分组成的邮件"
-      },
-      {
-        "id": "D",
-        "text": ".museum 用于博物馆"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「类别域名7个」。这一页写有：.edu.cn 教育。",
-    "quote": ".edu.cn 教育"
-  },
-  {
-    "page": 14,
-    "stem": "本页「域名的管理」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "各分量分别代表不同级别的域名 (≤63字符)"
-      },
-      {
-        "id": "B",
-        "text": "注意，同步需要一定的时间才能完成"
-      },
-      {
-        "id": "C",
-        "text": ".pro 用于有资质的专业人员及其实体，例如会计、律师和医师等自由职业者"
-      },
-      {
-        "id": "D",
-        "text": ".edu.cn下三级域名注册由CERNET负责"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「域名的管理」。这一页写有：.edu.cn下三级域名注册由CERNET负责。",
-    "quote": ".edu.cn下三级域名注册由CERNET负责"
-  },
-  {
-    "page": 15,
-    "stem": "本页「域名系统DNS」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "查询：y.abc.com 的 IP 地址"
-      },
-      {
-        "id": "B",
-        "text": "某些SMTP扩展功能"
-      },
-      {
-        "id": "C",
-        "text": "(a) 区 = 域"
-      },
-      {
-        "id": "D",
-        "text": "域名解析与DNS协议"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「域名系统DNS」。这一页写有：域名解析与DNS协议。",
-    "quote": "域名解析与DNS协议"
-  },
-  {
-    "page": 16,
-    "stem": "本页「域名服务器」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "域名解析过程对用户透明"
-      },
-      {
-        "id": "B",
-        "text": "资源记录部分只有在DNS响应报文中才出现"
-      },
-      {
-        "id": "C",
-        "text": "邮件输出队列：存储等待发送的邮件"
-      },
-      {
-        "id": "D",
-        "text": "而 SMTP 是一个推协议，需要推送目标在线"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「域名服务器」。这一页写有：域名解析过程对用户透明。",
-    "quote": "域名解析过程对用户透明"
-  },
-  {
-    "page": 17,
-    "stem": "本页「名字服务器层次结构」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "当值为5(Refused)时，表示拒绝应答，一般是服务器由于设置的策略拒绝给出应答，如服务器不希望对某些请求者给出应答"
-      },
-      {
-        "id": "B",
-        "text": "实际部署中，解析请求路径上的递归服务器/本地域名服务器可能有多层"
-      },
-      {
-        "id": "C",
-        "text": "附加资源记录数：额外的记录数目（如：权威名字服务器对应IP地址的数目）"
-      },
-      {
-        "id": "D",
-        "text": "通常所说的DNS层次结构，只包含前3层"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「名字服务器层次结构」。这一页写有：通常所说的DNS层次结构，只包含前3层。",
-    "quote": "通常所说的DNS层次结构，只包含前3层"
-  },
-  {
-    "page": 18,
-    "stem": "本页「根服务器」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "每个根服务器都知道所有的顶级域名服务器(TLD name servers)的域名及其IP地址"
-      },
-      {
-        "id": "B",
-        "text": "域名服务器用自己的私有密钥对资源记录(Resource Record, RR)进行签名"
-      },
-      {
-        "id": "C",
-        "text": "为什么不能使用SMTP获取邮件？"
-      },
-      {
-        "id": "D",
-        "text": "域名到IP地址的绑定可能发生变化（但并不会经常改变）"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「根服务器」。这一页写有：每个根服务器都知道所有的顶级域名服务器(TLD name servers)的域名及其IP地址。",
-    "quote": "每个根服务器都知道所有的顶级域名服务器(TLD name servers)的域名及其IP地址"
-  },
-  {
-    "page": 19,
-    "stem": "本页「根服务器」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "每个根服务器都知道所有的顶级域名服务器(TLD name servers)的域名及其IP地址"
-      },
-      {
-        "id": "B",
-        "text": "将邮件从发件人中继给收件人"
-      },
-      {
-        "id": "C",
-        "text": "l. ICANN Los Angeles, CA"
-      },
-      {
-        "id": "D",
-        "text": "行政区域名34个：省、直辖市、自治区、特区等行政区域名，每个行政区域名为两个字母，例如北京bj、河北he等"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「根服务器」。这一页写有：l. ICANN Los Angeles, CA。",
-    "quote": "l. ICANN Los Angeles, CA"
-  },
-  {
-    "page": 20,
-    "stem": "本页课件的标题是下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "根服务器"
-      },
-      {
-        "id": "B",
-        "text": "回答资源记录数（Answer RRs）"
-      },
-      {
-        "id": "C",
-        "text": "无类别域名：例如 www.baidu.cn、www.tianya.cn等"
-      },
-      {
-        "id": "D",
-        "text": "邮件格式类似HTML，定义如何描述邮件"
-      }
-    ],
-    "answer": "A",
-    "explanation": "这一页课件的标题是「根服务器」。",
-    "quote": "根服务器"
-  },
-  {
-    "page": 21,
-    "stem": "本页「顶级域名服务器」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "生存时间（TTL）"
-      },
-      {
-        "id": "B",
-        "text": "报文类型分为查询请求(query)和查询响应(reply)两类，请求和响应的报文结构基本相同"
-      },
-      {
-        "id": "C",
-        "text": "名字服务器的管辖范围以“区”为单位，而不是以“域”为单位"
-      },
-      {
-        "id": "D",
-        "text": "可能是最后的结果，也可能是下一步应当找的二级域名字服务器的 IP 地址"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「顶级域名服务器」。这一页写有：可能是最后的结果，也可能是下一步应当找的二级域名字服务器的 IP 地址。",
-    "quote": "可能是最后的结果，也可能是下一步应当找的二级域名字服务器的 IP 地址"
-  },
-  {
-    "page": 22,
-    "stem": "本页「二级域（权威）名字服务器」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "域名解析与DNS协议"
-      },
-      {
-        "id": "B",
-        "text": "邮件传输采用的协议是SMTP，逻辑上：SMTP利用TCP可靠地从客户向服务器传递邮件，使用端口25"
-      },
-      {
-        "id": "C",
-        "text": "LIST [msg]"
-      },
-      {
-        "id": "D",
-        "text": "名字服务器的管辖范围以“区”为单位，而不是以“域”为单位"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「二级域（权威）名字服务器」。这一页写有：名字服务器的管辖范围以“区”为单位，而不是以“域”为单位。",
-    "quote": "名字服务器的管辖范围以“区”为单位，而不是以“域”为单位"
-  },
-  {
-    "page": 23,
-    "stem": "本页「二级域名字服务器」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "区y.abc.com"
       },
       {
         "id": "B",
@@ -563,1053 +71,315 @@
       },
       {
         "id": "C",
-        "text": "1. DNS的用户隐私容易被泄漏"
+        "text": "IP地址：定长整数（IPv4 32位，IPv6 128位）"
       },
       {
         "id": "D",
-        "text": "主机一般也缓存域名有关信息"
+        "text": "IP地址：定长整数（IPv7 32位，IPv6 128位）"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「二级域名字服务器」。这一页写有：区y.abc.com。",
-    "quote": "区y.abc.com"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「域名系统概述」。与页面一致的内容包括：域名系统（DNS，Domain Name System）是互联网重要的基础设施；IP地址：定长整数（IPv4 32位，IPv6 128位）。",
+    "quote": "域名系统（DNS，Domain Name System）是互联网重要的基础设施"
   },
   {
-    "page": 24,
-    "stem": "本页「本地DNS服务器」写明了下列哪一项？",
+    "page": 4,
+    "stem": "关于「域名系统概述」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "已设置了1000多台镜像根服务器"
+        "text": "DNS起了延迟优化与负载均衡的作用"
       },
       {
         "id": "B",
-        "text": "实际部署中，解析请求路径上的递归服务器/本地域名服务器可能有多层"
+        "text": "一台主机可能有多个名字（别名），以便于记忆"
       },
       {
         "id": "C",
-        "text": "（又称权威域名服务器）"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "D",
-        "text": "当值为0(NoError)时，表示没有错误"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「本地DNS服务器」。这一页写有：实际部署中，解析请求路径上的递归服务器/本地域名服务器可能有多层。",
-    "quote": "实际部署中，解析请求路径上的递归服务器/本地域名服务器可能有多层"
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「域名系统概述」。与页面一致的内容包括：一台主机可能有多个名字（别名），以便于记忆；DNS起了延迟优化与负载均衡的作用。",
+    "quote": "一台主机可能有多个名字（别名），以便于记忆"
   },
   {
-    "page": 25,
-    "stem": "本页「域名系统DNS」写明了下列哪一项？",
+    "page": 5,
+    "stem": "关于「历史」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "域名解析与DNS协议"
+        "text": "hosts.txt文件列出了所有计算机名称和它们的IP地址"
       },
       {
         "id": "B",
-        "text": "当收到请求的域名服务器不知道被查询域名的IP地址时，把自己知道的下一跳地址告诉查询者，由请求者自己继续向该域名服务器查询"
+        "text": "1984年发布了DNS的RFC文档（RFC1034、RFC1035）"
       },
       {
         "id": "C",
-        "text": "MIME(Multipurpose Internet Mail Extensions)—多用途Internet邮件扩展"
+        "text": "所有主机在晚上从指定站点上获取hosts.txt文件"
       },
       {
         "id": "D",
-        "text": "基础设施域.arpa (Address and Routing Parameter Area)"
+        "text": "1987年发布了DNS的RFC文档（RFC1034、RFC1035）"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「域名系统DNS」。这一页写有：域名解析与DNS协议。",
-    "quote": "域名解析与DNS协议"
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「历史」。与页面一致的内容包括：1987年发布了DNS的RFC文档（RFC1034、RFC1035）；hosts.txt文件列出了所有计算机名称和它们的IP地址。",
+    "quote": "1987年发布了DNS的RFC文档（RFC1034、RFC1035）"
   },
   {
-    "page": 26,
-    "stem": "本页「域名解析过程: 概述」写明了下列哪一项？",
+    "page": 6,
+    "stem": "关于「中心化的DNS不可行」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "主机向本地DNS服务器的查询一般采用递归查询"
+        "text": "Akamai: 每天5.2万亿DNS查询"
       },
       {
         "id": "B",
-        "text": "名字服务器的管辖范围以“区”为单位，而不是以“域”为单位"
+        "text": "Akamai: 每天2.2万亿DNS查询"
       },
       {
         "id": "C",
-        "text": "首部（header）必须含有一个From:首部行和一个To:首部行，还可以包含 Subject: 等其他可选的首部行"
+        "text": "Comcast: 每天6000亿DNS查询"
       },
       {
         "id": "D",
-        "text": "多个域名映射到同一IP"
+        "text": "Comcast: 每天5997亿DNS查询"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「域名解析过程: 概述」。这一页写有：主机向本地DNS服务器的查询一般采用递归查询。",
-    "quote": "主机向本地DNS服务器的查询一般采用递归查询"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「中心化的DNS不可行」。与页面一致的内容包括：Comcast: 每天6000亿DNS查询；Akamai: 每天2.2万亿DNS查询。",
+    "quote": "Comcast: 每天6000亿DNS查询"
   },
   {
-    "page": 27,
-    "stem": "本页「递归查询」写明了下列哪一项？",
+    "page": 7,
+    "stem": "关于「Internet的DNS：层次化、分布式数据库」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "迭代查询，返回RA=0"
+        "text": "也叫名字服务器(Name Server)"
       },
       {
         "id": "B",
-        "text": "Webmail（HTTP）：基于Web的电子邮件"
+        "text": "物理结构：由若干个域名服务器(Domain Name Server)完成查询"
       },
       {
         "id": "C",
-        "text": "保存用户收到的邮件"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "D",
-        "text": "一般在本地服务器内部采用"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「递归查询」。这一页写有：一般在本地服务器内部采用。",
-    "quote": "一般在本地服务器内部采用"
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「Internet的DNS：层次化、分布式数据库」。与页面一致的内容包括：物理结构：由若干个域名服务器(Domain Name Server)完成查询；也叫名字服务器(Name Server)。",
+    "quote": "物理结构：由若干个域名服务器(Domain Name Server)完成查询"
   },
   {
-    "page": 28,
-    "stem": "本页「迭代查询」写明了下列哪一项？",
+    "page": 8,
+    "stem": "关于「Internet的域名结构」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "域名：DNS请求的域名"
+        "text": "通常，点“.”对应的英文单词为dot，也可以读为point"
       },
       {
         "id": "B",
-        "text": "事务处理(Trnsactions)：用户收取电子邮件，并将邮件标记为删除"
+        "text": "域名的结构由若干个分量组成，各分量之间用小数点(.)隔开，总长不超过252个字符"
       },
       {
         "id": "C",
-        "text": "通常本地DNS之上使用"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "D",
-        "text": "MIME加入了消息体结构，定义了非ASCII消息编码规则"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「迭代查询」。这一页写有：通常本地DNS之上使用。",
-    "quote": "通常本地DNS之上使用"
-  },
-  {
-    "page": 29,
-    "stem": "本页「实际解析：递归查询 + 迭代查询」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "其他值包括CS、CH等，表示各种早期非Internet互联网的地址"
-      },
-      {
-        "id": "B",
-        "text": "查询：y.abc.com 的 IP 地址"
-      },
-      {
-        "id": "C",
-        "text": "注册管理机构与注册服务商之间的关系"
-      },
-      {
-        "id": "D",
-        "text": ".org DNS servers"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「实际解析：递归查询 + 迭代查询」。这一页写有：查询：y.abc.com 的 IP 地址。",
-    "quote": "查询：y.abc.com 的 IP 地址"
-  },
-  {
-    "page": 30,
-    "stem": "本页「查询问题区域（Queries）」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "www.baidu.cn"
-      },
-      {
-        "id": "B",
-        "text": "C: retr 1"
-      },
-      {
-        "id": "C",
-        "text": ".mil 表示军事部门(美国专用) (military)"
-      },
-      {
-        "id": "D",
-        "text": "分为三部分：基础结构(报文首部)、问题、资源记录(RR, Resource Record)"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「查询问题区域（Queries）」。这一页写有：分为三部分：基础结构(报文首部)、问题、资源记录(RR, Resource Record)。",
-    "quote": "分为三部分：基础结构(报文首部)、问题、资源记录(RR, Resource Record)"
-  },
-  {
-    "page": 31,
-    "stem": "本页「事务ID：DNS报文的ID标识，对于请求报文和其对应的…」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "附加资源记录数：额外的记录数目（如：权威名字服务器对应IP地址的数目）"
-      },
-      {
-        "id": "B",
-        "text": "a.rootservers.net 到 m.rootservers.net"
-      },
-      {
-        "id": "C",
-        "text": "邮件输出队列：存储等待发送的邮件"
-      },
-      {
-        "id": "D",
-        "text": "在递归服务器/本地域名服务器有多层的结构中，当本层服务器没有解析结果时，逐级向上递归进行查询"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「事务ID：DNS报文的ID标识，对于请求报文和其对应的响应报文，该字段的值是相同的」。这一页写有：附加资源记录数：额外的记录数目（如：权威名字服务器对应IP地址的数目）。",
-    "quote": "附加资源记录数：额外的记录数目（如：权威名字服务器对应IP地址的数目）"
-  },
-  {
-    "page": 32,
-    "stem": "本页「DNS报文：基础结构部分」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "更改根服务器数据只在a.rootservers.net上进行，然后同步到另外12套中"
-      },
-      {
-        "id": "B",
-        "text": "QR（Query/Response）：查询请求/响应的标志信息。查询请求时值为0；响应时值为1"
-      },
-      {
-        "id": "C",
-        "text": "TURN <CRLF>"
-      },
-      {
-        "id": "D",
-        "text": "假定本地域名服务器的缓存中并没有 y.abc.com 的IP地址，但存放着顶级域名服务器 dns.com 的IP地址，则本地域名服务器就不必向…"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「DNS报文：基础结构部分」。这一页写有：QR（Query/Response）：查询请求/响应的标志信息。查询请求时值为0；响应时值为1。",
-    "quote": "QR（Query/Response）：查询请求/响应的标志信息。查询请求时值为0；响应时值为1"
-  },
-  {
-    "page": 33,
-    "stem": "本页「DNS报文：基础结构部分」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "几乎所有DNS流量都是基于UDP明文传输的"
-      },
-      {
-        "id": "B",
-        "text": "Z：保留字段，在所有的请求和响应报文中，它的值必须为0"
-      },
-      {
-        "id": "C",
-        "text": "（又称递归域名服务器）"
-      },
-      {
-        "id": "D",
-        "text": "type=PTR"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「DNS报文：基础结构部分」。这一页写有：Z：保留字段，在所有的请求和响应报文中，它的值必须为0。",
-    "quote": "Z：保留字段，在所有的请求和响应报文中，它的值必须为0"
-  },
-  {
-    "page": 34,
-    "stem": "本页「关于递归查询与迭代查询的几种情况」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "可能是授权应答，也可能不是"
-      },
-      {
-        "id": "B",
-        "text": "此时，开始逐步迭代查询"
-      },
-      {
-        "id": "C",
-        "text": "在递归服务器/本地域名服务器有多层的结构中，当本层服务器没有解析结果时，逐级向上递归进行查询"
-      },
-      {
-        "id": "D",
-        "text": ".org 表示非赢利性组织 (organization)"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「关于递归查询与迭代查询的几种情况」。这一页写有：可能是授权应答，也可能不是。",
-    "quote": "可能是授权应答，也可能不是"
-  },
-  {
-    "page": 35,
-    "stem": "本页「DNS报文：基础结构部分」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "主机名（域名）：字符串"
-      },
-      {
-        "id": "B",
-        "text": "当值为0(NoError)时，表示没有错误"
-      },
-      {
-        "id": "C",
         "text": "域名的结构由若干个分量组成，各分量之间用小数点(.)隔开，总长不超过255个字符"
-      },
-      {
-        "id": "D",
-        "text": "每一个Internet服务提供者ISP(Internet Service Provider), 都至少有一个本地DNS服务器（又称递归服务器）…"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「DNS报文：基础结构部分」。这一页写有：当值为0(NoError)时，表示没有错误。",
-    "quote": "当值为0(NoError)时，表示没有错误"
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「Internet的域名结构」。与页面一致的内容包括：域名的结构由若干个分量组成，各分量之间用小数点(.)隔开，总长不超过255个字符；通常，点“.”对应的英文单词为dot，也可以读为point。",
+    "quote": "域名的结构由若干个分量组成，各分量之间用小数点(.)隔开，总长不超过255个字符"
   },
   {
-    "page": 36,
-    "stem": "本页「DNS报文：问题部分」写明了下列哪一项？",
+    "page": 9,
+    "stem": "关于「域名空间：层次结构」，本页列出了下列哪些内容？",
     "options": [
       {
         "id": "A",
-        "text": "DELE msg"
+        "text": "层次树状结构"
       },
       {
         "id": "B",
-        "text": "本地域名服务器/递归解析器就不必再向根域名服务器重新查询y.abc.com的IP地址"
+        "text": "蓝牙配对过程"
       },
       {
         "id": "C",
-        "text": "Windows中的hosts文件"
+        "text": "以太网前导码"
       },
       {
         "id": "D",
-        "text": "查询类(class)：地址类型，通常为互联网地址，值为1(IN)"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「DNS报文：问题部分」。这一页写有：查询类(class)：地址类型，通常为互联网地址，值为1(IN)。",
-    "quote": "查询类(class)：地址类型，通常为互联网地址，值为1(IN)"
-  },
-  {
-    "page": 37,
-    "stem": "本页「DNS报文：资源部分」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "SMTP的3个阶段：连接建立、邮件传送、连接关闭"
-      },
-      {
-        "id": "B",
-        "text": "域名服务器广泛使用高速缓存，存放最近查询过的域名以及附加信息"
-      },
-      {
-        "id": "C",
-        "text": "资源记录部分只有在DNS响应报文中才出现"
-      },
-      {
-        "id": "D",
-        "text": ".org DNS servers"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「DNS报文：资源部分」。这一页写有：资源记录部分只有在DNS响应报文中才出现。",
-    "quote": "资源记录部分只有在DNS响应报文中才出现"
-  },
-  {
-    "page": 38,
-    "stem": "本页「DNS报文：资源部分 – 资源记录格式」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "允许用户在不同的地方使用不同的计算机随时上网阅读和处理自己的邮件"
-      },
-      {
-        "id": "B",
-        "text": "Windows中的hosts文件"
-      },
-      {
-        "id": "C",
-        "text": "SMTP是一个简单的ASCII协议，邮件必须为7位ASCII"
-      },
-      {
-        "id": "D",
-        "text": "类：地址类型，与问题部分中的查询类值相同"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「DNS报文：资源部分 – 资源记录格式」。这一页写有：类：地址类型，与问题部分中的查询类值相同。",
-    "quote": "类：地址类型，与问题部分中的查询类值相同"
-  },
-  {
-    "page": 39,
-    "stem": "本页「DNS报文：资源部分 – 资源记录类型」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "S: 1 498"
-      },
-      {
-        "id": "B",
-        "text": "本地服务器不属于该结构"
-      },
-      {
-        "id": "C",
-        "text": "value是管理请求域名的权威名称服务器的主机名"
-      },
-      {
-        "id": "D",
-        "text": ".info 适用于各种情况"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「DNS报文：资源部分 – 资源记录类型」。这一页写有：value是管理请求域名的权威名称服务器的主机名。",
-    "quote": "value是管理请求域名的权威名称服务器的主机名"
-  },
-  {
-    "page": 40,
-    "stem": "本页「DNS报文：资源部分 – 资源记录类型」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "查询：y.abc.com 的 IP 地址"
-      },
-      {
-        "id": "B",
-        "text": "最新修订的Internet邮件格式，其前身是RFC 822"
-      },
-      {
-        "id": "C",
-        "text": "type=AAAA"
-      },
-      {
-        "id": "D",
-        "text": "主机一般也缓存域名有关信息"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「DNS报文：资源部分 – 资源记录类型」。这一页写有：type=AAAA。",
-    "quote": "type=AAAA"
-  },
-  {
-    "page": 41,
-    "stem": "本页「资源记录示例」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "DNS起了延迟优化与负载均衡的作用"
-      },
-      {
-        "id": "B",
-        "text": "生存时间（TTL）"
-      },
-      {
-        "id": "C",
-        "text": "当自身信息缺失时，知道向哪些服务器询问"
-      },
-      {
-        "id": "D",
-        "text": "google.com. 299 IN AAAA 2a00:1450:4017:804::200e"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「资源记录示例」。这一页写有：google.com. 299 IN AAAA 2a00:1450:4017:804::200e。",
-    "quote": "google.com. 299 IN AAAA 2a00:1450:4017:804::200e"
-  },
-  {
-    "page": 42,
-    "stem": "本页「域名系统高速缓存」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "缓存数据1：缓存“域名->IP”映射"
-      },
-      {
-        "id": "B",
-        "text": "域名解析过程对用户透明"
-      },
-      {
-        "id": "C",
-        "text": "C: retr 2"
-      },
-      {
-        "id": "D",
-        "text": "使用Web作为界面，用户代理就是普通的浏览器"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「域名系统高速缓存」。这一页写有：缓存数据1：缓存“域名->IP”映射。",
-    "quote": "缓存数据1：缓存“域名->IP”映射"
-  },
-  {
-    "page": 43,
-    "stem": "本页「缓存项目的时限」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "使用Web作为界面，用户代理就是普通的浏览器"
-      },
-      {
-        "id": "B",
-        "text": ".coop 用于合作团体"
-      },
-      {
-        "id": "C",
-        "text": "C: MAIL FROM: <alice@xyz.com>"
-      },
-      {
-        "id": "D",
-        "text": "典型的数值是每个项目只存放48小时"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「缓存项目的时限」。这一页写有：典型的数值是每个项目只存放48小时。",
-    "quote": "典型的数值是每个项目只存放48小时"
-  },
-  {
-    "page": 44,
-    "stem": "本页「DNS协议的脆弱性」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "(5 other sites)"
-      },
-      {
-        "id": "B",
-        "text": "客户端连接到服务器并开始发出命令"
-      },
-      {
-        "id": "C",
-        "text": "DNS的资源记录未加上任何的认证和加密措施"
-      },
-      {
-        "id": "D",
-        "text": "cs.vu.nl. 86400 IN NS new-ns2.vu.nl."
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「DNS协议的脆弱性」。这一页写有：DNS的资源记录未加上任何的认证和加密措施。",
-    "quote": "DNS的资源记录未加上任何的认证和加密措施"
-  },
-  {
-    "page": 45,
-    "stem": "本页「DNS认证：DNSSEC安全机制」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "如果验证失败，表明这一报文可能是假冒的，或者在传输过程、缓存过程中被篡改了"
-      },
-      {
-        "id": "B",
-        "text": "UIDL [msg]"
-      },
-      {
-        "id": "C",
-        "text": "FROM命令可以声称任何发件人"
-      },
-      {
-        "id": "D",
-        "text": "RA（Recursion Available）：可用递归。该字段只出现在响应报文中。当值为1时，表示服务器支持递归查询"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「DNS认证：DNSSEC安全机制」。这一页写有：如果验证失败，表明这一报文可能是假冒的，或者在传输过程、缓存过程中被篡改了。",
-    "quote": "如果验证失败，表明这一报文可能是假冒的，或者在传输过程、缓存过程中被篡改了"
-  },
-  {
-    "page": 46,
-    "stem": "本页「域名系统DNS」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "2016年，全球新部署25套IPv6根服务器"
-      },
-      {
-        "id": "B",
-        "text": "b. USC-ISI Marina del Rey, CA"
-      },
-      {
-        "id": "C",
-        "text": "DNS资源记录格式"
-      },
-      {
-        "id": "D",
-        "text": "域名解析与DNS协议"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「域名系统DNS」。这一页写有：域名解析与DNS协议。",
-    "quote": "域名解析与DNS协议"
-  },
-  {
-    "page": 47,
-    "stem": "本页「电子邮件系统体系结构」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": ".com DNS servers"
-      },
-      {
-        "id": "B",
-        "text": "RFC 5322邮件头与传输相关的头字段"
-      },
-      {
-        "id": "C",
-        "text": "邮箱是邮件服务器中的一块存储区域，其标识即为电子邮件地址（邮箱名）"
-      },
-      {
-        "id": "D",
-        "text": ".mobi 用于提供移动产品和服务的用户和供应商 (mobile)"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「电子邮件系统体系结构」。这一页写有：邮箱是邮件服务器中的一块存储区域，其标识即为电子邮件地址（邮箱名）。",
-    "quote": "邮箱是邮件服务器中的一块存储区域，其标识即为电子邮件地址（邮箱名）"
-  },
-  {
-    "page": 48,
-    "stem": "本页「场景: Alice发送邮件给Bob」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "p2e52ae45.dip0.t-ipconnect.de. 86400 IN A 46.82.174.69"
-      },
-      {
-        "id": "B",
-        "text": "S: 250 Message accepted for delivery"
-      },
-      {
-        "id": "C",
-        "text": "提供电子邮件服务的IMAP和SMTP替代方案"
-      },
-      {
-        "id": "D",
-        "text": "SMTP客户端建立与SMTP邮件服务器的TCP连接"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「场景: Alice发送邮件给Bob」。这一页写有：SMTP客户端建立与SMTP邮件服务器的TCP连接。",
-    "quote": "SMTP客户端建立与SMTP邮件服务器的TCP连接"
-  },
-  {
-    "page": 49,
-    "stem": "本页「域名系统DNS」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "C: HELO crepes.fr"
-      },
-      {
-        "id": "B",
-        "text": "C: RCPT TO: <bob@someschool.edu>"
-      },
-      {
-        "id": "C",
-        "text": "相关协议：SMTP、POP3、IMAP"
-      },
-      {
-        "id": "D",
-        "text": "SMTP定义了如何传输邮件，但邮件本身也需遵循特定格式"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「域名系统DNS」。这一页写有：相关协议：SMTP、POP3、IMAP。",
-    "quote": "相关协议：SMTP、POP3、IMAP"
-  },
-  {
-    "page": 50,
-    "stem": "本页「邮件格式」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "ccTLD下的二级域名该国自行确定"
-      },
-      {
-        "id": "B",
-        "text": "list: 邮件列表"
-      },
-      {
-        "id": "C",
-        "text": "S: 221 hamburger.edu closing connection"
-      },
-      {
-        "id": "D",
-        "text": "首部 (header)"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「邮件格式」。这一页写有：首部 (header)。",
-    "quote": "首部 (header)"
-  },
-  {
-    "page": 51,
-    "stem": "本页「邮件格式」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "RFC 5322—Internet邮件格式"
-      },
-      {
-        "id": "B",
-        "text": "二级域名服务器dns.abc.com"
-      },
-      {
-        "id": "C",
         "text": "tsinghua"
-      },
-      {
-        "id": "D",
-        "text": "当值为1(FormErr)时，表示报文格式错误，服务器不能理解请求的报文"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「邮件格式」。这一页写有：RFC 5322—Internet邮件格式。",
-    "quote": "RFC 5322—Internet邮件格式"
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「域名空间：层次结构」。与页面一致的内容包括：tsinghua；层次树状结构。",
+    "quote": "tsinghua"
   },
   {
-    "page": 52,
-    "stem": "本页「邮件格式：RFC 5322」写明了下列哪一项？",
+    "page": 10,
+    "stem": "关于「典型域名：顶级域名」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "接收、读取和管理邮件"
+        "text": "目前有二级域ip9.arpa；iris.arpa；in-addr.arpa；uri.arpa；urn.arpa；home.arpa；a…"
       },
       {
         "id": "B",
-        "text": "RFC 5322邮件头与传输相关的头字段"
+        "text": "早期规定了20个通用顶级域名，2011年批准新通用顶级域名(New Generic Top-level Domain，New gTLD)"
       },
       {
         "id": "C",
-        "text": "SMTP定义了如何传输邮件，但邮件本身也需遵循特定格式"
+        "text": "目前有二级域ip6.arpa；iris.arpa；in-addr.arpa；uri.arpa；urn.arpa；home.arpa；a…"
       },
       {
         "id": "D",
-        "text": "PASS string"
+        "text": "早期规定了17个通用顶级域名，2011年批准新通用顶级域名(New Generic Top-level Domain，New gTLD)"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「邮件格式：RFC 5322」。这一页写有：RFC 5322邮件头与传输相关的头字段。",
-    "quote": "RFC 5322邮件头与传输相关的头字段"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「典型域名：顶级域名」。与页面一致的内容包括：目前有二级域ip6.arpa；iris.arpa；in-addr.arpa；uri.arpa；urn.arpa；home.arpa；as112.arpa；in-addr-servers.arpa；ipv4only.arpa等；早期规定了20个通用顶级域名，2011年批准新通用顶级域名(New Generic Top-level Domain，New gTLD)。",
+    "quote": "目前有二级域ip6.arpa；iris.arpa；in-addr.arpa；uri.arpa；urn.arpa；home.arpa；as112.arpa；in…"
   },
   {
-    "page": 53,
-    "stem": "本页「邮件格式：RFC 5322」写明了下列哪一项？",
+    "page": 11,
+    "stem": "关于「典型域名：顶级域名」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "S: 220 hamburger.edu"
+        "text": "也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3454、RFC3490、RFC3491、RFC3492)"
       },
       {
         "id": "B",
-        "text": "name是主机名"
+        "text": ".pro 用于有资质的专业人员及其实体，例如会计、律师和医师等自由职业者"
       },
       {
         "id": "C",
-        "text": "包括通过身份验证拒绝DNS数据存在的机制"
+        "text": "也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3451、RFC3490、RFC3491、RFC3492)"
       },
       {
         "id": "D",
-        "text": "RFC 5322邮件头的其他字段"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「邮件格式：RFC 5322」。这一页写有：RFC 5322邮件头的其他字段。",
-    "quote": "RFC 5322邮件头的其他字段"
-  },
-  {
-    "page": 54,
-    "stem": "本页「邮件格式：MIME」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "MIME增加的消息头部"
-      },
-      {
-        "id": "B",
         "text": ".int表示政府间国际合约建立的国际性组织 (international)"
-      },
-      {
-        "id": "C",
-        "text": "通用顶级域gTLD"
-      },
-      {
-        "id": "D",
-        "text": "DNS协议设计之初没有过多考虑安全问题"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「邮件格式：MIME」。这一页写有：MIME增加的消息头部。",
-    "quote": "MIME增加的消息头部"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「典型域名：顶级域名」。与页面一致的内容包括：也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3454、RFC3490、RFC3491、RFC3492)；.int表示政府间国际合约建立的国际性组织 (international)。",
+    "quote": "也可以注册 .中国、.公司、.网络等顶级域名(多语种域名国际标准RFC3454、RFC3490、RFC3491、RFC3492)"
   },
   {
-    "page": 55,
-    "stem": "本页「邮件格式：MIME」写明了下列哪一项？",
+    "page": 12,
+    "stem": "关于「典型域名：顶级域名」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "本地域名服务器/递归解析器就不必再向根域名服务器重新查询y.abc.com的IP地址"
+        "text": "小国致富神话：特殊的国家顶级域名"
       },
       {
         "id": "B",
-        "text": "MIME内容类型和示例子类型"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "C",
-        "text": "域名解析过程对用户透明"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "D",
-        "text": "无统一标准（Outlook、手机App、Web客户端）"
+        "text": "南美洲岛国安圭拉的国家顶级域名增长"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「邮件格式：MIME」。这一页写有：MIME内容类型和示例子类型。",
-    "quote": "MIME内容类型和示例子类型"
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「典型域名：顶级域名」。与页面一致的内容包括：南美洲岛国安圭拉的国家顶级域名增长；小国致富神话：特殊的国家顶级域名。",
+    "quote": "南美洲岛国安圭拉的国家顶级域名增长"
   },
   {
-    "page": 56,
-    "stem": "本页「邮件格式：MIME」写明了下列哪一项？",
+    "page": 13,
+    "stem": "关于「典型域名：二级域名」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "DNS起了延迟优化与负载均衡的作用"
+        "text": "行政区域名31个：省、直辖市、自治区、特区等行政区域名，每个行政区域名为两个字母，例如北京bj、河北he等"
       },
       {
         "id": "B",
-        "text": "例：由HTML和音频多个部分组成的邮件"
+        "text": "国家顶级域名 .cn下的二级域名分为三类"
       },
       {
         "id": "C",
-        "text": "增加此时间值可减少网络开销，而减少此时间值可提高域名解析的准确性"
+        "text": "无类别域名：例如 www.baidu.cn、www.tianya.cn等"
       },
       {
         "id": "D",
-        "text": "资源数据长度：资源数据的长度"
+        "text": "行政区域名34个：省、直辖市、自治区、特区等行政区域名，每个行政区域名为两个字母，例如北京bj、河北he等"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「邮件格式：MIME」。这一页写有：例：由HTML和音频多个部分组成的邮件。",
-    "quote": "例：由HTML和音频多个部分组成的邮件"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「典型域名：二级域名」。与页面一致的内容包括：行政区域名34个：省、直辖市、自治区、特区等行政区域名，每个行政区域名为两个字母，例如北京bj、河北he等；无类别域名：例如 www.baidu.cn、www.tianya.cn等。",
+    "quote": "行政区域名34个：省、直辖市、自治区、特区等行政区域名，每个行政区域名为两个字母，例如北京bj、河北he等"
   },
   {
-    "page": 57,
-    "stem": "本页「SMTP协议」写明了下列哪一项？",
+    "page": 14,
+    "stem": "关于「域名的管理」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "SMTP是一个简单的ASCII协议，邮件必须为7位ASCII"
+        "text": "Internet的域名管理机构: ICANN www.icann.org"
       },
       {
         "id": "B",
-        "text": "分为三部分：基础结构(报文首部)、问题、资源记录(RR, Resource Record)"
-      },
-      {
-        "id": "C",
-        "text": "实际中，请求方与服务器有一定自主权选择哪种方式"
-      },
-      {
-        "id": "D",
-        "text": "ARPANET时期"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「SMTP协议」。这一页写有：SMTP是一个简单的ASCII协议，邮件必须为7位ASCII。",
-    "quote": "SMTP是一个简单的ASCII协议，邮件必须为7位ASCII"
-  },
-  {
-    "page": 58,
-    "stem": "本页「SMTP发送邮件会话实例」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "C: MAIL FROM: <alice@xyz.com>"
-      },
-      {
-        "id": "B",
-        "text": "c. Cogent, Herndon, VA (5 other sites)"
-      },
-      {
-        "id": "C",
-        "text": "d. U Maryland College Park, MD"
-      },
-      {
-        "id": "D",
-        "text": "在递归服务器/本地域名服务器有多层的结构中，当本层服务器没有解析结果时，逐级向上递归进行查询"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「SMTP发送邮件会话实例」。这一页写有：C: MAIL FROM: <alice@xyz.com>。",
-    "quote": "C: MAIL FROM: <alice@xyz.com>"
-  },
-  {
-    "page": 59,
-    "stem": "本页「SMTP 命令（参考）」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "(a) 区 = 域"
-      },
-      {
-        "id": "B",
-        "text": "HELO <SP> <domain> <CRLF>"
-      },
-      {
-        "id": "C",
-        "text": "也表明该资源记录的稳定程度，稳定的信息会被分配一个很大的值"
-      },
-      {
-        "id": "D",
-        "text": "C: retr 1"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「SMTP 命令（参考）」。这一页写有：HELO <SP> <domain> <CRLF>。",
-    "quote": "HELO <SP> <domain> <CRLF>"
-  },
-  {
-    "page": 60,
-    "stem": "本页「扩展的SMTP」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "amazon.com"
-      },
-      {
-        "id": "B",
-        "text": "POP3最小命令集"
-      },
-      {
-        "id": "C",
-        "text": "传输ASCII而不是二进制数据"
-      },
-      {
-        "id": "D",
-        "text": "类型（TYPE）"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「扩展的SMTP」。这一页写有：传输ASCII而不是二进制数据。",
-    "quote": "传输ASCII而不是二进制数据"
-  },
-  {
-    "page": 61,
-    "stem": "本页「最后传递」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "Webmail（HTTP）：基于Web的电子邮件"
-      },
-      {
-        "id": "B",
-        "text": "IMAP: POP3的改进版"
-      },
-      {
-        "id": "C",
-        "text": "无加密功能用于防止隐私窥探"
-      },
-      {
-        "id": "D",
-        "text": "SMTP客户端建立与SMTP邮件服务器的TCP连接"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「最后传递」。这一页写有：Webmail（HTTP）：基于Web的电子邮件。",
-    "quote": "Webmail（HTTP）：基于Web的电子邮件"
-  },
-  {
-    "page": 62,
-    "stem": "本页「最后传递」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "而 SMTP 是一个推协议，需要推送目标在线"
-      },
-      {
-        "id": "B",
-        "text": "已设置了1000多台镜像根服务器"
-      },
-      {
-        "id": "C",
-        "text": "二级域名服务器dns.abc.com"
-      },
-      {
-        "id": "D",
-        "text": "域 abc.com"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「最后传递」。这一页写有：而 SMTP 是一个推协议，需要推送目标在线。",
-    "quote": "而 SMTP 是一个推协议，需要推送目标在线"
-  },
-  {
-    "page": 63,
-    "stem": "本页「POP3协议」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "POP3的三个阶段：认证(Authorization)：处理用户登录的过程"
-      },
-      {
-        "id": "B",
-        "text": "查询类(class)：地址类型，通常为互联网地址，值为1(IN)"
-      },
-      {
-        "id": "C",
-        "text": "根服务器并不直接把主机用户所查的域名转换成IP地址"
-      },
-      {
-        "id": "D",
-        "text": "SMTP是一个简单的ASCII协议，邮件必须为7位ASCII"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「POP3协议」。这一页写有：POP3的三个阶段：认证(Authorization)：处理用户登录的过程。",
-    "quote": "POP3的三个阶段：认证(Authorization)：处理用户登录的过程"
-  },
-  {
-    "page": 64,
-    "stem": "本页「POP3的三个阶段」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "MAIL <SP> FROM:<reverse-path> <CRLF>"
-      },
-      {
-        "id": "B",
-        "text": "为什么不能使用SMTP获取邮件？"
-      },
-      {
-        "id": "C",
-        "text": "权威名称服务器区域（Authoritative name servers）"
-      },
-      {
-        "id": "D",
-        "text": "S: +OK user successfully logged on"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「POP3的三个阶段」。这一页写有：S: +OK user successfully logged on。",
-    "quote": "S: +OK user successfully logged on"
-  },
-  {
-    "page": 65,
-    "stem": "本页「POP3的三个阶段」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "邮件传输采用的协议是SMTP，逻辑上：SMTP利用TCP可靠地从客户向服务器传递邮件，使用端口25"
-      },
-      {
-        "id": "B",
-        "text": "amazon.com"
+        "text": "全称: Internet Corporation for Assigned Names and Numbers"
       },
       {
         "id": "C",
@@ -1617,116 +387,1583 @@
       },
       {
         "id": "D",
-        "text": "list: 邮件列表"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「POP3的三个阶段」。这一页写有：list: 邮件列表。",
-    "quote": "list: 邮件列表"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「域名的管理」。与页面一致的内容包括：全称: Internet Corporation for Assigned Names and Numbers；Internet的域名管理机构: ICANN www.icann.org。",
+    "quote": "全称: Internet Corporation for Assigned Names and Numbers"
+  },
+  {
+    "page": 15,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "域名服务器"
+      },
+      {
+        "id": "B",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "C",
+        "text": "域名系统服务"
+      },
+      {
+        "id": "D",
+        "text": "域名系统DNS"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "域名系统DNS"
+  },
+  {
+    "page": 16,
+    "stem": "关于「域名服务器」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "域名解析过程对用户透明"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "当自身信息缺失时，知道向哪些服务器询问"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「域名服务器」。与页面一致的内容包括：当自身信息缺失时，知道向哪些服务器询问；域名解析过程对用户透明。",
+    "quote": "当自身信息缺失时，知道向哪些服务器询问"
+  },
+  {
+    "page": 17,
+    "stem": "关于「名字服务器层次结构」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "通常所说的DNS层次结构，只包含前6层"
+      },
+      {
+        "id": "B",
+        "text": "（又称权威域名服务器）"
+      },
+      {
+        "id": "C",
+        "text": "通常所说的DNS层次结构，只包含前3层"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「名字服务器层次结构」。与页面一致的内容包括：通常所说的DNS层次结构，只包含前3层；（又称权威域名服务器）。",
+    "quote": "通常所说的DNS层次结构，只包含前3层"
+  },
+  {
+    "page": 18,
+    "stem": "关于「根服务器」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "根服务器并不直接把主机用户所查的域名转换成IP地址"
+      },
+      {
+        "id": "D",
+        "text": "每个根服务器都知道所有的顶级域名服务器(TLD name servers)的域名及其IP地址"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「根服务器」。与页面一致的内容包括：每个根服务器都知道所有的顶级域名服务器(TLD name servers)的域名及其IP地址；根服务器并不直接把主机用户所查的域名转换成IP地址。",
+    "quote": "每个根服务器都知道所有的顶级域名服务器(TLD name servers)的域名及其IP地址"
+  },
+  {
+    "page": 19,
+    "stem": "关于「根服务器」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "更改根服务器数据只在a.rootservers.net上进行，然后同步到另外12套中"
+      },
+      {
+        "id": "B",
+        "text": "每套都可以有多个镜像(mirrored)根服务器，其内容定期与上述对应的根服务器同步"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "更改根服务器数据只在a.rootservers.net上进行，然后同步到另外15套中"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「根服务器」。与页面一致的内容包括：更改根服务器数据只在a.rootservers.net上进行，然后同步到另外12套中；每套都可以有多个镜像(mirrored)根服务器，其内容定期与上述对应的根服务器同步。",
+    "quote": "更改根服务器数据只在a.rootservers.net上进行，然后同步到另外12套中"
+  },
+  {
+    "page": 20,
+    "stem": "关于「根服务器」，本页画面展示了哪些内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "页面标题是「根服务器」"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网帧的最小长度计算"
+      },
+      {
+        "id": "C",
+        "text": "画面中出现了与关闭根域名服务器有关的新闻标题"
+      },
+      {
+        "id": "D",
+        "text": "画面中有根服务器相关的分布或连接示意图"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页标题为「根服务器」，配有分布示意图和相关新闻截图。",
+    "quote": "根服务器"
+  },
+  {
+    "page": 21,
+    "stem": "关于「顶级域名服务器」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "可能是最后的结果，也可能是下一步应当找的二级域名字服务器的 IP 地址"
+      },
+      {
+        "id": "B",
+        "text": "负责管理在该顶级域名服务器注册的所有二级域名"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "当收到DNS查询请求时就给出相应的回答"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「顶级域名服务器」。与页面一致的内容包括：可能是最后的结果，也可能是下一步应当找的二级域名字服务器的 IP 地址；负责管理在该顶级域名服务器注册的所有二级域名。",
+    "quote": "可能是最后的结果，也可能是下一步应当找的二级域名字服务器的 IP 地址"
+  },
+  {
+    "page": 22,
+    "stem": "关于「二级域（权威）名字服务器」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "各个二级域名管理机构根据自己的具体情况把所属域名划为若干个管辖区(zone)，简称为区"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "名字服务器的管辖范围以“区”为单位，而不是以“域”为单位"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「二级域（权威）名字服务器」。与页面一致的内容包括：各个二级域名管理机构根据自己的具体情况把所属域名划为若干个管辖区(zone)，简称为区；名字服务器的管辖范围以“区”为单位，而不是以“域”为单位。",
+    "quote": "各个二级域名管理机构根据自己的具体情况把所属域名划为若干个管辖区(zone)，简称为区"
+  },
+  {
+    "page": 23,
+    "stem": "关于「二级域名字服务器」，本页列出了下列哪些内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "以太网前导码"
+      },
+      {
+        "id": "B",
+        "text": "蓝牙配对过程"
+      },
+      {
+        "id": "C",
+        "text": "区y.abc.com"
+      },
+      {
+        "id": "D",
+        "text": "管辖区的不同划分方法"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「二级域名字服务器」。与页面一致的内容包括：管辖区的不同划分方法；区y.abc.com。",
+    "quote": "管辖区的不同划分方法"
+  },
+  {
+    "page": 24,
+    "stem": "关于「本地DNS服务器」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "实际部署中，解析请求路径上的递归服务器/本地域名服务器可能有多层"
+      },
+      {
+        "id": "C",
+        "text": "每一个Internet服务提供者ISP(Internet Service Provider), 都至少有一个本地DNS服务器（又称递归…"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「本地DNS服务器」。与页面一致的内容包括：每一个Internet服务提供者ISP(Internet Service Provider), 都至少有一个本地DNS服务器（又称递归服务器），距离用户主机较近；实际部署中，解析请求路径上的递归服务器/本地域名服务器可能有多层。",
+    "quote": "每一个Internet服务提供者ISP(Internet Service Provider), 都至少有一个本地DNS服务器（又称递归服务器），距离用户主机较近"
+  },
+  {
+    "page": 25,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "域名系统服务"
+      },
+      {
+        "id": "B",
+        "text": "域名系统DNS"
+      },
+      {
+        "id": "C",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "D",
+        "text": "域名服务器"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "域名系统DNS"
+  },
+  {
+    "page": 26,
+    "stem": "关于「域名解析过程: 概述」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本地DNS服务器得到查询结果后, 将对应IP地址放在应答报文中返回给应用进程"
+      },
+      {
+        "id": "B",
+        "text": "当某一应用进程需要进行域名解析时，该应用进程将域名放在DNS请求报文发给本地DNS服务器"
+      },
+      {
+        "id": "C",
+        "text": "域名查询有递归查询(recursive query)和迭代查询(iterative query) 两种方式"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「域名解析过程: 概述」。与页面一致的内容包括：域名查询有递归查询(recursive query)和迭代查询(iterative query) 两种方式；当某一应用进程需要进行域名解析时，该应用进程将域名放在DNS请求报文发给本地DNS服务器。",
+    "quote": "域名查询有递归查询(recursive query)和迭代查询(iterative query) 两种方式"
+  },
+  {
+    "page": 27,
+    "stem": "关于「递归查询」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "当收到请求的域名服务器不知被查询域名的IP地址时，该域名服务器替请求者继续查询"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "一般在本地服务器内部采用"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「递归查询」。与页面一致的内容包括：当收到请求的域名服务器不知被查询域名的IP地址时，该域名服务器替请求者继续查询；一般在本地服务器内部采用。",
+    "quote": "当收到请求的域名服务器不知被查询域名的IP地址时，该域名服务器替请求者继续查询"
+  },
+  {
+    "page": 28,
+    "stem": "关于「迭代查询」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "当收到请求的域名服务器不知道被查询域名的IP地址时，把自己知道的下一跳地址告诉查询者，由请求者自己继续向该域名服务器查询"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "请求者后续发起新的查询"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「迭代查询」。与页面一致的内容包括：当收到请求的域名服务器不知道被查询域名的IP地址时，把自己知道的下一跳地址告诉查询者，由请求者自己继续向该域名服务器查询；请求者后续发起新的查询。",
+    "quote": "当收到请求的域名服务器不知道被查询域名的IP地址时，把自己知道的下一跳地址告诉查询者，由请求者自己继续向该域名服务器查询"
+  },
+  {
+    "page": 29,
+    "stem": "关于「实际解析：递归查询 + 迭代查询」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "在递归服务器/本地域名服务器有多层的结构中，当本层服务器没有解析结果时，逐级向上递归进行查询"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "当查询请求到达本地域最上一层名字服务器时，该层服务器对自己无法解析的任何一个域名"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「实际解析：递归查询 + 迭代查询」。与页面一致的内容包括：在递归服务器/本地域名服务器有多层的结构中，当本层服务器没有解析结果时，逐级向上递归进行查询；当查询请求到达本地域最上一层名字服务器时，该层服务器对自己无法解析的任何一个域名。",
+    "quote": "在递归服务器/本地域名服务器有多层的结构中，当本层服务器没有解析结果时，逐级向上递归进行查询"
+  },
+  {
+    "page": 30,
+    "stem": "关于「DNS报文」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "报文类型分为查询请求(query)和查询响应(reply)两类，请求和响应的报文结构基本相同"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "分为三部分：基础结构(报文首部)、问题、资源记录(RR, Resource Record)"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS报文」。与页面一致的内容包括：报文类型分为查询请求(query)和查询响应(reply)两类，请求和响应的报文结构基本相同；分为三部分：基础结构(报文首部)、问题、资源记录(RR, Resource Record)。",
+    "quote": "报文类型分为查询请求(query)和查询响应(reply)两类，请求和响应的报文结构基本相同"
+  },
+  {
+    "page": 31,
+    "stem": "关于「DNS报文：基础结构部分」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "附加资源记录数：额外的记录数目（如：权威名字服务器对应IP地址的数目）"
+      },
+      {
+        "id": "C",
+        "text": "标志：DNS报文中的标志字段，具体结构下页说明"
+      },
+      {
+        "id": "D",
+        "text": "事务ID：DNS报文的ID标识，对于请求报文和其对应的响应报文，该字段的值是相同的"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS报文：基础结构部分」。与页面一致的内容包括：事务ID：DNS报文的ID标识，对于请求报文和其对应的响应报文，该字段的值是相同的；附加资源记录数：额外的记录数目（如：权威名字服务器对应IP地址的数目）。",
+    "quote": "事务ID：DNS报文的ID标识，对于请求报文和其对应的响应报文，该字段的值是相同的"
+  },
+  {
+    "page": 32,
+    "stem": "关于「DNS报文：基础结构部分」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "AA（Authoritative）：授权应答，该字段在响应报文中有效。值为1时表示名称服务器是权威服务器；值为0时表示不是权威服务器"
+      },
+      {
+        "id": "B",
+        "text": "TC（Truncated）：表示是否被截断。值为1时，表示响应已超过512字节并已被截断，只返回前512个字节"
+      },
+      {
+        "id": "C",
+        "text": "QR（Query/Response）：查询请求/响应的标志信息。查询请求时值为0；响应时值为1"
+      },
+      {
+        "id": "D",
+        "text": "AA（Authoritative）：授权应答，该字段在响应报文中有效。值为4时表示名称服务器是权威服务器；值为0时表示不是权威服务器"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「DNS报文：基础结构部分」。与页面一致的内容包括：AA（Authoritative）：授权应答，该字段在响应报文中有效。值为1时表示名称服务器是权威服务器；值为0时表示不是权威服务器；TC（Truncated）：表示是否被截断。值为1时，表示响应已超过512字节并已被截断，只返回前512个字节。",
+    "quote": "AA（Authoritative）：授权应答，该字段在响应报文中有效。值为1时表示名称服务器是权威服务器；值为0时表示不是权威服务器"
+  },
+  {
+    "page": 33,
+    "stem": "关于「DNS报文：基础结构部分」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "RA（Recursion Available）：可用递归。该字段只出现在响应报文中。当值为1时，表示服务器支持递归查询"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "RA（Recursion Available）：可用递归。该字段只出现在响应报文中。当值为4时，表示服务器支持递归查询"
+      },
+      {
+        "id": "D",
+        "text": "RD（Recursion Desired）：期望递归。该字段能在一个查询中设置，并在响应中返回。该标志告诉域名服务器必须处理这个查询（…"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS报文：基础结构部分」。与页面一致的内容包括：RD（Recursion Desired）：期望递归。该字段能在一个查询中设置，并在响应中返回。该标志告诉域名服务器必须处理这个查询（递归查询）。如果该位为0，且被请求的域名服务器没有一个授权回答，它将返回一个能解答该查询的其他域名服务器列表（迭代查询）；RA（Recursion Available）：可用递归。该字段只出现在响应报文中。当值为1时，表示服务器支持递归查询。",
+    "quote": "RD（Recursion Desired）：期望递归。该字段能在一个查询中设置，并在响应中返回。该标志告诉域名服务器必须处理这个查询（递归查询）。如果该位为0…"
+  },
+  {
+    "page": 34,
+    "stem": "关于「DNS报文：基础结构部分」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "可能是授权应答，也可能不是"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "关于递归查询与迭代查询的几种情况"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS报文：基础结构部分」。与页面一致的内容包括：关于递归查询与迭代查询的几种情况；可能是授权应答，也可能不是。",
+    "quote": "关于递归查询与迭代查询的几种情况"
+  },
+  {
+    "page": 35,
+    "stem": "关于「DNS报文：基础结构部分」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "当值为5(ServFail)时，表示域名服务器失败，因为服务器的原因导致没办法处理这个请求"
+      },
+      {
+        "id": "B",
+        "text": "当值为8(Refused)时，表示拒绝应答，一般是服务器由于设置的策略拒绝给出应答，如服务器不希望对某些请求者给出应答"
+      },
+      {
+        "id": "C",
+        "text": "当值为2(ServFail)时，表示域名服务器失败，因为服务器的原因导致没办法处理这个请求"
+      },
+      {
+        "id": "D",
+        "text": "当值为5(Refused)时，表示拒绝应答，一般是服务器由于设置的策略拒绝给出应答，如服务器不希望对某些请求者给出应答"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS报文：基础结构部分」。与页面一致的内容包括：当值为5(Refused)时，表示拒绝应答，一般是服务器由于设置的策略拒绝给出应答，如服务器不希望对某些请求者给出应答；当值为2(ServFail)时，表示域名服务器失败，因为服务器的原因导致没办法处理这个请求。",
+    "quote": "当值为5(Refused)时，表示拒绝应答，一般是服务器由于设置的策略拒绝给出应答，如服务器不希望对某些请求者给出应答"
+  },
+  {
+    "page": 36,
+    "stem": "关于「DNS报文：问题部分」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "包含正在进行的查询信息，包含查询名（被查询主机名字）、查询类型、查询类"
+      },
+      {
+        "id": "C",
+        "text": "查询名(name)：一般为要查询的域名，但有时是IP地址（用于反向查询）"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「DNS报文：问题部分」。与页面一致的内容包括：查询名(name)：一般为要查询的域名，但有时是IP地址（用于反向查询）；包含正在进行的查询信息，包含查询名（被查询主机名字）、查询类型、查询类。",
+    "quote": "查询名(name)：一般为要查询的域名，但有时是IP地址（用于反向查询）"
+  },
+  {
+    "page": 37,
+    "stem": "关于「DNS报文：资源部分」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "权威名字服务器区域（Authoritative name servers）"
+      },
+      {
+        "id": "B",
+        "text": "附加信息区域（Additional records）"
+      },
+      {
+        "id": "C",
+        "text": "资源记录部分只有在DNS响应报文中才出现"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「DNS报文：资源部分」。与页面一致的内容包括：权威名字服务器区域（Authoritative name servers）；附加信息区域（Additional records）。",
+    "quote": "权威名字服务器区域（Authoritative name servers）"
+  },
+  {
+    "page": 38,
+    "stem": "关于「DNS报文：资源部分 – 资源记录格式」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "也表明该资源记录的稳定程度，稳定的信息会被分配一个很大的值"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "类型：资源记录的类型，与问题部分中的查询类型值相同"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「DNS报文：资源部分 – 资源记录格式」。与页面一致的内容包括：也表明该资源记录的稳定程度，稳定的信息会被分配一个很大的值；类型：资源记录的类型，与问题部分中的查询类型值相同。",
+    "quote": "也表明该资源记录的稳定程度，稳定的信息会被分配一个很大的值"
+  },
+  {
+    "page": 39,
+    "stem": "关于「DNS报文：资源部分 – 资源记录类型」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "value是与请求域名关联的SMTP邮件服务器的名称"
+      },
+      {
+        "id": "B",
+        "text": "name是某个规范名称的别名，例如www.cs.vu.nl.是主机名papac022.vu.nl.的别名"
+      },
+      {
+        "id": "C",
+        "text": "RR格式：(name, ttl, class, type, value)"
+      },
+      {
+        "id": "D",
+        "text": "name是某个规范名称的别名，例如www.cs.vu.nl.是主机名papac19.vu.nl.的别名"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「DNS报文：资源部分 – 资源记录类型」。与页面一致的内容包括：name是某个规范名称的别名，例如www.cs.vu.nl.是主机名papac022.vu.nl.的别名；RR格式：(name, ttl, class, type, value)。",
+    "quote": "name是某个规范名称的别名，例如www.cs.vu.nl.是主机名papac022.vu.nl.的别名"
+  },
+  {
+    "page": 40,
+    "stem": "关于「DNS报文：资源部分 – 资源记录类型」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "RR格式：(name, ttl, class, type, value)"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "value是请求域名的DNS区域的权威性信息"
+      },
+      {
+        "id": "D",
+        "text": "value是与给定 IP 地址关联的域名"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS报文：资源部分 – 资源记录类型」。与页面一致的内容包括：RR格式：(name, ttl, class, type, value)；value是请求域名的DNS区域的权威性信息。",
+    "quote": "RR格式：(name, ttl, class, type, value)"
+  },
+  {
+    "page": 41,
+    "stem": "关于「资源记录示例」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "cs.vu.nl. 86400 IN SOA hostmaster.cs.vu.nl. 2020091500 7200 3600 24…"
+      },
+      {
+        "id": "B",
+        "text": "cs.vu.nl. 86397 IN SOA hostmaster.cs.vu.nl. 2020091500 7200 3600 24…"
+      },
+      {
+        "id": "C",
+        "text": "cs.vu.nl. 86397 IN TXT “Vrije Universiteit - Mathematics and Comput…"
+      },
+      {
+        "id": "D",
+        "text": "cs.vu.nl. 86400 IN TXT “Vrije Universiteit - Mathematics and Comput…"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「资源记录示例」。与页面一致的内容包括：cs.vu.nl. 86400 IN SOA hostmaster.cs.vu.nl. 2020091500 7200 3600 2419200 7200；cs.vu.nl. 86400 IN TXT “Vrije Universiteit - Mathematics and Computer Science\"。",
+    "quote": "cs.vu.nl. 86400 IN SOA hostmaster.cs.vu.nl. 2020091500 7200 3600 2419200 7200"
+  },
+  {
+    "page": 42,
+    "stem": "关于「域名系统高速缓存」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "假定本地域名服务器的缓存中并没有 y.abc.com 的IP地址，但存放着顶级域名服务器 dns.com 的IP地址，则本地域名服务器…"
+      },
+      {
+        "id": "B",
+        "text": "本地域名服务器/递归解析器就不必再向根域名服务器重新查询y.abc.com的IP地址"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "而是直接把高速缓存中存放的上次查询结果（即y.abc.com的IP地址）告诉用户"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「域名系统高速缓存」。与页面一致的内容包括：假定本地域名服务器的缓存中并没有 y.abc.com 的IP地址，但存放着顶级域名服务器 dns.com 的IP地址，则本地域名服务器就不必向根域名服务器进行查询，而可以直接向 .com 顶级域名服务器发送查询请求报文；本地域名服务器/递归解析器就不必再向根域名服务器重新查询y.abc.com的IP地址。",
+    "quote": "假定本地域名服务器的缓存中并没有 y.abc.com 的IP地址，但存放着顶级域名服务器 dns.com 的IP地址，则本地域名服务器就不必向根域名服务器进行…"
+  },
+  {
+    "page": 43,
+    "stem": "关于「缓存项目的时限」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "为保持高速缓存中的内容正确，域名服务器应为每项内容设置计时器并处理超时项目"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "增加此时间值可减少网络开销，而减少此时间值可提高域名解析的准确性"
+      },
+      {
+        "id": "D",
+        "text": "当域名服务器已从缓存中删去某项信息后又被请求查询该项信息，就必须重新查询"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「缓存项目的时限」。与页面一致的内容包括：为保持高速缓存中的内容正确，域名服务器应为每项内容设置计时器并处理超时项目；当域名服务器已从缓存中删去某项信息后又被请求查询该项信息，就必须重新查询。",
+    "quote": "为保持高速缓存中的内容正确，域名服务器应为每项内容设置计时器并处理超时项目"
+  },
+  {
+    "page": 44,
+    "stem": "关于「DNS协议的脆弱性」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "2. 多年来，发现了许多威胁DNS系统真实性和完整性的漏洞"
+      },
+      {
+        "id": "B",
+        "text": "DNS的资源记录未加上任何的认证和加密措施"
+      },
+      {
+        "id": "C",
+        "text": "5. 多年来，发现了许多威胁DNS系统真实性和完整性的漏洞"
+      },
+      {
+        "id": "D",
+        "text": "几乎所有DNS流量都是基于UDP明文传输的"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS协议的脆弱性」。与页面一致的内容包括：2. 多年来，发现了许多威胁DNS系统真实性和完整性的漏洞；几乎所有DNS流量都是基于UDP明文传输的。",
+    "quote": "2. 多年来，发现了许多威胁DNS系统真实性和完整性的漏洞"
+  },
+  {
+    "page": 45,
+    "stem": "关于「DNS认证：DNSSEC安全机制」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "域名服务器用自己的私有密钥对资源记录(Resource Record, RR)进行签名"
+      },
+      {
+        "id": "B",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "如果验证失败，表明这一报文可能是假冒的，或者在传输过程、缓存过程中被篡改了"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「DNS认证：DNSSEC安全机制」。与页面一致的内容包括：域名服务器用自己的私有密钥对资源记录(Resource Record, RR)进行签名；如果验证失败，表明这一报文可能是假冒的，或者在传输过程、缓存过程中被篡改了。",
+    "quote": "域名服务器用自己的私有密钥对资源记录(Resource Record, RR)进行签名"
+  },
+  {
+    "page": 46,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "域名服务器"
+      },
+      {
+        "id": "B",
+        "text": "域名系统DNS"
+      },
+      {
+        "id": "C",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "D",
+        "text": "Internet上的域名"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "域名系统DNS"
+  },
+  {
+    "page": 47,
+    "stem": "关于「电子邮件系统体系结构」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "邮箱是邮件服务器中的一块存储区域，其标识即为电子邮件地址（邮箱名）"
+      },
+      {
+        "id": "C",
+        "text": "本页说明上课教室改到了图书馆三层"
+      },
+      {
+        "id": "D",
+        "text": "无统一标准（Outlook、手机App、Web客户端）"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「电子邮件系统体系结构」。与页面一致的内容包括：邮箱是邮件服务器中的一块存储区域，其标识即为电子邮件地址（邮箱名）；无统一标准（Outlook、手机App、Web客户端）。",
+    "quote": "邮箱是邮件服务器中的一块存储区域，其标识即为电子邮件地址（邮箱名）"
+  },
+  {
+    "page": 48,
+    "stem": "关于「场景: Alice发送邮件给Bob」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "Alice使用用户代理撰写发送给 Bob@someschool.edu的邮件"
+      },
+      {
+        "id": "C",
+        "text": "本页说明上课教室改到了图书馆三层"
+      },
+      {
+        "id": "D",
+        "text": "Alice的用户代理发送邮件到她的邮件服务器；邮件存放在邮件队列"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「场景: Alice发送邮件给Bob」。与页面一致的内容包括：Alice使用用户代理撰写发送给 Bob@someschool.edu的邮件；Alice的用户代理发送邮件到她的邮件服务器；邮件存放在邮件队列。",
+    "quote": "Alice使用用户代理撰写发送给 Bob@someschool.edu的邮件"
+  },
+  {
+    "page": 49,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "域名系统DNS"
+      },
+      {
+        "id": "B",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "C",
+        "text": "Internet上的域名"
+      },
+      {
+        "id": "D",
+        "text": "域名服务器"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "域名系统DNS"
+  },
+  {
+    "page": 50,
+    "stem": "关于「邮件格式」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP类似HTTP，定义如何传输邮件"
+      },
+      {
+        "id": "B",
+        "text": "SMTP定义了如何传输邮件，但邮件本身也需遵循特定格式"
+      },
+      {
+        "id": "C",
+        "text": "首部（header）必须含有一个From:首部行和一个To:首部行，还可以包含 Subject: 等其他可选的首部行"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「邮件格式」。与页面一致的内容包括：首部（header）必须含有一个From:首部行和一个To:首部行，还可以包含 Subject: 等其他可选的首部行；SMTP定义了如何传输邮件，但邮件本身也需遵循特定格式。",
+    "quote": "首部（header）必须含有一个From:首部行和一个To:首部行，还可以包含 Subject: 等其他可选的首部行"
+  },
+  {
+    "page": 51,
+    "stem": "关于「邮件格式」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "最新修订的Internet邮件格式，其前身是RFC 819"
+      },
+      {
+        "id": "B",
+        "text": "最新修订的Internet邮件格式，其前身是RFC 822"
+      },
+      {
+        "id": "C",
+        "text": "MIME(Multipurpose Internet Mail Extensions)—多用途Internet邮件扩展"
+      },
+      {
+        "id": "D",
+        "text": "RFC 5322—Internet邮件格式"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「邮件格式」。与页面一致的内容包括：MIME(Multipurpose Internet Mail Extensions)—多用途Internet邮件扩展；最新修订的Internet邮件格式，其前身是RFC 822。",
+    "quote": "MIME(Multipurpose Internet Mail Extensions)—多用途Internet邮件扩展"
+  },
+  {
+    "page": 52,
+    "stem": "关于「邮件格式：RFC 5322」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "RFC 5319邮件头与传输相关的头字段"
+      },
+      {
+        "id": "B",
+        "text": "RFC 5322邮件头与传输相关的头字段"
+      },
+      {
+        "id": "C",
+        "text": "RFC 5319与邮件传输相关的头字段"
+      },
+      {
+        "id": "D",
+        "text": "RFC 5322与邮件传输相关的头字段"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「邮件格式：RFC 5322」。与页面一致的内容包括：RFC 5322邮件头与传输相关的头字段；RFC 5322与邮件传输相关的头字段。",
+    "quote": "RFC 5322邮件头与传输相关的头字段"
+  },
+  {
+    "page": 53,
+    "stem": "关于「邮件格式：RFC 5322」的其他首部字段，本页表格列出了哪些字段？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Message-Id：为以后引用该邮件提供唯一编号"
+      },
+      {
+        "id": "B",
+        "text": "Reply-To：指明回复应发送到的邮箱地址"
+      },
+      {
+        "id": "C",
+        "text": "Subject：给出邮件的一行摘要"
+      },
+      {
+        "id": "D",
+        "text": "本页把UDP端口53列为RFC 5322的邮件头字段"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页表格列出 Date、Reply-To、Message-Id、Subject 等 RFC 5322 首部及其含义。",
+    "quote": "RFC 5322邮件头的其他字段"
+  },
+  {
+    "page": 54,
+    "stem": "关于「邮件格式：MIME」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "MIME加入了消息体结构，定义了非ASCII消息编码规则"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "MIME增加的消息头部"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「邮件格式：MIME」。与页面一致的内容包括：MIME加入了消息体结构，定义了非ASCII消息编码规则；MIME增加的消息头部。",
+    "quote": "MIME加入了消息体结构，定义了非ASCII消息编码规则"
+  },
+  {
+    "page": 55,
+    "stem": "关于「邮件格式：MIME」的内容类型，本页表格给出了哪些对应关系？",
+    "options": [
+      {
+        "id": "A",
+        "text": "multipart 表示多种类型的组合"
+      },
+      {
+        "id": "B",
+        "text": "image 类型的示例子类型包括 gif、jpeg"
+      },
+      {
+        "id": "C",
+        "text": "本页把 audio 类型解释为路由表项"
+      },
+      {
+        "id": "D",
+        "text": "text 类型的示例子类型包括 plain、html"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页给出 MIME 内容类型、示例子类型和说明，例如 text、image、multipart。",
+    "quote": "MIME内容类型和示例子类型"
+  },
+  {
+    "page": 56,
+    "stem": "关于本页 MIME 邮件示例，下列哪些说法与画面一致？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页示例是一份以太网帧的十六进制转储"
+      },
+      {
+        "id": "B",
+        "text": "示例中出现了 text/html 或 audio/basic 一类内容类型"
+      },
+      {
+        "id": "C",
+        "text": "示例中出现了 Content-Type: multipart/alternative"
+      },
+      {
+        "id": "D",
+        "text": "例子说明这是由 HTML 和音频多个部分组成的邮件"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页标题为「邮件格式：MIME」，示例是由 HTML 和音频多个部分组成的邮件。",
+    "quote": "例：由HTML和音频多个部分组成的邮件"
+  },
+  {
+    "page": 57,
+    "stem": "关于「SMTP协议」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "SMTP利用TCP可靠地从客户向服务器传递邮件，使用端口25"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "SMTP利用UDP可靠地从客户向服务器传递邮件，使用端口25"
+      },
+      {
+        "id": "D",
+        "text": "命令/响应：客户端通过连接向服务器发送一系列命令，服务器一一响应"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「SMTP协议」。与页面一致的内容包括：命令/响应：客户端通过连接向服务器发送一系列命令，服务器一一响应；SMTP利用TCP可靠地从客户向服务器传递邮件，使用端口25。",
+    "quote": "命令/响应：客户端通过连接向服务器发送一系列命令，服务器一一响应"
+  },
+  {
+    "page": 58,
+    "stem": "关于「SMTP发送邮件会话实例」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "S: 351 Enter mail, end with \".\" on a line by itself"
+      },
+      {
+        "id": "B",
+        "text": "S: 354 Enter mail, end with \".\" on a line by itself"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "RCPT命令可以将一个邮件发送给多个收件人，此处只有一个收件人，只使用一个RCPT命令"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「SMTP发送邮件会话实例」。与页面一致的内容包括：S: 354 Enter mail, end with \".\" on a line by itself；RCPT命令可以将一个邮件发送给多个收件人，此处只有一个收件人，只使用一个RCPT命令。",
+    "quote": "S: 354 Enter mail, end with \".\" on a line by itself"
+  },
+  {
+    "page": 59,
+    "stem": "关于「SMTP 命令（参考）」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "SEND <SP> FROM:<reverse-path> <CRLF>"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "MAIL <SP> FROM:<reverse-path> <CRLF>"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「SMTP 命令（参考）」。与页面一致的内容包括：MAIL <SP> FROM:<reverse-path> <CRLF>；SEND <SP> FROM:<reverse-path> <CRLF>。",
+    "quote": "MAIL <SP> FROM:<reverse-path> <CRLF>"
+  },
+  {
+    "page": 60,
+    "stem": "关于「扩展的SMTP」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "传输ASCII而不是二进制数据"
+      },
+      {
+        "id": "B",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "C",
+        "text": "FROM命令可以声称任何发件人"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「扩展的SMTP」。与页面一致的内容包括：传输ASCII而不是二进制数据；FROM命令可以声称任何发件人。",
+    "quote": "传输ASCII而不是二进制数据"
+  },
+  {
+    "page": 61,
+    "stem": "关于「最后传递」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "本页说明上课教室改到了图书馆三层"
+      },
+      {
+        "id": "C",
+        "text": "邮件已经到达Bob的邮箱，接下来的工作就是将邮件的一个副本传送到Bob的用户代理以便显示"
+      },
+      {
+        "id": "D",
+        "text": "IMAP：Internet Message Access Protocol，Internet邮件访问协议"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「最后传递」。与页面一致的内容包括：IMAP：Internet Message Access Protocol，Internet邮件访问协议；邮件已经到达Bob的邮箱，接下来的工作就是将邮件的一个副本传送到Bob的用户代理以便显示。",
+    "quote": "IMAP：Internet Message Access Protocol，Internet邮件访问协议"
+  },
+  {
+    "page": 62,
+    "stem": "关于「最后传递」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "接收方的用户代理能够使用 SMTP 从传输代理获取邮件，因为取邮件是一个拉操作"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "接收方的用户代理不能使用 SMTP 从传输代理获取邮件，因为取邮件是一个拉操作"
+      },
+      {
+        "id": "D",
+        "text": "通过引入最终交付（邮件访问）协议来解决这个问题。"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「最后传递」。与页面一致的内容包括：接收方的用户代理不能使用 SMTP 从传输代理获取邮件，因为取邮件是一个拉操作；通过引入最终交付（邮件访问）协议来解决这个问题。。",
+    "quote": "接收方的用户代理不能使用 SMTP 从传输代理获取邮件，因为取邮件是一个拉操作"
+  },
+  {
+    "page": 63,
+    "stem": "关于「POP3协议」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "POP6使用客户/服务器工作方式，在接收邮件的用户PC机中必须运行POP客户程序，而在用户所连接的ISP的邮件服务器中则运行POP服务…"
+      },
+      {
+        "id": "C",
+        "text": "POP3使用客户/服务器工作方式，在接收邮件的用户PC机中必须运行POP客户程序，而在用户所连接的ISP的邮件服务器中则运行POP服务…"
+      },
+      {
+        "id": "D",
+        "text": "事务处理(Trnsactions)：用户收取电子邮件，并将邮件标记为删除"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「POP3协议」。与页面一致的内容包括：POP3使用客户/服务器工作方式，在接收邮件的用户PC机中必须运行POP客户程序，而在用户所连接的ISP的邮件服务器中则运行POP服务器程序；事务处理(Trnsactions)：用户收取电子邮件，并将邮件标记为删除。",
+    "quote": "POP3使用客户/服务器工作方式，在接收邮件的用户PC机中必须运行POP客户程序，而在用户所连接的ISP的邮件服务器中则运行POP服务器程序"
+  },
+  {
+    "page": 64,
+    "stem": "关于「POP3的三个阶段」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "S: +OK POP6 server ready"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "S: +OK user successfully logged on"
+      },
+      {
+        "id": "D",
+        "text": "S: +OK POP3 server ready"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「POP3的三个阶段」。与页面一致的内容包括：S: +OK user successfully logged on；S: +OK POP3 server ready。",
+    "quote": "S: +OK user successfully logged on"
+  },
+  {
+    "page": 65,
+    "stem": "关于「POP3的三个阶段」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "S: +OK POP6 server signing off"
+      },
+      {
+        "id": "B",
+        "text": "S: <message 1 contents>"
+      },
+      {
+        "id": "C",
+        "text": "retr: 通过邮件号获取邮件"
+      },
+      {
+        "id": "D",
+        "text": "S: +OK POP3 server signing off"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「POP3的三个阶段」。与页面一致的内容包括：S: +OK POP3 server signing off；S: <message 1 contents>。",
+    "quote": "S: +OK POP3 server signing off"
   },
   {
     "page": 66,
-    "stem": "本页「POP3 命令与响应」写明了下列哪一项？",
+    "stem": "关于「POP3 命令与响应」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "在DNSSEC的使用中"
+        "text": "PASS string"
       },
       {
         "id": "B",
-        "text": "POP3最小命令集"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "C",
-        "text": "域名解析与DNS协议"
+        "text": "APOP name digest"
       },
       {
         "id": "D",
-        "text": "name是IP地址"
+        "text": "本页说明上课教室改到了图书馆三层"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「POP3 命令与响应」。这一页写有：POP3最小命令集。",
-    "quote": "POP3最小命令集"
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「POP3 命令与响应」。与页面一致的内容包括：APOP name digest；PASS string。",
+    "quote": "APOP name digest"
   },
   {
     "page": 67,
-    "stem": "本页「IMAP」写明了下列哪一项？",
+    "stem": "关于「IMAP」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "用户代理运行一个IMAP客户端"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "B",
-        "text": "主机向本地DNS服务器的查询一般采用递归查询"
+        "text": "允许用户在不同的地方使用不同的计算机随时上网阅读和处理自己的邮件"
       },
       {
         "id": "C",
-        "text": "问题：网络中每台主机的识别"
+        "text": "用户状态：邮件是否已读、邮件在服务器上分文件夹"
       },
       {
         "id": "D",
-        "text": "g. US DoD Columbus, OH (5 other sites)"
+        "text": "本页说明上课教室改到了图书馆三层"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「IMAP」。这一页写有：用户代理运行一个IMAP客户端。",
-    "quote": "用户代理运行一个IMAP客户端"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「IMAP」。与页面一致的内容包括：允许用户在不同的地方使用不同的计算机随时上网阅读和处理自己的邮件；用户状态：邮件是否已读、邮件在服务器上分文件夹。",
+    "quote": "允许用户在不同的地方使用不同的计算机随时上网阅读和处理自己的邮件"
   },
   {
     "page": 68,
-    "stem": "本页课件的标题是下列哪一项？",
+    "stem": "关于「POP3 vs IMAPv4」，本页对照表给出了哪些差异？",
     "options": [
       {
         "id": "A",
-        "text": "无加密功能用于防止隐私窥探"
+        "text": "表中写明 POP3 离线阅读，IMAP 在线阅读"
       },
       {
         "id": "B",
-        "text": "C: dele 2"
+        "text": "表中写明 POP3 邮件存放在用户主机，IMAP 邮件存放在服务器"
       },
       {
         "id": "C",
-        "text": "POP3 vs IMAPv4"
+        "text": "表中写明 POP3 与 IMAP 都使用 UDP 端口 53"
       },
       {
         "id": "D",
-        "text": "二级域名服务器dns.abc.com"
+        "text": "POP3 使用的 TCP 端口是 110，IMAP 使用的 TCP 端口是 143"
       }
     ],
-    "answer": "C",
-    "explanation": "这一页课件的标题是「POP3 vs IMAPv4」。",
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页对照表给出端口、存放位置、阅读方式等差异：POP3 为 110 且偏离线，IMAP 为 143 且偏在线。",
     "quote": "POP3 vs IMAPv4"
   },
   {
     "page": 69,
-    "stem": "本页「Webmail」写明了下列哪一项？",
+    "stem": "关于「Webmail」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "用户及其远程邮箱之间的通信通过HTTP进行"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "B",
-        "text": "在DNSSEC的使用中"
+        "text": "使用Web作为界面，用户代理就是普通的浏览器"
       },
       {
         "id": "C",
-        "text": "传输ASCII而不是二进制数据"
+        "text": "用户及其远程邮箱之间的通信通过HTTP进行"
       },
       {
         "id": "D",
-        "text": "S: 250 Hello crepes.fr, pleased to meet you"
+        "text": "提供电子邮件服务的IMAP和SMTP替代方案"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「Webmail」。这一页写有：用户及其远程邮箱之间的通信通过HTTP进行。",
-    "quote": "用户及其远程邮箱之间的通信通过HTTP进行"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「Webmail」。与页面一致的内容包括：提供电子邮件服务的IMAP和SMTP替代方案；使用Web作为界面，用户代理就是普通的浏览器。",
+    "quote": "提供电子邮件服务的IMAP和SMTP替代方案"
   },
   {
     "page": 70,
-    "stem": "本页「小结」写明了下列哪一项？",
+    "stem": "关于「小结」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
@@ -1734,19 +1971,22 @@
       },
       {
         "id": "B",
-        "text": "com域名服务器"
+        "text": "相关协议：SMTP、POP6、IMAP"
       },
       {
         "id": "C",
-        "text": "DNS提供的是与网络层有关的功能，但以应用层技术的方式实现"
+        "text": "相关协议：SMTP、POP3、IMAP"
       },
       {
         "id": "D",
-        "text": "一般在本地服务器内部采用"
+        "text": "阅读：教材5.3，2.4"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「小结」。这一页写有：阅读：教材2.3，2.4。",
-    "quote": "阅读：教材2.3，2.4"
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「小结」。与页面一致的内容包括：相关协议：SMTP、POP3、IMAP；阅读：教材2.3，2.4。",
+    "quote": "相关协议：SMTP、POP3、IMAP"
   }
 ]

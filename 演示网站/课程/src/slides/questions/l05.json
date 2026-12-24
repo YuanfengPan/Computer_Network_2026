@@ -1,1086 +1,97 @@
 [
   {
     "page": 1,
-    "stem": "本页「计算机网络-2026年秋」写明了下列哪一项？",
+    "stem": "关于本讲封面「计算机网络-2026年秋」，下列哪些信息与这一页画面一致？",
     "options": [
       {
         "id": "A",
-        "text": "每个Peer存储一部分数据:数据记录在区块上"
+        "text": "页面给出联系邮箱 huangqun@pku.edu.cn"
       },
       {
         "id": "B",
-        "text": "通过清单,客户端以可支持的最高速率检索到内容"
+        "text": "本页标题是「期末考试成绩分布」"
       },
       {
         "id": "C",
-        "text": "随着HTTP5的出现，传输流媒体协议逐渐减少"
+        "text": "本页标题是「计算机网络-2026年秋」"
       },
       {
         "id": "D",
-        "text": "huangqun@pku.edu.cn"
+        "text": "页面写出教师姓名黄群"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「计算机网络-2026年秋」。这一页写有：huangqun@pku.edu.cn。",
-    "quote": "huangqun@pku.edu.cn"
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是讲次封面，标题为「计算机网络-2026年秋」。页面同时给出教师姓名或联系邮箱。",
+    "quote": "授课教师：黄群"
   },
   {
     "page": 2,
-    "stem": "本页「P2P」写明了下列哪一项？",
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
     "options": [
       {
         "id": "A",
-        "text": "当Peer异常退出"
+        "text": "P2P"
       },
       {
         "id": "B",
-        "text": "内容分发网络（CDN）"
+        "text": "P2P实例"
       },
       {
         "id": "C",
-        "text": "视频流（PPLive）"
+        "text": "编译器寄存器分配"
       },
       {
         "id": "D",
-        "text": "教材2.5，2.6"
+        "text": "P2P基本概念"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「P2P」。这一页写有：内容分发网络（CDN）。",
-    "quote": "内容分发网络（CDN）"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "P2P"
   },
   {
     "page": 3,
-    "stem": "本页「P2P」写明了下列哪一项？",
+    "stem": "关于「P2P」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "(假设内部有足够带宽)"
+        "text": "P2P文件分享（BitTorrent)"
       },
       {
         "id": "B",
-        "text": "Silverlight被HTML5、CSS3、JavaScript取代， Smooth Streaming使用也逐渐减少"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "C",
-        "text": "目标：给定资源，查询拥有资源的peer"
+        "text": "P5P文件分享（BitTorrent)"
       },
       {
         "id": "D",
-        "text": "不需要长期在线服务器"
+        "text": "每个实体都是一个对等结点（peer）"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「P2P」。这一页写有：不需要长期在线服务器。",
-    "quote": "不需要长期在线服务器"
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「P2P」。与页面一致的内容包括：P2P文件分享（BitTorrent)；每个实体都是一个对等结点（peer）。",
+    "quote": "P2P文件分享（BitTorrent)"
   },
   {
     "page": 4,
-    "stem": "本页「P2P的优势」写明了下列哪一项？",
+    "stem": "关于「P2P的优势」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "超级结点之间可以任意建立连接"
-      },
-      {
-        "id": "B",
-        "text": "使用服务器端的格式"
-      },
-      {
-        "id": "C",
-        "text": "di: 结点 i 下载带宽"
-      },
-      {
-        "id": "D",
-        "text": "SNMPv2：RFC 1441~1445(1993)"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「P2P的优势」。这一页写有：di: 结点 i 下载带宽。",
-    "quote": "di: 结点 i 下载带宽"
-  },
-  {
-    "page": 5,
-    "stem": "本页「文件分发：基于C-S架构」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "管理器运行客户端进程在UPD端口162接收来自代理的trap报文"
-      },
-      {
-        "id": "B",
-        "text": "实时传输控制协议 RTCP (RTP Control Protocol)"
-      },
-      {
-        "id": "C",
-        "text": "如果找不到被请求的对象，需要从原始服务器获取"
-      },
-      {
-        "id": "D",
-        "text": "Dc-s > max{NF/us,,F/dmin}"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「文件分发：基于C-S架构」。这一页写有：Dc-s > max{NF/us,,F/dmin}。",
-    "quote": "Dc-s > max{NF/us,,F/dmin}"
-  },
-  {
-    "page": 6,
-    "stem": "本页「文件分发：基于P2P架构」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "方法3：网站所有者可以重写通过CDN与内容链接的页面"
-      },
-      {
-        "id": "B",
-        "text": "RTP 不对多媒体数据块做任何处理"
-      },
-      {
-        "id": "C",
-        "text": "每个peer独立建立索引，记录自身拥有的资源"
-      },
-      {
-        "id": "D",
-        "text": "Ｎ个客户端＋服务器总上传速率：us + Sui"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「文件分发：基于P2P架构」。这一页写有：Ｎ个客户端＋服务器总上传速率：us + Sui。",
-    "quote": "Ｎ个客户端＋服务器总上传速率：us + Sui"
-  },
-  {
-    "page": 7,
-    "stem": "本页「C-S架构 vs. P2P架构」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "1) 每个peer需要连接中心化服务器, 告知:自身IP地址"
-      },
-      {
-        "id": "B",
-        "text": "client upload rate = u, F/u = 1 hour, us = 10u, dmin ≥ us"
-      },
-      {
-        "id": "C",
-        "text": "login server"
-      },
-      {
-        "id": "D",
-        "text": "混合方法: 介于中心化索引与洪泛索引之间"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「C-S架构 vs. P2P架构」。这一页写有：client upload rate = u, F/u = 1 hour, us = 10u, dmin ≥ us。",
-    "quote": "client upload rate = u, F/u = 1 hour, us = 10u, dmin ≥ us"
-  },
-  {
-    "page": 8,
-    "stem": "本页「P2P核心问题：Peer索引」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "Chord: A scalable peer-to-peer lookup service for internet applications…"
-      },
-      {
-        "id": "B",
-        "text": "目标：给定资源，查询拥有资源的peer"
-      },
-      {
-        "id": "C",
-        "text": "服务特点：去中心化的连接与传输"
-      },
-      {
-        "id": "D",
-        "text": "后更名为AmazingStore"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「P2P核心问题：Peer索引」。这一页写有：目标：给定资源，查询拥有资源的peer。",
-    "quote": "目标：给定资源，查询拥有资源的peer"
-  },
-  {
-    "page": 9,
-    "stem": "本页「中心化索引」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "服务器: 顺序发送（上传）N次文件"
-      },
-      {
-        "id": "B",
-        "text": "中心化模式定位资源位置"
-      },
-      {
-        "id": "C",
-        "text": "信令协议，对建立的连接起控制作用，如RTSP"
-      },
-      {
-        "id": "D",
-        "text": "DHT是一个概念，具体有多种实现方式"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「中心化索引」。这一页写有：中心化模式定位资源位置。",
-    "quote": "中心化模式定位资源位置"
-  },
-  {
-    "page": 10,
-    "stem": "本页「中心化索引的问题」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "性能瓶颈"
-      },
-      {
-        "id": "B",
-        "text": "选择相信(“optimistically unchoke”)该peer"
-      },
-      {
-        "id": "C",
-        "text": "Peers通过索引系统，查找发送目标的网络位置"
-      },
-      {
-        "id": "D",
-        "text": "P２P架构总耗时"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「中心化索引的问题」。这一页写有：性能瓶颈。",
-    "quote": "性能瓶颈"
-  },
-  {
-    "page": 11,
-    "stem": "本页「解决方案：Query Flood（洪泛请求）」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "客户可以用分配的任意一个本地端口号与服务器进程的TCP21端口进行连接"
-      },
-      {
-        "id": "B",
-        "text": "文件请求方若在规定时间内收不到下一个文件块，也要重发确认PDU。这样就能保证文件的传输不会因某一个数据PDU的丢失而失败"
-      },
-      {
-        "id": "C",
-        "text": "通常每个peer建立小于10个连接"
-      },
-      {
-        "id": "D",
-        "text": "支持复杂交互（聊天、游戏）"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「解决方案：Query Flood（洪泛请求）」。这一页写有：通常每个peer建立小于10个连接。",
-    "quote": "通常每个peer建立小于10个连接"
-  },
-  {
-    "page": 12,
-    "stem": "本页「解决方案：Query Flood（洪泛请求）」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "追踪器以中心化的方式，记录各个peers的活跃情况与保存关键字"
-      },
-      {
-        "id": "B",
-        "text": "管理器读取管理对象状态信息的请求报文"
-      },
-      {
-        "id": "C",
-        "text": "客户请求到来时，服务器主进程启动控制进程与数据进程来处理客户进程发来的请求"
-      },
-      {
-        "id": "D",
-        "text": "问题: 产生大量网络消息，可扩展性有限"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「解决方案：Query Flood（洪泛请求）」。这一页写有：问题: 产生大量网络消息，可扩展性有限。",
-    "quote": "问题: 产生大量网络消息，可扩展性有限"
-  },
-  {
-    "page": 13,
-    "stem": "本页「解决方案：混合索引」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "私有的应用层协议"
-      },
-      {
-        "id": "B",
-        "text": "HTTP响应：状态码30X，Location：指明新的位置"
-      },
-      {
-        "id": "C",
-        "text": "普通结点与超级结点间，使用中心化索引"
-      },
-      {
-        "id": "D",
-        "text": "Peers收到Ping消息后，向Alice回复Pong消息"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「解决方案：混合索引」。这一页写有：普通结点与超级结点间，使用中心化索引。",
-    "quote": "普通结点与超级结点间，使用中心化索引"
-  },
-  {
-    "page": 14,
-    "stem": "本页「P2P」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "内容分发网络（CDN）"
-      },
-      {
-        "id": "B",
-        "text": "接收方对数据进行重组、解码和播放"
-      },
-      {
-        "id": "C",
-        "text": "RTSP：对用户可见（暂停、继续播放等）"
-      },
-      {
-        "id": "D",
-        "text": "具有一定程度的容错性：丢失部分数据包也可完成基本功能"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「P2P」。这一页写有：内容分发网络（CDN）。",
-    "quote": "内容分发网络（CDN）"
-  },
-  {
-    "page": 15,
-    "stem": "本页「Gnutella协议」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "MKV：多音轨、多字幕，适合电影电视剧；兼容性不如MP4"
-      },
-      {
-        "id": "B",
-        "text": "MPEG-DASH"
-      },
-      {
-        "id": "C",
-        "text": "Alice收到Pong消息后，可以建立新的TCP连接"
-      },
-      {
-        "id": "D",
-        "text": "只支持文件传输而不支持交互"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「Gnutella协议」。这一页写有：Alice收到Pong消息后，可以建立新的TCP连接。",
-    "quote": "Alice收到Pong消息后，可以建立新的TCP连接"
-  },
-  {
-    "page": 16,
-    "stem": "本页「BitTorret协议」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "网络管理协议（Network Management Protocol）"
-      },
-      {
-        "id": "B",
-        "text": "新增Peer位于位置5：通知位置3与0上的Peers进行更新"
-      },
-      {
-        "id": "C",
-        "text": "每个key由圆环上顺时针方向的下一个peer负责存储"
-      },
-      {
-        "id": "D",
-        "text": "BitTorrent不是纯P2P架构"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「BitTorret协议」。这一页写有：BitTorrent不是纯P2P架构。",
-    "quote": "BitTorrent不是纯P2P架构"
-  },
-  {
-    "page": 17,
-    "stem": "本页「BitTorrent工作流程」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "torrent中的节点发送或接收文件"
-      },
-      {
-        "id": "B",
-        "text": "例如：使用缓冲区满的级别来决定下一个视频块的请求码率"
-      },
-      {
-        "id": "C",
-        "text": "注意：peers与TCP连接形成的网络，又被成为Overlay网络，有别于IP网络"
-      },
-      {
-        "id": "D",
-        "text": "该结点的下载耗时F/dmin （无论从服务器还是其他结点）"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「BitTorrent工作流程」。这一页写有：torrent中的节点发送或接收文件。",
-    "quote": "torrent中的节点发送或接收文件"
-  },
-  {
-    "page": 18,
-    "stem": "本页「BitTorrent工作流程」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "当一个peer加入torrent时"
-      },
-      {
-        "id": "B",
-        "text": "Secure RTP（SRTP）与 Secure RTCP（SRTCP） 是对媒体数据的封装与传输控制协议"
-      },
-      {
-        "id": "C",
-        "text": "发完数据后在规定时间内收不到确认就要重发该数据PDU"
-      },
-      {
-        "id": "D",
-        "text": "文件传输协议FTP(File Transfer Protocol)是Internet上使用最广泛的应用层协议之一"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「BitTorrent工作流程」。这一页写有：当一个peer加入torrent时。",
-    "quote": "当一个peer加入torrent时"
-  },
-  {
-    "page": 19,
-    "stem": "本页「BitTorrent: Peer结点优化策略」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "发送文件块策略:Alice向给自己发送数据最快的4个peers发送chunks"
-      },
-      {
-        "id": "B",
-        "text": "可以利用超级结点作为中继代理"
-      },
-      {
-        "id": "C",
-        "text": "“读”操作：管理器向代理发送get报文来检测管理对象状态"
-      },
-      {
-        "id": "D",
-        "text": "PDU = Protocol Data Unit，指某个协议的一个消息"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「BitTorrent: Peer结点优化策略」。这一页写有：发送文件块策略:Alice向给自己发送数据最快的4个peers发送chunks。",
-    "quote": "发送文件块策略:Alice向给自己发送数据最快的4个peers发送chunks"
-  },
-  {
-    "page": 20,
-    "stem": "本页「优化策略示例」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "分布式架构，具有良好的可扩展性"
-      },
-      {
-        "id": "B",
-        "text": "能限制所产生管理信息的通信量"
-      },
-      {
-        "id": "C",
-        "text": "基于层次化结构的混合方法"
-      },
-      {
-        "id": "D",
-        "text": "(3) Bob也成为Alice的top 4供者之一"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「优化策略示例」。这一页写有：(3) Bob也成为Alice的top 4供者之一。",
-    "quote": "(3) Bob也成为Alice的top 4供者之一"
-  },
-  {
-    "page": 21,
-    "stem": "本页「现实中的BitTorrent」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "此时如果到达时就随即播放，则会出现卡顿"
-      },
-      {
-        "id": "B",
-        "text": "但付出的代价是增加了时延"
-      },
-      {
-        "id": "C",
-        "text": "基本思想源于MIT对Web服务瞬间拥塞问题的解决（1998）"
-      },
-      {
-        "id": "D",
-        "text": "政府、主流网站封杀"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「现实中的BitTorrent」。这一页写有：政府、主流网站封杀。",
-    "quote": "政府、主流网站封杀"
-  },
-  {
-    "page": 22,
-    "stem": "本页「Skype」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "login server"
-      },
-      {
-        "id": "B",
-        "text": "本地终端：将远程主机输出的NVT格式的数据转化为本地格式并显示，如命令回显和命令执行结果"
-      },
-      {
-        "id": "C",
-        "text": "有时候还需要第三方超级结点作为中继"
-      },
-      {
-        "id": "D",
-        "text": "设备CPU利用率"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「Skype」。这一页写有：login server。",
-    "quote": "login server"
-  },
-  {
-    "page": 23,
-    "stem": "本页「Skype」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "避免网络管理导致普通结点之间无法直接建立连接"
-      },
-      {
-        "id": "B",
-        "text": "网页实时通信 WebRTC（Web Real-Time Communication）"
-      },
-      {
-        "id": "C",
-        "text": "DP2P ≥ max{F/us,, F/dmin,, NF/(us + Sui)}"
-      },
-      {
-        "id": "D",
-        "text": "配置管理（Configuration Management）"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「Skype」。这一页写有：避免网络管理导致普通结点之间无法直接建立连接。",
-    "quote": "避免网络管理导致普通结点之间无法直接建立连接"
-  },
-  {
-    "page": 24,
-    "stem": "本页「北大：天网Maze」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "目标：将请求调度到较近或负载较轻的CDN服务器"
-      },
-      {
-        "id": "B",
-        "text": "MPEG-DASH：也叫DASH over HTTP，全称Dynamic Adaptive Streaming over HTTP"
-      },
-      {
-        "id": "C",
-        "text": "北大计算机系网络所开发P2P-based文件分享系统"
-      },
-      {
-        "id": "D",
-        "text": "Peers加入或退出时，需要更新操作"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「北大：天网Maze」。这一页写有：北大计算机系网络所开发P2P-based文件分享系统。",
-    "quote": "北大计算机系网络所开发P2P-based文件分享系统"
-  },
-  {
-    "page": 25,
-    "stem": "本页课件的标题是下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "RTSP对播放情况进行控制，如：暂停/继续、后退、前进等， 又称为“互联网遥控协议”"
-      },
-      {
-        "id": "B",
-        "text": "TCP 控制连接"
-      },
-      {
-        "id": "C",
-        "text": "区块链"
-      },
-      {
-        "id": "D",
-        "text": "建立浏览器之间点对点的连接，实现音/视频流的传输"
-      }
-    ],
-    "answer": "C",
-    "explanation": "这一页课件的标题是「区块链」。",
-    "quote": "区块链"
-  },
-  {
-    "page": 26,
-    "stem": "本页「区块链：去中心化账本（数据库）」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "一个周期内，最早解决某个计算问题的peer获得该周期（区块）写权力"
-      },
-      {
-        "id": "B",
-        "text": "浏览器从服务器下载并播放流媒体文件"
-      },
-      {
-        "id": "C",
-        "text": "问题：服务器上有大小为F的文件，分发给N个结点，需要多少时间"
-      },
-      {
-        "id": "D",
-        "text": "如果没有中心化追踪器，是否可以实现P2P?"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「区块链：去中心化账本（数据库）」。这一页写有：一个周期内，最早解决某个计算问题的peer获得该周期（区块）写权力。",
-    "quote": "一个周期内，最早解决某个计算问题的peer获得该周期（区块）写权力"
-  },
-  {
-    "page": 27,
-    "stem": "本页「分布式哈希表」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "HDS：Adobe开发"
-      },
-      {
-        "id": "B",
-        "text": "需要追踪关键字存储位置的变化"
-      },
-      {
-        "id": "C",
-        "text": "huangqun@pku.edu.cn"
-      },
-      {
-        "id": "D",
-        "text": "问题：如何为视频块选择贴近当前可用带宽的码率？"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「分布式哈希表」。这一页写有：需要追踪关键字存储位置的变化。",
-    "quote": "需要追踪关键字存储位置的变化"
-  },
-  {
-    "page": 28,
-    "stem": "本页「分布式哈希表」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "使用UDP协议，以简化设计和降低通信开销"
-      },
-      {
-        "id": "B",
-        "text": "当一个peer加入torrent时"
-      },
-      {
-        "id": "C",
-        "text": "where’s Madmen?"
-      },
-      {
-        "id": "D",
-        "text": "Peers加入或退出时，需要更新操作"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「分布式哈希表」。这一页写有：Peers加入或退出时，需要更新操作。",
-    "quote": "Peers加入或退出时，需要更新操作"
-  },
-  {
-    "page": 29,
-    "stem": "本页「分布式哈希表：Chord中Peer加入」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "当新Peer加入：通知前驱结点、后续Peer更改邻居关系"
-      },
-      {
-        "id": "B",
-        "text": "服务器: 至少上传１次文件"
-      },
-      {
-        "id": "C",
-        "text": "向追踪器注册，加入torrent中"
-      },
-      {
-        "id": "D",
-        "text": "代理（Agent）：管理对象中的进程，负责与管理器交互"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「分布式哈希表：Chord中Peer加入」。这一页写有：当新Peer加入：通知前驱结点、后续Peer更改邻居关系。",
-    "quote": "当新Peer加入：通知前驱结点、后续Peer更改邻居关系"
-  },
-  {
-    "page": 30,
-    "stem": "本页「分布式哈希表：Chord中Peer退出」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "解决方案：每份数据在多个peer上进行备份，一旦发现异常退出，从备份数据中进行恢复"
-      },
-      {
-        "id": "B",
-        "text": "画质、启动延迟、平滑、交互性"
-      },
-      {
-        "id": "C",
-        "text": "增强层（高帧率、分辨率）"
-      },
-      {
-        "id": "D",
-        "text": "服务器主进程打开TCP21端口，等待客户进程发出的连接请求"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「分布式哈希表：Chord中Peer退出」。这一页写有：解决方案：每份数据在多个peer上进行备份，一旦发现异常退出，从备份数据中进行恢复。",
-    "quote": "解决方案：每份数据在多个peer上进行备份，一旦发现异常退出，从备份数据中进行恢复"
-  },
-  {
-    "page": 31,
-    "stem": "本页「Chord在Amazon Dynamo的应用」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "这里处理指编码、解码、缓存等，这些都是媒体播放器负责"
-      },
-      {
-        "id": "B",
-        "text": "问题：如何为视频块选择贴近当前可用带宽的码率？"
-      },
-      {
-        "id": "C",
-        "text": "划分前：数据4、5、6、7、0都存在结点0，结点1只存数据1"
-      },
-      {
-        "id": "D",
-        "text": "对等结点可以变换IP地址"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「Chord在Amazon Dynamo的应用」。这一页写有：划分前：数据4、5、6、7、0都存在结点0，结点1只存数据1。",
-    "quote": "划分前：数据4、5、6、7、0都存在结点0，结点1只存数据1"
-  },
-  {
-    "page": 32,
-    "stem": "本页「P2P」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "本地Telnet客户进程与远程主机上的Telnet服务器进程建立TCP连接，默认端口23"
-      },
-      {
-        "id": "B",
-        "text": "FTP 服务器端"
-      },
-      {
-        "id": "C",
-        "text": "内容分发网络（CDN）"
-      },
-      {
-        "id": "D",
-        "text": "ui: 结点 i 上传带宽"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「P2P」。这一页写有：内容分发网络（CDN）。",
-    "quote": "内容分发网络（CDN）"
-  },
-  {
-    "page": 33,
-    "stem": "本页「流媒体概述」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "Trapv2-PDU"
-      },
-      {
-        "id": "B",
-        "text": "使用客户端的格式"
-      },
-      {
-        "id": "C",
-        "text": "管理器（Manager）：网络管理进程，提供网络管理用户界面，完成管理任务"
-      },
-      {
-        "id": "D",
-        "text": "时序性约束：流媒体数据必须按照一定的顺序连续播放"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「流媒体概述」。这一页写有：时序性约束：流媒体数据必须按照一定的顺序连续播放。",
-    "quote": "时序性约束：流媒体数据必须按照一定的顺序连续播放"
-  },
-  {
-    "page": 34,
-    "stem": "本页「流媒体概述」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "RTSP 协议的工作过程"
-      },
-      {
-        "id": "B",
-        "text": "基本思想源于MIT对Web服务瞬间拥塞问题的解决（1998）"
-      },
-      {
-        "id": "C",
-        "text": "媒体点播：提前录制好，边下载边播放（起始时延<10s；类VCR操作（例如拖动进度条）<1~2s）"
-      },
-      {
-        "id": "D",
-        "text": "当带宽不足时，只对基础层的码流进行传输和解码，这时解码的视频质量不高"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「流媒体概述」。这一页写有：媒体点播：提前录制好，边下载边播放（起始时延<10s；类VCR操作（例如拖动进度条）<1~2s）。",
-    "quote": "媒体点播：提前录制好，边下载边播放（起始时延<10s；类VCR操作（例如拖动进度条）<1~2s）"
-  },
-  {
-    "page": 35,
-    "stem": "本页「流媒体概述」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "传统低延迟实时视频应用"
-      },
-      {
-        "id": "B",
-        "text": "对于几乎同时产生的区块，看各自获得认可peers人数"
-      },
-      {
-        "id": "C",
-        "text": "对等结点可以随时加入或退出"
-      },
-      {
-        "id": "D",
-        "text": "TFTP 的工作过程"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「流媒体概述」。这一页写有：传统低延迟实时视频应用。",
-    "quote": "传统低延迟实时视频应用"
-  },
-  {
-    "page": 36,
-    "stem": "本页「流媒体概述」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "期望：高清、低延迟、不卡顿？可是网络不稳定"
-      },
-      {
-        "id": "B",
-        "text": "该结点的下载耗时： F/dmin"
-      },
-      {
-        "id": "C",
-        "text": "电视、显示器：1.6美元/台"
-      },
-      {
-        "id": "D",
-        "text": "InformRequest-PDU"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「流媒体概述」。这一页写有：期望：高清、低延迟、不卡顿？可是网络不稳定。",
-    "quote": "期望：高清、低延迟、不卡顿？可是网络不稳定"
-  },
-  {
-    "page": 37,
-    "stem": "本页「流媒体传输内容：编码与格式」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "网络地址转换（Network address translation，NAT）"
-      },
-      {
-        "id": "B",
-        "text": "MP4：支持多种视频编码与音频编码，兼容性最好"
-      },
-      {
-        "id": "C",
-        "text": "应用层的优化空间有限"
-      },
-      {
-        "id": "D",
-        "text": "代理对管理器请求的应答报文"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「流媒体传输内容：编码与格式」。这一页写有：MP4：支持多种视频编码与音频编码，兼容性最好。",
-    "quote": "MP4：支持多种视频编码与音频编码，兼容性最好"
-  },
-  {
-    "page": 38,
-    "stem": "本页「H.265专利许可」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "对等结点可以随时加入或退出"
-      },
-      {
-        "id": "B",
-        "text": "代理向管理器报告重要事件的报文"
-      },
-      {
-        "id": "C",
-        "text": "只使用MPEG-2 Transport Stream文件格式"
-      },
-      {
-        "id": "D",
-        "text": "智能家居与其他设备0.267-1.067美元/台不等"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「H.265专利许可」。这一页写有：智能家居与其他设备0.267-1.067美元/台不等。",
-    "quote": "智能家居与其他设备0.267-1.067美元/台不等"
-  },
-  {
-    "page": 39,
-    "stem": "本页「流媒体面临的挑战」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "超级结点扮演中心化服务器"
-      },
-      {
-        "id": "B",
-        "text": "现实约束：网络条件有限"
-      },
-      {
-        "id": "C",
-        "text": "小米公司在海外两次被起诉"
-      },
-      {
-        "id": "D",
-        "text": "UDP传输音视频可能会被路由器丢弃或防火墙阻拦，而TCP可以畅通无阻"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「流媒体面临的挑战」。这一页写有：现实约束：网络条件有限。",
-    "quote": "现实约束：网络条件有限"
-  },
-  {
-    "page": 40,
-    "stem": "本页「流媒体服务：媒体点播」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "协议实现相对简单"
-      },
-      {
-        "id": "B",
-        "text": "基于层次化结构的混合方法"
-      },
-      {
-        "id": "C",
-        "text": "Web服务器把该元文件装入 HTTP 响应报文的主体，发回给浏览器"
-      },
-      {
-        "id": "D",
-        "text": "如果多个Peers几乎同时加入"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「流媒体服务：媒体点播」。这一页写有：Web服务器把该元文件装入 HTTP 响应报文的主体，发回给浏览器。",
-    "quote": "Web服务器把该元文件装入 HTTP 响应报文的主体，发回给浏览器"
-  },
-  {
-    "page": 41,
-    "stem": "本页「流媒体服务：媒体点播」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "1. 到达即播放"
-      },
-      {
-        "id": "B",
-        "text": "发送文件块策略:Alice向给自己发送数据最快的4个peers发送chunks"
-      },
-      {
-        "id": "C",
-        "text": "SNMP使用无连接的UDP协议实现，众所周知UDP协议不保证可靠交付"
-      },
-      {
-        "id": "D",
-        "text": "若文件长度恰好为512字节的整数倍，则在文件传输完毕后，还必须在最后发送一个只含首部而无数据的数据 PDU"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「流媒体服务：媒体点播」。这一页写有：1. 到达即播放。",
-    "quote": "1. 到达即播放"
-  },
-  {
-    "page": 42,
-    "stem": "本页「流媒体服务：媒体点播」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "分布式哈希表（distributed hash tables, DHTs)"
-      },
-      {
-        "id": "B",
-        "text": "浏览器向万维网服务器请求音/视频文件"
-      },
-      {
-        "id": "C",
-        "text": "7. RESPONSE"
-      },
-      {
-        "id": "D",
-        "text": "缓冲区内容小于低阈值标记：数据即将播完，容易出现卡顿；需要加速传输"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「流媒体服务：媒体点播」。这一页写有：缓冲区内容小于低阈值标记：数据即将播完，容易出现卡顿；需要加速传输。",
-    "quote": "缓冲区内容小于低阈值标记：数据即将播完，容易出现卡顿；需要加速传输"
-  },
-  {
-    "page": 43,
-    "stem": "本页「流媒体服务：直播与实时音视频」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "洪泛: Alice发送Ping消息给Bob，Bob将这个Ping消息转发给所有邻居，邻居们也不断重复"
-      },
-      {
-        "id": "B",
-        "text": "各类协议广泛用于点播、直播、实时音频场景"
-      },
-      {
-        "id": "C",
-        "text": "尽可能简单：用简单的系统结构和协议来解决复杂的网络管理问题"
-      },
-      {
-        "id": "D",
-        "text": "GetRequest-PDU"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「流媒体服务：直播与实时音视频」。这一页写有：各类协议广泛用于点播、直播、实时音频场景。",
-    "quote": "各类协议广泛用于点播、直播、实时音频场景"
-  },
-  {
-    "page": 44,
-    "stem": "本页「IP」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "torrent: 交换文件块的节点"
+        "text": "避免单一中心化结点造成的不存在性能瓶颈"
       },
       {
         "id": "B",
@@ -1088,699 +99,620 @@
       },
       {
         "id": "C",
-        "text": "RTSP：UDP或TCP"
+        "text": "ui: 结点 i 上传带宽"
       },
       {
         "id": "D",
-        "text": "Streaming"
+        "text": "问题：服务器上有大小为F的文件，分发给N个结点，需要多少时间"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「IP」。这一页写有：Streaming。",
-    "quote": "Streaming"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「P2P的优势」。与页面一致的内容包括：问题：服务器上有大小为F的文件，分发给N个结点，需要多少时间；避免单一中心化结点造成的性能瓶颈。",
+    "quote": "问题：服务器上有大小为F的文件，分发给N个结点，需要多少时间"
   },
   {
-    "page": 45,
-    "stem": "本页「RTP与RTCP：最基础的流媒体协议」写明了下列哪一项？",
+    "page": 5,
+    "stem": "关于「文件分发：基于C-S架构」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "普通结点与超级结点间，使用中心化索引"
+        "text": "服务器: 顺序发送（上传）N次文件"
       },
       {
         "id": "B",
-        "text": "性能瓶颈"
+        "text": "dmin是N个结点的最小下载带宽"
       },
       {
         "id": "C",
-        "text": "这里处理指编码、解码、缓存等，这些都是媒体播放器负责"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "D",
-        "text": "当一个peer加入torrent时"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「RTP与RTCP：最基础的流媒体协议」。这一页写有：这里处理指编码、解码、缓存等，这些都是媒体播放器负责。",
-    "quote": "这里处理指编码、解码、缓存等，这些都是媒体播放器负责"
-  },
-  {
-    "page": 46,
-    "stem": "本页「RTSP：控制播放过程」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "广度：将CDN服务器深入部署到很多接入网的内部"
-      },
-      {
-        "id": "B",
-        "text": "没有定义音频/视频的编码方案"
-      },
-      {
-        "id": "C",
-        "text": "例：P2P即时通讯"
-      },
-      {
-        "id": "D",
-        "text": "超级结点上的索引系统记录：用户名 -> IP地址"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「RTSP：控制播放过程」。这一页写有：没有定义音频/视频的编码方案。",
-    "quote": "没有定义音频/视频的编码方案"
-  },
-  {
-    "page": 47,
-    "stem": "本页「RTSP：控制播放过程」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "开始传输音视频数据（使用RTP协议传输内容）"
-      },
-      {
-        "id": "B",
-        "text": "优点：确保传输基础层来避免卡顿，使用富裕的带宽传输增强层，充分利用带宽"
-      },
-      {
-        "id": "C",
-        "text": "选择相信(“optimistically unchoke”)该peer"
-      },
-      {
-        "id": "D",
-        "text": "Telnet协议引入网络虚拟终端NVT（Network Virtual Terminal）: 定义一组通用字符集，通过统一的数据表示，来保证不…"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「RTSP：控制播放过程」。这一页写有：开始传输音视频数据（使用RTP协议传输内容）。",
-    "quote": "开始传输音视频数据（使用RTP协议传输内容）"
-  },
-  {
-    "page": 48,
-    "stem": "本页「RTSP与RTCP对比」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "SNMP 报文的数据部分"
-      },
-      {
-        "id": "B",
-        "text": "torrent中的节点发送或接收文件"
-      },
-      {
-        "id": "C",
-        "text": "RTCP：对用户不可见（质量反馈等）"
-      },
-      {
-        "id": "D",
-        "text": "单个、大型的“服务器”?"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「RTSP与RTCP对比」。这一页写有：RTCP：对用户不可见（质量反馈等）。",
-    "quote": "RTCP：对用户不可见（质量反馈等）"
-  },
-  {
-    "page": 49,
-    "stem": "本页「RTMP」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "TCP or UDP"
-      },
-      {
-        "id": "B",
-        "text": "进一步挑战：网络带宽随时间不断变化"
-      },
-      {
-        "id": "C",
-        "text": "每次传送的数据PDU中有512字节的数据，但最后一次可不足512字节"
-      },
-      {
-        "id": "D",
-        "text": "媒体直播：边录制边上传，边下载边播放（大规模直播往往有数秒的时延）"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「RTMP」。这一页写有：TCP or UDP。",
-    "quote": "TCP or UDP"
-  },
-  {
-    "page": 50,
-    "stem": "本页「其他流媒体技术」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "MMS：Microsoft Media Server Protocol，微软流媒体协议"
-      },
-      {
-        "id": "B",
-        "text": "AR/VR 远程控制"
-      },
-      {
-        "id": "C",
-        "text": "应用层的优化空间有限"
-      },
-      {
-        "id": "D",
-        "text": "随着结点数线性增长"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「其他流媒体技术」。这一页写有：MMS：Microsoft Media Server Protocol，微软流媒体协议。",
-    "quote": "MMS：Microsoft Media Server Protocol，微软流媒体协议"
-  },
-  {
-    "page": 51,
-    "stem": "本页「WebRTC协议」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "where’s Madmen?"
-      },
-      {
-        "id": "B",
-        "text": "基本思想源于MIT对Web服务瞬间拥塞问题的解决（1998）"
-      },
-      {
-        "id": "C",
-        "text": "SNMPv1：RFC 1067(1988)、RFC 1098(1989)、RFC 1155~1157(1990)"
-      },
-      {
-        "id": "D",
-        "text": "网页实时通信 WebRTC（Web Real-Time Communication）"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「WebRTC协议」。这一页写有：网页实时通信 WebRTC（Web Real-Time Communication）。",
-    "quote": "网页实时通信 WebRTC（Web Real-Time Communication）"
-  },
-  {
-    "page": 52,
-    "stem": "本页「基于HTTP的协议」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "HDS：Adobe开发"
-      },
-      {
-        "id": "B",
-        "text": "(假设内部有足够带宽)"
-      },
-      {
-        "id": "C",
-        "text": "又包括：负责实际数据传输的（如RTP）与负责服务质量保障的（如RTCP）"
-      },
-      {
-        "id": "D",
-        "text": "Web服务器把该元文件装入 HTTP 响应报文的主体，发回给浏览器"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「基于HTTP的协议」。这一页写有：HDS：Adobe开发。",
-    "quote": "HDS：Adobe开发"
-  },
-  {
-    "page": 53,
-    "stem": "本页「基于HTTP的协议：动态自适应传输」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "获取整个文件后，存在自私离开可能"
-      },
-      {
-        "id": "B",
-        "text": "视频片段与其对应的元文件（URL）一同存放于DASH服务器"
-      },
-      {
-        "id": "C",
-        "text": "优点：确保传输基础层来避免卡顿，使用富裕的带宽传输增强层，充分利用带宽"
-      },
-      {
-        "id": "D",
-        "text": "如何通过CDN获取资源"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「基于HTTP的协议：动态自适应传输」。这一页写有：视频片段与其对应的元文件（URL）一同存放于DASH服务器。",
-    "quote": "视频片段与其对应的元文件（URL）一同存放于DASH服务器"
-  },
-  {
-    "page": 54,
-    "stem": "本页「基于HTTP的协议：动态自适应传输」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "RTSP对播放情况进行控制，如：暂停/继续、后退、前进等， 又称为“互联网遥控协议”"
-      },
-      {
-        "id": "B",
-        "text": "普通结点与超级结点间，使用中心化索引"
-      },
-      {
-        "id": "C",
-        "text": "进一步挑战：网络带宽随时间不断变化"
-      },
-      {
-        "id": "D",
-        "text": "PDU也称为文件块 (block)，按序从1开始编号"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「基于HTTP的协议：动态自适应传输」。这一页写有：进一步挑战：网络带宽随时间不断变化。",
-    "quote": "进一步挑战：网络带宽随时间不断变化"
-  },
-  {
-    "page": 55,
-    "stem": "本页「基于HTTP的协议：动态自适应传输」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "“Hash” Pointer"
-      },
-      {
-        "id": "B",
-        "text": "类似协议：苹果HTTP Live Streaming（HLS）； Adobe的HTTP Dynamic Streaming（HDS）；微软的M…"
-      },
-      {
-        "id": "C",
-        "text": "基于吞吐量的算法"
-      },
-      {
-        "id": "D",
-        "text": "可将多个 RTCP 消息封装在一个 UDP 用户数据报中"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「基于HTTP的协议：动态自适应传输」。这一页写有：基于吞吐量的算法。",
-    "quote": "基于吞吐量的算法"
-  },
-  {
-    "page": 56,
-    "stem": "本页「进一步优化：传输友好的视频编码」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "浏览器把收到的元文件传输给媒体播放器"
-      },
-      {
-        "id": "B",
-        "text": "需要的决策：需要多大缓存，服务器以多快速率发送，才能在不稳定的网络中，尽量满足用户期望：高清、低延迟、不卡顿"
-      },
-      {
-        "id": "C",
-        "text": "7. RESPONSE"
-      },
-      {
-        "id": "D",
-        "text": "基础层（低帧率、分辨率）"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「进一步优化：传输友好的视频编码」。这一页写有：基础层（低帧率、分辨率）。",
-    "quote": "基础层（低帧率、分辨率）"
-  },
-  {
-    "page": 57,
-    "stem": "本页「进一步优化：传输层、网络层优化」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "层次化结构的额外好处"
-      },
-      {
-        "id": "B",
-        "text": "使用 RTSP 的媒体服务器的工作过程"
-      },
-      {
-        "id": "C",
-        "text": "TCP 控制连接"
-      },
-      {
-        "id": "D",
-        "text": "应用层的优化空间有限"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「进一步优化：传输层、网络层优化」。这一页写有：应用层的优化空间有限。",
-    "quote": "应用层的优化空间有限"
-  },
-  {
-    "page": 58,
-    "stem": "本页课件的标题是下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "应用层的优化空间有限"
-      },
-      {
-        "id": "B",
-        "text": "login server"
-      },
-      {
-        "id": "C",
-        "text": "管理器采用轮询方式，周期性“读”“写”来实现网络管理功能"
-      },
-      {
-        "id": "D",
-        "text": "流媒体传输实例"
-      }
-    ],
-    "answer": "D",
-    "explanation": "这一页课件的标题是「流媒体传输实例」。",
-    "quote": "流媒体传输实例"
-  },
-  {
-    "page": 59,
-    "stem": "本页「P2P」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "分布式系统经典问题：共识"
-      },
-      {
-        "id": "B",
-        "text": "4. SETUP"
-      },
-      {
-        "id": "C",
-        "text": "内容分发网络（CDN）"
-      },
-      {
-        "id": "D",
-        "text": "耗时: F/us"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「P2P」。这一页写有：内容分发网络（CDN）。",
-    "quote": "内容分发网络（CDN）"
-  },
-  {
-    "page": 60,
-    "stem": "本页「内容分发网络CDN」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "单个、大型的“服务器”?"
-      },
-      {
-        "id": "B",
-        "text": "应用层的优化空间有限"
-      },
-      {
-        "id": "C",
-        "text": "性能管理（Performance Management）"
-      },
-      {
-        "id": "D",
-        "text": "先后创办酷讯网、唱吧等公司"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「内容分发网络CDN」。这一页写有：单个、大型的“服务器”?。",
-    "quote": "单个、大型的“服务器”?"
-  },
-  {
-    "page": 61,
-    "stem": "本页「内容分发网络CDN」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "OSI的公共管理信息协议CMIP（Common Management Information Protocol）"
-      },
-      {
-        "id": "B",
-        "text": "分布式架构，具有良好的可扩展性"
-      },
-      {
-        "id": "C",
-        "text": "使用 NVT 格式"
-      },
-      {
-        "id": "D",
-        "text": "随着HTTP5的出现，传输流媒体协议逐渐减少"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「内容分发网络CDN」。这一页写有：分布式架构，具有良好的可扩展性。",
-    "quote": "分布式架构，具有良好的可扩展性"
-  },
-  {
-    "page": 62,
-    "stem": "本页「内容分发网络CDN」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "基本思想：对所有peers地址，以及key计算哈希值"
-      },
-      {
-        "id": "B",
-        "text": "完整视频被拆分为固定时长 (2s-10s) 的视频片段(segment)， 每段提供不同码率"
-      },
-      {
-        "id": "C",
-        "text": "互联网服务提供商（ISP）：移动、联通、电信等"
-      },
-      {
-        "id": "D",
-        "text": "Telnet协议最早出现在20世纪60年代后期，1983年由RFC 854确定为Internet标准"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「内容分发网络CDN」。这一页写有：互联网服务提供商（ISP）：移动、联通、电信等。",
-    "quote": "互联网服务提供商（ISP）：移动、联通、电信等"
-  },
-  {
-    "page": 63,
-    "stem": "本页「内容分发网络CDN：服务器布局」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "通过逆向工程推断工作原理"
-      },
-      {
-        "id": "B",
-        "text": "深度：在少量靠近接入网的关键位置建造大集群"
-      },
-      {
-        "id": "C",
-        "text": "9. RESPONSE"
-      },
-      {
-        "id": "D",
-        "text": "发送文件块策略:Alice向给自己发送数据最快的4个peers发送chunks"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「内容分发网络CDN：服务器布局」。这一页写有：深度：在少量靠近接入网的关键位置建造大集群。",
-    "quote": "深度：在少量靠近接入网的关键位置建造大集群"
-  },
-  {
-    "page": 64,
-    "stem": "本页「内容分发网络：获取资源」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "CDN服务器布局"
-      },
-      {
-        "id": "B",
-        "text": "支持UDP、TCP，但是不使用RTP与RTCP，而是微软内部的ASF格式"
-      },
-      {
-        "id": "C",
-        "text": "SNMP协议实现"
-      },
-      {
-        "id": "D",
-        "text": "目标：从合适的CDN服务器获取资源"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「内容分发网络：获取资源」。这一页写有：目标：从合适的CDN服务器获取资源。",
-    "quote": "目标：从合适的CDN服务器获取资源"
-  },
-  {
-    "page": 65,
-    "stem": "本页「客户端选择资源」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "订阅者（subscriber）请求内容，服务提供者返回拷贝“清单”"
-      },
-      {
-        "id": "B",
-        "text": "H.265：H.264的升级，视频内容压缩50%；硬件成本高，专利许可费高"
-      },
-      {
-        "id": "C",
-        "text": "音频编码标准：AAC，MP3，Opus等"
-      },
-      {
-        "id": "D",
-        "text": "增强层（高帧率、分辨率）"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「客户端选择资源」。这一页写有：订阅者（subscriber）请求内容，服务提供者返回拷贝“清单”。",
-    "quote": "订阅者（subscriber）请求内容，服务提供者返回拷贝“清单”"
-  },
-  {
-    "page": 66,
-    "stem": "本页「服务器端选择资源：HTTP重定向」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "HTTP响应：状态码30X，Location：指明新的位置"
-      },
-      {
-        "id": "B",
-        "text": "RTSP 服务器发送响应 RESPONSE 报文"
-      },
-      {
-        "id": "C",
-        "text": "期望：高清、低延迟、不卡顿？可是网络不稳定"
-      },
-      {
-        "id": "D",
-        "text": "查找资源：每个peer向邻居peer查询，如果邻居peer没有该资源，则邻居peer向自身邻居递归查询"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「服务器端选择资源：HTTP重定向」。这一页写有：HTTP响应：状态码30X，Location：指明新的位置。",
-    "quote": "HTTP响应：状态码30X，Location：指明新的位置"
-  },
-  {
-    "page": 67,
-    "stem": "本页「服务器端选择资源：DNS辅助重定向」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "数据连接用来连接客户进程和服务器数据传输进程，实际完成文件的传输。服务器数据传输进程在文件传输完毕后关闭数据连接并结束运行"
-      },
-      {
-        "id": "B",
-        "text": "若查询失败，则继续沿着顺时针方向查询"
-      },
-      {
-        "id": "C",
-        "text": "负载均衡DNS需要收集CDN服务器的位置和负载情况"
-      },
-      {
-        "id": "D",
-        "text": "文件目录结构和文件命名规则不同"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「服务器端选择资源：DNS辅助重定向」。这一页写有：负载均衡DNS需要收集CDN服务器的位置和负载情况。",
-    "quote": "负载均衡DNS需要收集CDN服务器的位置和负载情况"
-  },
-  {
-    "page": 68,
-    "stem": "本页「服务器端选择资源：网页显式重定向」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "基础层（低帧率、分辨率）"
-      },
-      {
-        "id": "B",
-        "text": "与CDN链接后的某些页面"
-      },
-      {
-        "id": "C",
-        "text": "随着结点数线性增长"
-      },
-      {
-        "id": "D",
-        "text": "即使是TCP，也只保证不丢包与顺序（而且引入额外处理开销），但无法提供带宽与延迟保障"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「服务器端选择资源：网页显式重定向」。这一页写有：与CDN链接后的某些页面。",
-    "quote": "与CDN链接后的某些页面"
-  },
-  {
-    "page": 69,
-    "stem": "本页「P2P」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "内容分发网络（CDN）"
-      },
-      {
-        "id": "B",
         "text": "Dc-s > max{NF/us,,F/dmin}"
-      },
-      {
-        "id": "C",
-        "text": "SNMPv3：RFC 3410~3418(2002)，安全性和可管理性大为提高"
-      },
-      {
-        "id": "D",
-        "text": "SVC编码示意图（1、2提升分辨率，3提升帧率）"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「P2P」。这一页写有：内容分发网络（CDN）。",
-    "quote": "内容分发网络（CDN）"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「文件分发：基于C-S架构」。与页面一致的内容包括：Dc-s > max{NF/us,,F/dmin}；服务器: 顺序发送（上传）N次文件。",
+    "quote": "Dc-s > max{NF/us,,F/dmin}"
   },
   {
-    "page": 70,
-    "stem": "本页「Telnet」写明了下列哪一项？",
+    "page": 6,
+    "stem": "关于「文件分发：基于P2P架构」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "用户启动即时通讯软件时，告诉索引系统当前IP地址与端口号"
+        "text": "DP2P ≥ max{F/us,, F/dmin,, NF/(us + Sui)}"
       },
       {
         "id": "B",
-        "text": "服务器控制进程与数据进程对客户进程的请求处理完毕后即终止"
+        "text": "DP5P ≥ max{F/us,, F/dmin,, NF/(us + Sui)}"
       },
       {
         "id": "C",
-        "text": "Telnet协议最早出现在20世纪60年代后期，1983年由RFC 854确定为Internet标准"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "D",
+        "text": "该结点的下载耗时F/dmin （无论从服务器还是其他结点）"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「文件分发：基于P2P架构」。与页面一致的内容包括：DP2P ≥ max{F/us,, F/dmin,, NF/(us + Sui)}；该结点的下载耗时F/dmin （无论从服务器还是其他结点）。",
+    "quote": "DP2P ≥ max{F/us,, F/dmin,, NF/(us + Sui)}"
+  },
+  {
+    "page": 7,
+    "stem": "关于「C-S架构 vs. P2P架构」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "client upload rate = u, F/u = 4 hour, us = 10u, dmin ≥ us"
+      },
+      {
+        "id": "B",
+        "text": "client upload rate = u, F/u = 1 hour, us = 10u, dmin ≥ us"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "B"
+    ],
+    "explanation": "本页主题是「C-S架构 vs. P2P架构」。与页面一致的内容包括：client upload rate = u, F/u = 1 hour, us = 10u, dmin ≥ us。",
+    "quote": "client upload rate = u, F/u = 1 hour, us = 10u, dmin ≥ us"
+  },
+  {
+    "page": 8,
+    "stem": "关于「P2P核心问题：Peer索引」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "索引系统：记录用户ID到网络位置（IP地址 + 端口号）的映射"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "索引系统：记录文件到网络位置（IP地址 + 端口号）的映射"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「P2P核心问题：Peer索引」。与页面一致的内容包括：索引系统：记录用户ID到网络位置（IP地址 + 端口号）的映射；索引系统：记录文件到网络位置（IP地址 + 端口号）的映射。",
+    "quote": "索引系统：记录用户ID到网络位置（IP地址 + 端口号）的映射"
+  },
+  {
+    "page": 9,
+    "stem": "关于「中心化索引」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "5) Alice下载文件时，先向中心化服务器查询某个内容的拥有者Bob"
+      },
+      {
+        "id": "B",
+        "text": "4) 每个peer需要连接中心化服务器, 告知:"
+      },
+      {
+        "id": "C",
+        "text": "1) 每个peer需要连接中心化服务器, 告知:"
+      },
+      {
+        "id": "D",
+        "text": "2) Alice下载文件时，先向中心化服务器查询某个内容的拥有者Bob"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「中心化索引」。与页面一致的内容包括：2) Alice下载文件时，先向中心化服务器查询某个内容的拥有者Bob；1) 每个peer需要连接中心化服务器, 告知:。",
+    "quote": "2) Alice下载文件时，先向中心化服务器查询某个内容的拥有者Bob"
+  },
+  {
+    "page": 10,
+    "stem": "关于「中心化索引的问题」，本页列出了下列哪些内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "单点故障"
+      },
+      {
+        "id": "B",
+        "text": "不存在单点故障"
+      },
+      {
+        "id": "C",
+        "text": "不存在性能瓶颈"
+      },
+      {
+        "id": "D",
+        "text": "性能瓶颈"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「中心化索引的问题」。与页面一致的内容包括：单点故障；性能瓶颈。",
+    "quote": "单点故障"
+  },
+  {
+    "page": 11,
+    "stem": "关于「解决方案：Query Flood（洪泛请求）」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "注意：peers与TCP连接形成的网络，又被成为Overlay网络，有别于IP网络"
+      },
+      {
+        "id": "C",
+        "text": "每个peer向邻居peer查询，如果邻居peer没有该资源，则邻居peer向自身邻居递归查询"
+      },
+      {
+        "id": "D",
+        "text": "注意：peers与UDP连接形成的网络，又被成为Overlay网络，有别于IP网络"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「解决方案：Query Flood（洪泛请求）」。与页面一致的内容包括：每个peer向邻居peer查询，如果邻居peer没有该资源，则邻居peer向自身邻居递归查询；注意：peers与TCP连接形成的网络，又被成为Overlay网络，有别于IP网络。",
+    "quote": "每个peer向邻居peer查询，如果邻居peer没有该资源，则邻居peer向自身邻居递归查询"
+  },
+  {
+    "page": 12,
+    "stem": "关于「解决方案：Query Flood（洪泛请求）」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "使用HTTP传输资源"
+      },
+      {
+        "id": "B",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "问题: 产生大量网络消息，可扩展性有限"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「解决方案：Query Flood（洪泛请求）」。与页面一致的内容包括：问题: 产生大量网络消息，可扩展性有限；使用HTTP传输资源。",
+    "quote": "问题: 产生大量网络消息，可扩展性有限"
+  },
+  {
+    "page": 13,
+    "stem": "关于「解决方案：混合索引」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "混合方法: 介于中心化索引与洪泛索引之间"
+      },
+      {
+        "id": "B",
+        "text": "超级结点间采用完全中心化的洪泛方式查询索引"
+      },
+      {
+        "id": "C",
+        "text": "超级结点间采用去中心化的洪泛方式查询索引"
+      },
+      {
+        "id": "D",
+        "text": "将Overlay网络组织为层次化结构"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「解决方案：混合索引」。与页面一致的内容包括：混合方法: 介于中心化索引与洪泛索引之间；超级结点间采用去中心化的洪泛方式查询索引。",
+    "quote": "混合方法: 介于中心化索引与洪泛索引之间"
+  },
+  {
+    "page": 14,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "B",
+        "text": "P2P实例"
+      },
+      {
+        "id": "C",
+        "text": "P2P基本概念"
+      },
+      {
+        "id": "D",
+        "text": "P2P"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "P2P"
+  },
+  {
+    "page": 15,
+    "stem": "关于「Gnutella协议」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
         "text": "洪泛: Alice发送Ping消息给Bob，Bob将这个Ping消息转发给所有邻居，邻居们也不断重复"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「Telnet」。这一页写有：Telnet协议最早出现在20世纪60年代后期，1983年由RFC 854确定为Internet标准。",
-    "quote": "Telnet协议最早出现在20世纪60年代后期，1983年由RFC 854确定为Internet标准"
-  },
-  {
-    "page": 71,
-    "stem": "本页「Telnet」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "一旦查询到结果，沿查询路径返回最初的查询发起者"
-      },
-      {
-        "id": "B",
-        "text": "进一步挑战：网络带宽随时间不断变化"
       },
       {
         "id": "C",
-        "text": "使用服务器端的格式"
+        "text": "新加入结点Alice通过candidate peers列表，找到其他peers"
       },
       {
         "id": "D",
-        "text": "每周周期生成一个区块"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「Telnet」。这一页写有：使用服务器端的格式。",
-    "quote": "使用服务器端的格式"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「Gnutella协议」。与页面一致的内容包括：洪泛: Alice发送Ping消息给Bob，Bob将这个Ping消息转发给所有邻居，邻居们也不断重复；新加入结点Alice通过candidate peers列表，找到其他peers。",
+    "quote": "洪泛: Alice发送Ping消息给Bob，Bob将这个Ping消息转发给所有邻居，邻居们也不断重复"
   },
   {
-    "page": 72,
-    "stem": "本页「P2P」写明了下列哪一项？",
+    "page": 16,
+    "stem": "关于「BitTorret协议」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "后更名为AmazingStore"
+        "text": "所有正在交换某个文件的peer，组成一个torrent（种子）"
+      },
+      {
+        "id": "B",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "C",
+        "text": "Peer可以通过Tracker（跟踪器）找到其他Peers"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「BitTorret协议」。与页面一致的内容包括：所有正在交换某个文件的peer，组成一个torrent（种子）；Peer可以通过Tracker（跟踪器）找到其他Peers。",
+    "quote": "所有正在交换某个文件的peer，组成一个torrent（种子）"
+  },
+  {
+    "page": 17,
+    "stem": "关于「BitTorrent工作流程」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "文件被划分为253Kb大小的块(chunk)"
+      },
+      {
+        "id": "B",
+        "text": "P2P文件分发协议：BitTorrent"
+      },
+      {
+        "id": "C",
+        "text": "文件被划分为256Kb大小的块(chunk)"
+      },
+      {
+        "id": "D",
+        "text": "跟踪器tracker: 负责帮助节点获取其他节点的信息"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「BitTorrent工作流程」。与页面一致的内容包括：跟踪器tracker: 负责帮助节点获取其他节点的信息；文件被划分为256Kb大小的块(chunk)。",
+    "quote": "跟踪器tracker: 负责帮助节点获取其他节点的信息"
+  },
+  {
+    "page": 18,
+    "stem": "关于「BitTorrent工作流程」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "已经拥有全部块，但随后会从其他peers逐渐获取文件块"
+      },
+      {
+        "id": "B",
+        "text": "没有任何块，但随后会从其他peers逐渐获取文件块"
+      },
+      {
+        "id": "C",
+        "text": "也与其他peers互相交换各自知道的peers"
+      },
+      {
+        "id": "D",
+        "text": "peers彼此之间交换各自拥有的块清单"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「BitTorrent工作流程」。与页面一致的内容包括：没有任何块，但随后会从其他peers逐渐获取文件块；也与其他peers互相交换各自知道的peers。",
+    "quote": "没有任何块，但随后会从其他peers逐渐获取文件块"
+  },
+  {
+    "page": 19,
+    "stem": "关于「BitTorrent: Peer结点优化策略」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "趋向于匹配那些相互之间具有可比性上传和下载速率的对等节点（同级别结点）"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "选择相信(“optimistically unchoke”)该peer"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「BitTorrent: Peer结点优化策略」。与页面一致的内容包括：趋向于匹配那些相互之间具有可比性上传和下载速率的对等节点（同级别结点）；选择相信(“optimistically unchoke”)该peer。",
+    "quote": "趋向于匹配那些相互之间具有可比性上传和下载速率的对等节点（同级别结点）"
+  },
+  {
+    "page": 20,
+    "stem": "关于「优化策略示例」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "(2) Alice成为Bob的top 4提供者之一; Bob回报"
+      },
+      {
+        "id": "B",
+        "text": "(5) Alice成为Bob的top 4提供者之一; Bob回报"
+      },
+      {
+        "id": "C",
+        "text": "(1) Alice 随机选择(“optimistically unchokes”) Bob"
+      },
+      {
+        "id": "D",
+        "text": "(4) Alice 随机选择(“optimistically unchokes”) Bob"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「优化策略示例」。与页面一致的内容包括：(1) Alice 随机选择(“optimistically unchokes”) Bob；(2) Alice成为Bob的top 4提供者之一; Bob回报。",
+    "quote": "(1) Alice 随机选择(“optimistically unchokes”) Bob"
+  },
+  {
+    "page": 21,
+    "stem": "关于「现实中的BitTorrent」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peers缺乏共享精神"
+      },
+      {
+        "id": "B",
+        "text": "下载速度不及预期（大型网站下载速度其实很快）"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「现实中的BitTorrent」。与页面一致的内容包括：下载速度不及预期（大型网站下载速度其实很快）；Peers缺乏共享精神。",
+    "quote": "下载速度不及预期（大型网站下载速度其实很快）"
+  },
+  {
+    "page": 22,
+    "stem": "关于「Skype」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skype clients (SC)"
+      },
+      {
+        "id": "B",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "超级结点上的索引系统记录："
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「Skype」。与页面一致的内容包括：Skype clients (SC)；超级结点上的索引系统记录：。",
+    "quote": "Skype clients (SC)"
+  },
+  {
+    "page": 23,
+    "stem": "关于「Skype」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "6. Relay between A and B"
+      },
+      {
+        "id": "B",
+        "text": "3. Relay between A and B"
+      },
+      {
+        "id": "C",
+        "text": "网络地址转换（Network address translation，NAT）"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「Skype」。与页面一致的内容包括：网络地址转换（Network address translation，NAT）；3. Relay between A and B。",
+    "quote": "网络地址转换（Network address translation，NAT）"
+  },
+  {
+    "page": 24,
+    "stem": "关于「北大：天网Maze」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "资料：Maze（天网Maze文件分享系统）_百度百科 (baidu.com)"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "在天网Maze里面，有数以亿计的影视，音乐，小说等娱乐资源"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「北大：天网Maze」。与页面一致的内容包括：资料：Maze（天网Maze文件分享系统）_百度百科 (baidu.com)；在天网Maze里面，有数以亿计的影视，音乐，小说等娱乐资源。",
+    "quote": "资料：Maze（天网Maze文件分享系统）_百度百科 (baidu.com)"
+  },
+  {
+    "page": 25,
+    "stem": "关于「区块链」，本页示意图表现了哪些内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "图中多个参与者把数据记录到相连的区块上"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了TCP拥塞窗口的变化曲线"
+      },
+      {
+        "id": "C",
+        "text": "页面标题是「区块链」"
+      },
+      {
+        "id": "D",
+        "text": "本页说明区块链必须由一台长期在线的中心邮件服务器保存全部数据"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页标题为「区块链」，图中多个结点把数据记到链式区块上。",
+    "quote": "区块链"
+  },
+  {
+    "page": 26,
+    "stem": "关于「区块链：去中心化账本（数据库）」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "每个Peer存储一部分数据:数据记录在区块上"
       },
       {
         "id": "B",
@@ -1788,49 +720,679 @@
       },
       {
         "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "一个周期内，最早解决某个计算问题的peer获得该周期（区块）写权力"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「区块链：去中心化账本（数据库）」。与页面一致的内容包括：一个周期内，最早解决某个计算问题的peer获得该周期（区块）写权力；对于几乎同时产生的区块，看各自获得认可peers人数。",
+    "quote": "一个周期内，最早解决某个计算问题的peer获得该周期（区块）写权力"
+  },
+  {
+    "page": 27,
+    "stem": "关于「分布式哈希表」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "洪泛请求：资源在peers上无结构分布，需要暴力遍历peers"
+      },
+      {
+        "id": "C",
+        "text": "追踪器以中心化的方式，记录各个peers的活跃情况与保存关键字"
+      },
+      {
+        "id": "D",
+        "text": "分布式哈希表（distributed hash tables, DHTs)"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「分布式哈希表」。与页面一致的内容包括：分布式哈希表（distributed hash tables, DHTs)；追踪器以中心化的方式，记录各个peers的活跃情况与保存关键字。",
+    "quote": "分布式哈希表（distributed hash tables, DHTs)"
+  },
+  {
+    "page": 28,
+    "stem": "关于「分布式哈希表」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chord: A scalable peer-to-peer lookup service for internet applicat…"
+      },
+      {
+        "id": "B",
+        "text": "最初的7种实现：Chord (2001)，CAN (2001)，Pastry (2001)，Tapestry (2004)"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "最初的4种实现：Chord (2001)，CAN (2001)，Pastry (2001)，Tapestry (2004)"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「分布式哈希表」。与页面一致的内容包括：最初的4种实现：Chord (2001)，CAN (2001)，Pastry (2001)，Tapestry (2004)；Chord: A scalable peer-to-peer lookup service for internet applications (SIGCOMM 2001)。",
+    "quote": "最初的4种实现：Chord (2001)，CAN (2001)，Pastry (2001)，Tapestry (2004)"
+  },
+  {
+    "page": 29,
+    "stem": "关于「分布式哈希表：Chord中Peer加入」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "从Peer 0将数据4与5迁移到新peer"
+      },
+      {
+        "id": "C",
+        "text": "从Peer 3将数据4与5迁移到新peer"
+      },
+      {
+        "id": "D",
+        "text": "周期性咨询后续Peer：谁是你的前驱Peer"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「分布式哈希表：Chord中Peer加入」。与页面一致的内容包括：周期性咨询后续Peer：谁是你的前驱Peer；从Peer 0将数据4与5迁移到新peer。",
+    "quote": "周期性咨询后续Peer：谁是你的前驱Peer"
+  },
+  {
+    "page": 30,
+    "stem": "关于「分布式哈希表：Chord中Peer退出」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "通知前驱结点、后续Peer更改邻居关系"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "当Peer正常退出："
+      },
+      {
+        "id": "D",
+        "text": "解决方案：每份数据在多个peer上进行备份，一旦发现异常退出，从备份数据中进行恢复"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「分布式哈希表：Chord中Peer退出」。与页面一致的内容包括：解决方案：每份数据在多个peer上进行备份，一旦发现异常退出，从备份数据中进行恢复；通知前驱结点、后续Peer更改邻居关系。",
+    "quote": "解决方案：每份数据在多个peer上进行备份，一旦发现异常退出，从备份数据中进行恢复"
+  },
+  {
+    "page": 31,
+    "stem": "关于「Chord在Amazon Dynamo的应用」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "解决方案：将每个peer划分成更多虚拟结点"
+      },
+      {
+        "id": "B",
+        "text": "数据4、5、6、7、0都存在结点0，结点1只存数据1"
+      },
+      {
+        "id": "C",
+        "text": "由于哈希值的不确定性，结点分布可能不均衡"
+      },
+      {
+        "id": "D",
+        "text": "数据7、5、6、7、0都存在结点0，结点1只存数据1"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「Chord在Amazon Dynamo的应用」。与页面一致的内容包括：数据4、5、6、7、0都存在结点0，结点1只存数据1；解决方案：将每个peer划分成更多虚拟结点。",
+    "quote": "数据4、5、6、7、0都存在结点0，结点1只存数据1"
+  },
+  {
+    "page": 32,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "B",
+        "text": "流媒体"
+      },
+      {
+        "id": "C",
         "text": "内容分发网络（CDN）"
       },
       {
         "id": "D",
-        "text": "如何在“尽力服务”的网络传输条件下获得良好的视频质量？"
+        "text": "P2P"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「P2P」。这一页写有：内容分发网络（CDN）。",
-    "quote": "内容分发网络（CDN）"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "P2P"
   },
   {
-    "page": 73,
-    "stem": "本页「FTP」写明了下列哪一项？",
+    "page": 33,
+    "stem": "关于「流媒体概述」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "Dc-s > max{NF/us,,F/dmin}"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "B",
-        "text": "计算机存储数据的格式不同"
+        "text": "连续媒体（音视频）经压缩编码、数据打包后，经过网络发送给接收方"
       },
       {
         "id": "C",
-        "text": "下载速度不及预期（大型网站下载速度其实很快）"
+        "text": "具有一定程度的容错性：丢失部分数据包也可完成基本功能"
       },
       {
         "id": "D",
-        "text": "传输层：拥塞控制、快速丢包恢复、多路径传输"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「FTP」。这一页写有：计算机存储数据的格式不同。",
-    "quote": "计算机存储数据的格式不同"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「流媒体概述」。与页面一致的内容包括：连续媒体（音视频）经压缩编码、数据打包后，经过网络发送给接收方；具有一定程度的容错性：丢失部分数据包也可完成基本功能。",
+    "quote": "连续媒体（音视频）经压缩编码、数据打包后，经过网络发送给接收方"
   },
   {
-    "page": 74,
-    "stem": "本页「FTP：进程模型」写明了下列哪一项？",
+    "page": 34,
+    "stem": "关于「流媒体概述」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "客户可以用分配的任意一个本地端口号与服务器进程的TCP21端口进行连接"
+        "text": "媒体点播：提前录制好，边下载边播放（起始时延<10s；类VCR操作（例如拖动进度条）<1~2s）"
+      },
+      {
+        "id": "B",
+        "text": "媒体点播：提前录制好，边下载边播放（起始时延<13s；类VCR操作（例如拖动进度条）<1~2s）"
+      },
+      {
+        "id": "C",
+        "text": "实时交互 ：双方或多方实时交互式通信（时延<400ms可接受，VR则需要<25ms）"
+      },
+      {
+        "id": "D",
+        "text": "媒体直播：边录制边上传，边下载边播放（大规模直播往往有数秒的时延）"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「流媒体概述」。与页面一致的内容包括：媒体点播：提前录制好，边下载边播放（起始时延<10s；类VCR操作（例如拖动进度条）<1~2s）；实时交互 ：双方或多方实时交互式通信（时延<400ms可接受，VR则需要<25ms）。",
+    "quote": "媒体点播：提前录制好，边下载边播放（起始时延<10s；类VCR操作（例如拖动进度条）<1~2s）"
+  },
+  {
+    "page": 35,
+    "stem": "关于「流媒体概述」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "新一代超低延迟实时视频应用"
+      },
+      {
+        "id": "B",
+        "text": "传统低延迟实时视频应用"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「流媒体概述」。与页面一致的内容包括：新一代超低延迟实时视频应用；传统低延迟实时视频应用。",
+    "quote": "新一代超低延迟实时视频应用"
+  },
+  {
+    "page": 36,
+    "stem": "关于「流媒体概述」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "期望：高清、低延迟、不卡顿？可是网络不稳定"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "本页说明上课教室改到了图书馆三层"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A"
+    ],
+    "explanation": "本页主题是「流媒体概述」。与页面一致的内容包括：期望：高清、低延迟、不卡顿？可是网络不稳定。",
+    "quote": "期望：高清、低延迟、不卡顿？可是网络不稳定"
+  },
+  {
+    "page": 37,
+    "stem": "关于「流媒体传输内容：编码与格式」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "H.265：H.264的升级，视频内容压缩50%；硬件成本高，专利许可费高"
+      },
+      {
+        "id": "C",
+        "text": "H.262：H.264的升级，视频内容压缩50%；硬件成本高，专利许可费高"
+      },
+      {
+        "id": "D",
+        "text": "FLV：支持编码最少；早期因为跨平台、交互性好，用于网络流媒体，现逐渐淘汰"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「流媒体传输内容：编码与格式」。与页面一致的内容包括：H.265：H.264的升级，视频内容压缩50%；硬件成本高，专利许可费高；FLV：支持编码最少；早期因为跨平台、交互性好，用于网络流媒体，现逐渐淘汰。",
+    "quote": "H.265：H.264的升级，视频内容压缩50%；硬件成本高，专利许可费高"
+  },
+  {
+    "page": 38,
+    "stem": "关于「H.265专利许可」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "H.265标准制定后，一些企业制定了专利池HEVC Advance"
+      },
+      {
+        "id": "B",
+        "text": "智能家居与其他设备3.267-1.067美元/台不等"
+      },
+      {
+        "id": "C",
+        "text": "智能家居与其他设备0.267-1.067美元/台不等"
+      },
+      {
+        "id": "D",
+        "text": "H.262标准制定后，一些企业制定了专利池HEVC Advance"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「H.265专利许可」。与页面一致的内容包括：H.265标准制定后，一些企业制定了专利池HEVC Advance；智能家居与其他设备0.267-1.067美元/台不等。",
+    "quote": "H.265标准制定后，一些企业制定了专利池HEVC Advance"
+  },
+  {
+    "page": 39,
+    "stem": "关于「流媒体面临的挑战」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "即使是UDP，也只保证不丢包与顺序（而且引入额外处理开销），但无法提供带宽与延迟保障"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "如何在“尽力服务”的网络传输条件下获得良好的视频质量？"
+      },
+      {
+        "id": "D",
+        "text": "即使是TCP，也只保证不丢包与顺序（而且引入额外处理开销），但无法提供带宽与延迟保障"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「流媒体面临的挑战」。与页面一致的内容包括：即使是TCP，也只保证不丢包与顺序（而且引入额外处理开销），但无法提供带宽与延迟保障；如何在“尽力服务”的网络传输条件下获得良好的视频质量？。",
+    "quote": "即使是TCP，也只保证不丢包与顺序（而且引入额外处理开销），但无法提供带宽与延迟保障"
+  },
+  {
+    "page": 40,
+    "stem": "关于「流媒体服务：媒体点播」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "浏览器用户使用 HTTP 的 GET 报文接入到Web服务器；这个超链指向一个元文件（有音/视频文件的统一资源定位符 URL）"
+      },
+      {
+        "id": "B",
+        "text": "媒体服务器发送 HTTP 响应报文，把音/视频文件发送给媒体播放器；媒体播放器边下载边解压缩边播放（通过时间戳同步音频流和视频流）"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「流媒体服务：媒体点播」。与页面一致的内容包括：浏览器用户使用 HTTP 的 GET 报文接入到Web服务器；这个超链指向一个元文件（有音/视频文件的统一资源定位符 URL）；媒体服务器发送 HTTP 响应报文，把音/视频文件发送给媒体播放器；媒体播放器边下载边解压缩边播放（通过时间戳同步音频流和视频流）。",
+    "quote": "浏览器用户使用 HTTP 的 GET 报文接入到Web服务器；这个超链指向一个元文件（有音/视频文件的统一资源定位符 URL）"
+  },
+  {
+    "page": 41,
+    "stem": "关于「流媒体服务：媒体点播」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "在接收端经过缓存后，再以恒定速率播放（推迟播放时间）"
+      },
+      {
+        "id": "B",
+        "text": "（分组1、3到达接收端可播放，分组2、4、5、6未到达，出现卡顿）"
+      },
+      {
+        "id": "C",
+        "text": "（分组4、3到达接收端可播放，分组2、4、5、6未到达，出现卡顿）"
+      },
+      {
+        "id": "D",
+        "text": "由于网络传输的抖动特性，分组到达接收端时变成了非恒定速率"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「流媒体服务：媒体点播」。与页面一致的内容包括：（分组1、3到达接收端可播放，分组2、4、5、6未到达，出现卡顿）；由于网络传输的抖动特性，分组到达接收端时变成了非恒定速率。",
+    "quote": "（分组1、3到达接收端可播放，分组2、4、5、6未到达，出现卡顿）"
+  },
+  {
+    "page": 42,
+    "stem": "关于「流媒体服务：媒体点播」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "客户端播放的是本地缓冲区的内容，而不是立即播放来自网络的实时内容"
+      },
+      {
+        "id": "B",
+        "text": "缓冲区内容小于低阈值标记：数据即将播完，容易出现卡顿；需要加速传输"
+      },
+      {
+        "id": "C",
+        "text": "缓冲区内容大于低阈值标记：数据即将播完，容易出现卡顿；需要加速传输"
+      },
+      {
+        "id": "D",
+        "text": "需要的决策：需要多大缓存，服务器以多快速率发送，才能在不稳定的网络中，尽量满足用户期望：高清、低延迟、不卡顿"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「流媒体服务：媒体点播」。与页面一致的内容包括：需要的决策：需要多大缓存，服务器以多快速率发送，才能在不稳定的网络中，尽量满足用户期望：高清、低延迟、不卡顿；缓冲区内容小于低阈值标记：数据即将播完，容易出现卡顿；需要加速传输。",
+    "quote": "需要的决策：需要多大缓存，服务器以多快速率发送，才能在不稳定的网络中，尽量满足用户期望：高清、低延迟、不卡顿"
+  },
+  {
+    "page": 43,
+    "stem": "关于「流媒体服务：直播与实时音视频」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "数据传送协议，使音/视频能够以时延敏感属性传送，如RTP/RTCP"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "UDP传输音视频可能会被路由器丢弃或防火墙阻拦，而TCP可以畅通无阻"
+      },
+      {
+        "id": "D",
+        "text": "又包括：负责实际数据传输的（如RTP）与负责服务质量保障的（如RTCP）"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「流媒体服务：直播与实时音视频」。与页面一致的内容包括：又包括：负责实际数据传输的（如RTP）与负责服务质量保障的（如RTCP）；UDP传输音视频可能会被路由器丢弃或防火墙阻拦，而TCP可以畅通无阻。",
+    "quote": "又包括：负责实际数据传输的（如RTP）与负责服务质量保障的（如RTCP）"
+  },
+  {
+    "page": 44,
+    "stem": "关于「流媒体协议」，本页列出了下列哪些内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "MPEG-DASH"
+      },
+      {
+        "id": "B",
+        "text": "蓝牙配对过程"
+      },
+      {
+        "id": "C",
+        "text": "Streaming"
+      },
+      {
+        "id": "D",
+        "text": "以太网前导码"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「流媒体协议」。与页面一致的内容包括：MPEG-DASH；Streaming。",
+    "quote": "MPEG-DASH"
+  },
+  {
+    "page": 45,
+    "stem": "关于「RTP与RTCP：最基础的流媒体协议」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "RTCP 分组周期性地在网上传送，它带有发送端和接收端对服务质量的统计信息报告"
+      },
+      {
+        "id": "C",
+        "text": "实时传输协议 RTP (Real-time Transport Protocol)"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「RTP与RTCP：最基础的流媒体协议」。与页面一致的内容包括：实时传输协议 RTP (Real-time Transport Protocol)；RTCP 分组周期性地在网上传送，它带有发送端和接收端对服务质量的统计信息报告。",
+    "quote": "实时传输协议 RTP (Real-time Transport Protocol)"
+  },
+  {
+    "page": 46,
+    "stem": "关于「RTSP：控制播放过程」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "实时流式协议RTSP (Real-Time Streaming Protocol)"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "RTSP对播放情况进行控制，如：暂停/继续、后退、前进等， 又称为“互联网遥控协议”"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「RTSP：控制播放过程」。与页面一致的内容包括：RTSP对播放情况进行控制，如：暂停/继续、后退、前进等， 又称为“互联网遥控协议”；实时流式协议RTSP (Real-Time Streaming Protocol)。",
+    "quote": "RTSP对播放情况进行控制，如：暂停/继续、后退、前进等， 又称为“互联网遥控协议”"
+  },
+  {
+    "page": 47,
+    "stem": "关于「RTSP：控制播放过程」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "RTSP 客户发送 PLAY 报文，开始下载音/视频文件的特定位置"
+      },
+      {
+        "id": "B",
+        "text": "RTSP 客户与媒体服务器的 RTSP 服务器建立SETUP连接"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「RTSP：控制播放过程」。与页面一致的内容包括：RTSP 客户发送 PLAY 报文，开始下载音/视频文件的特定位置；RTSP 客户与媒体服务器的 RTSP 服务器建立SETUP连接。",
+    "quote": "RTSP 客户发送 PLAY 报文，开始下载音/视频文件的特定位置"
+  },
+  {
+    "page": 48,
+    "stem": "关于「RTSP与RTCP对比」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "RTSP：对用户可见（暂停、继续播放等）"
+      },
+      {
+        "id": "B",
+        "text": "RTCP：对用户不可见（质量反馈等）"
+      },
+      {
+        "id": "C",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「RTSP与RTCP对比」。与页面一致的内容包括：RTSP：对用户可见（暂停、继续播放等）；RTCP：对用户不可见（质量反馈等）。",
+    "quote": "RTSP：对用户可见（暂停、继续播放等）"
+  },
+  {
+    "page": 49,
+    "stem": "关于「RTMP」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "支持复杂交互（聊天、游戏）"
+      },
+      {
+        "id": "C",
+        "text": "RTMP：Adobe开发，最初用于Flash媒体传输，后被广泛使用"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「RTMP」。与页面一致的内容包括：RTMP：Adobe开发，最初用于Flash媒体传输，后被广泛使用；支持复杂交互（聊天、游戏）。",
+    "quote": "RTMP：Adobe开发，最初用于Flash媒体传输，后被广泛使用"
+  },
+  {
+    "page": 50,
+    "stem": "关于「其他流媒体技术」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "B",
@@ -1838,28 +1400,457 @@
       },
       {
         "id": "C",
-        "text": "“一流企业做标准，二流企业做品牌，三流企业做产品”"
+        "text": "MMS：Microsoft Media Server Protocol，微软流媒体协议"
       },
       {
         "id": "D",
-        "text": "us: 服务器上传带宽"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「FTP：进程模型」。这一页写有：客户可以用分配的任意一个本地端口号与服务器进程的TCP21端口进行连接。",
-    "quote": "客户可以用分配的任意一个本地端口号与服务器进程的TCP21端口进行连接"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「其他流媒体技术」。与页面一致的内容包括：MMS：Microsoft Media Server Protocol，微软流媒体协议；支持UDP、TCP，但是不使用RTP与RTCP，而是微软内部的ASF格式。",
+    "quote": "MMS：Microsoft Media Server Protocol，微软流媒体协议"
   },
   {
-    "page": 75,
-    "stem": "本页「FTP：进程模型」写明了下列哪一项？",
+    "page": 51,
+    "stem": "关于「WebRTC协议」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "跟踪器tracker"
+        "text": "Secure RTP（SRTP）与 Secure RTCP（SRTCP） 是对媒体数据的封装与传输控制协议"
       },
       {
         "id": "B",
-        "text": "FTP 服务器端"
+        "text": "网页实时通信 WebRTC（Web Real-Time Communication）"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「WebRTC协议」。与页面一致的内容包括：Secure RTP（SRTP）与 Secure RTCP（SRTCP） 是对媒体数据的封装与传输控制协议；网页实时通信 WebRTC（Web Real-Time Communication）。",
+    "quote": "Secure RTP（SRTP）与 Secure RTCP（SRTCP） 是对媒体数据的封装与传输控制协议"
+  },
+  {
+    "page": 52,
+    "stem": "关于「基于HTTP的协议」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "MPEG-DASH：也叫DASH over HTTP，全称Dynamic Adaptive Streaming over HTTP"
+      },
+      {
+        "id": "D",
+        "text": "服务于Silverlight的流媒体协议，Silverlight是微软用于对标Flash的交互性网络应用开发工具"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「基于HTTP的协议」。与页面一致的内容包括：MPEG-DASH：也叫DASH over HTTP，全称Dynamic Adaptive Streaming over HTTP；服务于Silverlight的流媒体协议，Silverlight是微软用于对标Flash的交互性网络应用开发工具。",
+    "quote": "MPEG-DASH：也叫DASH over HTTP，全称Dynamic Adaptive Streaming over HTTP"
+  },
+  {
+    "page": 53,
+    "stem": "关于「基于HTTP的协议：动态自适应传输」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "类似协议：苹果HTTP Live Streaming（HLS）； Adobe的HTTP Dynamic Streaming（HDS）；…"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "完整视频被拆分为固定时长 (5s-10s) 的视频片段(segment)， 每段提供不同码率"
+      },
+      {
+        "id": "D",
+        "text": "完整视频被拆分为固定时长 (2s-10s) 的视频片段(segment)， 每段提供不同码率"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「基于HTTP的协议：动态自适应传输」。与页面一致的内容包括：类似协议：苹果HTTP Live Streaming（HLS）； Adobe的HTTP Dynamic Streaming（HDS）；微软的Microsoft Smooth Streaming；完整视频被拆分为固定时长 (2s-10s) 的视频片段(segment)， 每段提供不同码率。",
+    "quote": "类似协议：苹果HTTP Live Streaming（HLS）； Adobe的HTTP Dynamic Streaming（HDS）；微软的Microsoft…"
+  },
+  {
+    "page": 54,
+    "stem": "关于「基于HTTP的协议：动态自适应传输」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "若视频块的码率<可用带宽：视频质量较低，没有充分利用带宽资源"
+      },
+      {
+        "id": "B",
+        "text": "网络可用带宽不断变化时，如何及时选取合适的码率？"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "若视频块的码率>可用带宽：视频块难以及时抵达客户端，出现卡顿"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「基于HTTP的协议：动态自适应传输」。与页面一致的内容包括：若视频块的码率>可用带宽：视频块难以及时抵达客户端，出现卡顿；若视频块的码率<可用带宽：视频质量较低，没有充分利用带宽资源。",
+    "quote": "若视频块的码率>可用带宽：视频块难以及时抵达客户端，出现卡顿"
+  },
+  {
+    "page": 55,
+    "stem": "关于「基于HTTP的协议：动态自适应传输」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "例如：使用滑动窗口平均估计未来吞吐量，选择不高于估计值的最大码率视频"
+      },
+      {
+        "id": "B",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "C",
+        "text": "在下载视频块的过程中，如果算法检测到下载该视频块的过程有卡顿，则终止当前请求，转而重新下载相应的低码率视频块"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「基于HTTP的协议：动态自适应传输」。与页面一致的内容包括：在下载视频块的过程中，如果算法检测到下载该视频块的过程有卡顿，则终止当前请求，转而重新下载相应的低码率视频块；例如：使用滑动窗口平均估计未来吞吐量，选择不高于估计值的最大码率视频。",
+    "quote": "在下载视频块的过程中，如果算法检测到下载该视频块的过程有卡顿，则终止当前请求，转而重新下载相应的低码率视频块"
+  },
+  {
+    "page": 56,
+    "stem": "关于「进一步优化：传输友好的视频编码」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "对流媒体进行更好的编码，例如：可扩展视频编码 SVC（Scalable Video Coding）"
+      },
+      {
+        "id": "B",
+        "text": "优点：确保传输基础层来避免卡顿，使用富裕的带宽传输增强层，充分利用带宽"
+      },
+      {
+        "id": "C",
+        "text": "SVC 是以H.264为基础，支持多层分级特性：立足基础层，采用锦上添花的增强层"
+      },
+      {
+        "id": "D",
+        "text": "SVC 是以H.261为基础，支持多层分级特性：立足基础层，采用锦上添花的增强层"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「进一步优化：传输友好的视频编码」。与页面一致的内容包括：对流媒体进行更好的编码，例如：可扩展视频编码 SVC（Scalable Video Coding）；SVC 是以H.264为基础，支持多层分级特性：立足基础层，采用锦上添花的增强层。",
+    "quote": "对流媒体进行更好的编码，例如：可扩展视频编码 SVC（Scalable Video Coding）"
+  },
+  {
+    "page": 57,
+    "stem": "关于「进一步优化：传输层、网络层优化」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "传输层：拥塞控制、快速丢包恢复、多路径传输"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "网络层：网络调度、服务质量感知测量、边缘计算"
+      },
+      {
+        "id": "D",
+        "text": "例：多路径传输"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「进一步优化：传输层、网络层优化」。与页面一致的内容包括：网络层：网络调度、服务质量感知测量、边缘计算；传输层：拥塞控制、快速丢包恢复、多路径传输。",
+    "quote": "网络层：网络调度、服务质量感知测量、边缘计算"
+  },
+  {
+    "page": 58,
+    "stem": "关于「流媒体传输实例」，本页播放统计画面给出了哪些信息？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了RIP的距离向量更新公式"
+      },
+      {
+        "id": "B",
+        "text": "画面中给出了分辨率、码率或丢帧等统计项"
+      },
+      {
+        "id": "C",
+        "text": "画面中出现了 Player Type 为 DashPlayer"
+      },
+      {
+        "id": "D",
+        "text": "页面标题是「流媒体传输实例」"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "本页展示流媒体播放统计，可见 DashPlayer、分辨率、码率和丢帧等信息。",
+    "quote": "流媒体传输实例"
+  },
+  {
+    "page": 59,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "P2P"
+      },
+      {
+        "id": "B",
+        "text": "内容分发网络（CDN）"
+      },
+      {
+        "id": "C",
+        "text": "流媒体"
+      },
+      {
+        "id": "D",
+        "text": "编译器寄存器分配"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "P2P"
+  },
+  {
+    "page": 60,
+    "stem": "关于「内容分发网络CDN」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "问题提出——怎样将内容分发给同时发起访问的数百万用户？"
+      },
+      {
+        "id": "C",
+        "text": "显然，这种解决方案可扩展性差"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「内容分发网络CDN」。与页面一致的内容包括：问题提出——怎样将内容分发给同时发起访问的数百万用户？；显然，这种解决方案可扩展性差。",
+    "quote": "问题提出——怎样将内容分发给同时发起访问的数百万用户？"
+  },
+  {
+    "page": 61,
+    "stem": "关于「内容分发网络CDN」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "基本思想源于MIT对Web服务瞬间拥塞问题的解决（1998）"
+      },
+      {
+        "id": "C",
+        "text": "Content Delivery Network，or Content Distribution Network"
+      },
+      {
+        "id": "D",
+        "text": "基本思想源于MIT对Web服务瞬间拥塞问题的解决（1995）"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「内容分发网络CDN」。与页面一致的内容包括：Content Delivery Network，or Content Distribution Network；基本思想源于MIT对Web服务瞬间拥塞问题的解决（1998）。",
+    "quote": "Content Delivery Network，or Content Distribution Network"
+  },
+  {
+    "page": 62,
+    "stem": "关于「内容分发网络CDN」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "CDN服务提供商：Akamai、蓝讯、世纪互联、网宿等"
+      },
+      {
+        "id": "C",
+        "text": "互联网服务提供商（ISP）：移动、联通、电信等"
+      },
+      {
+        "id": "D",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「内容分发网络CDN」。与页面一致的内容包括：CDN服务提供商：Akamai、蓝讯、世纪互联、网宿等；互联网服务提供商（ISP）：移动、联通、电信等。",
+    "quote": "CDN服务提供商：Akamai、蓝讯、世纪互联、网宿等"
+  },
+  {
+    "page": 63,
+    "stem": "关于「内容分发网络CDN：服务器布局」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "腾讯云CDN: 2097+节点覆盖国内移动、联通、电信及十几家中小型运营商，以及全球50+国家地区，全网带宽120Tbps+"
+      },
+      {
+        "id": "B",
+        "text": "腾讯云CDN: 2100+节点覆盖国内移动、联通、电信及十几家中小型运营商，以及全球50+国家地区，全网带宽120Tbps+"
+      },
+      {
+        "id": "C",
+        "text": "Akamai: 240,000部署在 > 120 个国家内 (2015)"
+      },
+      {
+        "id": "D",
+        "text": "Akamai: 237,000部署在 > 120 个国家内 (2015)"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「内容分发网络CDN：服务器布局」。与页面一致的内容包括：腾讯云CDN: 2100+节点覆盖国内移动、联通、电信及十几家中小型运营商，以及全球50+国家地区，全网带宽120Tbps+；Akamai: 240,000部署在 > 120 个国家内 (2015)。",
+    "quote": "腾讯云CDN: 2100+节点覆盖国内移动、联通、电信及十几家中小型运营商，以及全球50+国家地区，全网带宽120Tbps+"
+  },
+  {
+    "page": 64,
+    "stem": "关于「内容分发网络：获取资源」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "客户端选择"
+      },
+      {
+        "id": "C",
+        "text": "目标：从合适的CDN服务器获取资源"
+      },
+      {
+        "id": "D",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      }
+    ],
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「内容分发网络：获取资源」。与页面一致的内容包括：目标：从合适的CDN服务器获取资源；客户端选择。",
+    "quote": "目标：从合适的CDN服务器获取资源"
+  },
+  {
+    "page": 65,
+    "stem": "关于「客户端选择资源」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "CDN缓存位置和内容——在CDN节点上存储内容拷贝"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "如果网络路径拥塞，可能会选择不同的拷贝或网络速率"
+      },
+      {
+        "id": "D",
+        "text": "订阅者（subscriber）请求内容，服务提供者返回拷贝“清单”"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「客户端选择资源」。与页面一致的内容包括：订阅者（subscriber）请求内容，服务提供者返回拷贝“清单”；CDN缓存位置和内容——在CDN节点上存储内容拷贝。",
+    "quote": "订阅者（subscriber）请求内容，服务提供者返回拷贝“清单”"
+  },
+  {
+    "page": 66,
+    "stem": "关于「服务器端选择资源：HTTP重定向」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "HTTP响应：状态码30X，Location：指明新的位置"
+      },
+      {
+        "id": "B",
+        "text": "目标：将请求调度到较近或负载较轻的CDN服务器"
       },
       {
         "id": "C",
@@ -1867,361 +1858,665 @@
       },
       {
         "id": "D",
-        "text": "RTSP对播放情况进行控制，如：暂停/继续、后退、前进等， 又称为“互联网遥控协议”"
+        "text": "HTTP响应：状态码27X，Location：指明新的位置"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「FTP：进程模型」。这一页写有：FTP 服务器端。",
-    "quote": "FTP 服务器端"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「服务器端选择资源：HTTP重定向」。与页面一致的内容包括：HTTP响应：状态码30X，Location：指明新的位置；方法1：HTTP重定向请求内容，服务提供者返回清单CDN。",
+    "quote": "HTTP响应：状态码30X，Location：指明新的位置"
   },
   {
-    "page": 76,
-    "stem": "本页「TFTP：更简单的文件传输协议」写明了下列哪一项？",
+    "page": 67,
+    "stem": "关于「服务器端选择资源：DNS辅助重定向」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "… 从跟踪器获取peer列表"
+        "text": "如果找不到被请求的对象，需要从原始服务器获取"
       },
       {
         "id": "B",
-        "text": "优先选择罕见的块"
+        "text": "URL：www.example.com"
       },
       {
         "id": "C",
-        "text": "支持ASCII 码或二进制传送"
+        "text": "负载均衡DNS需要收集CDN服务器的位置和负载情况"
       },
       {
         "id": "D",
-        "text": "划分后：结点1存储数据1、4、5、6"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「TFTP：更简单的文件传输协议」。这一页写有：支持ASCII 码或二进制传送。",
-    "quote": "支持ASCII 码或二进制传送"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「服务器端选择资源：DNS辅助重定向」。与页面一致的内容包括：负载均衡DNS需要收集CDN服务器的位置和负载情况；如果找不到被请求的对象，需要从原始服务器获取。",
+    "quote": "负载均衡DNS需要收集CDN服务器的位置和负载情况"
   },
   {
-    "page": 77,
-    "stem": "本页「TFTP：更简单的文件传输协议」写明了下列哪一项？",
+    "page": 68,
+    "stem": "关于「服务器端选择资源：网页显式重定向」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "发完数据后在规定时间内收不到确认就要重发该数据PDU"
+        "text": "方法6：网站所有者可以重写通过CDN与内容链接的页面"
       },
       {
         "id": "B",
-        "text": "RTMP：Adobe开发，最初用于Flash媒体传输，后被广泛使用"
+        "text": "方法3：网站所有者可以重写通过CDN与内容链接的页面"
       },
       {
         "id": "C",
-        "text": "di: 结点 i 下载带宽"
+        "text": "与CDN链接后的某些页面"
       },
       {
         "id": "D",
-        "text": "不需要长期在线服务器"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「TFTP：更简单的文件传输协议」。这一页写有：发完数据后在规定时间内收不到确认就要重发该数据PDU。",
-    "quote": "发完数据后在规定时间内收不到确认就要重发该数据PDU"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「服务器端选择资源：网页显式重定向」。与页面一致的内容包括：方法3：网站所有者可以重写通过CDN与内容链接的页面；与CDN链接后的某些页面。",
+    "quote": "方法3：网站所有者可以重写通过CDN与内容链接的页面"
   },
   {
-    "page": 78,
-    "stem": "本页「P2P」写明了下列哪一项？",
+    "page": 69,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
     "options": [
       {
         "id": "A",
+        "text": "流媒体"
+      },
+      {
+        "id": "B",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "C",
+        "text": "P2P"
+      },
+      {
+        "id": "D",
+        "text": "内容分发网络（CDN）"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "P2P"
+  },
+  {
+    "page": 70,
+    "stem": "关于「Telnet」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "Telnet协议最早出现在20世纪60年代后期，1983年由RFC 854确定为Internet标准"
+      },
+      {
+        "id": "C",
+        "text": "Telnet协议最早出现在17世纪60年代后期，1983年由RFC 854确定为Internet标准"
+      },
+      {
+        "id": "D",
+        "text": "远程登录是网络最早提供的基本服务之一，通过终端仿真协议实现对远程计算机系统的访问，就像访问本地资源一样，而且这个过程对用户是透明的"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「Telnet」。与页面一致的内容包括：远程登录是网络最早提供的基本服务之一，通过终端仿真协议实现对远程计算机系统的访问，就像访问本地资源一样，而且这个过程对用户是透明的；Telnet协议最早出现在20世纪60年代后期，1983年由RFC 854确定为Internet标准。",
+    "quote": "远程登录是网络最早提供的基本服务之一，通过终端仿真协议实现对远程计算机系统的访问，就像访问本地资源一样，而且这个过程对用户是透明的"
+  },
+  {
+    "page": 71,
+    "stem": "关于「Telnet」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本地Telnet客户进程与远程主机上的Telnet服务器进程建立UDP连接，默认端口23"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "本地Telnet客户进程与远程主机上的Telnet服务器进程建立TCP连接，默认端口23"
+      },
+      {
+        "id": "D",
+        "text": "Telnet协议引入网络虚拟终端NVT（Network Virtual Terminal）: 定义一组通用字符集，通过统一的数据表示，…"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「Telnet」。与页面一致的内容包括：Telnet协议引入网络虚拟终端NVT（Network Virtual Terminal）: 定义一组通用字符集，通过统一的数据表示，来保证不同硬件、软件与数据格式的终端与主机之间通信的兼容性；本地Telnet客户进程与远程主机上的Telnet服务器进程建立TCP连接，默认端口23。",
+    "quote": "Telnet协议引入网络虚拟终端NVT（Network Virtual Terminal）: 定义一组通用字符集，通过统一的数据表示，来保证不同硬件、软件与数…"
+  },
+  {
+    "page": 72,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "流媒体"
+      },
+      {
+        "id": "B",
         "text": "内容分发网络（CDN）"
       },
       {
-        "id": "B",
-        "text": "资料：Maze（天网Maze文件分享系统）_百度百科 (baidu.com)"
-      },
-      {
         "id": "C",
-        "text": "HLS（HTTP Live Streaming）：Apple开发"
+        "text": "P2P"
       },
       {
         "id": "D",
-        "text": "WebRTC协议栈"
+        "text": "编译器寄存器分配"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「P2P」。这一页写有：内容分发网络（CDN）。",
-    "quote": "内容分发网络（CDN）"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "P2P"
+  },
+  {
+    "page": 73,
+    "stem": "关于「FTP」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "B",
+        "text": "文件传输协议FTP(File Transfer Protocol)是Internet上使用最广泛的应用层协议之一"
+      },
+      {
+        "id": "C",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "D",
+        "text": "FTP提供交互式的访问，允许用户指明文件的类型与格式，并允许文件具有存取权限"
+      }
+    ],
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「FTP」。与页面一致的内容包括：文件传输协议FTP(File Transfer Protocol)是Internet上使用最广泛的应用层协议之一；FTP提供交互式的访问，允许用户指明文件的类型与格式，并允许文件具有存取权限。",
+    "quote": "文件传输协议FTP(File Transfer Protocol)是Internet上使用最广泛的应用层协议之一"
+  },
+  {
+    "page": 74,
+    "stem": "关于「FTP：进程模型」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
+      },
+      {
+        "id": "C",
+        "text": "客户请求到来时，服务器主进程启动控制进程与数据进程来处理客户进程发来的请求"
+      },
+      {
+        "id": "D",
+        "text": "服务器主进程返回，继续等待接收其他客户进程发来的连接请求，服务器主进程与从属进程（控制进程、数据进程）并行工作"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「FTP：进程模型」。与页面一致的内容包括：服务器主进程返回，继续等待接收其他客户进程发来的连接请求，服务器主进程与从属进程（控制进程、数据进程）并行工作；客户请求到来时，服务器主进程启动控制进程与数据进程来处理客户进程发来的请求。",
+    "quote": "服务器主进程返回，继续等待接收其他客户进程发来的连接请求，服务器主进程与从属进程（控制进程、数据进程）并行工作"
+  },
+  {
+    "page": 75,
+    "stem": "关于「FTP：进程模型」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "控制连接在整个会话期间一直保持，客户进程发出的文件传输请求通过控制连接发送给服务器控制进程（工作在TCP21端口），但控制连接不用来传…"
+      },
+      {
+        "id": "B",
+        "text": "控制连接在整个会话期间一直保持，客户进程发出的文件传输请求通过控制连接发送给服务器控制进程（工作在UDP21端口），但控制连接不用来传…"
+      },
+      {
+        "id": "C",
+        "text": "服务器控制进程在接收到客户进程发送来的文件传输请求后就创建数据传输进程（工作在UDP20端口）和数据连接"
+      },
+      {
+        "id": "D",
+        "text": "服务器控制进程在接收到客户进程发送来的文件传输请求后就创建数据传输进程（工作在TCP20端口）和数据连接"
+      }
+    ],
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「FTP：进程模型」。与页面一致的内容包括：控制连接在整个会话期间一直保持，客户进程发出的文件传输请求通过控制连接发送给服务器控制进程（工作在TCP21端口），但控制连接不用来传输文件；服务器控制进程在接收到客户进程发送来的文件传输请求后就创建数据传输进程（工作在TCP20端口）和数据连接。",
+    "quote": "控制连接在整个会话期间一直保持，客户进程发出的文件传输请求通过控制连接发送给服务器控制进程（工作在TCP21端口），但控制连接不用来传输文件"
+  },
+  {
+    "page": 76,
+    "stem": "关于「TFTP：更简单的文件传输协议」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "若文件长度恰好为509字节的整数倍，则在文件传输完毕后，还必须在最后发送一个只含首部而无数据的数据 PDU"
+      },
+      {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "TFTP(Trivial File Transfer Protocol) 是一个很小且易于实现的文件传输协议"
+      },
+      {
+        "id": "D",
+        "text": "若文件长度恰好为512字节的整数倍，则在文件传输完毕后，还必须在最后发送一个只含首部而无数据的数据 PDU"
+      }
+    ],
+    "answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「TFTP：更简单的文件传输协议」。与页面一致的内容包括：TFTP(Trivial File Transfer Protocol) 是一个很小且易于实现的文件传输协议；若文件长度恰好为512字节的整数倍，则在文件传输完毕后，还必须在最后发送一个只含首部而无数据的数据 PDU。",
+    "quote": "TFTP(Trivial File Transfer Protocol) 是一个很小且易于实现的文件传输协议"
+  },
+  {
+    "page": 77,
+    "stem": "关于「TFTP：更简单的文件传输协议」，本页给出了下列哪些说法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "文件请求方若在规定时间内收不到下一个文件块，也要重发确认PDU。这样就能保证文件的传输不会因某一个数据PDU的丢失而失败"
+      },
+      {
+        "id": "B",
+        "text": "文件请求方若在规定时间内收不到下一个文件块，也要重发确认PDU。这样就能保证文件的传输会因某一个数据PDU的丢失而失败"
+      },
+      {
+        "id": "C",
+        "text": "开始工作时，TFTP客户进程发送一个读请求PDU或写请求PDU给TFTP服务器进程，其UDP端口号为69"
+      },
+      {
+        "id": "D",
+        "text": "开始工作时，TFTP客户进程发送一个读请求PDU或写请求PDU给TFTP服务器进程，其TCP端口号为69"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「TFTP：更简单的文件传输协议」。与页面一致的内容包括：文件请求方若在规定时间内收不到下一个文件块，也要重发确认PDU。这样就能保证文件的传输不会因某一个数据PDU的丢失而失败；开始工作时，TFTP客户进程发送一个读请求PDU或写请求PDU给TFTP服务器进程，其UDP端口号为69。",
+    "quote": "文件请求方若在规定时间内收不到下一个文件块，也要重发确认PDU。这样就能保证文件的传输不会因某一个数据PDU的丢失而失败"
+  },
+  {
+    "page": 78,
+    "stem": "关于「计算机网络-2026年秋」这一页目录，下列哪些条目被列在目录中？",
+    "options": [
+      {
+        "id": "A",
+        "text": "P2P"
+      },
+      {
+        "id": "B",
+        "text": "编译器寄存器分配"
+      },
+      {
+        "id": "C",
+        "text": "内容分发网络（CDN）"
+      },
+      {
+        "id": "D",
+        "text": "流媒体"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页是目录页，正确选项都是该页列出的条目。",
+    "quote": "P2P"
   },
   {
     "page": 79,
-    "stem": "本页「网络管理」写明了下列哪一项？",
+    "stem": "关于「网络管理」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "安全管理（Security Management）"
+        "text": "配置管理（Configuration Management）"
       },
       {
         "id": "B",
-        "text": "4. GET: 音频/视频文件"
+        "text": "计费管理（Accounting Management）"
       },
       {
         "id": "C",
-        "text": "对等结点可以随时加入或退出"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "D",
-        "text": "万维网服务器从浏览器发送携带有元文件的响应"
+        "text": "性能管理（Performance Management）"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「网络管理」。这一页写有：安全管理（Security Management）。",
-    "quote": "安全管理（Security Management）"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「网络管理」。与页面一致的内容包括：配置管理（Configuration Management）；性能管理（Performance Management）。",
+    "quote": "配置管理（Configuration Management）"
   },
   {
     "page": 80,
-    "stem": "本页「网络管理基本概念」写明了下列哪一项？",
+    "stem": "关于「网络管理基本概念」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "将数据迁移至后续Peer"
-      },
-      {
-        "id": "B",
         "text": "TCP/IP的简单网络管理协议SNMP（Simple Network Management Protocol）"
       },
       {
+        "id": "B",
+        "text": "UDP/IP的简单网络管理协议SNMP（Simple Network Management Protocol）"
+      },
+      {
         "id": "C",
-        "text": "当一个peer加入torrent时"
+        "text": "管理信息库（MIB，Management Information Base）：存储网络信息"
       },
       {
         "id": "D",
-        "text": "… 但每个结点也提供了上传能力"
+        "text": "OSI的公共管理信息协议CMIP（Common Management Information Protocol）"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「网络管理基本概念」。这一页写有：TCP/IP的简单网络管理协议SNMP（Simple Network Management Protocol）。",
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页主题是「网络管理基本概念」。与页面一致的内容包括：TCP/IP的简单网络管理协议SNMP（Simple Network Management Protocol）；OSI的公共管理信息协议CMIP（Common Management Information Protocol）。",
     "quote": "TCP/IP的简单网络管理协议SNMP（Simple Network Management Protocol）"
   },
   {
     "page": 81,
-    "stem": "本页「SNMP」写明了下列哪一项？",
+    "stem": "关于「SNMP」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "协议交互过程简单，仅有4类操作对网络进行管理"
+        "text": "SNMPv3：RFC 3410~3418(2002)，安全性和可管理性大为提高"
       },
       {
         "id": "B",
-        "text": "(2) Alice成为Bob的top 4提供者之一; Bob回报"
+        "text": "SNMPv1：RFC 1067(1988)、RFC 1098(1989)、RFC 1155~1157(1990)"
       },
       {
         "id": "C",
-        "text": "CDN缓存位置和内容——在CDN节点上存储内容拷贝"
+        "text": "SNMPv4：RFC 1067(1988)、RFC 1098(1989)、RFC 1155~1157(1990)"
       },
       {
         "id": "D",
-        "text": "RTSP 客户发送 PLAY 报文，开始下载音/视频文件的特定位置"
+        "text": "SNMPv6：RFC 3410~3418(2002)，安全性和可管理性大为提高"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「SNMP」。这一页写有：协议交互过程简单，仅有4类操作对网络进行管理。",
-    "quote": "协议交互过程简单，仅有4类操作对网络进行管理"
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「SNMP」。与页面一致的内容包括：SNMPv1：RFC 1067(1988)、RFC 1098(1989)、RFC 1155~1157(1990)；SNMPv3：RFC 3410~3418(2002)，安全性和可管理性大为提高。",
+    "quote": "SNMPv1：RFC 1067(1988)、RFC 1098(1989)、RFC 1155~1157(1990)"
   },
   {
     "page": 82,
-    "stem": "本页「SNMP工作方式」写明了下列哪一项？",
+    "stem": "关于「SNMP工作方式」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "该结点的下载耗时： F/dmin"
+        "text": "管理器采用轮询方式，周期性“读”“写”来实现网络管理功能"
       },
       {
         "id": "B",
-        "text": "简单文件传输协议TFTP"
+        "text": "“读”操作：管理器向代理发送get报文来检测管理对象状态"
       },
       {
         "id": "C",
-        "text": "MKV：多音轨、多字幕，适合电影电视剧；兼容性不如MP4"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "D",
-        "text": "能限制所产生管理信息的通信量"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「SNMP工作方式」。这一页写有：能限制所产生管理信息的通信量。",
-    "quote": "能限制所产生管理信息的通信量"
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "本页主题是「SNMP工作方式」。与页面一致的内容包括：管理器采用轮询方式，周期性“读”“写”来实现网络管理功能；“读”操作：管理器向代理发送get报文来检测管理对象状态。",
+    "quote": "管理器采用轮询方式，周期性“读”“写”来实现网络管理功能"
   },
   {
     "page": 83,
-    "stem": "本页「SNMP工作方式」写明了下列哪一项？",
+    "stem": "关于「SNMP工作方式」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "随着HTTP5的出现，传输流媒体协议逐渐减少"
+        "text": "代理只向管理器报告达到特定门限值的事件，这个过程称为过滤"
       },
       {
         "id": "B",
-        "text": "方法2：DNS辅助实现CDN"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       },
       {
         "id": "C",
-        "text": "陷阱信息很简单且所需字节数很少"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "D",
-        "text": "客户端: 每个客户端都需要接收"
+        "text": "SNMP允许代理不经过管理器询问就能发送某些信息，这种信息称为陷阱（trap）报文，通常代表代理检测到的重要事件"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「SNMP工作方式」。这一页写有：陷阱信息很简单且所需字节数很少。",
-    "quote": "陷阱信息很简单且所需字节数很少"
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「SNMP工作方式」。与页面一致的内容包括：SNMP允许代理不经过管理器询问就能发送某些信息，这种信息称为陷阱（trap）报文，通常代表代理检测到的重要事件；代理只向管理器报告达到特定门限值的事件，这个过程称为过滤。",
+    "quote": "SNMP允许代理不经过管理器询问就能发送某些信息，这种信息称为陷阱（trap）报文，通常代表代理检测到的重要事件"
   },
   {
     "page": 84,
-    "stem": "本页「SNMP实现」写明了下列哪一项？",
+    "stem": "关于「SNMP实现」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "带宽有限、动态变化、延迟抖动、丢失、异构性"
+        "text": "SNMP使用面向连接的UDP协议实现，众所周知UDP协议不保证可靠交付"
       },
       {
         "id": "B",
-        "text": "SNMP的通常使用"
+        "text": "SNMP使用无连接的UDP协议实现，众所周知UDP协议不保证可靠交付"
       },
       {
         "id": "C",
-        "text": "媒体直播：边录制边上传，边下载边播放（大规模直播往往有数秒的时延）"
+        "text": "代理运行服务器端进程在UPD端口158接收get或set报文以及发送response报文，与161端口通信的客户端进程则使用临时端口"
       },
       {
         "id": "D",
-        "text": "分布式哈希对peers与key进行组织，优化搜索"
+        "text": "代理运行服务器端进程在UPD端口161接收get或set报文以及发送response报文，与161端口通信的客户端进程则使用临时端口"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「SNMP实现」。这一页写有：SNMP的通常使用。",
-    "quote": "SNMP的通常使用"
+    "answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "本页主题是「SNMP实现」。与页面一致的内容包括：代理运行服务器端进程在UPD端口161接收get或set报文以及发送response报文，与161端口通信的客户端进程则使用临时端口；SNMP使用无连接的UDP协议实现，众所周知UDP协议不保证可靠交付。",
+    "quote": "代理运行服务器端进程在UPD端口161接收get或set报文以及发送response报文，与161端口通信的客户端进程则使用临时端口"
   },
   {
     "page": 85,
-    "stem": "本页「SNMP报文格式」写明了下列哪一项？",
+    "stem": "关于「SNMP报文格式」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "影响尽量小：网络中任何软硬件的增减对原有管理对象的影响尽量小"
-      },
-      {
-        "id": "B",
         "text": "PDU = Protocol Data Unit，指某个协议的一个消息"
       },
       {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
         "id": "C",
-        "text": "VP9：Google开源视频编码标准，与H.265相当性能，无许可费"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "D",
-        "text": "直播与语音通信：RTSP、RTP、RTCP"
+        "text": "上下文引擎 ID 上下文名 PDU 类型 请求 ID 差错状态 差错索引 名 值 名 值"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「SNMP报文格式」。这一页写有：PDU = Protocol Data Unit，指某个协议的一个消息。",
-    "quote": "PDU = Protocol Data Unit，指某个协议的一个消息"
+    "answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "本页主题是「SNMP报文格式」。与页面一致的内容包括：上下文引擎 ID 上下文名 PDU 类型 请求 ID 差错状态 差错索引 名 值 名 值；PDU = Protocol Data Unit，指某个协议的一个消息。",
+    "quote": "上下文引擎 ID 上下文名 PDU 类型 请求 ID 差错状态 差错索引 名 值 名 值"
   },
   {
     "page": 86,
-    "stem": "本页「SNMP报文格式」写明了下列哪一项？",
+    "stem": "关于「SNMP报文格式」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "视频点播：HTTP + 本地缓存"
+        "text": "GetNextRequest-PDU"
       },
       {
         "id": "B",
-        "text": "管理器读取管理对象状态信息的请求报文"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "C",
-        "text": "订阅者（subscriber）请求内容，服务提供者返回拷贝“清单”"
+        "text": "管理器读取管理对象状态信息的请求报文"
       },
       {
         "id": "D",
-        "text": "小米公司在海外两次被起诉"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「SNMP报文格式」。这一页写有：管理器读取管理对象状态信息的请求报文。",
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「SNMP报文格式」。与页面一致的内容包括：管理器读取管理对象状态信息的请求报文；GetNextRequest-PDU。",
     "quote": "管理器读取管理对象状态信息的请求报文"
   },
   {
     "page": 87,
-    "stem": "本页「SNMP提供信息」写明了下列哪一项？",
+    "stem": "关于「SNMP提供信息」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "B",
         "text": "基本流量统计：报文数、字节数"
       },
       {
-        "id": "B",
-        "text": "可以延迟更新，但增加查询开销"
-      },
-      {
         "id": "C",
-        "text": "每个Peer存储一部分数据:数据记录在区块上"
+        "text": "无法识别TCP连接，更不可能记录每个连接传输多少数据"
       },
       {
         "id": "D",
-        "text": "代理（Agent）：管理对象中的进程，负责与管理器交互"
+        "text": "无法识别UDP连接，更不可能记录每个连接传输多少数据"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「SNMP提供信息」。这一页写有：基本流量统计：报文数、字节数。",
-    "quote": "基本流量统计：报文数、字节数"
+    "answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "本页主题是「SNMP提供信息」。与页面一致的内容包括：无法识别TCP连接，更不可能记录每个连接传输多少数据；基本流量统计：报文数、字节数。",
+    "quote": "无法识别TCP连接，更不可能记录每个连接传输多少数据"
   },
   {
     "page": 88,
-    "stem": "本页「SNMP局限性」写明了下列哪一项？",
+    "stem": "关于「SNMP局限性」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "一旦查询到结果，沿查询路径返回最初的查询发起者"
+        "text": "设备控制：软件定义网络、网络功能虚拟化、可编程网络"
       },
       {
         "id": "B",
-        "text": "打开/关闭某个端口"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       },
       {
         "id": "C",
-        "text": "自适应码率ABR广泛应用于DASH和直播、实时通信等各类流媒体传输"
+        "text": "读操作：SNMP提供的数据不足以支撑复杂网络管理"
       },
       {
         "id": "D",
-        "text": "WebRTC协议栈"
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「SNMP局限性」。这一页写有：打开/关闭某个端口。",
-    "quote": "打开/关闭某个端口"
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「SNMP局限性」。与页面一致的内容包括：设备控制：软件定义网络、网络功能虚拟化、可编程网络；读操作：SNMP提供的数据不足以支撑复杂网络管理。",
+    "quote": "设备控制：软件定义网络、网络功能虚拟化、可编程网络"
   },
   {
     "page": 89,
-    "stem": "本页「小结」写明了下列哪一项？",
+    "stem": "关于「小结」，本页给出了下列哪些说法？",
     "options": [
       {
         "id": "A",
-        "text": "新加入结点Alice通过candidate peers列表，找到其他peers"
-      },
-      {
-        "id": "B",
-        "text": "PDU也称为文件块 (block)，按序从1开始编号"
-      },
-      {
-        "id": "C",
         "text": "视频点播：HTTP + 本地缓存"
       },
       {
+        "id": "B",
+        "text": "本页给出了以太网最小帧长64字节的推导步骤"
+      },
+      {
+        "id": "C",
+        "text": "直播与语音通信：RTSP、RTP、RTCP"
+      },
+      {
         "id": "D",
-        "text": "服务于Silverlight的流媒体协议，Silverlight是微软用于对标Flash的交互性网络应用开发工具"
+        "text": "本页列出了POP3使用TCP端口110、IMAP使用TCP端口143"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「小结」。这一页写有：视频点播：HTTP + 本地缓存。",
-    "quote": "视频点播：HTTP + 本地缓存"
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "本页主题是「小结」。与页面一致的内容包括：直播与语音通信：RTSP、RTP、RTCP；视频点播：HTTP + 本地缓存。",
+    "quote": "直播与语音通信：RTSP、RTP、RTCP"
   }
 ]

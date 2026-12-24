@@ -61,7 +61,7 @@ export function LectureSlideReader({ lectureId }: { lectureId: string }) {
         本讲课件
       </Title>
       <Paragraph type="secondary" style={{ marginBottom: 8 }}>
-        左右滑动或使用上一页、下一页，按页阅读课件。每一页配一道练习题。点按幻灯片可放大。
+        左右滑动或使用上一页、下一页，按页阅读课件。每一页配一道不定项练习题。点按幻灯片可放大。
       </Paragraph>
       <div
         className="slide-reader-stage"
