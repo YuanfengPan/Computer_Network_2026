@@ -1,4 +1,5 @@
 import { arrived, flightX } from './motion'
+import { httpStepAt } from './steps'
 
 export type HttpMode = 'v10' | 'v11' | 'pipe' | 'h2' | 'cookie' | 'proxy'
 
@@ -110,15 +111,14 @@ function sceneV10(timeMs: number): HttpScene {
   const durationMs = t
   const chips = objects.filter((_, index) => arrived(timeMs, 1050 + index * 2400 + 1000))
   const done = timeMs >= durationMs
+  const step = httpStepAt('v10', timeMs, { revisit: false, cacheHit: false, modified: false })
   return {
     durationMs,
-    caption: done
-      ? 'HTTP/1.0 非持久连接结束：页面加 2 幅图共完成 3 次 TCP 连接和 3 次 HTTP 交换。'
-      : 'HTTP/1.0 缺省非持久：每个对象都要经历建立连接、请求响应、关闭连接。',
+    caption: step.caption,
     stateId: done ? 'l03-http10-complete' : 'l03-http10-running',
-    client: chips.length ? `已收到 ${chips.join('、')}` : '浏览器准备请求页面',
-    middle: '直连，无代理',
-    server: 'HTTP/1.0 服务器',
+    client: step.client,
+    middle: step.middle,
+    server: step.server,
     packets: collectPackets(timeMs, flights),
     events: eventsUpTo(timeMs, events),
     chips,
@@ -203,19 +203,14 @@ function scenePersistent(timeMs: number, pipeline: boolean): HttpScene {
   const chips = objects.filter((_, index) =>
     pipeline ? arrived(timeMs, 1050 + 860 + index * 520 + 480) : arrived(timeMs, 1050 + (index + 1) * 960),
   )
+  const step = httpStepAt(pipeline ? 'pipe' : 'v11', timeMs, { revisit: false, cacheHit: false, modified: false })
   return {
     durationMs,
-    caption: pipeline
-      ? done
-        ? 'HTTP/1.1 流水线结束：请求可以连续发出，但响应仍按请求顺序返回。'
-        : 'HTTP/1.1 流水线：多个 GET 同时在路上，响应不能交错插队。'
-      : done
-        ? 'HTTP/1.1 持久连接结束：三个对象共用一条 TCP 连接，响应后再请求下一个。'
-        : 'HTTP/1.1 持久连接：同一条 TCP 上依次请求多个对象。',
+    caption: step.caption,
     stateId: done ? (pipeline ? 'l03-pipeline-complete' : 'l03-http11-complete') : 'l03-http11-running',
-    client: chips.length ? `已收到 ${chips.join('、')}` : '持久连接已建立或正在建立',
-    middle: '一条 TCP 连接',
-    server: pipeline ? '按序响应' : '逐个响应',
+    client: step.client,
+    middle: step.middle,
+    server: step.server,
     packets: collectPackets(timeMs, flights),
     events: eventsUpTo(timeMs, events),
     chips,
@@ -248,15 +243,14 @@ function sceneH2(timeMs: number): HttpScene {
   })
   const durationMs = 2800
   const done = timeMs >= durationMs
+  const step = httpStepAt('h2', timeMs, { revisit: false, cacheHit: false, modified: false })
   return {
     durationMs,
-    caption: done
-      ? 'HTTP/2 多路复用结束：请求和响应可以交错，不必等前一个对象全部收完。'
-      : 'HTTP/2 在一条连接上交错传送多条流的帧。',
+    caption: step.caption,
     stateId: done ? 'l03-http2-complete' : timeMs >= 2080 && timeMs < 2500 ? 'l03-http2-interleave' : 'l03-http2-running',
-    client: timeMs >= 2500 ? '三条流都已交付' : '多路复用接收中',
-    middle: '二进制帧 / 多条流',
-    server: '可交错响应',
+    client: step.client,
+    middle: step.middle,
+    server: step.server,
     packets: collectPackets(timeMs, flights),
     events: eventsUpTo(timeMs, events),
     chips: timeMs >= 2500 ? ['html', 'a.jpg', 'b.jpg'] : [],
@@ -277,15 +271,14 @@ function sceneCookie(timeMs: number, revisit: boolean): HttpScene {
     )
     const durationMs = 1600
     const done = timeMs >= durationMs
+    const step = httpStepAt('cookie', timeMs, { revisit: false, cacheHit: false, modified: false })
     return {
       durationMs,
-      caption: done
-        ? '首次访问结束：浏览器保存 Cookie。切到“再次访问”可看到后续请求带回 Cookie。'
-        : 'HTTP 无状态，服务器靠 Set-Cookie 给这次用户一个标识。',
+      caption: step.caption,
       stateId: done ? 'l03-cookie-first-done' : 'l03-cookie-first',
-      client: timeMs >= 1300 ? 'Cookie 文件写入 SID=1678' : '尚无 Cookie',
-      middle: '无代理',
-      server: timeMs >= 700 ? '数据库记录 SID=1678' : '尚未分配 Cookie',
+      client: step.client,
+      middle: step.middle,
+      server: step.server,
       packets: collectPackets(timeMs, flights),
       events: eventsUpTo(timeMs, events),
       chips: [],
@@ -302,15 +295,14 @@ function sceneCookie(timeMs: number, revisit: boolean): HttpScene {
   )
   const durationMs = 1600
   const done = timeMs >= durationMs
+  const step = httpStepAt('cookie', timeMs, { revisit: true, cacheHit: false, modified: false })
   return {
     durationMs,
-    caption: done
-      ? '再次访问结束：请求带着 Cookie，服务器据此识别同一用户。'
-      : '后续请求在首部携带 Cookie，用来接上之前的状态。',
+    caption: step.caption,
     stateId: timeMs >= 550 && timeMs < 800 ? 'l03-cookie-revisit-lookup' : done ? 'l03-cookie-revisit-done' : 'l03-cookie-revisit',
-    client: '请求携带 SID=1678',
-    middle: '无代理',
-    server: timeMs >= 550 ? '查到该 Cookie 的记录' : '等待带 Cookie 的请求',
+    client: step.client,
+    middle: step.middle,
+    server: step.server,
     packets: collectPackets(timeMs, flights),
     events: eventsUpTo(timeMs, events),
     chips: [],
@@ -336,15 +328,14 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
     events.push({ id: 'hit', text: '代理缓存命中，原始服务器不参与', at: 700 })
     const durationMs = 1400
     const done = timeMs >= durationMs
+    const step = httpStepAt('proxy', timeMs, { revisit: false, cacheHit: true, modified: false })
     return {
       durationMs,
-      caption: done
-        ? '代理命中：对象从校园缓存返回。课件例子中命中率 40% 时总时延约 1.2 秒。'
-        : '代理先查本地副本。命中则不必访问原始服务器。',
+      caption: step.caption,
       stateId: done ? 'l03-proxy-hit' : 'l03-proxy-hit-running',
-      client: timeMs >= 1200 ? '从代理拿到对象' : '等待代理',
-      middle: timeMs >= 450 ? '缓存命中' : '收到请求',
-      server: '本次未访问',
+      client: step.client,
+      middle: step.middle,
+      server: step.server,
       packets: collectPackets(timeMs, flights),
       events: eventsUpTo(timeMs, events),
       chips: [],
@@ -388,16 +379,14 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
       { id: 'code', text: '对象已修改，服务器返回 200 OK 并带数据', at: 1200 },
     )
     const durationMs = 2500
+    const step = httpStepAt('proxy', timeMs, { revisit: false, cacheHit: true, modified: true })
     return {
       durationMs,
-      caption:
-        timeMs >= durationMs
-          ? '条件 GET 结束：对象已更新，所以不是 304，而是 200 并带回新数据。'
-          : '缓存命中但要确认一致性。对象已修改时返回 200 OK。',
+      caption: step.caption,
       stateId: timeMs >= durationMs ? 'l03-proxy-modified' : 'l03-proxy-cond',
-      client: timeMs >= 2300 ? '收到新对象' : '等待条件请求结果',
-      middle: timeMs >= 1700 ? '更新缓存' : '询问是否修改',
-      server: timeMs >= 1200 ? '返回 200 OK' : '比较修改时间',
+      client: step.client,
+      middle: step.middle,
+      server: step.server,
       packets: collectPackets(timeMs, flights),
       events: eventsUpTo(timeMs, events),
       chips: [],
@@ -414,15 +403,14 @@ function sceneProxy(timeMs: number, hit: boolean, modified: boolean): HttpScene 
   )
   const durationMs = 2500
   const done = timeMs >= durationMs
+  const step = httpStepAt('proxy', timeMs, { revisit: false, cacheHit: false, modified: false })
   return {
     durationMs,
-    caption: done
-      ? '代理未命中结束：请求走了原始服务器，代理留下副本，供下次命中。'
-      : '缓存未命中：代理代替浏览器去源站取对象。',
+    caption: step.caption,
     stateId: timeMs >= 600 && timeMs < 1200 ? 'l03-proxy-miss-origin' : done ? 'l03-proxy-miss-done' : 'l03-proxy-miss',
-    client: timeMs >= 2350 ? '经代理拿到对象' : '等待代理转发',
-    middle: timeMs >= 1700 ? '已写入缓存' : timeMs >= 450 ? '缓存未命中' : '收到请求',
-    server: timeMs >= 1050 ? '源站正在或已经响应' : '尚未被访问',
+    client: step.client,
+    middle: step.middle,
+    server: step.server,
     packets: collectPackets(timeMs, flights),
     events: eventsUpTo(timeMs, events),
     chips: [],

@@ -17,9 +17,19 @@ describe('lecture 03 HTTP scene', () => {
   it('finishes HTTP/1.0 with three connections and proxy miss reaches the origin', () => {
     const done = buildHttpScene('v10', 20000, options)
     expect(done.stateId).toBe('l03-http10-complete')
+    expect(done.caption).toContain('3 次完整连接')
     const miss = buildHttpScene('proxy', 800, options)
     expect(miss.stateId).toBe('l03-proxy-miss-origin')
     expect(miss.packets.some((packet) => packet.label.includes('源站') || packet.x > 360)).toBe(true)
+  })
+
+  it('changes HTTP/1.0 caption and host status while a GET is in flight', () => {
+    const handshake = buildHttpScene('v10', 200, options)
+    const getFlight = buildHttpScene('v10', 1200, options)
+    expect(handshake.caption).not.toBe(getFlight.caption)
+    expect(getFlight.caption).toContain('GET /index.html')
+    expect(getFlight.client).toContain('GET /index.html')
+    expect(getFlight.packets.some((packet) => packet.label.includes('GET index.html'))).toBe(true)
   })
 
   it('keeps packet labels clear of host boxes and binds at least four diagram states', () => {

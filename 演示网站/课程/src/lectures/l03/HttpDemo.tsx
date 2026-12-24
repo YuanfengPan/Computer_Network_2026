@@ -3,6 +3,8 @@ import { Radio, Space, Switch, Typography } from 'antd'
 import { PlayerShell, useTimelinePlayer } from '../../shared'
 import { buildHttpScene, HTTP_HOST, httpDuration, type HttpMode } from './httpScene'
 import { wrapSvgLabel } from './motion'
+import { StepQuestionPanel } from './StepQuestionPanel'
+import { httpStepAt } from './steps'
 
 const { Text } = Typography
 
@@ -60,7 +62,9 @@ function HttpPlayer({
   const durationMs = httpDuration(mode, options)
   const player = useTimelinePlayer(durationMs, 200)
   const scene = buildHttpScene(mode, player.timeMs, options)
+  const step = httpStepAt(mode, player.timeMs, options)
   const showProxy = mode === 'proxy'
+  const [answerEpoch, setAnswerEpoch] = useState(0)
 
   useEffect(() => {
     onState(scene.stateId)
@@ -69,7 +73,7 @@ function HttpPlayer({
   return (
     <PlayerShell
       title="同一页面的多个对象：连接方式、Cookie 与代理缓存"
-      caption={scene.caption}
+      caption={step.caption}
       playing={player.playing}
       canStep={player.canStep}
       timeMs={player.timeMs}
@@ -77,11 +81,34 @@ function HttpPlayer({
       onPlay={player.play}
       onPause={player.pause}
       onStep={player.step}
-      onReset={player.reset}
+      onReset={() => {
+        player.reset()
+        setAnswerEpoch((value) => value + 1)
+      }}
       events={scene.events.map((event) => ({ id: event.id, text: event.text }))}
       params={params}
+      slide={step.slide}
+      stepId={step.id}
+      stepQuestion={
+        <StepQuestionPanel
+          key={`${step.id}-${answerEpoch}`}
+          step={step}
+          currentStepId={step.id}
+          demoState={scene.stateId}
+        />
+      }
       canvas={
-        <svg viewBox="0 0 720 320" width={720} height={320} role="img" aria-label="HTTP 过程动画">
+        <svg
+          viewBox="0 0 720 320"
+          width={720}
+          height={320}
+          role="img"
+          aria-label="HTTP 过程动画"
+          data-scene-time={player.timeMs}
+          data-scene-caption={scene.caption}
+          data-client-status={scene.client}
+          data-server-status={scene.server}
+        >
           <rect x={0} y={0} width={720} height={320} fill="#f7fbff" />
           <line x1={92} y1={186} x2={showProxy ? 360 : 628} y2={186} stroke="#91caff" strokeWidth={4} />
           {showProxy ? <line x1={360} y1={186} x2={628} y2={186} stroke="#91caff" strokeWidth={4} /> : null}
@@ -89,7 +116,7 @@ function HttpPlayer({
           {showProxy ? <Host x={360} title="Web 代理" status={scene.middle} /> : null}
           <Host x={628} title="原始服务器" status={scene.server} />
           {scene.packets.map((packet) => (
-            <g key={packet.id} transform={`translate(${packet.x}, ${packet.y})`}>
+            <g key={packet.id} transform={`translate(${packet.x}, ${packet.y})`} data-packet-id={packet.id} data-packet-x={packet.x}>
               <rect x={-78} y={-14} width={156} height={28} rx={6} fill={packet.fill} stroke="#333" />
               <text textAnchor="middle" y={5} fontSize={12} fill="#111">
                 {packet.label}

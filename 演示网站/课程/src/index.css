@@ -136,6 +136,88 @@ body {
   overflow: auto;
 }
 
+.course-page-sync {
+  max-width: 1280px;
+}
+
+.player-shell-synced {
+  overflow-x: hidden;
+}
+
+.player-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.player-stage > * {
+  min-width: 0;
+}
+
+.player-shell-synced .player-canvas-stage {
+  min-width: 0;
+}
+
+.player-shell-synced .player-canvas-stage svg {
+  width: 100%;
+  max-width: 720px;
+}
+
+.player-slide {
+  margin: 0;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.player-slide-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.player-slide img,
+.player-slide-zoom img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.player-slide figcaption {
+  margin-top: 8px;
+  color: #555;
+  font-size: 13px;
+}
+
+.player-step-question {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.player-slide-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.player-slide-zoom img {
+  width: min(1100px, 100%);
+  max-height: 92vh;
+  object-fit: contain;
+  background: #fff;
+}
+
 @media (max-width: 767px) {
   .course-header-title {
     font-size: 15px;
@@ -156,5 +238,25 @@ body {
 
   .player-controls .ant-btn {
     flex: 1 1 96px;
+  }
+
+  .player-stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .player-shell-synced,
+  .player-stage,
+  .player-slide,
+  .player-step-question {
+    max-width: 100%;
+  }
+
+  .player-shell-synced .player-canvas-stage {
+    min-width: 720px;
+  }
+
+  .player-shell-synced .player-canvas-stage svg {
+    width: 720px;
+    max-width: none;
   }
 }

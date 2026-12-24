@@ -17,7 +17,7 @@ export default function Lecture03Page() {
   }, [])
 
   return (
-    <div className="course-page">
+    <div className="course-page course-page-sync">
       <Space orientation="vertical" size="middle" style={{ width: '100%' }}>
         <div>
           <Text type="secondary">讲次 03</Text>
