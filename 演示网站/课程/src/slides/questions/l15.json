@@ -5,90 +5,85 @@
     "options": [
       {
         "id": "A",
-        "text": "课程名称：计算机网络-2026年秋网络层（4）软件定义网络SDN"
+        "text": "课程名称是计算机网络-2025年秋网络层（4）软件定义网络SDN"
       },
       {
         "id": "B",
-        "text": "教师姓名：黄群"
+        "text": "教师姓名是黄群"
       },
       {
         "id": "C",
-        "text": "课程名称：计算机网络-2025年秋网络层（4）软件定义网络SDN"
+        "text": "课程名称是计算机网络-2026年秋网络层（4）软件定义网络SDN"
       },
       {
         "id": "D",
-        "text": "联系邮箱：huangqun@pku.edu.cn"
+        "text": "联系邮箱是huangqun@pku.edu.cn"
       }
     ],
     "answers": [
-      "A",
       "B",
+      "C",
       "D"
     ],
-    "explanation": "封面印出的课程名称是「计算机网络-2026年秋网络层（4）软件定义网络SDN」。",
+    "explanation": "封面课程名称是「计算机网络-2026年秋网络层（4）软件定义网络SDN」。",
     "quote": "计算机网络-2026年秋网络层（4）软件定义网络SDN"
   },
   {
     "page": 2,
-    "stem": "本讲目录列出了哪些章节或主题？",
+    "stem": "本讲目录把SDN思想、SDN数据平面、SDN控制平面中的哪些部分列为本讲内容？",
     "options": [
       {
         "id": "A",
-        "text": "没有SDN思想"
+        "text": "目录把「SDN控制平面」列为本讲内容"
       },
       {
         "id": "B",
-        "text": "SDN控制平面"
+        "text": "目录删去了「SDN思想」，并把它改成「SDN思想习题课」"
       },
       {
         "id": "C",
-        "text": "SDN思想"
+        "text": "目录把「SDN思想」列为本讲内容"
       },
       {
         "id": "D",
-        "text": "SDN数据平面"
+        "text": "目录把「SDN数据平面」列为本讲内容"
       }
     ],
     "answers": [
-      "B",
+      "A",
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：SDN思想；SDN数据平面；SDN控制平面。",
+    "explanation": "目录把「SDN思想」列为本讲内容；目录把「SDN数据平面」列为本讲内容；目录把「SDN控制平面」列为本讲内容",
     "quote": "SDN思想"
   },
   {
     "page": 3,
-    "stem": "回顾：传统Internet网络层包含哪些具体条目？",
+    "stem": "回顾：传统Internet网络层中，Algorithm指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "没有Algorithm"
+        "text": "每个路由器运行一个路由算法模块，互相协作完成全网“主机-主机”路径计算"
       },
       {
         "id": "B",
-        "text": "Routing"
+        "text": "回顾：传统Internet网络层写出了Algorithm"
       },
       {
         "id": "C",
-        "text": "Algorithm"
-      },
-      {
-        "id": "D",
-        "text": "每个路由器运行一个路由算法模块，互相协作完成全网“主机-主机”路径计算"
+        "text": "每个路由器运行一个路由算法模块，互相协作完成全网“打印机-主机”路径计算"
       }
     ],
     "answers": [
-      "B",
-      "C",
-      "D"
+      "A",
+      "B"
     ],
-    "explanation": "依据该页内容：每个路由器运行一个路由算法模块，互相协作完成全网“主机-主机”路径计算；Algorithm；Routing。",
+    "explanation": "每个路由器运行一个路由算法模块，互相协作完成全网“主机-主机”路径计算；Algorithm",
     "quote": "每个路由器运行一个路由算法模块，互相协作完成全网“主机-主机”路径计算"
   },
   {
     "page": 4,
-    "stem": "回顾：软件定义网络的含义或要点是什么？",
+    "stem": "回顾：软件定义网络中，Remote Controller指的是什么？",
     "options": [
       {
         "id": "A",
@@ -100,69 +95,11 @@
       },
       {
         "id": "C",
-        "text": "每个路由器上维护一个轻量级控制代理（control agent，CA)负责交互，但需要复杂计算能力"
+        "text": "回顾：软件定义网络这一页写出了Remote Controller"
       },
       {
         "id": "D",
-        "text": "Remote Controller"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：每个路由器上维护一个轻量级控制代理（control agent，CA)负责交互，但不需要复杂计算能力；控制器本身是一个逻辑上的中心系统，实际上可能是由多个物理服务器组成的集群；Remote Controller。",
-    "quote": "每个路由器上维护一个轻量级控制代理（control agent，CA)负责交互，但不需要复杂计算能力"
-  },
-  {
-    "page": 5,
-    "stem": "传统网络数据平面的缺陷包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "传统的网络设备：数据平面硬件、操作系统和网络应用三部分紧耦合，形成封闭的系统；互相之间不兼容，难以配置和管理"
-      },
-      {
-        "id": "B",
-        "text": "传统的网络设备：不是数据平面硬件、操作系统和网络应用三部分紧耦合，形成封闭的系统；互相之间不兼容，难以配置和管理"
-      },
-      {
-        "id": "C",
-        "text": "传统网络不可编程，很难实现高效、按需的数据传输"
-      },
-      {
-        "id": "D",
-        "text": "（3）专有处理器、操作系统、应用"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：传统的网络设备：数据平面硬件、操作系统和网络应用三部分紧耦合，形成封闭的系统；互相之间不兼容，难以配置和管理；传统网络不可编程，很难实现高效、按需的数据传输；（3）专有处理器、操作系统、应用。",
-    "quote": "传统的网络设备：数据平面硬件、操作系统和网络应用三部分紧耦合，形成封闭的系统；互相之间不兼容，难以配置和管理"
-  },
-  {
-    "page": 6,
-    "stem": "传统网络控制平面的缺陷：路由计算包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "链路状态（LS）算法：链路信息传播时间长"
-      },
-      {
-        "id": "B",
-        "text": "距离向量（DV）算法：收敛时间长，甚至可能遇到无穷计数问题"
-      },
-      {
-        "id": "C",
-        "text": "路由器以接力棒的形式不断向邻居结点传播消息：效率低"
-      },
-      {
-        "id": "D",
-        "text": "距离向量（DV）算法：不是收敛时间长，甚至可能遇到无穷计数问题"
+        "text": "控制器本身是一个逻辑上的中心系统，实际上可能是由多个物理打印机组成的集群"
       }
     ],
     "answers": [
@@ -170,20 +107,78 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：距离向量（DV）算法：收敛时间长，甚至可能遇到无穷计数问题；路由器以接力棒的形式不断向邻居结点传播消息：效率低；链路状态（LS）算法：链路信息传播时间长。",
-    "quote": "距离向量（DV）算法：收敛时间长，甚至可能遇到无穷计数问题"
+    "explanation": "每个路由器上维护一个轻量级控制代理（control agent，CA)负责交互，但不需要复杂计算能力；控制器本身是一个逻辑上的中心系统，实际上可能是由多个物理服务器组成的集群；Remote Controller",
+    "quote": "一个远程控制器与各个路由器交互"
   },
   {
-    "page": 7,
-    "stem": "传统网络控制平面的缺陷：流量工程中的流量工程、目的、基于最短路的路由分别是什么？",
+    "page": 5,
+    "stem": "传统网络数据平面的缺陷中，传统网络不可编程，很难实现高效、按需的数据传输与（3）专有处理器、操作系统、应用分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "基于最短路的路由：对单个路由器局部最优，但未必全局最优"
+        "text": "传统网络不可编程，很难实现高效、按需的数据传输"
       },
       {
         "id": "B",
-        "text": "流量工程：不是根据对传输流量的预测，规划流量的传输路径"
+        "text": "（3）专有处理器、操作系统、应用"
+      },
+      {
+        "id": "C",
+        "text": "（6）专有处理器、操作系统、应用"
+      },
+      {
+        "id": "D",
+        "text": "传统的网络设备：数据平面硬件、操作系统和网络应用三部分紧耦合，形成封闭的系统；互相之间不兼容，难以配置和管理"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "传统的网络设备：数据平面硬件、操作系统和网络应用三部分紧耦合，形成封闭的系统；互相之间不兼容，难以配置和管理；传统网络不可编程，很难实现高效、按需的数据传输；（3）专有处理器、操作系统、应用",
+    "quote": "传统的网络设备：数据平面硬件、操作系统和网络应用三部分紧耦合，形成封闭的系统；互相之间不兼容，难以配置和管理"
+  },
+  {
+    "page": 6,
+    "stem": "传统网络控制平面的缺陷：路由计算中，距离向量（DV）算法：收敛时间长，甚至可能遇到无穷计数问题与链路状态（LS）算法是链路信息传播时间长分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "距离向量（DV）算法：收敛时间长，甚至可能遇到无穷计数问题"
+      },
+      {
+        "id": "B",
+        "text": "链路状态（LS）算法不是链路信息传播时间长"
+      },
+      {
+        "id": "C",
+        "text": "链路状态（LS）算法是链路信息传播时间长"
+      },
+      {
+        "id": "D",
+        "text": "路由器以接力棒的形式不断向邻居结点传播消息：效率低"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "路由器以接力棒的形式不断向邻居结点传播消息：效率低；距离向量（DV）算法：收敛时间长，甚至可能遇到无穷计数问题；链路状态（LS）算法是链路信息传播时间长",
+    "quote": "传统网络控制平面的缺陷：路由计算"
+  },
+  {
+    "page": 7,
+    "stem": "传统网络控制平面的缺陷：流量工程中，流量工程：根据对传输流量的预测，规划流量的传输路径以及目的：提高带宽利用率、避免拥塞分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "流量工程：根据对传输流量的预测，规划流量的传输有误"
+      },
+      {
+        "id": "B",
+        "text": "流量工程：根据对传输流量的预测，规划流量的传输路径"
       },
       {
         "id": "C",
@@ -191,323 +186,287 @@
       },
       {
         "id": "D",
-        "text": "流量工程：根据对传输流量的预测，规划流量的传输路径"
+        "text": "基于最短路的路由：对单个路由器局部最优，但未必全局最优"
       }
     ],
     "answers": [
-      "A",
+      "B",
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：流量工程：根据对传输流量的预测，规划流量的传输路径；目的：提高带宽利用率、避免拥塞；基于最短路的路由：对单个路由器局部最优，但未必全局最优。",
+    "explanation": "流量工程：根据对传输流量的预测，规划流量的传输路径；目的：提高带宽利用率、避免拥塞；基于最短路的路由：对单个路由器局部最优，但未必全局最优",
     "quote": "流量工程：根据对传输流量的预测，规划流量的传输路径"
   },
   {
     "page": 8,
-    "stem": "传统网络控制平面的缺陷：流量工程中的问题1、方案a、方案b分别是什么？",
+    "stem": "传统网络控制平面的缺陷：流量工程中，需要更多输入数据（如“源-目标”主机的流量信息）指的是什么？",
     "options": [
       {
         "id": "A",
+        "text": "问题1: 如何让 u-to-z 的流量经过路径 uvwz, x-to-z 的经过路径 xwyz?"
+      },
+      {
+        "id": "B",
         "text": "方案a：采用基于最短路的传统路由，调整路径代价（如：将ux, vx设置为无穷大）"
       },
       {
-        "id": "B",
-        "text": "问题2: 如何让 u-to-z 的流量经过路径 uvwz, x-to-z 的经过路径 xwyz?"
-      },
-      {
         "id": "C",
-        "text": "方案b：采用新的流量工程方法计算路径"
+        "text": "需要更多输入数据（如“源-目标”主机的流量信息）"
       },
       {
         "id": "D",
-        "text": "问题1: 如何让 u-to-z 的流量经过路径 uvwz, x-to-z 的经过路径 xwyz?"
+        "text": "问题4: 如何让 u-to-z 的流量经过路径 uvwz, x-to-z 的经过路径 xwyz?"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：问题1: 如何让 u-to-z 的流量经过路径 uvwz, x-to-z 的经过路径 xwyz?；方案a：采用基于最短路的传统路由，调整路径代价（如：将ux, vx设置为无穷大）；方案b：采用新的流量工程方法计算路径。",
-    "quote": "问题1: 如何让 u-to-z 的流量经过路径 uvwz, x-to-z 的经过路径 xwyz?"
-  },
-  {
-    "page": 9,
-    "stem": "传统网络控制平面的缺陷：流量工程说明了「问题2: 如何让 u-to-z 的流量划分…」的哪些内容？",
-    "options": [
-      {
-        "id": "A",
-        "text": "传统基于最短路的路由算法无法计算得到该结果"
-      },
-      {
-        "id": "B",
-        "text": "问题2: 如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输"
-      },
-      {
-        "id": "C",
-        "text": "问题2：不是如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输"
-      },
-      {
-        "id": "D",
-        "text": "问题3: 如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输"
-      }
-    ],
-    "answers": [
-      "A",
-      "B"
-    ],
-    "explanation": "依据该页内容：问题2: 如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输；传统基于最短路的路由算法无法计算得到该结果。",
-    "quote": "问题2: 如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输"
-  },
-  {
-    "page": 10,
-    "stem": "传统网络控制平面的缺陷：流量工程说明了「问题3: 如何让路由器w区别对待红色与绿色…」的哪些内容？",
-    "options": [
-      {
-        "id": "A",
-        "text": "问题4: 如何让路由器w区别对待红色与绿色两组流量"
-      },
-      {
-        "id": "B",
-        "text": "问题3: 如何让路由器w区别对待红色与绿色两组流量"
-      },
-      {
-        "id": "C",
-        "text": "基于目的地址转发的传统路由方式无法区分"
-      },
-      {
-        "id": "D",
-        "text": "问题3：不是如何让路由器w区别对待红色与绿色两组流量"
-      }
-    ],
-    "answers": [
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：问题3: 如何让路由器w区别对待红色与绿色两组流量；基于目的地址转发的传统路由方式无法区分。",
-    "quote": "问题3: 如何让路由器w区别对待红色与绿色两组流量"
+    "explanation": "问题1: 如何让 u-to-z 的流量经过路径 uvwz, x-to-z 的经过路径 xwyz?；方案a：采用基于最短路的传统路由，调整路径代价（如：将ux, vx设置为无穷大）；需要更多输入数据（如“源-目标”主机的流量信息）",
+    "quote": "v"
   },
   {
-    "page": 11,
-    "stem": "软件定义网络中的转发、路由、管理接口分别是什么？",
+    "page": 9,
+    "stem": "传统网络控制平面的缺陷：流量工程中，传统基于最短路的路由算法无法计算得到该结果指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "管理接口：设备厂商专有接口"
+        "text": "问题2是如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输"
       },
       {
         "id": "B",
-        "text": "路由：通用协议（OSPF，BGP）或设备厂商专有协议"
+        "text": "传统基于最短路的路由算法无法计算得到该结果"
       },
       {
         "id": "C",
-        "text": "转发：不是IP协议"
-      },
-      {
-        "id": "D",
-        "text": "转发：IP协议"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：转发：IP协议；路由：通用协议（OSPF，BGP）或设备厂商专有协议；管理接口：设备厂商专有接口。",
-    "quote": "转发：IP协议"
-  },
-  {
-    "page": 12,
-    "stem": "SDN技术要点包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "Remote Controller"
-      },
-      {
-        "id": "B",
-        "text": "2: “基于流表(flow table)”的通用转发 (如OpenFlow接口)"
-      },
-      {
-        "id": "C",
-        "text": "2. 控制平面与数据平面分离"
-      },
-      {
-        "id": "D",
-        "text": "1: “基于流表(flow table)”的通用转发 (如OpenFlow接口)"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：1: “基于流表(flow table)”的通用转发 (如OpenFlow接口)；Remote Controller；2. 控制平面与数据平面分离。",
-    "quote": "1: “基于流表(flow table)”的通用转发 (如OpenFlow接口)"
-  },
-  {
-    "page": 13,
-    "stem": "SDN的优势包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "（控制平面）中心化控制器：全局网络视角，更好的网络管理"
-      },
-      {
-        "id": "B",
-        "text": "支持流量工程：全局更优的路径选择"
-      },
-      {
-        "id": "C",
-        "text": "（数据平面）数据平面与控制平面分离：不是数据平面提供开放接口"
-      },
-      {
-        "id": "D",
-        "text": "（数据平面）数据平面与控制平面分离：数据平面提供开放接口"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：（数据平面）数据平面与控制平面分离：数据平面提供开放接口；（控制平面）中心化控制器：全局网络视角，更好的网络管理；支持流量工程：全局更优的路径选择。",
-    "quote": "（数据平面）数据平面与控制平面分离：数据平面提供开放接口"
-  },
-  {
-    "page": 14,
-    "stem": "类似于PC的演化中的集成计算设备、通用计算设备分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "通用计算设备：开放接口快速创新MicroprocessorOpen InterfaceLinuxMacOSWindows(OS)orOpen Interface"
-      },
-      {
-        "id": "B",
-        "text": "集成计算设备：封闭, 专有创新难度大SpecializedOperatingSystemSpecializedHardwareAppSpecializedApplications"
-      },
-      {
-        "id": "C",
-        "text": "通用计算设备：不是开放接口快速创新MicroprocessorOpen InterfaceLinuxMacOSWindows(OS)orOpen Interface"
-      },
-      {
-        "id": "D",
-        "text": "集成计算设备：不是封闭, 专有创新难度大SpecializedOperatingSystemSpecializedHardwareAppSpecializedApplications"
+        "text": "问题2不是如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输"
       }
     ],
     "answers": [
       "A",
       "B"
     ],
-    "explanation": "依据该页内容：集成计算设备：封闭, 专有创新难度大SpecializedOperatingSystemSpecializedHardwareAppSpecializedApplications；通用计算设备：开放接口快速创新MicroprocessorOpen InterfaceLinuxMacOSWindows(OS)orOpen Interface。",
-    "quote": "集成计算设备：封闭, 专有创新难度大SpecializedOperatingSystemSpecializedHardwareAppSpecializedApplications"
+    "explanation": "问题2是如何让 u-to-z 的流量划分到 uvwz 与 uxyz 两条路径进行传输；传统基于最短路的路由算法无法计算得到该结果",
+    "quote": "传统网络控制平面的缺陷：流量工程"
+  },
+  {
+    "page": 10,
+    "stem": "传统网络控制平面的缺陷：流量工程中，基于目的地址转发的传统路由方式无法区分与问题3是如何让路由器w区别对待红色与绿色两组流量分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "基于目的地址转发的传统路由方式无法区分"
+      },
+      {
+        "id": "B",
+        "text": "问题7是如何让路由器w区别对待红色与绿色两组流量"
+      },
+      {
+        "id": "C",
+        "text": "问题3是如何让路由器w区别对待红色与绿色两组流量"
+      }
+    ],
+    "answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "基于目的地址转发的传统路由方式无法区分；问题3是如何让路由器w区别对待红色与绿色两组流量",
+    "quote": "传统网络控制平面的缺陷：流量工程"
+  },
+  {
+    "page": 11,
+    "stem": "软件定义网络中，路由：通用协议（OSPF，BGP）或设备厂商专有协议与~2005年：重新思考网络层的体系架构分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "~2024年：重新思考网络层的体系架构"
+      },
+      {
+        "id": "B",
+        "text": "传统Internet的网络层：通过多个独立路由器分布式实现，同时运行数据平面与控制平面"
+      },
+      {
+        "id": "C",
+        "text": "路由：通用协议（OSPF，BGP）或设备厂商专有协议"
+      },
+      {
+        "id": "D",
+        "text": "~2005年：重新思考网络层的体系架构"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "传统Internet的网络层：通过多个独立路由器分布式实现，同时运行数据平面与控制平面；路由：通用协议（OSPF，BGP）或设备厂商专有协议；~2005年：重新思考网络层的体系架构",
+    "quote": "传统Internet的网络层：通过多个独立路由器分布式实现，同时运行数据平面与控制平面"
+  },
+  {
+    "page": 12,
+    "stem": "SDN技术要点中，2. 控制平面与数据平面分离与4. 应用程序可编程开发分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "1: “基于流表(flow table)”的通用转发 (如OpenFlow接口)"
+      },
+      {
+        "id": "B",
+        "text": "2. 控制平面与数据平面分离"
+      },
+      {
+        "id": "C",
+        "text": "4. 应用程序可编程开发"
+      },
+      {
+        "id": "D",
+        "text": "3: “基于流表(flow table)”的通用转发 (如OpenFlow接口)"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "1: “基于流表(flow table)”的通用转发 (如OpenFlow接口)；2. 控制平面与数据平面分离；4. 应用程序可编程开发",
+    "quote": "SDN技术要点"
+  },
+  {
+    "page": 13,
+    "stem": "SDN的优势中，（数据平面）数据平面与控制平面分离是数据平面提供开放接口与（控制平面）中心化控制器是全局网络视角，更好的网络管理分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "（数据平面）数据平面与控制平面分离是数据平面提供开放接口"
+      },
+      {
+        "id": "B",
+        "text": "（控制平面）中心化控制器是全局网络视角，更好的网络管理"
+      },
+      {
+        "id": "C",
+        "text": "（数据平面）数据平面与控制平面分离不是数据平面提供开放接口"
+      },
+      {
+        "id": "D",
+        "text": "允许对网络设备进行“编程”"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "（控制平面）中心化控制器是全局网络视角，更好的网络管理；允许对网络设备进行“编程”；（数据平面）数据平面与控制平面分离是数据平面提供开放接口",
+    "quote": "SDN的优势"
+  },
+  {
+    "page": 14,
+    "stem": "类似于PC的演化中，Open Interface以及Applications分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "类似于PC的演化这一页写出了Open Interface"
+      },
+      {
+        "id": "B",
+        "text": "Oepn Interface"
+      },
+      {
+        "id": "C",
+        "text": "类似于PC的演化这一页写出了Applications"
+      },
+      {
+        "id": "D",
+        "text": "类似于PC的演化这一页写出了Microprocessor"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Applications；Microprocessor；Open Interface",
+    "quote": "集成计算设备："
   },
   {
     "page": 15,
-    "stem": "SDN数据平面包含哪些具体条目？",
+    "stem": "SDN数据平面中，交换机流表提供API (e.g., OpenFlow)以及交换机流表与控制器通过开放协议交互(e.g., OpenFlow)分别指什么？",
     "options": [
       {
         "id": "A",
+        "text": "交换机流表提供API (e.g., OpenFlo有误"
+      },
+      {
+        "id": "B",
+        "text": "交换机流表提供API (e.g., OpenFlow)"
+      },
+      {
+        "id": "C",
         "text": "交换机流表与控制器通过开放协议交互(e.g., OpenFlow)"
       },
       {
-        "id": "B",
-        "text": "流表架构：“流量匹配-动作”"
-      },
-      {
-        "id": "C",
-        "text": "流表架构：不是“流量匹配-动作”"
-      },
-      {
         "id": "D",
-        "text": "交换机流表提供API (e.g., OpenFlow)"
+        "text": "SDN数据平面这一页写出了network-control applications"
       }
     ],
     "answers": [
-      "A",
       "B",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：交换机流表提供API (e.g., OpenFlow)；流表架构：“流量匹配-动作”；交换机流表与控制器通过开放协议交互(e.g., OpenFlow)。",
-    "quote": "交换机流表提供API (e.g., OpenFlow)"
+    "explanation": "交换机流表提供API (e.g., OpenFlow)；交换机流表与控制器通过开放协议交互(e.g., OpenFlow)；network-control applications",
+    "quote": "SDN交换机"
   },
   {
     "page": 16,
-    "stem": "SDN控制器包含哪些具体条目？",
+    "stem": "SDN控制器中，通过“南向接口（southbound API)”，如OpenFlow以及(network operating system)分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "没有为上层网络应用提供接口"
+        "text": "通过“南向接口（southbound API)”，如OpenFlow"
       },
       {
         "id": "B",
-        "text": "network-control applications"
+        "text": "SDN控制器这一页写出了(network operating system)"
       },
       {
         "id": "C",
-        "text": "为上层网络应用提供接口"
+        "text": "SDN控制器这一页写出了network-control applications"
       },
       {
         "id": "D",
-        "text": "通过“南向接口（southbound API)”，如OpenFlow"
+        "text": "通过“南向接口（southbound API)”，如OpenFl有误"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "依据该页内容：通过“南向接口（southbound API)”，如OpenFlow；为上层网络应用提供接口；network-control applications。",
-    "quote": "通过“南向接口（southbound API)”，如OpenFlow"
+    "explanation": "通过“南向接口（southbound API)”，如OpenFlow；(network operating system)；network-control applications",
+    "quote": "SDN控制器（网络操作系统）"
   },
   {
     "page": 17,
-    "stem": "SDN中的网络应用包含哪些具体条目？",
+    "stem": "SDN中的网络应用中，SDN-controlled switches以及network-control applications分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "没有可以由第三方开发者提供"
+        "text": "SDN中的网络应用这一页写出了SDN-controlled switches"
       },
       {
         "id": "B",
-        "text": "可以由第三方开发者提供"
+        "text": "SDN中的网络应用这一页写出了network-control applications"
       },
       {
         "id": "C",
-        "text": "(network operating system)"
+        "text": "SND-controlled switches"
       },
       {
         "id": "D",
-        "text": "network-control applications"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：可以由第三方开发者提供；network-control applications；(network operating system)。",
-    "quote": "可以由第三方开发者提供"
-  },
-  {
-    "page": 18,
-    "stem": "SDN历史中的早期、Ethane项目分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "Ethane项目：设计中心控制器，方便对各类网络设备进行安全控制"
-      },
-      {
-        "id": "B",
-        "text": "2006-2007：斯坦福大学"
-      },
-      {
-        "id": "C",
-        "text": "早期：不是各种网络可编程的尝试"
-      },
-      {
-        "id": "D",
-        "text": "早期：各种网络可编程的尝试"
+        "text": "SDN中的网络应用这一页写出了(network operating system)"
       }
     ],
     "answers": [
@@ -515,28 +474,86 @@
       "B",
       "D"
     ],
-    "explanation": "依据该页内容：早期：各种网络可编程的尝试；2006-2007：斯坦福大学；Ethane项目：设计中心控制器，方便对各类网络设备进行安全控制。",
+    "explanation": "(network operating system)；SDN-controlled switches；network-control applications",
+    "quote": "data"
+  },
+  {
+    "page": 18,
+    "stem": "SDN历史中，2008：OpenFlow诞生与2006-2007：斯坦福大学分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "2008：OpenFlow诞生"
+      },
+      {
+        "id": "B",
+        "text": "2025-2007：斯坦福大学"
+      },
+      {
+        "id": "C",
+        "text": "2006-2007：斯坦福大学"
+      },
+      {
+        "id": "D",
+        "text": "Ethane项目：设计中心控制器，方便对各类网络设备进行安全控制"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "2006-2007：斯坦福大学；Ethane项目：设计中心控制器，方便对各类网络设备进行安全控制；2008：OpenFlow诞生",
     "quote": "早期：各种网络可编程的尝试"
   },
   {
     "page": 19,
-    "stem": "SDN现状中的SDN、数据平面、控制平面分别是什么？",
+    "stem": "SDN现状中，数据平面：OpenFlow、P4、OpenVSwtich与SDN: 不是一种具体的技术，更像一种思想或理念分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "数据平面：OpenFlow、P4、OpenVSwtich"
+        "text": "数据平面：OpenFlow、P6、OpenVSwtich"
       },
       {
         "id": "B",
-        "text": "SDN: 不是一种具体的技术，更像一种思想或理念"
+        "text": "数据平面：OpenFlow、P4、OpenVSwtich"
       },
       {
         "id": "C",
-        "text": "控制平面：OpenDayLight、OpenStack、网络功能虚拟化"
+        "text": "SDN: 不是一种具体的技术，更像一种思想或理念"
       },
       {
         "id": "D",
-        "text": "SDN：不是不是一种具体的技术，更像一种思想或理念"
+        "text": "控制平面：OpenDayLight、OpenStack、网络功能虚拟化"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "数据平面：OpenFlow、P4、OpenVSwtich；SDN: 不是一种具体的技术，更像一种思想或理念；控制平面：OpenDayLight、OpenStack、网络功能虚拟化",
+    "quote": "SDN现状"
+  },
+  {
+    "page": 20,
+    "stem": "本讲目录把SDN思想、SDN数据平面、SDN控制平面中的哪些部分列为本讲内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "目录把「SDN思想」列为本讲内容"
+      },
+      {
+        "id": "B",
+        "text": "目录把「SDN数据平面」列为本讲内容"
+      },
+      {
+        "id": "C",
+        "text": "目录把「SDN控制平面」列为本讲内容"
+      },
+      {
+        "id": "D",
+        "text": "目录声称本讲只做「SDN数据平面」的实验验收，不再列出其余章节"
       }
     ],
     "answers": [
@@ -544,45 +561,16 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：SDN: 不是一种具体的技术，更像一种思想或理念；数据平面：OpenFlow、P4、OpenVSwtich；控制平面：OpenDayLight、OpenStack、网络功能虚拟化。",
-    "quote": "SDN: 不是一种具体的技术，更像一种思想或理念"
-  },
-  {
-    "page": 20,
-    "stem": "本讲目录列出了哪些章节或主题？",
-    "options": [
-      {
-        "id": "A",
-        "text": "SDN控制平面"
-      },
-      {
-        "id": "B",
-        "text": "没有SDN思想"
-      },
-      {
-        "id": "C",
-        "text": "SDN思想"
-      },
-      {
-        "id": "D",
-        "text": "SDN数据平面"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：SDN思想；SDN数据平面；SDN控制平面。",
+    "explanation": "目录把「SDN思想」列为本讲内容；目录把「SDN数据平面」列为本讲内容；目录把「SDN控制平面」列为本讲内容",
     "quote": "SDN思想"
   },
   {
     "page": 21,
-    "stem": "数据平面：流表与通用转发包含哪些具体条目？",
+    "stem": "数据平面：流表与通用转发中，headers counters actions指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "每个路由器维护一张流表（flow table） ，流表由控制器计算后写入每个路由器"
+        "text": "数据平面：流表与通用转发这一页写出了headers counters actions"
       },
       {
         "id": "B",
@@ -590,98 +578,69 @@
       },
       {
         "id": "C",
-        "text": "Flow：由报文头部若干字段定义"
+        "text": "每个流表项通常包含5个部分头部：用于匹配报文计数器：表项统计信息动作：匹配成功后执行的操作"
       },
       {
         "id": "D",
-        "text": "每个流表项通常包含4个部分头部：用于匹配报文计数器：表项统计信息动作：匹配成功后执行的操作"
+        "text": "每个路由器维护一张流表（flow table） ，流表由控制器计算后写入每个路由器"
       }
     ],
     "answers": [
       "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "依据该页内容：每个流表项通常包含3个部分头部：用于匹配报文计数器：表项统计信息动作：匹配成功后执行的操作；每个路由器维护一张流表（flow table） ，流表由控制器计算后写入每个路由器；Flow：由报文头部若干字段定义。",
-    "quote": "每个流表项通常包含3个部分头部：用于匹配报文计数器：表项统计信息动作：匹配成功后执行的操作"
+    "explanation": "每个流表项通常包含3个部分头部：用于匹配报文计数器：表项统计信息动作：匹配成功后执行的操作；每个路由器维护一张流表（flow table） ，流表由控制器计算后写入每个路由器；headers counters actions",
+    "quote": "数据平面：流表与通用转发"
   },
   {
     "page": 22,
-    "stem": "OpenFlow中的模式、动作、优先级分别是什么？",
+    "stem": "OpenFlow中，目前最流行的流表结构是OpenFlow所定义的流表与最早的SDN技术分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "动作：对于成功匹配的报文所进行的操作，包括转发、修改、丢弃、送往控制器"
+        "text": "OpenFlow的流表项由4部分组成"
       },
       {
         "id": "B",
-        "text": "优先级：当一个报文有多个匹配成功项时，定义优先顺序"
+        "text": "OpenFlow的流表项由8部分组成"
       },
       {
         "id": "C",
-        "text": "模式：不是报文头中的匹配值"
+        "text": "目前最流行的流表结构是OpenFlow所定义的流表"
       },
       {
         "id": "D",
-        "text": "模式：报文头中的匹配值"
+        "text": "最早的SDN技术"
       }
     ],
     "answers": [
       "A",
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：模式：报文头中的匹配值；动作：对于成功匹配的报文所进行的操作，包括转发、修改、丢弃、送往控制器；优先级：当一个报文有多个匹配成功项时，定义优先顺序。",
-    "quote": "模式：报文头中的匹配值"
+    "explanation": "目前最流行的流表结构是OpenFlow所定义的流表；最早的SDN技术；OpenFlow的流表项由4部分组成",
+    "quote": "目前最流行的流表结构是OpenFlow所定义的流表"
   },
   {
     "page": 23,
-    "stem": "OpenFlow流表项包含哪些具体条目？",
+    "stem": "OpenFlow流表项中，Forward packet to port(s)以及Send to processing pipeline分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "Encapsulate and forward to controller"
+        "text": "Froward packet to port(s)"
       },
       {
         "id": "B",
-        "text": "Send to processing pipeline"
+        "text": "OpenFlow流表项这一页写出了Forward packet to port(s)"
       },
       {
         "id": "C",
-        "text": "没有OpenFlow流表项"
+        "text": "OpenFlow流表项这一页写出了Encapsulate and forward to controller"
       },
       {
         "id": "D",
-        "text": "Forward packet to port(s)"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：Encapsulate and forward to controller；Send to processing pipeline；Forward packet to port(s)。",
-    "quote": "Encapsulate and forward to controller"
-  },
-  {
-    "page": 24,
-    "stem": "OpenFlow抽象能力包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "OpenFlow的“匹配-动作”：不是可以统一实现各类网络设备"
-      },
-      {
-        "id": "B",
-        "text": "动作: 转发到输出端口或者复制到所有端口"
-      },
-      {
-        "id": "C",
-        "text": "动作: 修改IP地址与端口，并转发"
-      },
-      {
-        "id": "D",
-        "text": "OpenFlow的“匹配-动作”：可以统一实现各类网络设备"
+        "text": "OpenFlow流表项这一页写出了Send to processing pipeline"
       }
     ],
     "answers": [
@@ -689,28 +648,57 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：OpenFlow的“匹配-动作”：可以统一实现各类网络设备；动作: 转发到输出端口或者复制到所有端口；动作: 修改IP地址与端口，并转发。",
-    "quote": "OpenFlow的“匹配-动作”：可以统一实现各类网络设备"
+    "explanation": "Forward packet to port(s)；Encapsulate and forward to controller；Send to processing pipeline",
+    "quote": "Switch"
   },
   {
-    "page": 25,
-    "stem": "OpenFlow转发表配置例子这道题要求说明什么？",
+    "page": 24,
+    "stem": "OpenFlow抽象能力中，动作: 转发到输出端口或者复制到所有端口以及OpenFlow的“匹配-动作”：可以统一实现各类网络设备分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "防火墙:dropSwitchPortMACsrcMACdstEthtypeVLANIDIPSrcIPDstIPProtTCPs-portTCPd-portActionVLANPriIP"
+        "text": "动作: 转发到输出端口或者复制到所有端口"
       },
       {
         "id": "B",
-        "text": "基于目的IP的转发（与传统路由器同样功能）:*51.6.0.8*port6SwitchPortMACsrcMACdstEthtypeVLANIDIPSrcIPDstIPProtTCP"
+        "text": "OpenFlow的“匹配-动作”：可以统一实现各类网络设备"
       },
       {
         "id": "C",
-        "text": "防火墙：不是dropSwitchPortMACsrcMACdstEthtypeVLANIDIPS…rotTCPs-portTCPd-portActionVLANPriIP"
+        "text": "这种“基于开放网络设备，实现各类网络功能”的技术，又称为网络功能虚拟化"
       },
       {
         "id": "D",
-        "text": "目的MAC地址为 22:A7:23:11:E1:02 的数据报文，转发至输出端口3"
+        "text": "动作: 转发到输出端口或者复制到部分端口"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "动作: 转发到输出端口或者复制到所有端口；OpenFlow的“匹配-动作”：可以统一实现各类网络设备；这种“基于开放网络设备，实现各类网络功能”的技术，又称为网络功能虚拟化",
+    "quote": "网络层路由器"
+  },
+  {
+    "page": 25,
+    "stem": "OpenFlow转发表配置例子中，基于目的IP的转发（与传统路由器同样功能）与阻止所有发往端口号22的TCP报文（禁用ssh)分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "目的IP地址为 51.6.0.8 的数据报文，转发至输出端口6"
+      },
+      {
+        "id": "B",
+        "text": "基于目的IP的转发（与传统路由器同样功能）"
+      },
+      {
+        "id": "C",
+        "text": "阻止所有发往端口号26的TCP报文（禁用ssh)"
+      },
+      {
+        "id": "D",
+        "text": "阻止所有发往端口号22的TCP报文（禁用ssh)"
       }
     ],
     "answers": [
@@ -718,24 +706,24 @@
       "B",
       "D"
     ],
-    "explanation": "依据该页内容：防火墙:dropSwitchPortMACsrcMACdstEthtypeVLANIDIPSrcIPDstIPProtTCPs-portTCPd-portActionVLANPriIP；基于目的IP的转发（与传统路由器同样功能）:*51.6.0.8*port6SwitchPortMACsrcMACdstEthtypeVLANIDIPSrcIPDstIPProtTCP；目的MAC地址为 22:A7:23:11:E1:02 的数据报文，转发至输出端口3。",
-    "quote": "目的MAC地址为 22:A7:23:11:E1:02 的数据报文，转发至输出端口3"
+    "explanation": "基于目的IP的转发（与传统路由器同样功能）；阻止所有发往端口号22的TCP报文（禁用ssh)；目的IP地址为 51.6.0.8 的数据报文，转发至输出端口6",
+    "quote": "OpenFlow转发表配置例子"
   },
   {
     "page": 26,
-    "stem": "Openflow例子这道题要求说明什么？",
+    "stem": "Openflow例子中，同时指定路径是S3->S1->S2与这种配置是OSPF做不了的分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "IP Src = 10.3.*.*"
+        "text": "同时指定路径是S3->S1->S2"
       },
       {
         "id": "B",
-        "text": "同时指定路径：S4->S1->S2"
+        "text": "数据报从 h7 和 h6 发出，发往h3 和 h4"
       },
       {
         "id": "C",
-        "text": "同时指定路径：S3->S1->S2"
+        "text": "这种配置是OSPF做不了的"
       },
       {
         "id": "D",
@@ -747,230 +735,57 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：同时指定路径：S3->S1->S2；数据报从 h5 和 h6 发出，发往h3 和 h4；IP Src = 10.3.*.*。",
-    "quote": "同时指定路径：S3->S1->S2"
+    "explanation": "数据报从 h5 和 h6 发出，发往h3 和 h4；同时指定路径是S3->S1->S2；这种配置是OSPF做不了的",
+    "quote": "Openflow例子"
   },
   {
     "page": 27,
-    "stem": "OpenFlow交换机实例：OpenVSwtich中的软件交换机、与控制器交互分别是什么？",
+    "stem": "OpenFlow交换机实例：OpenVSwtich中，除了硬件交换机，还有支持OpenFlow的软件交换机以及软件交换机：更容易更新迭代，通常应用在云计算/虚拟化场景分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "与控制器交互：用户态"
+        "text": "除了硬件交换机，还有支持OpenFlow的软件交有误"
       },
       {
         "id": "B",
-        "text": "与控制器交互：不是用户态"
+        "text": "除了硬件交换机，还有支持OpenFlow的软件交换机"
       },
       {
         "id": "C",
-        "text": "软件交换机：不是更容易更新迭代，通常应用在云计算/虚拟化场景"
+        "text": "软件交换机：更容易更新迭代，通常应用在云计算/虚拟化场景"
       },
       {
         "id": "D",
-        "text": "软件交换机：更容易更新迭代，通常应用在云计算/虚拟化场景"
+        "text": "Open vSwitch内部架构转发功能：内核态"
       }
     ],
     "answers": [
-      "A",
+      "B",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：软件交换机：更容易更新迭代，通常应用在云计算/虚拟化场景；与控制器交互：用户态。",
-    "quote": "软件交换机：更容易更新迭代，通常应用在云计算/虚拟化场景"
+    "explanation": "除了硬件交换机，还有支持OpenFlow的软件交换机；软件交换机：更容易更新迭代，通常应用在云计算/虚拟化场景；Open vSwitch内部架构转发功能：内核态",
+    "quote": "除了硬件交换机，还有支持OpenFlow的软件交换机"
   },
   {
     "page": 28,
-    "stem": "Beyond OpenFlow: P4网络编程包含哪些具体条目？",
+    "stem": "Beyond OpenFlow: P4网络编程中，OpenFlow局限性与匹配字段、动作固定分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "P5（Programming Protocol-Independent Packet Processors）：更一般性的网络编程"
+        "text": "OpenFlow局限性"
       },
       {
         "id": "B",
-        "text": "Programmer defines the tables and the exact processing algorithm"
+        "text": "匹配字段、动作固定"
       },
       {
         "id": "C",
-        "text": "Programmer declares the headers that should be recognized and their order in the packet"
+        "text": "不支持“有状态处理”"
       },
       {
         "id": "D",
-        "text": "P4（Programming Protocol-Independent Packet Processors）：更一般性的网络编程"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：Programmer declares the headers that should be recognized and their order in the packet；P4（Programming Protocol-Independent Packet Processors）：更一般性的网络编程；Programmer defines the tables and the exact processing algorithm。",
-    "quote": "Programmer declares the headers that should be recognized and their order in the packet"
-  },
-  {
-    "page": 29,
-    "stem": "本讲目录列出了哪些章节或主题？",
-    "options": [
-      {
-        "id": "A",
-        "text": "SDN思想"
-      },
-      {
-        "id": "B",
-        "text": "SDN数据平面"
-      },
-      {
-        "id": "C",
-        "text": "没有SDN思想"
-      },
-      {
-        "id": "D",
-        "text": "SDN控制平面"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：SDN思想；SDN数据平面；SDN控制平面。",
-    "quote": "SDN思想"
-  },
-  {
-    "page": 30,
-    "stem": "SDN控制器架构中的分布式数据库、通信模块、接口模块分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "分布式数据库：管理全网分布式状态"
-      },
-      {
-        "id": "B",
-        "text": "分布式数据库：不是管理全网分布式状态"
-      },
-      {
-        "id": "C",
-        "text": "通信模块：与交换机交互"
-      },
-      {
-        "id": "D",
-        "text": "接口模块：提供网络抽象"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：分布式数据库：管理全网分布式状态；通信模块：与交换机交互；接口模块：提供网络抽象。",
-    "quote": "分布式数据库：管理全网分布式状态"
-  },
-  {
-    "page": 31,
-    "stem": "OpenFlow协议包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "可选项：加密消息"
-      },
-      {
-        "id": "B",
-        "text": "可选项：不是加密消息"
-      },
-      {
-        "id": "C",
-        "text": "用于控制器与支持OpenFlow的交换机交互"
-      },
-      {
-        "id": "D",
-        "text": "OpenFlow Controller"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：可选项：加密消息；用于控制器与支持OpenFlow的交换机交互；OpenFlow Controller。",
-    "quote": "可选项：加密消息"
-  },
-  {
-    "page": 32,
-    "stem": "OpenFlow协议：控制器->交换机中的读状态、配置、修改状态分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "配置: 控制器设置交换机相关参数"
-      },
-      {
-        "id": "B",
-        "text": "读状态: 控制器查询交换机状态或数据，交换机需回复"
-      },
-      {
-        "id": "C",
-        "text": "读状态：不是控制器查询交换机状态或数据，交换机需回复"
-      },
-      {
-        "id": "D",
-        "text": "修改状态: 添加、删除、修改交换机流表项"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：读状态: 控制器查询交换机状态或数据，交换机需回复；配置: 控制器设置交换机相关参数；修改状态: 添加、删除、修改交换机流表项。",
-    "quote": "读状态: 控制器查询交换机状态或数据，交换机需回复"
-  },
-  {
-    "page": 33,
-    "stem": "OpenFlow协议：交换机->控制器中的流删除、端口状态分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "流删除：不是通知流表项已经删除"
-      },
-      {
-        "id": "B",
-        "text": "流删除：通知流表项已经删除"
-      },
-      {
-        "id": "C",
-        "text": "端口状态: 上报交换机某个状态或统计信息"
-      },
-      {
-        "id": "D",
-        "text": "Packet-in: 将报文发送给控制器（通常用于匹配失败的报文）"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：流删除：通知流表项已经删除；端口状态: 上报交换机某个状态或统计信息；Packet-in: 将报文发送给控制器（通常用于匹配失败的报文）。",
-    "quote": "流删除：通知流表项已经删除"
-  },
-  {
-    "page": 34,
-    "stem": "SDN数据平面/控制平面整体例子这道题要求说明什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "某个Dijkstra’s 路由算法应用通过北向接口注册了对链路状态的监听。"
-      },
-      {
-        "id": "B",
-        "text": "Dijkstra’s 路由算法访问相关链路状态数据、网络拓扑数据，重新计算新路径"
-      },
-      {
-        "id": "C",
-        "text": "交换机 S1 发生链路故障, 使用“端口状态”消息通知控制器"
-      },
-      {
-        "id": "D",
-        "text": "交换机 S2 发生链路故障, 使用“端口状态”消息通知控制器"
+        "text": "OpenFlow局有误"
       }
     ],
     "answers": [
@@ -978,24 +793,198 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：Dijkstra’s 路由算法访问相关链路状态数据、网络拓扑数据，重新计算新路径；某个Dijkstra’s 路由算法应用通过北向接口注册了对链路状态的监听。；交换机 S1 发生链路故障, 使用“端口状态”消息通知控制器。",
-    "quote": "Dijkstra’s 路由算法访问相关链路状态数据、网络拓扑数据，重新计算新路径"
+    "explanation": "OpenFlow局限性；匹配字段、动作固定；不支持“有状态处理”",
+    "quote": "OpenFlow局限性"
   },
   {
-    "page": 35,
-    "stem": "SDN数据平面/控制平面整体例子这道题要求说明什么？",
+    "page": 29,
+    "stem": "本讲目录把SDN思想、SDN数据平面、SDN控制平面中的哪些部分列为本讲内容？",
     "options": [
       {
         "id": "A",
-        "text": "Dijkstra’s link-state"
+        "text": "目录把「SDN数据平面」列为本讲内容"
       },
       {
         "id": "B",
-        "text": "Dijkstra’s 路由算法将新得到的路径，与流表数据库交互，生成新的流表项"
+        "text": "目录把「SDN控制平面」列为本讲内容"
       },
       {
         "id": "C",
-        "text": "没有Dijkstra’s link-state"
+        "text": "目录把「SDN控制平面」写成与本讲正文无关的课程通知"
+      },
+      {
+        "id": "D",
+        "text": "目录把「SDN思想」列为本讲内容"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "目录把「SDN思想」列为本讲内容；目录把「SDN数据平面」列为本讲内容；目录把「SDN控制平面」列为本讲内容",
+    "quote": "SDN思想"
+  },
+  {
+    "page": 30,
+    "stem": "SDN控制器架构中，接口模块是提供网络抽象与通信模块是与交换机交互分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "接口模块是提供网络抽象"
+      },
+      {
+        "id": "B",
+        "text": "分布式数据库不是管理全网分布式状态"
+      },
+      {
+        "id": "C",
+        "text": "通信模块是与交换机交互"
+      },
+      {
+        "id": "D",
+        "text": "分布式数据库是管理全网分布式状态"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "分布式数据库是管理全网分布式状态；接口模块是提供网络抽象；通信模块是与交换机交互",
+    "quote": "SDN控制器架构"
+  },
+  {
+    "page": 31,
+    "stem": "OpenFlow协议中，用于控制器与支持OpenFlow的交换机交互与OpenFlow定义了2类消息分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "OpenFlow定义了5类消息"
+      },
+      {
+        "id": "B",
+        "text": "用于控制器与支持OpenFlow的交换机交互"
+      },
+      {
+        "id": "C",
+        "text": "OpenFlow定义了2类消息"
+      },
+      {
+        "id": "D",
+        "text": "OpenFlow协议这一页写出了OpenFlow Controller"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "用于控制器与支持OpenFlow的交换机交互；OpenFlow定义了2类消息；OpenFlow Controller",
+    "quote": "用于控制器与支持OpenFlow的交换机交互"
+  },
+  {
+    "page": 32,
+    "stem": "OpenFlow协议：控制器->交换机中，读状态: 控制器查询交换机状态或数据，交换机需回复以及修改状态: 添加、删除、修改交换机流表项分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "读状态: 控制器查询交换机状态或数据，交换机需回复"
+      },
+      {
+        "id": "B",
+        "text": "修改状态: 添加、删除、修改交换机流表项"
+      },
+      {
+        "id": "C",
+        "text": "Packet-out: 控制器通过交换机某个接口，发送数据报，即流量注入"
+      },
+      {
+        "id": "D",
+        "text": "读状态: 控制器查询交换机状态或数据，交换机需有误"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "读状态: 控制器查询交换机状态或数据，交换机需回复；修改状态: 添加、删除、修改交换机流表项；Packet-out: 控制器通过交换机某个接口，发送数据报，即流量注入",
+    "quote": "读状态: 控制器查询交换机状态或数据，交换机需回复"
+  },
+  {
+    "page": 33,
+    "stem": "OpenFlow协议：交换机->控制器中，端口状态: 上报交换机某个状态或统计信息与流表项删除由控制器触发，或者超过存活周期分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "端口状态: 上报交换机某个状态或统计信息"
+      },
+      {
+        "id": "B",
+        "text": "Packet-in: 将报文发送给控制器（通常用于匹配失败的报文）"
+      },
+      {
+        "id": "C",
+        "text": "流表项删除由控制器触发，或者低于存活周期"
+      },
+      {
+        "id": "D",
+        "text": "流表项删除由控制器触发，或者超过存活周期"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "流表项删除由控制器触发，或者超过存活周期；端口状态: 上报交换机某个状态或统计信息；Packet-in: 将报文发送给控制器（通常用于匹配失败的报文）",
+    "quote": "流删除：通知流表项已经删除"
+  },
+  {
+    "page": 34,
+    "stem": "SDN数据平面/控制平面整体例子中，SDN控制器收到该消息, 更新数据库里的链路状态消息与交换机 S1 发生链路故障, 使用“端口状态”消息通知控制器分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "SDN控制器收到该消息, 更新数据库里的链路状态消息"
+      },
+      {
+        "id": "B",
+        "text": "交换机 S3 发生链路故障, 使用“端口状态”消息通知控制器"
+      },
+      {
+        "id": "C",
+        "text": "某个Dijkstra’s 路由算法应用通过北向接口注册了对链路状态的监听"
+      },
+      {
+        "id": "D",
+        "text": "交换机 S1 发生链路故障, 使用“端口状态”消息通知控制器"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "交换机 S1 发生链路故障, 使用“端口状态”消息通知控制器；SDN控制器收到该消息, 更新数据库里的链路状态消息；某个Dijkstra’s 路由算法应用通过北向接口注册了对链路状态的监听",
+    "quote": "SDN数据平面/控制平面整体例子"
+  },
+  {
+    "page": 35,
+    "stem": "SDN数据平面/控制平面整体例子中，Dijkstra’s link-state指的是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "Djikstra’s link-state"
+      },
+      {
+        "id": "B",
+        "text": "SDN数据平面/控制平面整体例子这一页写出了Dijkstra’s link-state"
+      },
+      {
+        "id": "C",
+        "text": "Dijkstra’s 路由算法将新得到的路径，与流表数据库交互，生成新的流表项"
       },
       {
         "id": "D",
@@ -1003,61 +992,56 @@
       }
     ],
     "answers": [
-      "A",
       "B",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：Dijkstra’s 路由算法将新得到的路径，与流表数据库交互，生成新的流表项；控制器使用OpenFlow“修改状态”消息，将新的流表项安装至相关路由器；Dijkstra’s link-state。",
-    "quote": "Dijkstra’s 路由算法将新得到的路径，与流表数据库交互，生成新的流表项"
+    "explanation": "Dijkstra’s link-state；Dijkstra’s 路由算法将新得到的路径，与流表数据库交互，生成新的流表项；控制器使用OpenFlow“修改状态”消息，将新的流表项安装至相关路由器",
+    "quote": "Link-state info"
   },
   {
     "page": 36,
-    "stem": "控制器实例：OpenDaylight (ODL…这道题要求说明什么？",
+    "stem": "控制器实例：OpenDaylight (ODL)控制器中，应用程序可以集成在控制器内部，也可以在外部与提供了内部应用、外部应用、内部基本组件之间互联分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "Service Abstraction Layer:提供了内部应用、外部应用、内部基本组件之间互联"
+        "text": "应用程序可以集成在控制器内部，也可以在外部"
       },
       {
         "id": "B",
-        "text": "Basic Network Service Functions"
+        "text": "提供了内部应用、外部应用、内部基本组件之间互联"
       },
       {
         "id": "C",
-        "text": "Service Abstraction Layer：不是提供了内部应用、外部应用、内部基本组件之间互联"
-      },
-      {
-        "id": "D",
-        "text": "Service Abstraction Layer (SAL)"
+        "text": "应用程序不可以集成在控制器内部，也可以在外部"
       }
     ],
     "answers": [
       "A",
-      "B",
-      "D"
+      "B"
     ],
-    "explanation": "依据该页内容：Service Abstraction Layer:提供了内部应用、外部应用、内部基本组件之间互联；Basic Network Service Functions；Service Abstraction Layer (SAL)。",
-    "quote": "Basic Network Service Functions"
+    "explanation": "应用程序可以集成在控制器内部，也可以在外部；提供了内部应用、外部应用、内部基本组件之间互联",
+    "quote": "控制器实例：OpenDaylight (ODL)控制器"
   },
   {
     "page": 37,
-    "stem": "控制器实例：ONOS控制器中的传统API、意图API、分布式核心分别是什么？",
+    "stem": "控制器实例：ONOS控制器中，northbound abstractions,以及Intent（意图） framework: 提供更高层次网络应用描述分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "分布式核心:可靠性功能故障恢复"
+        "text": "控制器实例：ONOS控制器这一页写出了northbound abstractions,"
       },
       {
         "id": "B",
-        "text": "传统API：怎么实现某功能"
+        "text": "Intent（意图） framework: 提供更高层次网络应用描述"
       },
       {
         "id": "C",
-        "text": "传统API：不是怎么实现某功能"
+        "text": "nrothbound abstractions,"
       },
       {
         "id": "D",
-        "text": "意图API：需要实现某功能，由框架自动完成实现"
+        "text": "控制器实例：ONOS控制器这一页写出了southbound abstractions,"
       }
     ],
     "answers": [
@@ -1065,12 +1049,12 @@
       "B",
       "D"
     ],
-    "explanation": "依据该页内容：传统API：怎么实现某功能；意图API：需要实现某功能，由框架自动完成实现；分布式核心:可靠性功能故障恢复。",
-    "quote": "传统API：怎么实现某功能"
+    "explanation": "southbound abstractions,；northbound abstractions,；Intent（意图） framework: 提供更高层次网络应用描述",
+    "quote": "Network"
   },
   {
     "page": 38,
-    "stem": "SDN控制器挑战包含哪些具体条目？",
+    "stem": "SDN控制器挑战中，跨自治系统、ISP管理控制与性能、可靠性、安全性分别指什么？",
     "options": [
       {
         "id": "A",
@@ -1078,7 +1062,7 @@
       },
       {
         "id": "B",
-        "text": "超低时延、超强不可靠性。。。"
+        "text": "性能、不可靠性、安全性"
       },
       {
         "id": "C",
@@ -1094,63 +1078,60 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：超低时延、超强可靠性。。。；跨自治系统、ISP管理控制；性能、可靠性、安全性。",
-    "quote": "超低时延、超强可靠性。。。"
+    "explanation": "性能、可靠性、安全性；超低时延、超强可靠性。。。；跨自治系统、ISP管理控制",
+    "quote": "更强大的控制器"
   },
   {
     "page": 39,
-    "stem": "一个实际的SDN：Google B4包含哪些具体条目？",
+    "stem": "一个实际的SDN：Google B4中，用于全球数据中心流量工程与ACM SIGCOMM 2013分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "ACM SIGCOMM 2012"
-      },
-      {
-        "id": "B",
         "text": "用于全球数据中心流量工程"
       },
       {
-        "id": "C",
-        "text": "没有ACM SIGCOMM 2013"
-      },
-      {
-        "id": "D",
-        "text": "ACM SIGCOMM 2013"
-      }
-    ],
-    "answers": [
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：ACM SIGCOMM 2013；用于全球数据中心流量工程。",
-    "quote": "ACM SIGCOMM 2013"
-  },
-  {
-    "page": 40,
-    "stem": "小结中的教材、P4分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "P4: programming protocol-independent packet processors, ACM SIGCOMM CCR 2014"
-      },
-      {
         "id": "B",
-        "text": "教材：不是4.4、5.5"
+        "text": "一个实际的SDN：Google B4这一页写出了ACM SIGCOMM 2013"
       },
       {
         "id": "C",
-        "text": "教材：5.4、5.5"
-      },
-      {
-        "id": "D",
-        "text": "教材：4.4、5.5"
+        "text": "一个实际的SDN：Google B4这一页写出了ACM SIGCOMM 2032"
       }
     ],
     "answers": [
       "A",
-      "D"
+      "B"
     ],
-    "explanation": "依据该页内容：教材：4.4、5.5；P4: programming protocol-independent packet processors, ACM SIGCOMM CCR 2014。",
-    "quote": "教材：4.4、5.5"
+    "explanation": "用于全球数据中心流量工程；ACM SIGCOMM 2013",
+    "quote": "用于全球数据中心流量工程"
+  },
+  {
+    "page": 40,
+    "stem": "小结中，OpenFlow、P4指的是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "小结这一页写出了The road to SDN: an intellectual history of programmable networks, ACM SIGCOMM CCR 2014"
+      },
+      {
+        "id": "B",
+        "text": "小结这一页写出了P4: programming protocol-independent packet processors, ACM SIGCOMM CCR 2014"
+      },
+      {
+        "id": "C",
+        "text": "小结这一页写出了OpenFlow、P4"
+      },
+      {
+        "id": "D",
+        "text": "小结这一页写出了The road to SDN: an intellectual history of programmable networks, ACM SIGCOMM CCR 2029"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "The road to SDN: an intellectual history of programmable networks, ACM SIGCOMM CCR 2014；P4: programming protocol-independent packet processors, ACM SIGCOMM CCR 2014；OpenFlow、P4",
+    "quote": "SDN基本思想"
   }
 ]

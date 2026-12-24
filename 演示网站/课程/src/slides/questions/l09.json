@@ -5,77 +5,77 @@
     "options": [
       {
         "id": "A",
-        "text": "教师姓名：黄群"
+        "text": "课程名称是计算机网络-2026年秋传输层（3）：连接管理、流量控制、拥塞控制"
       },
       {
         "id": "B",
-        "text": "联系邮箱：huangqun@pku.edu.cn"
+        "text": "联系邮箱是huangqun@pku.edu.cn"
       },
       {
         "id": "C",
-        "text": "课程名称：计算机网络-2026年秋传输层（3）：连接管理、流量控制、拥塞控制"
+        "text": "课程名称是计算机网络-2025年秋传输层（3）：连接管理、流量控制、拥塞控制"
       },
       {
         "id": "D",
-        "text": "课程名称：计算机网络-2025年秋传输层（3）：连接管理、流量控制、拥塞控制"
+        "text": "教师姓名是黄群"
       }
     ],
     "answers": [
       "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "封面印出的课程名称是「计算机网络-2026年秋传输层（3）：连接管理、流量控制、拥塞控制」。",
+    "explanation": "封面课程名称是「计算机网络-2026年秋传输层（3）：连接管理、流量控制、拥塞控制」。",
     "quote": "计算机网络-2026年秋传输层（3）：连接管理、流量控制、拥塞控制"
   },
   {
     "page": 2,
-    "stem": "回顾：TCP概述中的TCP服务模型、点到点通信、全双工分别是什么？",
+    "stem": "回顾：TCP概述中，全双工：可以同时双向传输数据与TCP服务模型：在一对通信的进程之间提供一条理想的字节流管道分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "UDP服务模型：在一对通信的进程之间提供一条理想的字节流管道"
-      },
-      {
-        "id": "B",
-        "text": "点到点通信:仅涉及一对通信进程"
-      },
-      {
-        "id": "C",
         "text": "全双工：可以同时双向传输数据"
       },
       {
-        "id": "D",
-        "text": "TCP服务模型：在一对通信的进程之间提供一条理想的字节流管道"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：TCP服务模型：在一对通信的进程之间提供一条理想的字节流管道；点到点通信:仅涉及一对通信进程；全双工：可以同时双向传输数据。",
-    "quote": "TCP服务模型：在一对通信的进程之间提供一条理想的字节流管道"
-  },
-  {
-    "page": 3,
-    "stem": "本讲目录列出了哪些章节或主题？",
-    "options": [
-      {
-        "id": "A",
-        "text": "UDP报文格式"
-      },
-      {
         "id": "B",
-        "text": "TCP报文格式"
+        "text": "UDP服务模型：在一对通信的进程之间提供一条理想的字节流管道"
       },
       {
         "id": "C",
-        "text": "TCP连接管理"
+        "text": "TCP服务模型：在一对通信的进程之间提供一条理想的字节流管道"
       },
       {
         "id": "D",
-        "text": "TCP流量控制"
+        "text": "点到点通信:仅涉及一对通信进程"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "点到点通信:仅涉及一对通信进程；全双工：可以同时双向传输数据；TCP服务模型：在一对通信的进程之间提供一条理想的字节流管道",
+    "quote": "回顾：TCP概述"
+  },
+  {
+    "page": 3,
+    "stem": "本讲目录把TCP报文格式、TCP连接管理、TCP流量控制中的哪些部分列为本讲内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "目录删去了「TCP报文格式」，并把它改成「TCP报文格式习题课」"
+      },
+      {
+        "id": "B",
+        "text": "目录把「TCP报文格式」列为本讲内容"
+      },
+      {
+        "id": "C",
+        "text": "目录把「TCP连接管理」列为本讲内容"
+      },
+      {
+        "id": "D",
+        "text": "目录把「TCP流量控制」列为本讲内容"
       }
     ],
     "answers": [
@@ -83,28 +83,57 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：TCP报文格式；TCP连接管理；TCP流量控制。",
+    "explanation": "目录把「TCP报文格式」列为本讲内容；目录把「TCP连接管理」列为本讲内容；目录把「TCP流量控制」列为本讲内容",
     "quote": "TCP报文格式"
   },
   {
     "page": 4,
-    "stem": "TCP报文段结构由哪些字段或组成部分构成？",
+    "stem": "TCP报文段结构中，acknowledgement number以及Options (variable length)分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "Options (variable length)"
+        "text": "TCP报文段结构这一页写出了acknowledgement number"
       },
       {
         "id": "B",
-        "text": "acknowledgement number"
+        "text": "TCP报文段结构这一页写出了Options (variable length)"
       },
       {
         "id": "C",
-        "text": "没有acknowledgement number"
+        "text": "RST, SYN, FIN三个标志位"
       },
       {
         "id": "D",
-        "text": "RST, SYN, FIN三个标志位"
+        "text": "akcnowledgement number"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "acknowledgement number；Options (variable length)；RST, SYN, FIN三个标志位",
+    "quote": "source port #"
+  },
+  {
+    "page": 5,
+    "stem": "重要的TCP选项中，最大段长度（MSS）与建立连接时，每个主机可声明自己能够接受的MSS分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "最大段长度（MSS）"
+      },
+      {
+        "id": "B",
+        "text": "建立连接时，每个主机可声明自己能够接受的MSS"
+      },
+      {
+        "id": "C",
+        "text": "UDP段(segment)中可以携带的最大数据字节数"
+      },
+      {
+        "id": "D",
+        "text": "TCP段(segment)中可以携带的最大数据字节数"
       }
     ],
     "answers": [
@@ -112,85 +141,52 @@
       "B",
       "D"
     ],
-    "explanation": "依据该页内容：Options (variable length)；acknowledgement number；RST, SYN, FIN三个标志位。",
-    "quote": "Options (variable length)"
+    "explanation": "建立连接时，每个主机可声明自己能够接受的MSS；TCP段(segment)中可以携带的最大数据字节数；最大段长度（MSS）",
+    "quote": "重要的TCP选项"
   },
   {
-    "page": 5,
-    "stem": "重要的TCP选项说明了「最大段长度（MSS）：TCP段(segme…」的哪些内容？",
+    "page": 6,
+    "stem": "发送序号和确认序号的含义中，发送序号：数据载荷中第一个字节在字节流中的序号以及确认序号：期望接收的下一个字节的序号分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "允许选择确认（SACK）：最初的TCP协议只使用累积确认改进的TCP协议引入选择确认，允许接收端指出缺失的数据字节"
+        "text": "发送序号：数据载荷中第一个字节在字节流中的序号"
       },
       {
         "id": "B",
-        "text": "窗口比例因子（window scale）：建立连接时，双方协商一个窗口比例因子实际接收窗口大小 = window size * 2^window scale"
+        "text": "确认序号：期望接收的下一个字节的序号"
       },
       {
         "id": "C",
-        "text": "最大段长度（MSS）：TCP段(segment)中可以携带的最大数据字节数建立连接时，每个主机可声明自己能够接受的MSS通常声明1460字节（由以太网物理性质决定）"
-      },
-      {
-        "id": "D",
-        "text": "最大段长度（MSS）：TCP段(segment)中可以携带的最大数据字节数拆除连接时，每个主机可声明自己能够接受的MSS通常声明1460字节（由以太网物理性质决定）"
+        "text": "接收序号：数据载荷中第一个字节在字节流中的序号"
       }
     ],
     "answers": [
       "A",
-      "B",
-      "C"
+      "B"
     ],
-    "explanation": "依据该页内容：最大段长度（MSS）：TCP段(segment)中可以携带的最大数据字节数建立连接时，每个主机可声明自己能够接受的MSS通常声明1460字节（由以太网物理性质决定）；窗口比例因子（window scale）：建立连接时，双方协商一个窗口比例因子实际接收窗口大小 = window size * 2^window scale；允许选择确认（SACK）：最初的TCP协议只使用累积确认改进的TCP协议引入选择确认，允许接收端指出缺失的数据字节。",
-    "quote": "最大段长度（MSS）：TCP段(segment)中可以携带的最大数据字节数建立连接时，每个主机可声明自己能够接受的MSS通常声明1460字节（由以太网物理性质决定）"
-  },
-  {
-    "page": 6,
-    "stem": "发送序号和确认序号的含义中的发送序号、确认序号分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "没有发送序号：数据载荷中第一个字节在字节流中的序号"
-      },
-      {
-        "id": "B",
-        "text": "发送序号：数据载荷中第一个字节在字节流中的序号"
-      },
-      {
-        "id": "C",
-        "text": "确认序号：期望接收的下一个字节的序号"
-      },
-      {
-        "id": "D",
-        "text": "发送序号：不是数据载荷中第一个字节在字节流中的序号"
-      }
-    ],
-    "answers": [
-      "B",
-      "C"
-    ],
-    "explanation": "依据该页内容：发送序号：数据载荷中第一个字节在字节流中的序号；确认序号：期望接收的下一个字节的序号。",
+    "explanation": "发送序号：数据载荷中第一个字节在字节流中的序号；确认序号：期望接收的下一个字节的序号",
     "quote": "发送序号：数据载荷中第一个字节在字节流中的序号"
   },
   {
     "page": 7,
-    "stem": "发送序号和确认序号：使用举例这道题要求说明什么？",
+    "stem": "发送序号和确认序号：使用举例中，Seq=42, ACK=79, data = ‘C’与Seq=79, ACK=43, data = ‘C’分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "主机A向主机B发送仅包含一个字符‘Ｃ’的报文段：发送序号为43确认序号为79（对前一次数据的确认）"
+        "text": "发送序号和确认序号：使用举例这一页写出了Seq=42, ACK=94, data = ‘C’"
       },
       {
         "id": "B",
-        "text": "主机A向主机B发送仅包含一个字符‘Ｃ’的报文段：发送序号为42确认序号为79（对前一次数据的确认）"
+        "text": "发送序号和确认序号：使用举例这一页写出了Seq=42, ACK=79, data = ‘C’"
       },
       {
         "id": "C",
-        "text": "主机B将字符‘Ｃ’回送给主机A：发送序号为79确认序号为43（对收到‘Ｃ’的确认）"
+        "text": "发送序号和确认序号：使用举例这一页写出了Seq=79, ACK=43, data = ‘C’"
       },
       {
         "id": "D",
-        "text": "主机A向主机B发送确认报文段（不包含数据）：确认序号为80 （对收到‘Ｃ’的确认）"
+        "text": "确认序号为80 （对收到‘Ｃ’的确认）"
       }
     ],
     "answers": [
@@ -198,345 +194,260 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：主机A向主机B发送仅包含一个字符‘Ｃ’的报文段：发送序号为42确认序号为79（对前一次数据的确认）；主机B将字符‘Ｃ’回送给主机A：发送序号为79确认序号为43（对收到‘Ｃ’的确认）；主机A向主机B发送确认报文段（不包含数据）：确认序号为80 （对收到‘Ｃ’的确认）。",
-    "quote": "主机A向主机B发送仅包含一个字符‘Ｃ’的报文段：发送序号为42确认序号为79（对前一次数据的确认）"
+    "explanation": "Seq=42, ACK=79, data = ‘C’；Seq=79, ACK=43, data = ‘C’；确认序号为80 （对收到‘Ｃ’的确认）",
+    "quote": "发送序号和确认序号：使用举例"
   },
   {
     "page": 8,
-    "stem": "本讲目录列出了哪些章节或主题？",
+    "stem": "本讲目录把TCP报文格式、TCP连接管理、TCP流量控制中的哪些部分列为本讲内容？",
     "options": [
       {
         "id": "A",
-        "text": "TCP流量控制"
+        "text": "目录把「TCP报文格式」列为本讲内容"
       },
       {
         "id": "B",
-        "text": "UDP报文格式"
+        "text": "目录把「TCP连接管理」列为本讲内容"
       },
       {
         "id": "C",
-        "text": "TCP报文格式"
+        "text": "目录把「TCP流量控制」列为本讲内容"
       },
       {
         "id": "D",
-        "text": "TCP连接管理"
+        "text": "目录声称本讲只做「TCP连接管理」的实验验收，不再列出其余章节"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "依据该页内容：TCP报文格式；TCP连接管理；TCP流量控制。",
+    "explanation": "目录把「TCP报文格式」列为本讲内容；目录把「TCP连接管理」列为本讲内容；目录把「TCP流量控制」列为本讲内容",
     "quote": "TCP报文格式"
   },
   {
     "page": 9,
-    "stem": "建立TCP连接包含哪些具体条目？",
+    "stem": "建立TCP连接中，connection state: ESTAB指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "connection Variables:seq # client-to-serverserver-to-clientrcvBuffer sizeat server,clien"
+        "text": "建立TCP连接这一页写出了newSocket(\"hostname\",\"port number\")"
       },
       {
         "id": "B",
-        "text": "connection variables：不是seq # client-to-serverserver-to-clientrcvBuffer sizeat server,clien"
+        "text": "建立TCP连接这一页写出了Socket connectionSocket = welcomeSocket.accept()"
       },
       {
         "id": "C",
-        "text": "建立一条TCP连接需要确定两件事：双方都同意建立连接（知晓另一方想建立连接）初始化连接参数（序号，MSS等）"
+        "text": "nweSocket(\"hostname\",\"port number\")"
       },
       {
         "id": "D",
-        "text": "connection variables:seq # client-to-serverserver-to-clientrcvBuffer sizeat server,clien"
+        "text": "建立TCP连接这一页写出了connection state: ESTAB"
       }
     ],
     "answers": [
       "A",
-      "C",
+      "B",
       "D"
     ],
-    "explanation": "依据该页内容：connection variables:seq # client-to-serverserver-to-clientrcvBuffer sizeat server,clien；connection Variables:seq # client-to-serverserver-to-clientrcvBuffer sizeat server,clien；建立一条TCP连接需要确定两件事：双方都同意建立连接（知晓另一方想建立连接）初始化连接参数（序号，MSS等）。",
-    "quote": "connection variables:seq # client-to-serverserver-to-clientrcvBuffer sizeat server,clien"
+    "explanation": "connection state: ESTAB；newSocket(\"hostname\",\"port number\")；Socket connectionSocket = welcomeSocket.accept()",
+    "quote": "建立一条TCP连接需要确定两件事："
   },
   {
     "page": 10,
-    "stem": "两次握手建立连接包含哪些具体条目？",
+    "stem": "两次握手建立连接中，两次握手建立连接的类比与在网络中，2次握手总是可行的吗？分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "在一个可靠的网络中，总会有一些意外发生：包传输延迟变化很大存在重传的报文段存在报文重排序"
+        "text": "两次握手建立连接的类比"
       },
       {
         "id": "B",
-        "text": "在一个不可靠的网络中，总会有一些意外发生：包传输延迟变化很大存在重传的报文段存在报文重排序"
+        "text": "在网络中，5次握手总是可行的吗？"
       },
       {
         "id": "C",
-        "text": "问题:在网络中，2次握手总是可行的吗？"
+        "text": "在网络中，2次握手总是可行的吗？"
       },
       {
         "id": "D",
-        "text": "req_conn(x)"
+        "text": "在一个不可靠的网络中，总会有一些意外发生："
       }
     ],
     "answers": [
-      "B",
+      "A",
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：在一个不可靠的网络中，总会有一些意外发生：包传输延迟变化很大存在重传的报文段存在报文重排序；问题:在网络中，2次握手总是可行的吗？；req_conn(x)。",
-    "quote": "req_conn(x)"
+    "explanation": "在网络中，2次握手总是可行的吗？；在一个不可靠的网络中，总会有一些意外发生：；两次握手建立连接的类比",
+    "quote": "问题:"
   },
   {
     "page": 11,
-    "stem": "两次握手失败的情形包含哪些具体条目？",
+    "stem": "两次握手失败的情形中，client terminates与server forgets x分别指什么？",
     "options": [
       {
         "id": "A",
+        "text": "失败的根本原因：服务器确认”服务器在线”，但服务器没有确认“客户端也在线”"
+      },
+      {
+        "id": "B",
         "text": "失败的根本原因：客户端确认”服务器在线”，但服务器没有确认“客户端也在线”"
       },
       {
-        "id": "B",
-        "text": "client terminates"
-      },
-      {
         "id": "C",
-        "text": "server forgets x"
+        "text": "两次握手失败的情形这一页写出了client terminates"
       },
       {
         "id": "D",
-        "text": "失败的根本原因：服务器确认”服务器在线”，但服务器没有确认“客户端也在线”"
+        "text": "两次握手失败的情形这一页写出了server forgets x"
       }
     ],
     "answers": [
-      "A",
       "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "依据该页内容：失败的根本原因：客户端确认”服务器在线”，但服务器没有确认“客户端也在线”；client terminates；server forgets x。",
-    "quote": "失败的根本原因：客户端确认”服务器在线”，但服务器没有确认“客户端也在线”"
+    "explanation": "失败的根本原因：客户端确认”服务器在线”，但服务器没有确认“客户端也在线”；client terminates；server forgets x",
+    "quote": "两次握手失败的情形"
   },
   {
     "page": 12,
-    "stem": "TCP三次握手建立连接包含哪些具体条目？",
+    "stem": "TCP三次握手建立连接中，SYNbit=1, Seq=x与选择初始seq值X，分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "connectionSocket, addr = serverSocket.accept()"
+        "text": "TCP三次握手建立连接这一页写出了SYNbit=1, Seq=x"
       },
       {
         "id": "B",
-        "text": "clientSocket.connect((serverName,serverPort))"
+        "text": "选择初始seq值X，"
       },
       {
         "id": "C",
-        "text": "TCP三次握手拆除连接"
+        "text": "TCP三次握手建立连接写出了发送SYN"
       },
       {
         "id": "D",
-        "text": "clientSocket = socket(AF_INET, SOCK_STREAM)"
+        "text": "TCP三次握手建立连接这一页写出了SYNbit=6, Seq=x"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "依据该页内容：connectionSocket, addr = serverSocket.accept()；clientSocket.connect((serverName,serverPort))；clientSocket = socket(AF_INET, SOCK_STREAM)。",
-    "quote": "connectionSocket, addr = serverSocket.accept()"
+    "explanation": "SYNbit=1, Seq=x；选择初始seq值X，；TCP三次握手建立连接写出了发送SYN",
+    "quote": "SYNbit=1, Seq=x"
   },
   {
     "page": 13,
-    "stem": "TCP三次握手建立连接包含哪些具体条目？",
+    "stem": "TCP三次握手建立连接中，客户TCP发送SYN 报文段（SYN=1, ACK=0）指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "服务器TCP发送SYNACK报文段（SYN=ACK=1）（服务器端分配缓存和变量）"
-      },
-      {
-        "id": "B",
-        "text": "客户发送ACK报文段（SYN=0，ACK=1）（客户端分配缓存和变量）"
-      },
-      {
-        "id": "C",
         "text": "客户TCP发送SYN 报文段（SYN=1, ACK=0）"
       },
       {
+        "id": "B",
+        "text": "服务器TCP发送SYNACK报文段（SYN=ACK=1）（服务器端分配缓存和变量）"
+      },
+      {
+        "id": "C",
+        "text": "服务器TCP发送SYNACK报文段（SYN=ACK=3）（服务器端分配缓存和变量）"
+      },
+      {
         "id": "D",
-        "text": "客户端TCP发送SYNACK报文段（SYN=ACK=1）（服务器端分配缓存和变量）"
+        "text": "客户发送ACK报文段（SYN=0，ACK=1）（客户端分配缓存和变量）"
       }
     ],
     "answers": [
       "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "依据该页内容：服务器TCP发送SYNACK报文段（SYN=ACK=1）（服务器端分配缓存和变量）；客户发送ACK报文段（SYN=0，ACK=1）（客户端分配缓存和变量）；客户TCP发送SYN 报文段（SYN=1, ACK=0）。",
-    "quote": "服务器TCP发送SYNACK报文段（SYN=ACK=1）（服务器端分配缓存和变量）"
+    "explanation": "服务器TCP发送SYNACK报文段（SYN=ACK=1）（服务器端分配缓存和变量）；客户发送ACK报文段（SYN=0，ACK=1）（客户端分配缓存和变量）；客户TCP发送SYN 报文段（SYN=1, ACK=0）",
+    "quote": "TCP三次握手建立连接"
   },
   {
     "page": 14,
-    "stem": "客户/服务器经历的TCP状态序列包含哪些具体条目？",
+    "stem": "客户/服务器经历的TCP状态序列中，communication back to client与SYNACK(seq=y,ACKnum=x+1)分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "SYNACK(seq=y,ACKnum=x+2)"
+        "text": "客户/服务器经历的TCP状态序列这一页写出了communication back to client"
       },
       {
         "id": "B",
-        "text": "SYNACK(seq=y,ACKnum=x+1)"
+        "text": "客户/服务器经历的TCP状态序列这一页写出了SYNACK(seq=y,ACKnum=x+4)"
       },
       {
         "id": "C",
-        "text": "create new socket for"
+        "text": "客户/服务器经历的TCP状态序列这一页写出了SYNACK(seq=y,ACKnum=x+1)"
       },
       {
         "id": "D",
-        "text": "communication back to client"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：communication back to client；SYNACK(seq=y,ACKnum=x+1)；create new socket for。",
-    "quote": "communication back to client"
-  },
-  {
-    "page": 15,
-    "stem": "三次握手避免两次握手中的失败情形包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "没有client terminates"
-      },
-      {
-        "id": "B",
-        "text": "with new seq y"
-      },
-      {
-        "id": "C",
-        "text": "client terminates"
-      },
-      {
-        "id": "D",
-        "text": "server forgets x"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：client terminates；server forgets x；with new seq y。",
-    "quote": "client terminates"
-  },
-  {
-    "page": 16,
-    "stem": "如何选择起始序号包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "若在不同的时间、在同一对套接字之间拆除了连接，且新、旧连接上选择的起始序号x和y相差不大，那么新、旧连接上传输的序号仍然可能重叠"
-      },
-      {
-        "id": "B",
-        "text": "结论：必须避免新、旧连接上的序号产生重叠"
-      },
-      {
-        "id": "C",
-        "text": "若在不同的时间、在同一对套接字之间建立了连接，且新、旧连接上选择的起始序号x和y相差不大，那么新、旧连接上传输的序号仍然可能重叠"
-      },
-      {
-        "id": "D",
-        "text": "若在不同的时间、在同一对套接字之间建立了连接，则新、旧连接上的序号有重叠，旧连接上重传的报文段会被误以为是新连接上的报文段"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：若在不同的时间、在同一对套接字之间建立了连接，且新、旧连接上选择的起始序号x和y相差不大，那么新、旧连接上传输的序号仍然可能重叠；若在不同的时间、在同一对套接字之间建立了连接，则新、旧连接上的序号有重叠，旧连接上重传的报文段会被误以为是新连接上的报文段；结论：必须避免新、旧连接上的序号产生重叠。",
-    "quote": "若在不同的时间、在同一对套接字之间建立了连接，且新、旧连接上选择的起始序号x和y相差不大，那么新、旧连接上传输的序号仍然可能重叠"
-  },
-  {
-    "page": 17,
-    "stem": "TCP起始序号的选择中的问题、现代操作系统分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "现代操作系统：基于密码学哈希函数维护序号池、随机抽取"
-      },
-      {
-        "id": "B",
-        "text": "问题：不是支持的网络带宽有限序列号可预测，已被攻击"
-      },
-      {
-        "id": "C",
-        "text": "问题：不支持的网络带宽有限序列号可预测，已被攻击"
-      },
-      {
-        "id": "D",
-        "text": "问题：支持的网络带宽有限序列号可预测，已被攻击"
+        "text": "客户/服务器经历的TCP状态序列这一页写出了create new socket for"
       }
     ],
     "answers": [
       "A",
-      "D"
-    ],
-    "explanation": "依据该页内容：问题：支持的网络带宽有限序列号可预测，已被攻击；现代操作系统：基于密码学哈希函数维护序号池、随机抽取。",
-    "quote": "问题：支持的网络带宽有限序列号可预测，已被攻击"
-  },
-  {
-    "page": 18,
-    "stem": "关闭TCP连接中的四次握手过程、优化分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "四次握手过程：不是2端各自发送FIN，也各自确认对方的FIN"
-      },
-      {
-        "id": "B",
-        "text": "四次握手过程：3端各自发送FIN，也各自确认对方的FIN"
-      },
-      {
-        "id": "C",
-        "text": "优化：FIN与ACK可以一起发送"
-      },
-      {
-        "id": "D",
-        "text": "四次握手过程：2端各自发送FIN，也各自确认对方的FIN"
-      }
-    ],
-    "answers": [
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：四次握手过程：2端各自发送FIN，也各自确认对方的FIN；优化：FIN与ACK可以一起发送。",
-    "quote": "四次握手过程：2端各自发送FIN，也各自确认对方的FIN"
+    "explanation": "SYNACK(seq=y,ACKnum=x+1)；create new socket for；communication back to client",
+    "quote": "将客户端/服务器端用一个状态机表示"
   },
   {
-    "page": 19,
-    "stem": "关闭TCP连接包含哪些具体条目？",
+    "page": 15,
+    "stem": "三次握手避免两次握手中的失败情形中，client terminates以及server forgets x分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "clientSocket.close()"
+        "text": "cilent terminates"
       },
       {
         "id": "B",
-        "text": "ACKbit=1; ACKnum=y+1"
+        "text": "三次握手避免两次握手中的失败情形这一页写出了client terminates"
       },
       {
         "id": "C",
-        "text": "ACKbit=1; ACKnum=x+1"
+        "text": "三次握手避免两次握手中的失败情形这一页写出了server forgets x"
       },
       {
         "id": "D",
-        "text": "ACKbit=2; ACKnum=y+1"
+        "text": "三次握手避免两次握手中的失败情形这一页写出了with new seq y"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "client terminates；server forgets x；with new seq y",
+    "quote": "retransmit"
+  },
+  {
+    "page": 16,
+    "stem": "如何选择起始序号中，这一页提出的问题是：为什么起始序号不从0开始与这一页提出的问题是：可以随机选取起始序号吗分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "这一页提出的问题是：为什么起始序号不从0开始"
+      },
+      {
+        "id": "B",
+        "text": "这一页提出的问题是：可以随机选取起始序号吗"
+      },
+      {
+        "id": "C",
+        "text": "若在不同的时间、在同一对套接字之间建立了连接，则新、旧连接上的序号有重叠，旧连接上重传的报文段会被误以为是新连接上的报文段"
+      },
+      {
+        "id": "D",
+        "text": "这一页提出的问题是：为什么起始序号不从2开始"
       }
     ],
     "answers": [
@@ -544,53 +455,135 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：ACKbit=1; ACKnum=y+1；ACKbit=1; ACKnum=x+1；clientSocket.close()。",
-    "quote": "ACKbit=1; ACKnum=y+1"
+    "explanation": "为什么起始序号不从0开始？；可以随机选取起始序号吗？；若在不同的时间、在同一对套接字之间建立了连接，则新、旧连接上的序号有重叠，旧连接上重传的报文段会被误以为是新连接上的报文段",
+    "quote": "如何选择起始序号"
   },
   {
-    "page": 20,
-    "stem": "关闭TCP连接包含哪些具体条目？",
+    "page": 17,
+    "stem": "TCP起始序号的选择中，新建一个连接时，以本地计数器值的最低32位作为起始序号与该方法确保连接的起始序号随时间单调增长分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "ACKbit=1; ACKnum=y+1"
+        "text": "新建一个连接时，以本地计数器值的最低32位作为起始序号"
       },
       {
         "id": "B",
-        "text": "ACKbit=2; ACKnum=y+1"
+        "text": "该方法确保连接的起始序号随时间单调增长"
       },
       {
         "id": "C",
-        "text": "ACKbit=1; ACKnum=x+1"
+        "text": "每个主机使用一个时钟，以二进制计数器的形式工作，每隔ΔT时间计数器加4"
       },
       {
         "id": "D",
-        "text": "clientSocket.close()"
+        "text": "每个主机使用一个时钟，以二进制计数器的形式工作，每隔ΔT时间计数器加1"
       }
     ],
     "answers": [
       "A",
-      "C",
+      "B",
       "D"
     ],
-    "explanation": "依据该页内容：ACKbit=1; ACKnum=y+1；ACKbit=1; ACKnum=x+1；clientSocket.close()。",
-    "quote": "ACKbit=1; ACKnum=y+1"
+    "explanation": "每个主机使用一个时钟，以二进制计数器的形式工作，每隔ΔT时间计数器加1；新建一个连接时，以本地计数器值的最低32位作为起始序号；该方法确保连接的起始序号随时间单调增长",
+    "quote": "早期基于时钟的起始序号选取算法："
   },
   {
-    "page": 21,
-    "stem": "关闭连接时的异常状况中的丢包、处理方式、重试失败若干次后分别是什么？",
+    "page": 18,
+    "stem": "关闭TCP连接中，优化：FIN与ACK可以一起发送与四次握手过程：2端各自发送FIN，也各自确认对方的FIN分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "处理方式：重传"
+        "text": "优化：FIN与ACK可以一起发送"
       },
       {
         "id": "B",
-        "text": "丢包：5次握手均可能丢包"
+        "text": "四次握手过程：2端各自发送FIN，也各自确认对方的FIN"
       },
       {
         "id": "C",
+        "text": "优化：FIN与ACK不可以一起发送"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "优化：FIN与ACK可以一起发送；四次握手过程：2端各自发送FIN，也各自确认对方的FIN",
+    "quote": "关闭TCP连接"
+  },
+  {
+    "page": 19,
+    "stem": "FIN_WAIT_2中，ACKbit=1; ACKnum=y+1与ACKbit=1; ACKnum=x+1分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "FIN_WAIT_2这一页写出了ACKbit=4; ACKnum=y+1"
+      },
+      {
+        "id": "B",
+        "text": "FIN_WAIT_2这一页写出了ACKbit=1; ACKnum=y+1"
+      },
+      {
+        "id": "C",
+        "text": "FIN_WAIT_2这一页写出了ACKbit=1; ACKnum=x+1"
+      },
+      {
+        "id": "D",
+        "text": "FIN_WAIT_2这一页写出了clientSocket.close()"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "ACKbit=1; ACKnum=y+1；ACKbit=1; ACKnum=x+1；clientSocket.close()",
+    "quote": "CLOSE_WAIT"
+  },
+  {
+    "page": 20,
+    "stem": "FIN_WAIT_2中，ACKbit=1; ACKnum=y+1与ACKbit=1; ACKnum=x+1分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "FIN_WAIT_2这一页写出了ACKbit=1; ACKnum=y+1"
+      },
+      {
+        "id": "B",
+        "text": "FIN_WAIT_2这一页写出了ACKbit=1; ACKnum=x+1"
+      },
+      {
+        "id": "C",
+        "text": "FIN_WAIT_2这一页写出了FINbit=1, seq=y"
+      },
+      {
+        "id": "D",
+        "text": "FIN_WAIT_2这一页写出了ACKbit=3; ACKnum=y+1"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "ACKbit=1; ACKnum=y+1；ACKbit=1; ACKnum=x+1；FINbit=1, seq=y",
+    "quote": "FIN_WAIT_2"
+  },
+  {
+    "page": 21,
+    "stem": "关闭连接时的异常状况中，客户端或者服务器端下线与重试失败若干次后：(取决于操作系统实现）分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "客户端或者服务器端下线"
+      },
+      {
+        "id": "B",
         "text": "重试失败若干次后：(取决于操作系统实现）"
+      },
+      {
+        "id": "C",
+        "text": "丢包：8次握手均可能丢包"
       },
       {
         "id": "D",
@@ -599,31 +592,31 @@
     ],
     "answers": [
       "A",
-      "C",
+      "B",
       "D"
     ],
-    "explanation": "依据该页内容：丢包：4次握手均可能丢包；处理方式：重传；重试失败若干次后：(取决于操作系统实现）。",
-    "quote": "丢包：4次握手均可能丢包"
+    "explanation": "重试失败若干次后：(取决于操作系统实现）；丢包：4次握手均可能丢包；客户端或者服务器端下线",
+    "quote": "关闭连接时的异常状况"
   },
   {
     "page": 22,
-    "stem": "客户/服务器经历的TCP状态序列包含哪些具体条目？",
+    "stem": "客户/服务器经历的TCP状态序列中，客户调用connect()请求建立连接,发送SYN与FIN_WAIT_1分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "(此时accept函数返回)"
+        "text": "客户调用connect()请求建立连接,发送SYN"
       },
       {
         "id": "B",
-        "text": "客户端建立一个监听socket，调用accept()"
+        "text": "客户/服务器经历的TCP状态序列这一页写出了FIN_WAIT_5"
       },
       {
         "id": "C",
-        "text": "服务器建立一个监听socket，调用accept()"
+        "text": "客户/服务器经历的TCP状态序列这一页写出了FIN_WAIT_1"
       },
       {
         "id": "D",
-        "text": "客户调用connect()请求建立连接,发送SYN"
+        "text": "服务器建立一个监听socket，调用accept()"
       }
     ],
     "answers": [
@@ -631,8 +624,8 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：服务器建立一个监听socket，调用accept()；客户调用connect()请求建立连接,发送SYN；(此时accept函数返回)。",
-    "quote": "服务器建立一个监听socket，调用accept()"
+    "explanation": "服务器建立一个监听socket，调用accept()；客户调用connect()请求建立连接,发送SYN；FIN_WAIT_1",
+    "quote": "客户/服务器经历的TCP状态序列"
   },
   {
     "page": 23,
@@ -664,7 +657,7 @@
   },
   {
     "page": 24,
-    "stem": "TCP握手协议的安全隐患：TCP端口扫描中的FIN扫描、SYN扫描分别是什么？",
+    "stem": "TCP握手协议的安全隐患：TCP端口扫描中，SYN扫描：发送端向目标端口发送SYN报文与FIN扫描：发送端向目标端口发送FIN报文分别指什么？",
     "options": [
       {
         "id": "A",
@@ -676,40 +669,11 @@
       },
       {
         "id": "C",
-        "text": "UDP端口扫描的原理：扫描程序依次与目标机器的各个端口进行TCP通信根据获得的响应来收集目标机器信息"
-      },
-      {
-        "id": "D",
         "text": "FIN扫描：发送端向目标端口发送FIN报文"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：TCP端口扫描的原理：扫描程序依次与目标机器的各个端口进行TCP通信根据获得的响应来收集目标机器信息；FIN扫描：发送端向目标端口发送FIN报文；SYN扫描：发送端向目标端口发送SYN报文。",
-    "quote": "FIN扫描：发送端向目标端口发送FIN报文"
-  },
-  {
-    "page": 25,
-    "stem": "本讲目录列出了哪些章节或主题？",
-    "options": [
-      {
-        "id": "A",
-        "text": "TCP报文格式"
-      },
-      {
-        "id": "B",
-        "text": "TCP连接管理"
-      },
-      {
-        "id": "C",
-        "text": "TCP流量控制"
       },
       {
         "id": "D",
-        "text": "UDP报文格式"
+        "text": "UDP端口扫描的原理：扫描程序依次与目标机器的各个端口进行TCP通信根据获得的响应来收集目标机器信息"
       }
     ],
     "answers": [
@@ -717,28 +681,57 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：TCP报文格式；TCP连接管理；TCP流量控制。",
+    "explanation": "TCP端口扫描的原理：扫描程序依次与目标机器的各个端口进行TCP通信根据获得的响应来收集目标机器信息；SYN扫描：发送端向目标端口发送SYN报文；FIN扫描：发送端向目标端口发送FIN报文",
+    "quote": "TCP握手协议的安全隐患：TCP端口扫描"
+  },
+  {
+    "page": 25,
+    "stem": "本讲目录把TCP报文格式、TCP连接管理、TCP流量控制中的哪些部分列为本讲内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "目录把「TCP连接管理」列为本讲内容"
+      },
+      {
+        "id": "B",
+        "text": "目录把「TCP流量控制」列为本讲内容"
+      },
+      {
+        "id": "C",
+        "text": "目录把「TCP流量控制」写成与本讲正文无关的课程通知"
+      },
+      {
+        "id": "D",
+        "text": "目录把「TCP报文格式」列为本讲内容"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "目录把「TCP报文格式」列为本讲内容；目录把「TCP连接管理」列为本讲内容；目录把「TCP流量控制」列为本讲内容",
     "quote": "TCP报文格式"
   },
   {
     "page": 26,
-    "stem": "TCP的接收端：接收缓存包含哪些具体条目？",
+    "stem": "TCP的接收端：接收缓存中，接收端TCP将收到的数据放入接收缓存与TCP接收端有一个接收缓存分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "TCP接收端有一个接收缓存：接收端TCP将收到的数据放入接收缓存应用进程从接收缓存中读数据进入接收缓存的数据不一定被立即取走、取完如果接收缓存中的数据未及时取走，后续到达的数据"
+        "text": "接收端TCP将收到的数据放入接收缓存"
       },
       {
         "id": "B",
-        "text": "UDP接收端有一个接收缓存：接收端TCP将收到的数据放入接收缓存应用进程从接收缓存中读数据进入接收缓存的数据不一定被立即取走、取完如果接收缓存中的数据未及时取走，后续到达的数据"
+        "text": "UDP接收端有一个接收缓存"
       },
       {
         "id": "C",
-        "text": "流量控制：发送端TCP通过调节发送速率，不使接收端缓存溢出applicationprocessTCP socket接收端缓冲区TCPcodeIPcode应用程序操作系统接收端架"
+        "text": "TCP接收端有一个接收缓存"
       },
       {
         "id": "D",
-        "text": "报文头"
+        "text": "应用进程从接收缓存中读数据"
       }
     ],
     "answers": [
@@ -746,86 +739,57 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：TCP接收端有一个接收缓存：接收端TCP将收到的数据放入接收缓存应用进程从接收缓存中读数据进入接收缓存的数据不一定被立即取走、取完如果接收缓存中的数据未及时取走，后续到达的数据；流量控制：发送端TCP通过调节发送速率，不使接收端缓存溢出applicationprocessTCP socket接收端缓冲区TCPcodeIPcode应用程序操作系统接收端架；报文头。",
-    "quote": "报文头"
+    "explanation": "应用进程从接收缓存中读数据；接收端TCP将收到的数据放入接收缓存；TCP接收端有一个接收缓存",
+    "quote": "TCP的接收端：接收缓存"
   },
   {
     "page": 27,
-    "stem": "为什么UDP不需要流量控制说明了「UDP不保证交付：接收端UDP将收到的报文…」的哪些内容？",
+    "stem": "为什么UDP不需要流量控制中，因此发送方根据确认序号就可以知道哪些分组已经被移出接收窗口指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "但是，现实中的TCP：收到的数据等待应用程序读取"
+        "text": "当应用进程消费数据不够快时，接收缓存溢出，报文数据丢失，TCP不负责任"
       },
       {
         "id": "B",
+        "text": "当应用进程消费数据不够快时，接收缓存溢出，报文数据丢失，UDP不负责任"
+      },
+      {
+        "id": "C",
         "text": "在GBN与SR中，我们假设“正确、按序到达的分组被立即交付给上层”"
       },
       {
-        "id": "C",
-        "text": "UDP不保证交付：接收端UDP将收到的报文载荷放入接收缓存应用进程每次从接收缓存中读取一个完整的报文载荷当应用进程消费数据不够快时，接收缓存溢出，报文数据丢失，UDP不负责任因"
-      },
-      {
         "id": "D",
-        "text": "TCP不保证交付：接收端UDP将收到的报文载荷放入接收缓存应用进程每次从接收缓存中读取一个完整的报文载荷当应用进程消费数据不够快时，接收缓存溢出，报文数据丢失，UDP不负责任因"
+        "text": "因此发送方根据确认序号就可以知道哪些分组已经被移出接收窗口"
       }
     ],
     "answers": [
-      "A",
       "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "依据该页内容：UDP不保证交付：接收端UDP将收到的报文载荷放入接收缓存应用进程每次从接收缓存中读取一个完整的报文载荷当应用进程消费数据不够快时，接收缓存溢出，报文数据丢失，UDP不负责任因；但是，现实中的TCP：收到的数据等待应用程序读取；在GBN与SR中，我们假设“正确、按序到达的分组被立即交付给上层”。",
-    "quote": "但是，现实中的TCP：收到的数据等待应用程序读取"
+    "explanation": "当应用进程消费数据不够快时，接收缓存溢出，报文数据丢失，UDP不负责任；在GBN与SR中，我们假设“正确、按序到达的分组被立即交付给上层”；因此发送方根据确认序号就可以知道哪些分组已经被移出接收窗口",
+    "quote": "为什么UDP不需要流量控制"
   },
   {
     "page": 28,
-    "stem": "TCP如何进行流量控制说明了「接收缓存中的可用空间称为接收窗口：RcvW…」的哪些内容？",
+    "stem": "TCP如何进行流量控制中，接收方将RcvWindow放在报头中，向发送方通告接收缓存的可用空间指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "接收缓存中的可用空间称为接收窗口：RcvWindow =RcvBuffer-(LastByteRcvd - LastByteRead)发送方将RcvWindow放在报头中，向发"
+        "text": "TCP如何进行流量控制这一页写出了RcvBuffer-(LastByteRcvd - LastByteRead)"
       },
       {
         "id": "B",
-        "text": "接收缓存中的可用空间称为接收窗口：RcvWindow =RcvBuffer-(LastByteRcvd - LastByteRead)接收方将RcvWindow放在报头中，向发"
+        "text": "接收方将RcvWindow放在报头中，向发送方通告接收缓存的可用空间"
       },
       {
         "id": "C",
-        "text": "发送方限制未确认的字节数不超过接收窗口的大小，即：LastByteSent-LastByteAcked ≦ RcvWindow"
+        "text": "TCP如何进行流量控制这一页写出了LastByteSent-LastByteAcked ≦ RcvWindow"
       },
       {
         "id": "D",
-        "text": "特别是，当接收方通告接收窗口为0时，发送方必须停止发送"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：接收缓存中的可用空间称为接收窗口：RcvWindow =RcvBuffer-(LastByteRcvd - LastByteRead)接收方将RcvWindow放在报头中，向发；发送方限制未确认的字节数不超过接收窗口的大小，即：LastByteSent-LastByteAcked ≦ RcvWindow；特别是，当接收方通告接收窗口为0时，发送方必须停止发送。",
-    "quote": "特别是，当接收方通告接收窗口为0时，发送方必须停止发送"
-  },
-  {
-    "page": 29,
-    "stem": "非零窗口通告中的发送方、接收方、超时分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "发送方：当接收窗口为0时，发送方必须停止发送"
-      },
-      {
-        "id": "B",
-        "text": "接收方：当接收窗口变为非0时，接收方应通告增大的接收窗口"
-      },
-      {
-        "id": "C",
-        "text": "超时：重传"
-      },
-      {
-        "id": "D",
-        "text": "发送方：当接收窗口为0时，发送方不必停止发送"
+        "text": "接收方将RcvWindow放在报头中，向接收方通告接收缓存的可用空间"
       }
     ],
     "answers": [
@@ -833,170 +797,144 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：发送方：当接收窗口为0时，发送方必须停止发送；接收方：当接收窗口变为非0时，接收方应通告增大的接收窗口；超时：重传。",
-    "quote": "发送方：当接收窗口为0时，发送方必须停止发送"
+    "explanation": "RcvBuffer-(LastByteRcvd - LastByteRead)；接收方将RcvWindow放在报头中，向发送方通告接收缓存的可用空间；LastByteSent-LastByteAcked ≦ RcvWindow",
+    "quote": "接收缓存中的可用空间称为接收窗口："
+  },
+  {
+    "page": 29,
+    "stem": "非零窗口通告中，接收方：当接收窗口变为非0时，接收方应通告增大的接收窗口与发送方：当接收窗口为0时，发送方必须停止发送分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "接收方：当接收窗口变为非0时，接收方应通告增大的接收窗口"
+      },
+      {
+        "id": "B",
+        "text": "发送方：当接收窗口为0时，发送方必须停止发送"
+      },
+      {
+        "id": "C",
+        "text": "发送方：当接收窗口为2时，发送方必须停止发送"
+      },
+      {
+        "id": "D",
+        "text": "发送方/接收方对零窗口的处理"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "发送方：当接收窗口为0时，发送方必须停止发送；发送方/接收方对零窗口的处理；接收方：当接收窗口变为非0时，接收方应通告增大的接收窗口",
+    "quote": "非零窗口通告"
   },
   {
     "page": 30,
-    "stem": "非零窗口通告说明了「TCP协议规定：发送方收到“零窗口通告”后…」的哪些内容？",
+    "stem": "非零窗口通告中，从而接收方可以发送包含接收窗口的响应报文段与非零窗口通告写出了TCP协议规定：分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "TCP协议规定：接收方收到“零窗口通告”后，可以发送“零窗口探测”报文段从而接收方可以发送包含接收窗口的响应报文段"
+        "text": "从而接收方可以发送包含接收窗口的响应报文段"
       },
       {
         "id": "B",
-        "text": "UDP协议规定：发送方收到“零窗口通告”后，可以发送“零窗口探测”报文段从而接收方可以发送包含接收窗口的响应报文段"
+        "text": "发送方收到“零窗口通告”后，不可以发送“零窗口探测”报文段"
       },
       {
         "id": "C",
-        "text": "TCP协议规定：发送方收到“零窗口通告”后，可以发送“零窗口探测”报文段从而发送方可以发送包含接收窗口的响应报文段"
+        "text": "非零窗口通告写出了TCP协议规定："
       },
       {
         "id": "D",
-        "text": "TCP协议规定：发送方收到“零窗口通告”后，可以发送“零窗口探测”报文段从而接收方可以发送包含接收窗口的响应报文段"
+        "text": "发送方收到“零窗口通告”后，可以发送“零窗口探测”报文段"
       }
     ],
     "answers": [
+      "A",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：TCP协议规定：发送方收到“零窗口通告”后，可以发送“零窗口探测”报文段从而接收方可以发送包含接收窗口的响应报文段。",
-    "quote": "TCP协议规定：发送方收到“零窗口通告”后，可以发送“零窗口探测”报文段从而接收方可以发送包含接收窗口的响应报文段"
+    "explanation": "发送方收到“零窗口通告”后，可以发送“零窗口探测”报文段；从而接收方可以发送包含接收窗口的响应报文段；TCP协议规定：",
+    "quote": "非零窗口通告"
   },
   {
     "page": 31,
-    "stem": "零窗口探测的实现包含哪些具体条目？",
+    "stem": "零窗口探测的实现中，若发送端仍收到零窗口通告，重新启动坚持定时器指的是什么？",
     "options": [
       {
         "id": "A",
+        "text": "接收端收到零窗口通告时，启动一个坚持定时器（Persistent Timer）"
+      },
+      {
+        "id": "B",
         "text": "发送端收到零窗口通告时，启动一个坚持定时器（Persistent Timer）"
       },
       {
-        "id": "B",
-        "text": "接收端在响应的报文段中通告当前接收窗口的大小"
-      },
-      {
         "id": "C",
-        "text": "没有接收端在响应的报文段中通告当前接收窗口的大小"
+        "text": "定时器超时后，发送端发送一个零窗口探测报文段（序号为上一个段中最后一个字节的序号）"
       },
       {
         "id": "D",
-        "text": "定时器超时后，发送端发送一个零窗口探测报文段（序号为上一个段中最后一个字节的序号）"
+        "text": "若发送端仍收到零窗口通告，重新启动坚持定时器"
       }
     ],
     "answers": [
-      "A",
       "B",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：定时器超时后，发送端发送一个零窗口探测报文段（序号为上一个段中最后一个字节的序号）；发送端收到零窗口通告时，启动一个坚持定时器（Persistent Timer）；接收端在响应的报文段中通告当前接收窗口的大小。",
-    "quote": "定时器超时后，发送端发送一个零窗口探测报文段（序号为上一个段中最后一个字节的序号）"
+    "explanation": "发送端收到零窗口通告时，启动一个坚持定时器（Persistent Timer）；定时器超时后，发送端发送一个零窗口探测报文段（序号为上一个段中最后一个字节的序号）；若发送端仍收到零窗口通告，重新启动坚持定时器",
+    "quote": "发送端收到零窗口通告时，启动一个坚持定时器（Persistent Timer）"
   },
   {
     "page": 32,
-    "stem": "糊涂窗口综合症说明了「当数据的发送速度很快、而消费速度很慢时，零…」的哪些内容？",
+    "stem": "糊涂窗口综合症中，接收方不断发送微小窗口通告与发送方不断发送很小的数据分组分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "当数据的发送速度很快、而消费速度很慢时，零窗口探测的简单实现带来以下问题：发送方不断发送微小窗口通告发送方不断发送很小的数据分组大量带宽被浪费"
+        "text": "接收方不断发送微小窗口通告"
       },
       {
         "id": "B",
-        "text": "当数据的发送速度很快、而消费速度很慢时，零窗口探测的简单实现带来以下问题：接收方不断发送微小窗口通告接收方不断发送很小的数据分组大量带宽被浪费"
+        "text": "当数据的发送速度很快、而消费速度很慢时，零窗口探测的简单实现带来以下问题"
       },
       {
         "id": "C",
-        "text": "解决方案：接收方启发式策略发送方启发式策略"
+        "text": "发送方不断发送很小的数据分组"
       },
       {
         "id": "D",
-        "text": "当数据的发送速度很快、而消费速度很慢时，零窗口探测的简单实现带来以下问题：接收方不断发送微小窗口通告发送方不断发送很小的数据分组大量带宽被浪费"
+        "text": "发送方不断发送微小窗口通告"
       }
     ],
     "answers": [
-      "C",
-      "D"
+      "A",
+      "B",
+      "C"
     ],
-    "explanation": "依据该页内容：当数据的发送速度很快、而消费速度很慢时，零窗口探测的简单实现带来以下问题：接收方不断发送微小窗口通告发送方不断发送很小的数据分组大量带宽被浪费；解决方案：接收方启发式策略发送方启发式策略。",
-    "quote": "当数据的发送速度很快、而消费速度很慢时，零窗口探测的简单实现带来以下问题：接收方不断发送微小窗口通告发送方不断发送很小的数据分组大量带宽被浪费"
+    "explanation": "接收方不断发送微小窗口通告；当数据的发送速度很快、而消费速度很慢时，零窗口探测的简单实现带来以下问题；发送方不断发送很小的数据分组",
+    "quote": "糊涂窗口综合症"
   },
   {
     "page": 33,
-    "stem": "接收方策略中的Clark策略、什么是显著增加、与推迟确认结合分别是什么？",
+    "stem": "接收方策略中，通告零窗口之后，仅当窗口大小显著增加之后才发送更新的窗口通告指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "Clark策略：通告零窗口之前，仅当窗口大小显著增加之后才发送更新的窗口通告即窗口较小时，一直反馈零窗口"
-      },
-      {
-        "id": "B",
-        "text": "与推迟确认结合：推迟发送ACK（但最多推迟500ms，且至少每隔一个报文段使用正常方式进行确认）"
-      },
-      {
-        "id": "C",
         "text": "什么是显著增加：窗口大小达到缓存空间的一半或者一个MSS，取两者的较小值"
       },
       {
-        "id": "D",
-        "text": "Clark策略：通告零窗口之后，仅当窗口大小显著增加之后才发送更新的窗口通告即窗口较小时，一直反馈零窗口"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：Clark策略：通告零窗口之后，仅当窗口大小显著增加之后才发送更新的窗口通告即窗口较小时，一直反馈零窗口；什么是显著增加：窗口大小达到缓存空间的一半或者一个MSS，取两者的较小值；与推迟确认结合：推迟发送ACK（但最多推迟500ms，且至少每隔一个报文段使用正常方式进行确认）。",
-    "quote": "什么是显著增加：窗口大小达到缓存空间的一半或者一个MSS，取两者的较小值"
-  },
-  {
-    "page": 34,
-    "stem": "发送方策略包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "接收方避免糊涂窗口综合症的策略：发送方应积聚足够多的数据再发送，以防止发送太短的报文段"
-      },
-      {
         "id": "B",
-        "text": "发送方避免糊涂窗口综合症的策略：发送方应积聚足够多的数据再发送，以防止发送太短的报文段"
+        "text": "推迟发送ACK（但最多推迟500ms，且至少每隔一个报文段使用正常方式进行确认）"
       },
       {
         "id": "C",
-        "text": "更重要的是，TCP不知道应用程序会不会在最近的将来生成更多的数据"
+        "text": "通告零窗口之后，仅当窗口大小显著清零之后才发送更新的窗口通告"
       },
       {
         "id": "D",
-        "text": "问题：发送方应等待多长时间？"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：发送方避免糊涂窗口综合症的策略：发送方应积聚足够多的数据再发送，以防止发送太短的报文段；问题：发送方应等待多长时间？；更重要的是，TCP不知道应用程序会不会在最近的将来生成更多的数据。",
-    "quote": "问题：发送方应等待多长时间？"
-  },
-  {
-    "page": 35,
-    "stem": "发送方策略说明了「Nagle算法的解决方法：在新建连接上，当…」的哪些内容？",
-    "options": [
-      {
-        "id": "A",
-        "text": "Nagle算法的解决方法：在新建连接上，当应用数据到来时，组成一个TCP段发送（那怕只有一个字节）如果有未确认数据，后续到来的数据放在发送缓存中当（1）数据量达到一个MSS且窗"
-      },
-      {
-        "id": "B",
-        "text": "Nagle算法的优点：适应网络延时、MSS长度、发送方速度的各种组合常规情况下不会降低网络的吞吐量"
-      },
-      {
-        "id": "C",
-        "text": "Nagle算法的解决方法：在新建连接上，当应用数据到来时，组成一个UDP段发送（那怕只有一个字节）如果有未确认数据，后续到来的数据放在发送缓存中当（1）数据量达到一个MSS且窗"
-      },
-      {
-        "id": "D",
-        "text": "Nagle算法缺点：增加延迟，尤其与延迟确认共同使用时不考虑接收端是否真的消费了数据"
+        "text": "通告零窗口之后，仅当窗口大小显著增加之后才发送更新的窗口通告"
       }
     ],
     "answers": [
@@ -1004,12 +942,70 @@
       "B",
       "D"
     ],
-    "explanation": "依据该页内容：Nagle算法的解决方法：在新建连接上，当应用数据到来时，组成一个TCP段发送（那怕只有一个字节）如果有未确认数据，后续到来的数据放在发送缓存中当（1）数据量达到一个MSS且窗；Nagle算法的优点：适应网络延时、MSS长度、发送方速度的各种组合常规情况下不会降低网络的吞吐量；Nagle算法缺点：增加延迟，尤其与延迟确认共同使用时不考虑接收端是否真的消费了数据。",
-    "quote": "Nagle算法的解决方法：在新建连接上，当应用数据到来时，组成一个TCP段发送（那怕只有一个字节）如果有未确认数据，后续到来的数据放在发送缓存中当（1）数据量达到一个MSS且窗"
+    "explanation": "通告零窗口之后，仅当窗口大小显著增加之后才发送更新的窗口通告；什么是显著增加：窗口大小达到缓存空间的一半或者一个MSS，取两者的较小值；推迟发送ACK（但最多推迟500ms，且至少每隔一个报文段使用正常方式进行确认）",
+    "quote": "Clark策略："
+  },
+  {
+    "page": 34,
+    "stem": "发送方策略中，发送方应积聚足够多的数据再发送，以防止发送太短的报文段与这一页提出的问题是：问题：发送方应等待多长时间分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "发送方应积聚足够多的数据再发送，以防止发送太短的报文段"
+      },
+      {
+        "id": "B",
+        "text": "接收方避免糊涂窗口综合症的策略"
+      },
+      {
+        "id": "C",
+        "text": "这一页提出的问题是：问题：发送方应等待多长时间"
+      },
+      {
+        "id": "D",
+        "text": "发送方避免糊涂窗口综合症的策略"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "发送方避免糊涂窗口综合症的策略；发送方应积聚足够多的数据再发送，以防止发送太短的报文段；问题：发送方应等待多长时间？",
+    "quote": "发送方策略"
+  },
+  {
+    "page": 35,
+    "stem": "发送方策略中，如果有未确认数据，后续到来的数据放在发送缓存中与Nagle算法的解决方法分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "在新建连接上，当应用数据到来时，组成一个UDP段发送（那怕只有一个字节）"
+      },
+      {
+        "id": "B",
+        "text": "在新建连接上，当应用数据到来时，组成一个TCP段发送（那怕只有一个字节）"
+      },
+      {
+        "id": "C",
+        "text": "如果有未确认数据，后续到来的数据放在发送缓存中"
+      },
+      {
+        "id": "D",
+        "text": "Nagle算法的解决方法"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "在新建连接上，当应用数据到来时，组成一个TCP段发送（那怕只有一个字节）；如果有未确认数据，后续到来的数据放在发送缓存中；Nagle算法的解决方法",
+    "quote": "发送方策略"
   },
   {
     "page": 36,
-    "stem": "TCP流量控制小结包含哪些具体条目？",
+    "stem": "TCP流量控制小结中，在接收窗口较小时，结合推迟发送确认，希望有更多数据被消费与进入零窗口后，仅当接收窗口显著增加时，通告新的窗口大小分别指什么？",
     "options": [
       {
         "id": "A",
@@ -1021,11 +1017,40 @@
       },
       {
         "id": "C",
-        "text": "进入零窗口后，仅当接收窗口显著减少时，通告新的窗口大小"
+        "text": "进入零窗口后，仅当接收窗口显著增加时，通告新的窗口大小"
       },
       {
         "id": "D",
-        "text": "进入零窗口后，仅当接收窗口显著增加时，通告新的窗口大小"
+        "text": "使用接收窗口限制发送的数据量，已发送未确认的字节数不低于接收窗口的大小"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "使用接收窗口限制发送的数据量，已发送未确认的字节数不超过接收窗口的大小；在接收窗口较小时，结合推迟发送确认，希望有更多数据被消费；进入零窗口后，仅当接收窗口显著增加时，通告新的窗口大小",
+    "quote": "TCP流量控制小结"
+  },
+  {
+    "page": 37,
+    "stem": "本讲目录把TCP报文格式、TCP连接管理、TCP流量控制中的哪些部分列为本讲内容？",
+    "options": [
+      {
+        "id": "A",
+        "text": "目录把「TCP连接管理」列为本讲内容"
+      },
+      {
+        "id": "B",
+        "text": "目录把「TCP流量控制」列为本讲内容"
+      },
+      {
+        "id": "C",
+        "text": "目录没有保留「TCP拥塞控制」，而是改成下一次作业的提交说明"
+      },
+      {
+        "id": "D",
+        "text": "目录把「TCP报文格式」列为本讲内容"
       }
     ],
     "answers": [
@@ -1033,41 +1058,12 @@
       "B",
       "D"
     ],
-    "explanation": "依据该页内容：使用接收窗口限制发送的数据量，已发送未确认的字节数不超过接收窗口的大小；在接收窗口较小时，结合推迟发送确认，希望有更多数据被消费；进入零窗口后，仅当接收窗口显著增加时，通告新的窗口大小。",
-    "quote": "使用接收窗口限制发送的数据量，已发送未确认的字节数不超过接收窗口的大小"
-  },
-  {
-    "page": 37,
-    "stem": "本讲目录列出了哪些章节或主题？",
-    "options": [
-      {
-        "id": "A",
-        "text": "TCP流量控制"
-      },
-      {
-        "id": "B",
-        "text": "UDP报文格式"
-      },
-      {
-        "id": "C",
-        "text": "TCP连接管理"
-      },
-      {
-        "id": "D",
-        "text": "TCP报文格式"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：TCP报文格式；TCP连接管理；TCP流量控制。",
+    "explanation": "目录把「TCP报文格式」列为本讲内容；目录把「TCP连接管理」列为本讲内容；目录把「TCP流量控制」列为本讲内容",
     "quote": "TCP报文格式"
   },
   {
     "page": 38,
-    "stem": "网络拥塞的类比例子：交通拥堵这道题要求说明什么？",
+    "stem": "网络拥塞的类比例子：交通拥堵中，起因：大量汽车短时间内进入路网，超出路网的承载能力与起因：大量分组短时间内进入网络，超出网络的处理能力分别指什么？",
     "options": [
       {
         "id": "A",
@@ -1075,15 +1071,189 @@
       },
       {
         "id": "B",
-        "text": "起因：大量分组短时间内进入网络，超出网络的处理能力"
+        "text": "表现：分组延迟增大，网络吞吐量下降，甚至降为2"
       },
       {
         "id": "C",
-        "text": "流量控制：限制发送速度，使不超过接收端的处理能力"
+        "text": "起因：大量分组短时间内进入网络，超出网络的处理能力"
       },
       {
         "id": "D",
-        "text": "起因：不是大量汽车短时间内进入路网，超出路网的承载能力"
+        "text": "表现：分组延迟增大，网络吞吐量下降，甚至降为0"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "表现：分组延迟增大，网络吞吐量下降，甚至降为0；起因：大量汽车短时间内进入路网，超出路网的承载能力；起因：大量分组短时间内进入网络，超出网络的处理能力",
+    "quote": "网络拥塞的类比例子：交通拥堵"
+  },
+  {
+    "page": 39,
+    "stem": "网络拥塞的后果中，分组延迟增大：链路接近满载造成以及（不必要地）重传延迟过大的分组分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "电路延迟增大：链路接近满载造成"
+      },
+      {
+        "id": "B",
+        "text": "分组延迟增大：链路接近满载造成"
+      },
+      {
+        "id": "C",
+        "text": "（不必要地）重传延迟过大的分组"
+      },
+      {
+        "id": "D",
+        "text": "进入网络的负载很重，网络吞吐量却很低"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "分组延迟增大：链路接近满载造成；（不必要地）重传延迟过大的分组；进入网络的负载很重，网络吞吐量却很低",
+    "quote": "网络拥塞造成："
+  },
+  {
+    "page": 40,
+    "stem": "网络内部拥塞控制和端到端拥塞控制有什么差别？",
+    "options": [
+      {
+        "id": "A",
+        "text": "现代TCP变种也会利用网络内部反馈，例如Explicit Congestion Notification，即ECN"
+      },
+      {
+        "id": "B",
+        "text": "端到端拥塞控制中，网络层不向端系统提供反馈，端系统根据丢包和延迟自行推断拥塞"
+      },
+      {
+        "id": "C",
+        "text": "端到端拥塞控制依赖路由器给出的显式速率指示，端系统不必观察丢包和延迟"
+      },
+      {
+        "id": "D",
+        "text": "网络内部的拥塞控制由路由器或交换机向端系统提供显式反馈"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "该页区分网络内部的显式反馈和端到端的自行推断。网络内部反馈包括ECN，端到端方式由端系统根据丢包和延迟推断拥塞。",
+    "quote": "Explicit Congestion Notification，ECN"
+  },
+  {
+    "page": 41,
+    "stem": "TCP拥塞控制要解决的问题中，发送方采用什么机制来限制发送速率？与发送方感知到网络拥塞后，采取什么策略调节发送速率？分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "发送方采用什么机制来限制发送速率？"
+      },
+      {
+        "id": "B",
+        "text": "发送方感知到网络拥塞后，采取什么策略调节发送速率？"
+      },
+      {
+        "id": "C",
+        "text": "接收方根据自己感知的网络拥塞程度，限制其发送速率"
+      },
+      {
+        "id": "D",
+        "text": "发送方根据自己感知的网络拥塞程度，限制其发送速率"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "发送方根据自己感知的网络拥塞程度，限制其发送速率；发送方采用什么机制来限制发送速率？；发送方感知到网络拥塞后，采取什么策略调节发送速率？",
+    "quote": "TCP使用端到端拥塞控制机制："
+  },
+  {
+    "page": 42,
+    "stem": "拥塞检测和速率限制中，丢包事件包括：重传定时器超时发送端收到3个重复的ACK与这一页提出的问题是：问题2：发送方采用什么机制限制发送速率分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "丢包事件包括：重传定时器超时发送端收到3个重复的ACK"
+      },
+      {
+        "id": "B",
+        "text": "这一页提出的问题是：问题3：发送方如何感知拥塞"
+      },
+      {
+        "id": "C",
+        "text": "这一页提出的问题是：问题2：发送方采用什么机制限制发送速率"
+      },
+      {
+        "id": "D",
+        "text": "这一页提出的问题是：问题1：发送方如何感知拥塞"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "问题1：发送方如何感知拥塞?；丢包事件包括：重传定时器超时发送端收到3个重复的ACK；问题2：发送方采用什么机制限制发送速率?",
+    "quote": "拥塞检测和速率限制"
+  },
+  {
+    "page": 43,
+    "stem": "TCP拥塞策略中，发送方检测到丢包后，将cwnd的大小减半（但不能小于一个MSS）以及若无丢包，每经过一个RTT，将cwnd增大一个MSS，直到检测到丢包分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "接收方检测到丢包后，将cwnd的大小减半（但不能小于一个MSS）"
+      },
+      {
+        "id": "B",
+        "text": "发送方检测到丢包后，将cwnd的大小减半（但不能小于一个MSS）"
+      },
+      {
+        "id": "C",
+        "text": "若无丢包，每经过一个RTT，将cwnd增大一个MSS，直到检测到丢包"
+      },
+      {
+        "id": "D",
+        "text": "问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "发送方检测到丢包后，将cwnd的大小减半（但不能小于一个MSS）；若无丢包，每经过一个RTT，将cwnd增大一个MSS，直到检测到丢包；问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)",
+    "quote": "乘性减（Multiplicative Decrease）"
+  },
+  {
+    "page": 44,
+    "stem": "TCP拥塞策略中，原则1：正常收到ACK确认意味网络运作良好与原则2：丢包（收到3个重复ACK或超时），意味网络状态较差分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "原则1：正常收到ACK确认意味网络运作良好"
+      },
+      {
+        "id": "B",
+        "text": "原则2：丢包（收到3个重复ACK或超时），意味网络状态较差"
+      },
+      {
+        "id": "C",
+        "text": "问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
+      },
+      {
+        "id": "D",
+        "text": "原则3：正常收到ACK确认意味网络运作良好"
       }
     ],
     "answers": [
@@ -1091,185 +1261,12 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：起因：大量汽车短时间内进入路网，超出路网的承载能力；起因：大量分组短时间内进入网络，超出网络的处理能力；流量控制：限制发送速度，使不超过接收端的处理能力。",
-    "quote": "起因：大量汽车短时间内进入路网，超出路网的承载能力"
-  },
-  {
-    "page": 39,
-    "stem": "网络拥塞的后果中的丢包、分组延迟增大、大量网络资源用于分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "丢包：不是由路由器缓存溢出造成"
-      },
-      {
-        "id": "B",
-        "text": "大量网络资源用于：重传丢失的分组（不必要地）重传延迟过大的分组转发最终被丢弃的分组"
-      },
-      {
-        "id": "C",
-        "text": "丢包：由路由器缓存溢出造成"
-      },
-      {
-        "id": "D",
-        "text": "分组延迟增大：链路接近满载造成"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：丢包：由路由器缓存溢出造成；分组延迟增大：链路接近满载造成；大量网络资源用于：重传丢失的分组（不必要地）重传延迟过大的分组转发最终被丢弃的分组。",
-    "quote": "丢包：由路由器缓存溢出造成"
-  },
-  {
-    "page": 40,
-    "stem": "拥塞控制的常用方法包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "端系统通过观察丢包和延迟，自行推断拥塞的发生"
-      },
-      {
-        "id": "B",
-        "text": "路由器/交换机向端系统提供显式的反馈，例如：设置拥塞指示比特给出发送速率指示ATM、X.25采用此类方法现代UDP变种，也会利用网络内部反馈（Explicit Congesti"
-      },
-      {
-        "id": "C",
-        "text": "路由器/交换机向端系统提供显式的反馈，例如：设置拥塞指示比特给出发送速率指示ATM、X.25采用此类方法现代TCP变种，也会利用网络内部反馈（Explicit Congesti"
-      },
-      {
-        "id": "D",
-        "text": "网络层不向端系统提供反馈"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：路由器/交换机向端系统提供显式的反馈，例如：设置拥塞指示比特给出发送速率指示ATM、X.25采用此类方法现代TCP变种，也会利用网络内部反馈（Explicit Congesti；网络层不向端系统提供反馈；端系统通过观察丢包和延迟，自行推断拥塞的发生。",
-    "quote": "网络层不向端系统提供反馈"
-  },
-  {
-    "page": 41,
-    "stem": "TCP拥塞控制要解决的问题指出了哪些问题或原因？",
-    "options": [
-      {
-        "id": "A",
-        "text": "TCP使用端到端拥塞控制机制：发送方根据自己感知的网络拥塞程度，限制其发送速率"
-      },
-      {
-        "id": "B",
-        "text": "不需要回答三个问题：发送方如何感知网络拥塞？发送方采用什么机制来限制发送速率？发送方感知到网络拥塞后，采取什么策略调节发送速率？"
-      },
-      {
-        "id": "C",
-        "text": "需要回答三个问题：接收方如何感知网络拥塞？发送方采用什么机制来限制发送速率？发送方感知到网络拥塞后，采取什么策略调节发送速率？"
-      },
-      {
-        "id": "D",
-        "text": "需要回答三个问题：发送方如何感知网络拥塞？发送方采用什么机制来限制发送速率？发送方感知到网络拥塞后，采取什么策略调节发送速率？"
-      }
-    ],
-    "answers": [
-      "A",
-      "D"
-    ],
-    "explanation": "依据该页内容：需要回答三个问题：发送方如何感知网络拥塞？发送方采用什么机制来限制发送速率？发送方感知到网络拥塞后，采取什么策略调节发送速率？；TCP使用端到端拥塞控制机制：发送方根据自己感知的网络拥塞程度，限制其发送速率。",
-    "quote": "需要回答三个问题：发送方如何感知网络拥塞？发送方采用什么机制来限制发送速率？发送方感知到网络拥塞后，采取什么策略调节发送速率？"
-  },
-  {
-    "page": 42,
-    "stem": "拥塞检测和速率限制中的问题1、丢包事件包括、问题2分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "问题1：发送方如何感知拥塞?"
-      },
-      {
-        "id": "B",
-        "text": "问题1：接收方如何感知拥塞?"
-      },
-      {
-        "id": "C",
-        "text": "丢包事件包括：重传定时器超时发送端收到3个重复的ACK"
-      },
-      {
-        "id": "D",
-        "text": "问题2：发送方采用什么机制限制发送速率?"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：问题1：发送方如何感知拥塞?；丢包事件包括：重传定时器超时发送端收到3个重复的ACK；问题2：发送方采用什么机制限制发送速率?。",
-    "quote": "问题1：发送方如何感知拥塞?"
-  },
-  {
-    "page": 43,
-    "stem": "TCP拥塞策略包含哪些具体条目？",
-    "options": [
-      {
-        "id": "A",
-        "text": "目的：缓慢增大发送速率，避免振荡"
-      },
-      {
-        "id": "B",
-        "text": "目的：迅速减小发送速率，缓解拥塞"
-      },
-      {
-        "id": "C",
-        "text": "问题3：接收方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
-      },
-      {
-        "id": "D",
-        "text": "问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "依据该页内容：问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)；目的：迅速减小发送速率，缓解拥塞；目的：缓慢增大发送速率，避免振荡。",
-    "quote": "问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
-  },
-  {
-    "page": 44,
-    "stem": "TCP拥塞策略中的问题3、原则1、原则2分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "问题3：接收方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
-      },
-      {
-        "id": "B",
-        "text": "原则1：正常收到ACK确认意味网络运作良好"
-      },
-      {
-        "id": "C",
-        "text": "原则2：丢包（收到3个重复ACK或超时），意味网络状态较差"
-      },
-      {
-        "id": "D",
-        "text": "问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)；原则1：正常收到ACK确认意味网络运作良好；原则2：丢包（收到3个重复ACK或超时），意味网络状态较差。",
-    "quote": "问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)"
+    "explanation": "原则1：正常收到ACK确认意味网络运作良好；原则2：丢包（收到3个重复ACK或超时），意味网络状态较差；问题3：发送方感受到拥塞后，采用什么策略进行调节?(即：如何对cwnd取值进行调整)",
+    "quote": "TCP拥塞策略"
   },
   {
     "page": 45,
-    "stem": "慢启动：低cwnd时的策略中的如、理由、慢启动的基本思想分别是什么？",
+    "stem": "慢启动：低cwnd时的策略中，理由：网络中的可用带宽可能远大于MSS/RTT与直至检测到丢包 or 达到足够大发送速率（此时终止慢启动）分别指什么？",
     "options": [
       {
         "id": "A",
@@ -1277,73 +1274,44 @@
       },
       {
         "id": "B",
-        "text": "如：新建的连接"
+        "text": "在新建连接上，令cwnd = 1 MSS，起始速度= MSS/RTT"
       },
       {
         "id": "C",
-        "text": "慢启动的基本思想：在新建连接上指数增大cwnd直至检测到丢包 or 达到足够大发送速率（此时终止慢启动）"
+        "text": "在新建连接上，令cwnd = 3 MSS，起始速度= MSS/RTT"
       },
       {
         "id": "D",
-        "text": "如：不是新建的连接"
+        "text": "直至检测到丢包 or 达到足够大发送速率（此时终止慢启动）"
       }
     ],
     "answers": [
       "A",
       "B",
-      "C"
+      "D"
     ],
-    "explanation": "依据该页内容：如：新建的连接；理由：网络中的可用带宽可能远大于MSS/RTT；慢启动的基本思想：在新建连接上指数增大cwnd直至检测到丢包 or 达到足够大发送速率（此时终止慢启动）。",
-    "quote": "如：新建的连接"
+    "explanation": "在新建连接上，令cwnd = 1 MSS，起始速度= MSS/RTT；直至检测到丢包 or 达到足够大发送速率（此时终止慢启动）；理由：网络中的可用带宽可能远大于MSS/RTT",
+    "quote": "慢启动：低cwnd时的策略"
   },
   {
     "page": 46,
-    "stem": "慢启动：实现中的慢启动的思想、慢启动的具体实施、特点分别是什么？",
+    "stem": "慢启动：实现中，慢启动的思想：每经过一个RTT，将cwnd加倍指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "慢启动的思想：不是每经过一个RTT，将cwnd加倍"
-      },
-      {
-        "id": "B",
-        "text": "特点：以一个很低的速率开始，按指数增大发送速率慢启动比谁“慢”？"
-      },
-      {
-        "id": "C",
         "text": "慢启动的具体实施：每收到一个ACK段，cwnd增加一个MSS（大致等价于每个RTT加倍）只要发送窗口允许，发送端可以立即发送下一个报文段"
       },
       {
-        "id": "D",
-        "text": "慢启动的思想：每经过一个RTT，将cwnd加倍"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：慢启动的思想：每经过一个RTT，将cwnd加倍；慢启动的具体实施：每收到一个ACK段，cwnd增加一个MSS（大致等价于每个RTT加倍）只要发送窗口允许，发送端可以立即发送下一个报文段；特点：以一个很低的速率开始，按指数增大发送速率慢启动比谁“慢”？。",
-    "quote": "慢启动的思想：每经过一个RTT，将cwnd加倍"
-  },
-  {
-    "page": 47,
-    "stem": "拥塞避免：高cwnd的策略中的解决方案、实现、例子分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "解决方案：将指数增长改为线性增长"
-      },
-      {
         "id": "B",
-        "text": "解决方案：不是将指数增长改为线性增长"
+        "text": "慢启动的具体实施：每收到一个ACK段，cwnd清零一个MSS（大致等价于每个RTT加倍）只要发送窗口允许，发送端可以立即发送下一个报文段"
       },
       {
         "id": "C",
-        "text": "例子：MSS = 1460字节，cwnd = 14600字节"
+        "text": "慢启动的思想：每经过一个RTT，将cwnd加倍"
       },
       {
         "id": "D",
-        "text": "实现：每当收到ACK， cwnd=cwnd + MSS*(MSS/cwnd)"
+        "text": "这一页提出的问题是：特点：以一个很低的速率开始，按指数增大发送速率慢启动比谁“慢”"
       }
     ],
     "answers": [
@@ -1351,52 +1319,77 @@
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：解决方案：将指数增长改为线性增长；实现：每当收到ACK， cwnd=cwnd + MSS*(MSS/cwnd)；例子：MSS = 1460字节，cwnd = 14600字节。",
-    "quote": "解决方案：将指数增长改为线性增长"
+    "explanation": "特点：以一个很低的速率开始，按指数增大发送速率慢启动比谁“慢”？；慢启动的具体实施：每收到一个ACK段，cwnd增加一个MSS（大致等价于每个RTT加倍）只要发送窗口允许，发送端可以立即发送下一个报文段；慢启动的思想：每经过一个RTT，将cwnd加倍",
+    "quote": "慢启动：实现"
   },
   {
-    "page": 48,
-    "stem": "当cwnd继续增大中的AIMD原则、问题分别是什么？",
+    "page": 47,
+    "stem": "拥塞避免：高cwnd的策略中，当cwnd < ssthresh，为慢启动阶段， cwnd指数增长以及当cwnd >= ssthresh，为拥塞避免阶段，cwnd线性增长分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "AIMD原则：不是cwnd减半"
+        "text": "实现：每当收到ACK， cwnd=cwnd + MSS*(MSS/cwn有误"
       },
       {
         "id": "B",
-        "text": "没有AIMD原则：cwnd减半"
+        "text": "实现：每当收到ACK， cwnd=cwnd + MSS*(MSS/cwnd)"
       },
       {
         "id": "C",
-        "text": "问题：减半是否是统一标准？"
+        "text": "当cwnd < ssthresh，为慢启动阶段， cwnd指数增长"
       },
       {
         "id": "D",
-        "text": "AIMD原则：cwnd减半"
+        "text": "当cwnd >= ssthresh，为拥塞避免阶段，cwnd线性增长"
       }
     ],
     "answers": [
+      "B",
       "C",
       "D"
     ],
-    "explanation": "依据该页内容：AIMD原则：cwnd减半；问题：减半是否是统一标准？。",
-    "quote": "AIMD原则：cwnd减半"
+    "explanation": "实现：每当收到ACK， cwnd=cwnd + MSS*(MSS/cwnd)；当cwnd < ssthresh，为慢启动阶段， cwnd指数增长；当cwnd >= ssthresh，为拥塞避免阶段，cwnd线性增长",
+    "quote": "当cwnd增大到一定程度时，此时距离拥塞可能并不遥远"
   },
   {
-    "page": 49,
-    "stem": "区分不同的丢包事件包含哪些具体条目？",
+    "page": 48,
+    "stem": "当cwnd继续增大中，这一页提出的问题是：问题：减半是否是统一标准与AIMD原则：cwnd减半分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "超时和收到3个重复的ACK，它们反映出来的网络拥塞程度是一样的吗？"
+        "text": "这一页提出的问题是：问题：减半是否是统一标准"
       },
       {
         "id": "B",
-        "text": "收到4个重复的ACK：说明网络仍有一定的传输能力"
+        "text": "AIMD原则：cwnd减半"
       },
       {
         "id": "C",
-        "text": "超时：说明网络传输能力很差"
+        "text": "这一页提出的问题不是：问题：减半是否是统一标准"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "问题：减半是否是统一标准？；AIMD原则：cwnd减半",
+    "quote": "当cwnd继续增大"
+  },
+  {
+    "page": 49,
+    "stem": "区分不同的丢包事件中，因此，可以采用不同的方式处理超时与3个重复ACK与收到3个重复的ACK：说明网络仍有一定的传输能力分别指什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "因此，可以采用不同的方式处理超时与3个重复ACK"
+      },
+      {
+        "id": "B",
+        "text": "这一页提出的问题是：超时和收到3个重复的ACK，它们反映出来的网络拥塞程度是一样的吗"
+      },
+      {
+        "id": "C",
+        "text": "这一页提出的问题是：超时和收到5个重复的ACK，它们反映出来的网络拥塞程度是一样的吗"
       },
       {
         "id": "D",
@@ -1405,200 +1398,204 @@
     ],
     "answers": [
       "A",
-      "C",
+      "B",
       "D"
     ],
-    "explanation": "依据该页内容：收到3个重复的ACK：说明网络仍有一定的传输能力；超时和收到3个重复的ACK，它们反映出来的网络拥塞程度是一样的吗？；超时：说明网络传输能力很差。",
-    "quote": "收到3个重复的ACK：说明网络仍有一定的传输能力"
+    "explanation": "超时和收到3个重复的ACK，它们反映出来的网络拥塞程度是一样的吗？；收到3个重复的ACK：说明网络仍有一定的传输能力；因此，可以采用不同的方式处理超时与3个重复ACK",
+    "quote": "区分不同的丢包事件"
   },
   {
     "page": 50,
-    "stem": "TCP Tahoe & TCP Reno包含哪些具体条目？",
+    "stem": "TCP Tahoe & TCP Reno中，采用新机制调节cwnd，直到再次进入慢启动或拥塞避免阶段指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "1990年，TCP Reno (RFC 5681) 在 Tahoe 的基础上增加了 (4) 快速恢复"
+        "text": "采用新机制调节cwnd，直到再次进入慢启动或拥塞避免阶段"
       },
       {
         "id": "B",
-        "text": "1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
+        "text": "2007年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
       },
       {
         "id": "C",
-        "text": "1988年，UDP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
+        "text": "1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
       },
       {
         "id": "D",
-        "text": "收到3个重复的ACK：进入快速恢复阶段"
+        "text": "1990年，TCP Reno (RFC 5681) 在 Tahoe 的基础上增加了 (4) 快速恢复"
       }
     ],
     "answers": [
       "A",
-      "B",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包；1990年，TCP Reno (RFC 5681) 在 Tahoe 的基础上增加了 (4) 快速恢复；收到3个重复的ACK：进入快速恢复阶段。",
+    "explanation": "1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包；1990年，TCP Reno (RFC 5681) 在 Tahoe 的基础上增加了 (4) 快速恢复；采用新机制调节cwnd，直到再次进入慢启动或拥塞避免阶段",
     "quote": "1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
   },
   {
     "page": 51,
-    "stem": "快速恢复阶段中的注意、情形1、情形2分别是什么？",
+    "stem": "快速恢复阶段中，此时cwnd比ssthresh大3与注意：当收到3个重复ACK时，才进入快速恢复阶段分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "注意：当收到3个重复ACK时，才进入快速恢复阶段"
+        "text": "此时cwnd比ssthresh大5"
       },
       {
         "id": "B",
-        "text": "注意：当收到4个重复ACK时，才进入快速恢复阶段"
+        "text": "此时cwnd比ssthresh大3"
       },
       {
         "id": "C",
-        "text": "情形2：收到新ACK"
+        "text": "注意：当收到3个重复ACK时，才进入快速恢复阶段"
       },
       {
         "id": "D",
-        "text": "情形1：继续收到该重复ACK"
+        "text": "情形1是继续收到该重复ACK"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "此时cwnd比ssthresh大3；注意：当收到3个重复ACK时，才进入快速恢复阶段；情形1是继续收到该重复ACK",
+    "quote": "快速恢复阶段"
+  },
+  {
+    "page": 52,
+    "stem": "无快速恢复的TCP Tahoe例子中，初始拥塞窗口是多少，丢包后窗口怎样变化？",
+    "options": [
+      {
+        "id": "A",
+        "text": "初始cwnd等于10"
+      },
+      {
+        "id": "B",
+        "text": "收到重复ACK并重传Data[2]之后，窗口wnd变为1"
+      },
+      {
+        "id": "C",
+        "text": "初始cwnd等于4，丢包后窗口保持为10"
+      },
+      {
+        "id": "D",
+        "text": "收到第一个ACK[1]后，发送方立刻把窗口降到1并停止发送"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：注意：当收到3个重复ACK时，才进入快速恢复阶段；情形1：继续收到该重复ACK；情形2：收到新ACK。",
-    "quote": "注意：当收到3个重复ACK时，才进入快速恢复阶段"
-  },
-  {
-    "page": 52,
-    "stem": "无快速恢复的例子（TCP Tahoe）这道题要求说明什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "不是初始cwnd=10"
-      },
-      {
-        "id": "B",
-        "text": "初始cwnd=10"
-      },
-      {
-        "id": "C",
-        "text": "初始cwnd=11"
-      },
-      {
-        "id": "D",
-        "text": "没有初始cwnd=10"
-      }
-    ],
-    "answers": [
       "B"
     ],
-    "explanation": "依据该页内容：初始cwnd=10。",
+    "explanation": "例子标明初始cwnd=10；重复ACK触发重传后，图中wnd变为1。",
     "quote": "初始cwnd=10"
   },
   {
     "page": 53,
-    "stem": "有快速恢复的例子（TCP Reno）中的快速恢复阶段、目的分别是什么？",
+    "stem": "有快速恢复的例子（TCP Reno）中，目的：能够发送新数据与有快速恢复的例子（TCP Reno）写出了初始cwnd=10分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "快速恢复阶段：不是cwnd增长比拥塞避免阶段快"
-      },
-      {
-        "id": "B",
-        "text": "快速恢复阶段：cwnd增长比拥塞避免阶段快"
-      },
-      {
-        "id": "C",
         "text": "目的：能够发送新数据"
       },
       {
-        "id": "D",
-        "text": "没有快速恢复阶段：cwnd增长比拥塞避免阶段快"
-      }
-    ],
-    "answers": [
-      "B",
-      "C"
-    ],
-    "explanation": "依据该页内容：快速恢复阶段：cwnd增长比拥塞避免阶段快；目的：能够发送新数据。",
-    "quote": "目的：能够发送新数据"
-  },
-  {
-    "page": 54,
-    "stem": "TCP Tahoe与TCP Reno对比比较了哪些工作方式或差异？",
-    "options": [
-      {
-        "id": "A",
-        "text": "UDP Tahoe与TCP Reno对比"
-      },
-      {
         "id": "B",
-        "text": "TCP Tahoe与TCP Reno对比"
+        "text": "有快速恢复的例子（TCP Reno）写出了初始cwnd=10"
       },
       {
         "id": "C",
-        "text": "不是TCP Tahoe与TCP Reno对比"
+        "text": "初始cwnd=12"
       },
       {
         "id": "D",
-        "text": "没有TCP Tahoe与TCP Reno对比"
+        "text": "cwnd增长比拥塞避免阶段快"
       }
     ],
     "answers": [
-      "B"
+      "A",
+      "B",
+      "D"
     ],
-    "explanation": "依据该页内容：TCP Tahoe与TCP Reno对比。",
+    "explanation": "初始cwnd=10；cwnd增长比拥塞避免阶段快；目的：能够发送新数据",
+    "quote": "有快速恢复的例子（TCP Reno）"
+  },
+  {
+    "page": 54,
+    "stem": "TCP Tahoe与TCP Reno的拥塞窗口曲线有什么差别？",
+    "options": [
+      {
+        "id": "A",
+        "text": "两条曲线都画出了拥塞窗口随传输轮次的变化"
+      },
+      {
+        "id": "B",
+        "text": "TCP Tahoe在丢包后把窗口降到很低，再重新增长"
+      },
+      {
+        "id": "C",
+        "text": "TCP Reno在下降后没有回到Tahoe那样低的窗口，随后继续增长"
+      },
+      {
+        "id": "D",
+        "text": "两条曲线完全重合，Tahoe和Reno没有任何差别"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "对比图画出Tahoe和Reno的拥塞窗口。Tahoe下降后从很低的窗口重新增长，Reno下降后保留了更高的窗口。",
     "quote": "TCP Tahoe与TCP Reno对比"
   },
   {
     "page": 55,
-    "stem": "TCP发送端的事件与动作包含哪些具体条目？",
+    "stem": "TCP发送端的事件与动作中，cwnd = cwnd+MSS * (MSS/cwnd)以及Set state to “Fast Recovery”分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "cwnd = cwnd+MSS * (MSS/cwnd)"
+        "text": "ste state to “Congestion Avoidance”"
       },
       {
         "id": "B",
-        "text": "Set state to “Fast Recovery”"
+        "text": "TCP发送端的事件与动作这一页写出了set state to “Congestion Avoidance”"
       },
       {
         "id": "C",
-        "text": "set state to “Congestion Avoidance”"
+        "text": "TCP发送端的事件与动作这一页写出了cwnd = cwnd+MSS * (MSS/cwnd)"
       },
       {
         "id": "D",
-        "text": "UDP发送端的事件与动作"
+        "text": "TCP发送端的事件与动作这一页写出了Set state to “Fast Recovery”"
       }
     ],
     "answers": [
-      "A",
       "B",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "依据该页内容：set state to “Congestion Avoidance”；cwnd = cwnd+MSS * (MSS/cwnd)；Set state to “Fast Recovery”。",
-    "quote": "set state to “Congestion Avoidance”"
+    "explanation": "set state to “Congestion Avoidance”；cwnd = cwnd+MSS * (MSS/cwnd)；Set state to “Fast Recovery”",
+    "quote": "State"
   },
   {
     "page": 56,
-    "stem": "TCP拥塞控制状态机包含哪些具体条目？",
+    "stem": "TCP拥塞控制状态机中，retransmit missing segment以及cwnd = cwnd + MSS (MSS/cwnd)分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "cwnd = cwnd + MSS (MSS/cwnd)"
+        "text": "TCP拥塞控制状态机这一页写出了retransmit missing segment"
       },
       {
         "id": "B",
-        "text": "retransmit missing segment"
+        "text": "TCP拥塞控制状态机这一页写出了cwnd = cwnd + MSS (MSS/cwnd)"
       },
       {
         "id": "C",
-        "text": "transmit new segment(s), as allowed"
+        "text": "TCP拥塞控制状态机这一页写出了transmit new segment(s), as allowed"
       },
       {
         "id": "D",
-        "text": "UDP拥塞控制状态机"
+        "text": "rteransmit missing segment"
       }
     ],
     "answers": [
@@ -1606,28 +1603,173 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：transmit new segment(s), as allowed；cwnd = cwnd + MSS (MSS/cwnd)；retransmit missing segment。",
-    "quote": "transmit new segment(s), as allowed"
+    "explanation": "retransmit missing segment；cwnd = cwnd + MSS (MSS/cwnd)；transmit new segment(s), as allowed",
+    "quote": "timeout"
   },
   {
     "page": 57,
-    "stem": "TCP连接的吞吐量包含哪些具体条目？",
+    "stem": "TCP连接的吞吐量中，Average throughout=0.75 W/RTT与发生丢包后调整 cwnd=W/2（忽略+3），此时有：分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "发生丢包后调整 cwnd=W/2（忽略+3），此时有：throughput=W/2RTT"
+        "text": "忽略慢启动阶段（该阶段时间很短），只考虑拥塞避免+快速恢复阶段"
       },
       {
         "id": "B",
-        "text": "令W=发生丢包时的拥塞窗口，此时有：throughput = W/RTT"
+        "text": "TCP连接的吞吐量这一页写出了Average throughout=0.75 W/RTT"
       },
       {
         "id": "C",
-        "text": "假设在TCP连接的生命期内，RTT 和 W几乎不变，有：Average throughout=0.75 W/RTT"
+        "text": "TCP连接的吞吐量这一页写出了Average throughout=8.75 W/RTT"
       },
       {
         "id": "D",
-        "text": "假设在UDP连接的生命期内，RTT 和 W几乎不变，有：Average throughout=0.75 W/RTT"
+        "text": "发生丢包后调整 cwnd=W/2（忽略+3），此时有："
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Average throughout=0.75 W/RTT；发生丢包后调整 cwnd=W/2（忽略+3），此时有：；忽略慢启动阶段（该阶段时间很短），只考虑拥塞避免+快速恢复阶段",
+    "quote": "TCP连接的吞吐量"
+  },
+  {
+    "page": 58,
+    "stem": "TCP的公平性中，TCP connection 1指的是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "论文：Analysis of the increase and decrease algorithms for congestion avoidance in computer networks，1989"
+      },
+      {
+        "id": "B",
+        "text": "如果K条UDP连接共享某条带宽为R的瓶颈链路，每条连接应具有平均速度R/K"
+      },
+      {
+        "id": "C",
+        "text": "如果K条TCP连接共享某条带宽为R的瓶颈链路，每条连接应具有平均速度R/K"
+      },
+      {
+        "id": "D",
+        "text": "TCP的公平性这一页写出了TCP connection 1"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "如果K条TCP连接共享某条带宽为R的瓶颈链路，每条连接应具有平均速度R/K；TCP connection 1；论文：Analysis of the increase and decrease algorithms for congestion avoidance in computer networks，1989",
+    "quote": "公平性目标:"
+  },
+  {
+    "page": 59,
+    "stem": "两个连接的AIMD公平性图用哪条线表示公平？",
+    "options": [
+      {
+        "id": "A",
+        "text": "这一页开始讨论两个连接情形下的AIMD公平性"
+      },
+      {
+        "id": "B",
+        "text": "公平线标为x1 = 2*x2，两个用户分配始终不相等"
+      },
+      {
+        "id": "C",
+        "text": "横轴是用户1的分配x1，纵轴是用户2的分配x2"
+      },
+      {
+        "id": "D",
+        "text": "公平线标为x1 = x2"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "两个连接的公平性图用x1和x2表示两个用户的分配，公平线是x1 = x2。",
+    "quote": "Fairness Line x1 = x2"
+  },
+  {
+    "page": 60,
+    "stem": "两个连接的公平性图中，过载和未充分利用分别标在哪里？",
+    "options": [
+      {
+        "id": "A",
+        "text": "公平线仍然是x1 = x2"
+      },
+      {
+        "id": "B",
+        "text": "未充分利用标在靠近原点的一侧"
+      },
+      {
+        "id": "C",
+        "text": "最大吞吐量标在原点，过载标在远离公平线的地方"
+      },
+      {
+        "id": "D",
+        "text": "过载标在公平线靠近最大吞吐量的位置"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "该页在公平线x1 = x2上标出未充分利用、过载，以及与最大吞吐量相关的位置。",
+    "quote": "Max Throughput"
+  },
+  {
+    "page": 61,
+    "stem": "公平性图中的当前分配点落在公平线和最大吞吐量的什么位置？",
+    "options": [
+      {
+        "id": "A",
+        "text": "点的两侧分别标着过载和未充分利用"
+      },
+      {
+        "id": "B",
+        "text": "当前点远离公平线，两个用户的分配明显不相等"
+      },
+      {
+        "id": "C",
+        "text": "该点同时对应图中标出的最大吞吐量位置"
+      },
+      {
+        "id": "D",
+        "text": "当前点落在公平线x1 = x2上"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "这一页把当前分配点画在公平线x1 = x2与最大吞吐量标记相交的位置。",
+    "quote": "Max Throughput"
+  },
+  {
+    "page": 62,
+    "stem": "公平性图中的最优点同时满足哪两条线？",
+    "options": [
+      {
+        "id": "A",
+        "text": "最优点落在公平线x1 = x2上"
+      },
+      {
+        "id": "B",
+        "text": "效率线把过载和未充分利用分开"
+      },
+      {
+        "id": "C",
+        "text": "最优点也落在效率线上"
+      },
+      {
+        "id": "D",
+        "text": "最优点远离公平线，只追求其中一个用户的最大分配"
       }
     ],
     "answers": [
@@ -1635,325 +1777,200 @@
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：假设在TCP连接的生命期内，RTT 和 W几乎不变，有：Average throughout=0.75 W/RTT；发生丢包后调整 cwnd=W/2（忽略+3），此时有：throughput=W/2RTT；令W=发生丢包时的拥塞窗口，此时有：throughput = W/RTT。",
-    "quote": "假设在TCP连接的生命期内，RTT 和 W几乎不变，有：Average throughout=0.75 W/RTT"
-  },
-  {
-    "page": 58,
-    "stem": "TCP的公平性中的公平性目标、论文分别是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "公平性目标:如果K条UDP连接共享某条带宽为R的瓶颈链路，每条连接应具有平均速度R/K"
-      },
-      {
-        "id": "B",
-        "text": "论文：Analysis of the increase and decrease algorithms for congestion avoidance in computer"
-      },
-      {
-        "id": "C",
-        "text": "公平性目标:如果K条TCP连接共享某条带宽为R的瓶颈链路，每条连接应具有平均速度R/K"
-      },
-      {
-        "id": "D",
-        "text": "公平性目标：不是如果K条TCP连接共享某条带宽为R的瓶颈链路，每条连接应具有平均速度R/K"
-      }
-    ],
-    "answers": [
-      "B",
-      "C"
-    ],
-    "explanation": "依据该页内容：公平性目标:如果K条TCP连接共享某条带宽为R的瓶颈链路，每条连接应具有平均速度R/K；论文：Analysis of the increase and decrease algorithms for congestion avoidance in computer。",
-    "quote": "论文：Analysis of the increase and decrease algorithms for congestion avoidance in computer"
-  },
-  {
-    "page": 59,
-    "stem": "这一节课件的标题是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "B",
-        "text": "AIMD公平性：3个连接情形"
-      },
-      {
-        "id": "C",
-        "text": "没有AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "D",
-        "text": "AIMD公平性：不是2个连接情形"
-      }
-    ],
-    "answers": [
-      "A"
-    ],
-    "explanation": "依据该页内容：AIMD公平性：2个连接情形。",
-    "quote": "AIMD公平性：2个连接情形"
-  },
-  {
-    "page": 60,
-    "stem": "这一节课件的标题是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "B",
-        "text": "没有AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "C",
-        "text": "AIMD公平性：不是2个连接情形"
-      },
-      {
-        "id": "D",
-        "text": "AIMD公平性：3个连接情形"
-      }
-    ],
-    "answers": [
-      "A"
-    ],
-    "explanation": "依据该页内容：AIMD公平性：2个连接情形。",
-    "quote": "AIMD公平性：2个连接情形"
-  },
-  {
-    "page": 61,
-    "stem": "这一节课件的标题是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "B",
-        "text": "没有AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "C",
-        "text": "AIMD公平性：不是2个连接情形"
-      },
-      {
-        "id": "D",
-        "text": "AIMD公平性：3个连接情形"
-      }
-    ],
-    "answers": [
-      "A"
-    ],
-    "explanation": "依据该页内容：AIMD公平性：2个连接情形。",
-    "quote": "AIMD公平性：2个连接情形"
-  },
-  {
-    "page": 62,
-    "stem": "这一节课件的标题是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "B",
-        "text": "AIMD公平性：不是2个连接情形"
-      },
-      {
-        "id": "C",
-        "text": "没有AIMD公平性：2个连接情形"
-      },
-      {
-        "id": "D",
-        "text": "AIMD公平性：3个连接情形"
-      }
-    ],
-    "answers": [
-      "A"
-    ],
-    "explanation": "依据该页内容：AIMD公平性：2个连接情形。",
-    "quote": "AIMD公平性：2个连接情形"
+    "explanation": "该页把最优点标在公平线x1 = x2与效率线的交点。",
+    "quote": "Optimal point"
   },
   {
     "page": 63,
-    "stem": "这一节课件的标题是什么？",
+    "stem": "加法增大、加法减小会把两个连接的分配怎样移动？",
     "options": [
       {
         "id": "A",
-        "text": "没有Additive Increase/D…"
+        "text": "AIAD的箭头表示分配沿加法方式增大或减小"
       },
       {
         "id": "B",
-        "text": "Additive Increase/Decrease"
+        "text": "当前点画在图中两条线附近"
       },
       {
         "id": "C",
-        "text": "不是Additive Increase/D…"
+        "text": "AIAD的箭头表示按倍数增大或减半，不是加法调整"
+      },
+      {
+        "id": "D",
+        "text": "图中画出了效率线和公平线x1 = x2"
       }
     ],
     "answers": [
-      "B"
+      "A",
+      "B",
+      "D"
     ],
-    "explanation": "依据该页内容：Additive Increase/Decrease。",
+    "explanation": "Additive Increase/Decrease页画出AIAD箭头、效率线和公平线x1 = x2。",
     "quote": "Additive Increase/Decrease"
   },
   {
     "page": 64,
-    "stem": "这一节课件的标题是什么？",
+    "stem": "乘法增大、乘法减小会把两个连接的分配怎样移动？",
     "options": [
       {
         "id": "A",
-        "text": "Multiplicative Increase/Decrease"
+        "text": "MIMD只做加法调整，每次只增加一个固定份额"
       },
       {
         "id": "B",
-        "text": "没有Multiplicative Incr…"
+        "text": "图中画出了效率线和公平线x1 = x2"
       },
       {
         "id": "C",
-        "text": "不是Multiplicative Incr…"
+        "text": "MIMD的箭头表示分配按乘法方式增大或减小"
+      },
+      {
+        "id": "D",
+        "text": "当前点位于图中，箭头指向增大和减小两个方向"
       }
     ],
     "answers": [
-      "A"
+      "B",
+      "C",
+      "D"
     ],
-    "explanation": "依据该页内容：Multiplicative Increase/Decrease。",
+    "explanation": "Multiplicative Increase/Decrease页画出MIMD箭头、效率线和公平线x1 = x2。",
     "quote": "Multiplicative Increase/Decrease"
   },
   {
     "page": 65,
-    "stem": "这一节课件的标题是什么？",
+    "stem": "加法增大、乘法减小如何把分配推向公平线？",
     "options": [
       {
         "id": "A",
-        "text": "不是Additive Increase /…"
+        "text": "图中的调整方式标为AIMD"
       },
       {
         "id": "B",
-        "text": "没有Additive Increase /…"
+        "text": "AIMD会让分配越来越远离公平线"
       },
       {
         "id": "C",
-        "text": "Additive Increase / Multiplicative Decrease"
+        "text": "多次调整后，分配逐渐靠近公平线x1 = x2"
+      },
+      {
+        "id": "D",
+        "text": "效率线仍然画在图中，用来表示有效利用的边界"
       }
     ],
     "answers": [
-      "C"
+      "A",
+      "C",
+      "D"
     ],
-    "explanation": "依据该页内容：Additive Increase / Multiplicative Decrease。",
+    "explanation": "AIMD页画出多次调整后分配靠近公平线x1 = x2。",
     "quote": "Additive Increase / Multiplicative Decrease"
   },
   {
     "page": 66,
-    "stem": "为什么TCP是公平的中的加性增、乘性减分别是什么？",
+    "stem": "为什么TCP是公平的中，乘性减：连接1和连接2将各自的拥塞窗口减半指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "加性增：连接2和连接2按照相同的速率增大各自的拥塞窗口，得到斜率为1的直线"
-      },
-      {
-        "id": "B",
-        "text": "加性增：不是连接1和连接2按照相同的速率增大各自的拥塞窗口，得到斜率为1的直线"
-      },
-      {
-        "id": "C",
         "text": "乘性减：连接1和连接2将各自的拥塞窗口减半"
       },
       {
-        "id": "D",
-        "text": "加性增：连接1和连接2按照相同的速率增大各自的拥塞窗口，得到斜率为1的直线"
-      }
-    ],
-    "answers": [
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：加性增：连接1和连接2按照相同的速率增大各自的拥塞窗口，得到斜率为1的直线；乘性减：连接1和连接2将各自的拥塞窗口减半。",
-    "quote": "加性增：连接1和连接2按照相同的速率增大各自的拥塞窗口，得到斜率为1的直线"
-  },
-  {
-    "page": 67,
-    "stem": "TCP公平性更复杂的情形说明了「若相互竞争的TCP连接具有不同的参数（RT…」的哪些内容？",
-    "options": [
-      {
-        "id": "A",
-        "text": "若应用（如web）可以拆除多条并行TCP连接，不能保证带宽在应用之间公平分配，比如：一条速率为R的链路上有9条连接若新应用建立一条TCP连接，获得速率 R/10若新应用建立11"
-      },
-      {
         "id": "B",
-        "text": "若相互竞争的TCP连接具有不同的参数（RTT、MSS等），不能保证公平性"
+        "text": "加性增：连接1和连接2按照相同的速率增大各自的拥塞窗口，得到斜率为1的直线"
       },
       {
         "id": "C",
-        "text": "若应用（如web）可以建立多条并行TCP连接，能够保证带宽在应用之间公平分配，比如：一条速率为R的链路上有9条连接若新应用建立一条TCP连接，获得速率 R/10若新应用建立11"
+        "text": "乘性减：连接3和连接2将各自的拥塞窗口减半"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "乘性减：连接1和连接2将各自的拥塞窗口减半；加性增：连接1和连接2按照相同的速率增大各自的拥塞窗口，得到斜率为1的直线",
+    "quote": "为什么TCP是公平的"
+  },
+  {
+    "page": 67,
+    "stem": "TCP公平性更复杂的情形中，一条速率为R的链路上有9条连接指的是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "若应用（如web）不可以建立多条并行TCP连接，不能保证带宽在应用之间公平分配，比如"
+      },
+      {
+        "id": "B",
+        "text": "若应用（如web）可以建立多条并行TCP连接，不能保证带宽在应用之间公平分配，比如"
+      },
+      {
+        "id": "C",
+        "text": "若相互竞争的TCP连接具有不同的参数（RTT、MSS等），不能保证公平性"
       },
       {
         "id": "D",
-        "text": "若应用（如web）可以建立多条并行TCP连接，不能保证带宽在应用之间公平分配，比如：一条速率为R的链路上有9条连接若新应用建立一条TCP连接，获得速率 R/10若新应用建立11"
+        "text": "一条速率为R的链路上有9条连接"
       }
     ],
     "answers": [
       "B",
+      "C",
       "D"
     ],
-    "explanation": "依据该页内容：若应用（如web）可以建立多条并行TCP连接，不能保证带宽在应用之间公平分配，比如：一条速率为R的链路上有9条连接若新应用建立一条TCP连接，获得速率 R/10若新应用建立11；若相互竞争的TCP连接具有不同的参数（RTT、MSS等），不能保证公平性。",
-    "quote": "若相互竞争的TCP连接具有不同的参数（RTT、MSS等），不能保证公平性"
+    "explanation": "若应用（如web）可以建立多条并行TCP连接，不能保证带宽在应用之间公平分配，比如；若相互竞争的TCP连接具有不同的参数（RTT、MSS等），不能保证公平性；一条速率为R的链路上有9条连接",
+    "quote": "TCP公平性更复杂的情形"
   },
   {
     "page": 68,
-    "stem": "关于TCP和UDP的一些思考提供或涉及哪些服务？",
+    "stem": "关于TCP和UDP的一些思考中，这一页提出的问题是：如何阻止UDP流量压制TCP流量指的是什么？",
     "options": [
       {
         "id": "A",
-        "text": "没有如何阻止UDP流量压制TCP流量？"
+        "text": "这一页提出的问题是：如何阻止UDP流量压制UDP流量"
       },
       {
         "id": "B",
-        "text": "TCP提供可靠传输、流量控制、拥塞控制，而UDP都没有，能否说TCP服务优于UDP服务？"
+        "text": "这一页提出的问题是：如何阻止UDP流量压制TCP流量"
       },
       {
         "id": "C",
-        "text": "如何阻止UDP流量压制TCP流量？"
-      },
-      {
-        "id": "D",
-        "text": "TCP提供不可靠传输、流量控制、拥塞控制，而UDP都没有，能否说TCP服务优于UDP服务？"
+        "text": "这一页提出的问题是：TCP提供可靠传输、流量控制、拥塞控制，而UDP都没有，能否说TCP服务优于UDP服务"
       }
     ],
     "answers": [
       "B",
       "C"
     ],
-    "explanation": "依据该页内容：TCP提供可靠传输、流量控制、拥塞控制，而UDP都没有，能否说TCP服务优于UDP服务？；如何阻止UDP流量压制TCP流量？。",
-    "quote": "TCP提供可靠传输、流量控制、拥塞控制，而UDP都没有，能否说TCP服务优于UDP服务？"
+    "explanation": "如何阻止UDP流量压制TCP流量？；TCP提供可靠传输、流量控制、拥塞控制，而UDP都没有，能否说TCP服务优于UDP服务？",
+    "quote": "关于TCP和UDP的一些思考"
   },
   {
     "page": 69,
-    "stem": "总结中的建立连接、关闭连接、阅读分别是什么？",
+    "stem": "总结中，TCP拥塞控制（TCP Reno）与重点关注与可靠传输、连接管理、流量控制、拥塞控制有关的字段分别指什么？",
     "options": [
       {
         "id": "A",
-        "text": "拆除连接：3次握手"
+        "text": "TCP拥塞控制（TCP Reno）"
       },
       {
         "id": "B",
-        "text": "阅读：教材3.5、3.6、3.7"
+        "text": "重点关注与可靠传输、连接管理、流量控制、拥塞控制有关的字段"
       },
       {
         "id": "C",
-        "text": "建立连接：3次握手"
+        "text": "阅读：教材9.75、3.6、3.7"
       },
       {
         "id": "D",
-        "text": "关闭连接：4次握手"
+        "text": "阅读：教材3.5、3.6、3.7"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
       "D"
     ],
-    "explanation": "依据该页内容：建立连接：3次握手；关闭连接：4次握手；阅读：教材3.5、3.6、3.7。",
-    "quote": "建立连接：3次握手"
+    "explanation": "重点关注与可靠传输、连接管理、流量控制、拥塞控制有关的字段；阅读：教材3.5、3.6、3.7；TCP拥塞控制（TCP Reno）",
+    "quote": "TCP报文格式"
   }
 ]
