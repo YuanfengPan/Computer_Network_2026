@@ -120,11 +120,11 @@
     "options": [
       {
         "id": "A",
-        "text": "发送HTTP请求之前，主机需要通过DNS知道www.google.com的IP地址"
+        "text": "主机已经知道第一跳路由器接口的MAC地址，因此发送DNS查询前不必使用ARP"
       },
       {
         "id": "B",
-        "text": "主机创建DNS query并做UDP、IP、以太网封装，发往第一跳路由器前需要该路由器接口的MAC地址"
+        "text": "主机创建DNS query并做UDP、IP、以太网封装，发往第一跳路由器前需要该路由器接口的MAC地址，因此要通过ARP获取"
       },
       {
         "id": "C",
@@ -136,12 +136,11 @@
       }
     ],
     "answers": [
-      "A",
       "B",
       "D"
     ],
-    "explanation": "发送HTTP请求前要通过DNS得到www.google.com的IP。DNS query封装后要发往第一跳路由器，因此主机广播ARP query查询该路由器IP对应的MAC，路由器回复自身MAC后，主机才能发送DNS查询。",
-    "quote": "ARP query"
+    "explanation": "DNS query经UDP、IP和以太网封装后要发往第一跳路由器，主机需要该路由器接口的MAC地址，因此通过ARP获取。主机广播ARP query查询该路由器IP对应的MAC，路由器以自身MAC地址回复ARP reply。",
+    "quote": "需要该路由器接口的MAC地址：通过 ARP"
   },
   {
     "page": 6,
@@ -161,15 +160,14 @@
       },
       {
         "id": "D",
-        "text": "封装后的DNS查询通过局域网到达第一跳路由器"
+        "text": "路由器保留以太网头部，并把IP报文转发往Web服务器，DNS服务器也不回复www.google.com的地址"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "封装后的DNS查询先经局域网到达第一跳路由器。路由器去掉以太网头部，按RIP、OSPF、BGP得到的路由表把IP报文转发往DNS服务器。DNS服务器解封装得到查询后，把www.google.com的IP地址回复给主机。",
+    "explanation": "DNS查询到达第一跳路由器后，路由器解封装以太网头部，按RIP、OSPF、BGP得到的路由表把IP报文转发往DNS服务器。DNS服务器解封装得到查询后，把www.google.com的IP地址回复给主机。",
     "quote": "RIP, OSPF, BGP"
   },
   {
@@ -207,15 +205,15 @@
     "options": [
       {
         "id": "A",
-        "text": "主机通过TCP Socket发送HTTP请求，封装了该请求的IP报文被路由到www.google.com"
+        "text": "Web服务器回复包含Web页面的HTTP响应"
       },
       {
         "id": "B",
-        "text": "Web服务器回复包含Web页面的HTTP响应，封装了该响应的IP报文被路由回主机"
+        "text": "主机发出HTTP请求后，Web服务器只回复TCP SYNACK，不会回复HTTP响应"
       },
       {
         "id": "C",
-        "text": "主机收到HTTP响应后最终显示Web页面"
+        "text": "封装了HTTP响应的IP报文被路由回主机"
       },
       {
         "id": "D",
@@ -224,10 +222,9 @@
     ],
     "answers": [
       "A",
-      "B",
       "C"
     ],
-    "explanation": "主机通过TCP Socket发送HTTP请求，封装了该请求的IP报文被路由到www.google.com。Web服务器回复包含Web页面的HTTP响应，该响应报文被路由回主机，页面最终显示。",
-    "quote": "web page finally (!!!) displayed"
+    "explanation": "主机发出HTTP请求后，Web服务器回复包含Web页面的HTTP响应。封装了该响应的IP报文被路由回主机。",
+    "quote": "封装了HTTP响应的IP报文，被路由回主机"
   }
 ]

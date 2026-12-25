@@ -88,31 +88,30 @@
   },
   {
     "page": 4,
-    "stem": "2023年9月12日星期二的拥塞控制技术分会里，列出了哪些报告题目？",
+    "stem": "2023年9月12日星期二的拥塞控制技术分会列出了哪些报告题目？",
     "options": [
       {
         "id": "A",
-        "text": "日程列出了Host Congestion Control。"
+        "text": "星期二Technical Session 5: Congestion Control列出了Computers Can Learn from the Heuristic Designs and Master Internet Congestion Control，也列出了Host Congestion Control。"
       },
       {
         "id": "B",
-        "text": "星期二Track 2列出了Sub-RTT Congestion Control for Ultra-Low Latency。"
+        "text": "星期二Technical Session 5: Congestion Control列出了Sub-RTT Congestion Control for Ultra-Low Latency。"
       },
       {
         "id": "C",
-        "text": "这一天的日程只有早餐和休息，没有任何拥塞控制报告。"
+        "text": "2023年9月12日星期二的日程只有Breakfast和Break，没有拥塞控制报告。"
       },
       {
         "id": "D",
-        "text": "日程还列出了Masking Corruption Packet Losses in Datacenter Networks with Link-Local Retransmission，以及Augmented Queue: A Scalable In-Network Abstraction for Data Center Network Sharing。"
+        "text": "星期二Technical Session 5: Congestion Control还列出了Masking Corruption Packet Losses in Datacenter Networks with Link-Local Retransmission，以及Augmented Queue: A Scalable In-Network Abstraction for Data Center Network Sharing。"
       }
     ],
     "answers": [
       "A",
-      "B",
       "D"
     ],
-    "explanation": "星期二Technical Session 1列出Host Congestion Control等报告，Track 2列出Sub-RTT Congestion Control for Ultra-Low Latency，日程里还有数据中心丢包掩盖和Augmented Queue两场报告。",
+    "explanation": "星期二Technical Session 5: Congestion Control列出Computers Can Learn from the Heuristic Designs and Master Internet Congestion Control、Host Congestion Control、Masking Corruption Packet Losses in Datacenter Networks with Link-Local Retransmission，以及Augmented Queue: A Scalable In-Network Abstraction for Data Center Network Sharing。Sub-RTT Congestion Control for Ultra-Low Latency出现在Monday, April 17, 2023的Track 2。",
     "quote": "Host Congestion Control"
   },
   {
@@ -175,7 +174,7 @@
   },
   {
     "page": 7,
-    "stem": "端系统一旦观测到拥塞、以及随后发现拥塞不再存在时，发送速率如何调整？",
+    "stem": "端系统一旦观测到拥塞时如何调整发送速率，网络带宽变大时保持低发送速率会怎样，检测到拥塞不再存在时又如何调整？",
     "options": [
       {
         "id": "A",
@@ -183,7 +182,7 @@
       },
       {
         "id": "B",
-        "text": "如果网络条件发生改变，例如网络带宽变大，继续保持低发送速率会影响传输。"
+        "text": "如果网络条件发生改变，如网络带宽变大，保持低发送速率将影响。"
       },
       {
         "id": "C",
@@ -199,8 +198,8 @@
       "B",
       "C"
     ],
-    "explanation": "一旦观测到拥塞就降低发送速率；带宽变大后仍保持低速率会受影响；拥塞不再存在时每次一点点增加速率，并观察报文能否正常传输。",
-    "quote": "一旦观测到拥塞"
+    "explanation": "一旦观测到拥塞就降低发送速率。如果网络条件发生改变，如网络带宽变大，保持低发送速率将影响。一旦检测到拥塞不再存在，就每次一点点增加速率，并观察报文是否能正常传输。",
+    "quote": "保持低发送速率将影响"
   },
   {
     "page": 8,
@@ -324,7 +323,7 @@
     "options": [
       {
         "id": "A",
-        "text": "New Reno针对快速恢复阶段同时多个丢包做了优化，对应规范是RFC 6582。"
+        "text": "New Reno针对快速恢复阶段同时多个丢包做了优化。"
       },
       {
         "id": "B",
@@ -336,7 +335,7 @@
       },
       {
         "id": "D",
-        "text": "这一页引用的规范编号是RFC 6587。"
+        "text": "New Reno对快速恢复算法的修改对应规范是RFC 6587。"
       }
     ],
     "answers": [
@@ -344,7 +343,7 @@
       "B",
       "C"
     ],
-    "explanation": "RFC 6582给出New Reno对快速恢复的修改。收到3个重复ACK后重传最古老未确认包；Partial ACK说明还有其他丢包，继续重传直到不再收到Partial ACK。",
+    "explanation": "New Reno针对快速恢复阶段同时多个丢包做了优化。收到3个重复ACK后进入快速恢复并重传最古老的未确认包；新ACK没有确认所有重传前数据时，把它叫作Partial ACK，并继续重传未被确认的第一个包，直到再也收不到Partial ACK才结束快速恢复。",
     "quote": "思想：快速恢复阶段，针对同时多个丢包优化"
   },
   {
@@ -361,7 +360,7 @@
       },
       {
         "id": "C",
-        "text": "此时先把cwnd从16减去partial ACK确认的3个MSS得到13，再加1个MSS得到14，因此可以发送data[17]，但不能发data[18]。"
+        "text": "可以发送data[17]取决于此时cwnd更新：13+1=14，因此可以发送data[17]。"
       },
       {
         "id": "D",
@@ -373,12 +372,12 @@
       "B",
       "C"
     ],
-    "explanation": "Reno离开快速恢复；New Reno继续快速恢复并重传data[4]。cwnd先减3个MSS到13再加1到14，所以能发data[17]、不能发data[18]。这一页还指出New Reno每个RTT只能判断并重传1个丢包。",
-    "quote": "继续处于快速恢复阶段，重传 data[4]"
+    "explanation": "收到ack[3]后，TCP Reno离开快速恢复并进入拥塞避免；TCP New Reno继续处于快速恢复阶段并重传data[4]。可以发送data[17]取决于此时cwnd更新：13+1=14，因此可以发送data[17]。",
+    "quote": "因此，可以发送 data[17]，"
   },
   {
     "page": 14,
-    "stem": "SACK机制如何一次性通知丢包，以及握手时如何声明支持SACK？",
+    "stem": "SACK机制如何一次性通知丢包，SACK出现在TCP头的哪个字段，握手时如何声明支持SACK？",
     "options": [
       {
         "id": "A",
@@ -394,7 +393,7 @@
       },
       {
         "id": "D",
-        "text": "这一页引用的RFC编号是RFC 6694。"
+        "text": "SACK对应的保守丢失恢复算法规范是RFC 6694。"
       }
     ],
     "answers": [
@@ -402,7 +401,7 @@
       "B",
       "C"
     ],
-    "explanation": "SACK一次性通知多个丢包，出现在TCP头Option字段，握手时也通过Option声明是否支持。这一页引用RFC 6675。",
+    "explanation": "SACK选择重传机制可以一次性通知多个丢包。SACK出现在TCP头的Option字段。TCP握手时通过Option字段表示各自是否支持SACK。",
     "quote": "SACK( 选择重传 ) 机制： 一次性通知多个丢包"
   },
   {
@@ -639,23 +638,23 @@
   },
   {
     "page": 23,
-    "stem": "BIC的不公平性中，RTT较短的连接为什么会占据更多带宽？",
+    "stem": "BIC不公平性中，RTT较短的连接为什么会更快占据更多带宽，图中红色连接和黑色连接怎样比较，并产生什么不公平性问题？",
     "options": [
       {
         "id": "A",
-        "text": "RTT较短的连接会更快到达满载窗口，从而占据更多带宽"
+        "text": "RTT较短的连接会更快到达满载窗口，占据更多的带宽。"
       },
       {
         "id": "B",
-        "text": "图中红色连接比黑色连接先一步占据更多带宽"
+        "text": "图中红色连接始终比黑色连接先一步占据更多带宽。"
       },
       {
         "id": "C",
-        "text": "RTT较长的连接总是先到达满载窗口，因此更加公平"
+        "text": "RTT较长的连接总是先到达满载窗口，因此更加公平。"
       },
       {
         "id": "D",
-        "text": "这种不公平性在这一页被称为RTT-fairness问题"
+        "text": "RTT较短的连接会更快到达满载窗口并占据更多带宽，产生不公平性问题（RTT-fairness）。"
       }
     ],
     "answers": [
@@ -663,8 +662,8 @@
       "B",
       "D"
     ],
-    "explanation": "RTT较短的连接更快到达满载窗口并占据更多带宽，红色连接先于黑色连接，这一问题称为RTT-fairness。",
-    "quote": "RTT较短的连接会更快到达满载窗口"
+    "explanation": "RTT较短的连接会更快到达满载窗口，占据更多的带宽，产生不公平性问题（RTT-fairness）。图中红色连接始终比黑色连接先一步占据更多带宽。",
+    "quote": "RTT 较短的连接会更快到达满载窗口，占据更多的带宽，产生不公平性问题（ RTT-fairness ）"
   },
   {
     "page": 24,
@@ -697,7 +696,7 @@
   },
   {
     "page": 25,
-    "stem": "为什么要从BIC转向CUBIC？延迟ACK、ACK丢失和不公平性分别说明了什么？",
+    "stem": "为什么要从BIC转向CUBIC？延迟ACK、ACK丢失和不公平性分别说明了什么，图中标出了BIC的哪些阶段？",
     "options": [
       {
         "id": "A",
@@ -713,7 +712,7 @@
       },
       {
         "id": "D",
-        "text": "这一页列出了原因3：BIC无法运行在无线网络。"
+        "text": "转向CUBIC还包括原因3：BIC无法运行在无线网络。"
       }
     ],
     "answers": [
@@ -721,7 +720,7 @@
       "B",
       "C"
     ],
-    "explanation": "转向CUBIC的原因1是延迟ACK和ACK丢失让BIC实现更复杂，原因2是BIC容易导致不公平性。图中仍标出BIC的三个探测阶段。",
+    "explanation": "转向CUBIC的原因1是延迟ACK以及ACK丢失使BIC实际实现比理论情况复杂很多，原因2是BIC容易导致不公平性。图中标出Additive Increase、Binary Search和Max Probing。页面只列出原因1和原因2。",
     "quote": "原因 2 ： BIC 容易导致不公平性"
   },
   {
@@ -987,7 +986,7 @@
   },
   {
     "page": 35,
-    "stem": "BBR的核心思想把拥塞窗口调整转化成了求哪两个量？",
+    "stem": "BBR的核心思想如何调整cwnd，并把这个问题转化成了求哪两个量？",
     "options": [
       {
         "id": "A",
@@ -999,48 +998,51 @@
       },
       {
         "id": "C",
-        "text": "这一页引用的论文是BBR: Congestion-Based Congestion Control，2016。"
+        "text": "问题转化为求当前丢包率与重传超时。"
       },
       {
         "id": "D",
-        "text": "这一页引用的论文发表于2031年。"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "C"
-    ],
-    "explanation": "BBR要获知当前BDP并把cwnd往BDP调整。因为BDP=BtlBw×Rtprop，所以转化为求BtlBw与Rtprop。论文发表于2016年。",
-    "quote": "获知当前 BDP ，将 cwnd 往 BDP 调整"
-  },
-  {
-    "page": 36,
-    "stem": "Max BW和min RTT不能同时被测得给出的主要事实是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队分组，延迟较高"
-      },
-      {
-        "id": "B",
-        "text": "要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小"
-      },
-      {
-        "id": "C",
-        "text": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队电路，延迟较高"
+        "text": "BBR的核心思想是获知当前缓冲区大小，并将cwnd往缓冲区上界调整。"
       }
     ],
     "answers": [
       "A",
       "B"
     ],
-    "explanation": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队分组，延迟较高；要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小",
+    "explanation": "BBR的核心思想是获知当前BDP，并将cwnd往BDP调整。因为BDP=BtlBw × Rtprop，问题转化为求当前BtlBw与Rtprop。",
+    "quote": "获知当前 BDP ，将 cwnd 往 BDP 调整"
+  },
+  {
+    "page": 36,
+    "stem": "测量最大带宽时为什么要把瓶颈链路填满，测量最低延迟时为什么要保证链路队列为空？",
+    "options": [
+      {
+        "id": "A",
+        "text": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队分组，延迟较高。"
+      },
+      {
+        "id": "B",
+        "text": "要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小。"
+      },
+      {
+        "id": "C",
+        "text": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队电路，延迟较高。"
+      },
+      {
+        "id": "D",
+        "text": "要测量最低延迟，就要把瓶颈链路填满，网络中分组越多越好，cwnd较大。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队分组，延迟较高。要测量最低延迟，就要保证链路队列为空，网络中分组越少越好，cwnd较小。因此Max BW和min RTT不能同时被测得。",
     "quote": "要测量最大带宽，就要把瓶颈链路填满，此时buffer中存在排队分组，延迟较高"
   },
   {
     "page": 37,
-    "stem": "BBR如何用过去一段时间的测量值近似检测BDP点？",
+    "stem": "BBR如何用过去一段时间的测量值近似检测BDP点，当前BDP按什么公式估算？",
     "options": [
       {
         "id": "A",
@@ -1052,7 +1054,7 @@
       },
       {
         "id": "C",
-        "text": "这一页写出BDP = (max BW) * (min RTT)。"
+        "text": "当前BDP的估算公式是BDP = (max BW) * (min RTT)。"
       },
       {
         "id": "D",
@@ -1064,8 +1066,8 @@
       "B",
       "C"
     ],
-    "explanation": "用过去10秒内的min RTT和max BW分别近似RTprop和BtlBw，再估算当前BDP，公式为BDP=(max BW)*(min RTT)。",
-    "quote": "用过去 10 秒内的最小 RTT （ min RTT ）和最大投递率（ max BW ）"
+    "explanation": "用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP。估算公式是BDP = (max BW) * (min RTT)。",
+    "quote": "BDP = (max BW) * (min RTT)"
   },
   {
     "page": 38,
@@ -1549,7 +1551,7 @@
       },
       {
         "id": "D",
-        "text": "这一页分析的算法是DCUDP。"
+        "text": "DCTCP维持了较高的队列长度，发送窗口变化剧烈并会出现吞吐量骤降。"
       }
     ],
     "answers": [
@@ -1557,7 +1559,7 @@
       "B",
       "C"
     ],
-    "explanation": "低队列给突发流量留出缓冲，标记策略让发送端在丢包前感知拥塞，短队列减少排队时延，精确调窗使吞吐不骤降。论文Analysis of DCTCP发表于SIGMETRICS’11。",
+    "explanation": "DCTCP维持较低的队列长度，可以留出较大的缓冲区给突发流量，并用标记策略让发送端在丢包前感知拥塞。队列较短减少排队时延。DCTCP根据拥塞程度精确调节窗口，发送窗口变化比较平滑，不会出现吞吐量骤降。",
     "quote": "DCTCP 维持了较低的队列长度，可以留出较大的缓冲区给突发流量"
   },
   {
