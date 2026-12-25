@@ -128,7 +128,7 @@
       },
       {
         "id": "C",
-        "text": "《TCP/IP详解》卷1讲授协议，卷2讲授实现，卷3讲授TCP事务协议、HTTP、NNTP和UNIX域协议。"
+        "text": "《TCP/IP详解》卷1讲授协议，卷2讲授实现，卷3讲授TCP事务协议、HTTP、NNTP和UNIX域协。"
       },
       {
         "id": "D",
@@ -140,8 +140,8 @@
       "C",
       "D"
     ],
-    "explanation": "《UNIX网络编程》卷1是套接字联网API、卷2是进程间通信；《TCP/IP详解》三卷分别是协议、实现，以及TCP事务协议、HTTP、NNTP和UNIX域协议；另一本著作是《UNIX环境高级编程》，手册链接是https://www.gnu.org/software/libc/manual/pdf/libc.pdf。",
-    "quote": "卷 1： 套接字联网 API"
+    "explanation": "《UNIX网络编程》卷1是套接字联网API、卷2是进程间通信；《TCP/IP详解》卷1是协议、卷2是实现，卷3印出TCP事务协议、HTTP、NNTP和UNIX域协，后半被封面挡住；另一本著作是《UNIX环境高级编程》，手册链接是https://www.gnu.org/software/libc/manual/pdf/libc.pdf。",
+    "quote": "卷 3： TCP 事务协议、HTTP、 NNTP 和 UNIX 域协"
   },
   {
     "page": 6,
@@ -435,15 +435,15 @@
   },
   {
     "page": 16,
-    "stem": "互联网时代这一页用哪些国内应用和国外服务说明网络已经进入日常生活？",
+    "stem": "互联网时代这一页用哪些印出的国内标识和国外服务名称说明网络已经进入日常生活？",
     "options": [
       {
         "id": "A",
-        "text": "国内应用包括淘宝、京东、抖音和微信。"
+        "text": "国内标识包括橙色的“淘”和印有“京东”的标志。"
       },
       {
         "id": "B",
-        "text": "国外服务包括YouTube、NETFLIX、amazon和Facebook。"
+        "text": "国外服务包括YouTube、NETFLIX、amazon和印有“f”的蓝色标志。"
       },
       {
         "id": "C",
@@ -458,7 +458,7 @@
       "A",
       "B"
     ],
-    "explanation": "互联网时代用淘宝、京东、抖音、微信以及YouTube、NETFLIX、amazon、Facebook等应用和服务说明网络已经进入日常生活。",
+    "explanation": "互联网时代印出橙色“淘”、京东，以及YouTube、NETFLIX、amazon和蓝色“f”等标识，用来说明网络已经进入日常生活。",
     "quote": "互联网时代"
   },
   {
@@ -467,15 +467,15 @@
     "options": [
       {
         "id": "A",
-        "text": "校园页面提供教室、课表、成绩入口，以及“搜索或#PID”的搜索框。"
+        "text": "校园页面提供教室、课表、成绩，以及“搜索 或 #PID”的搜索框。"
       },
       {
         "id": "B",
-        "text": "数据结构与算法A的结果页显示第八章内排序已经结束，并列出分数。"
+        "text": "数据结构与算法A的结果页显示第八章 内排序已经结束，并列出通过率、通过人数和尝试人数。"
       },
       {
         "id": "C",
-        "text": "百大UP主直播中的UP主是小约翰可汗，《原神》基于阿里云弹性计算为玩家提供稳定、高质量的游戏体验。"
+        "text": "百大UP主直播写着“大家好 我是UP主小约翰可汗”，《原神》说明基于阿里云弹性计算为玩家提供稳定、高质量的游戏体验。"
       },
       {
         "id": "D",
@@ -487,7 +487,7 @@
       "B",
       "C"
     ],
-    "explanation": "校园页面有教室、课表、成绩和搜索框；数据结构与算法A的结果页显示第八章内排序已经结束；下方分别是百大UP主小约翰可汗的直播和基于阿里云弹性计算的《原神》。",
+    "explanation": "校园页面印出教室、课表、成绩和“搜索 或 #PID”；数据结构与算法A的结果页显示第八章 内排序已经结束，表头是通过率、通过人数和尝试人数；下方直播写着大家好 我是UP主小约翰可汗，《原神》说明基于阿里云弹性计算为玩家提供稳定、高质量的游戏体验。",
     "quote": "基于阿里云弹性计算，《原神》为玩家提供稳定、高质量的游戏体验"
   },
   {
@@ -1518,7 +1518,7 @@
       },
       {
         "id": "C",
-        "text": "“大人，时代变了”之后出现了假新闻和数据滥用等问题。"
+        "text": "“大人，时代变了”之后出现了“大数据杀熟”和FAKE NEWS。"
       },
       {
         "id": "D",
@@ -1530,7 +1530,7 @@
       "C",
       "D"
     ],
-    "explanation": "1993年漫画说网上没人知道你是一条狗；后来时代变了，出现假新闻，并且Facebook原始数据流向Cambridge Analytica再用于Trump campaign。",
+    "explanation": "1993年漫画说网上没人知道你是一条狗；后来时代变了，出现“大数据杀熟”和FAKE NEWS，并且Facebook原始数据流向Cambridge Analytica再用于Trump campaign。",
     "quote": "1993 年《纽约客》杂志：在互联网上，没有人知道你是一条狗"
   },
   {
@@ -1609,7 +1609,7 @@
       },
       {
         "id": "D",
-        "text": "右侧文章标题是未来互联网什么样？更快、更开放、更颠覆，文中还写着“没错，正是在下”。"
+        "text": "右侧文章把未来互联网描述为更快、更开放、更颠覆。"
       }
     ],
     "answers": [
@@ -1617,8 +1617,8 @@
       "C",
       "D"
     ],
-    "explanation": "计算机网络仍然处于初级阶段，网络性能是永恒的追求；英文材料写仍处于互联世界的早期；右侧文章讨论更快、更开放、更颠覆的未来互联网，并写着“没错，正是在下”。",
-    "quote": "网络性能是永恒的追求"
+    "explanation": "计算机网络仍然处于初级阶段，网络性能是永恒的追求；英文材料写We're still in early days of a connected world；右侧文章标题把未来互联网写成更快、更开放、更颠覆。",
+    "quote": "未来互联网什么样？更快、更开放、更颠覆"
   },
   {
     "page": 57,
@@ -1779,7 +1779,7 @@
       },
       {
         "id": "C",
-        "text": "基于TCP的传输架构从下到上是IP、TCP、TLS和HTTP/2；基于QUIC的传输架构从下到上是IP、UDP、QUIC和HTTP over QUIC。"
+        "text": "基于TCP的传输架构从下到上是IP、TCP、TLS、HTTP/2和“应用：浏览器；短视频；……”；基于QUIC的传输架构从下到上是IP、UDP、QUIC、HTTP over QUIC和“应用：浏览器；短视频；……”。"
       },
       {
         "id": "D",
@@ -1791,8 +1791,8 @@
       "C",
       "D"
     ],
-    "explanation": "新硬件和新应用促使协议变革；TCP架构是IP、TCP、TLS和HTTP/2，QUIC架构是IP、UDP、QUIC和HTTP over QUIC；TLS是传输层安全性协议。",
-    "quote": "HTTP over QUIC"
+    "explanation": "新硬件和新应用促使协议变革；TCP架构从下到上是IP、TCP、TLS、HTTP/2和应用：浏览器；短视频；……，QUIC架构从下到上是IP、UDP、QUIC、HTTP over QUIC和应用：浏览器；短视频；……；TLS是传输层安全性协议。",
+    "quote": "应用：浏览器；短视频；……"
   },
   {
     "page": 63,
