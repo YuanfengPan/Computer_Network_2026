@@ -1,36 +1,69 @@
 [
   {
     "page": 1,
-    "stem": "本页「计算机网络-2026年秋Socket编程入门」写明了下列哪一项？",
+    "stem": "本讲封面印出的课程名称、教师姓名、联系邮箱是什么？",
     "options": [
       {
         "id": "A",
-        "text": "Linux系统中程序通过访问套接字描述符来进行套接字通信"
+        "text": "课程名称是计算机网络-2025年秋Socket编程入门"
       },
       {
         "id": "B",
-        "text": "1 void str_echo(int sockfd)"
+        "text": "联系邮箱是huangqun@pku.edu.cn"
       },
       {
         "id": "C",
-        "text": "可能小于参数里的字节数（如：截断、中断）"
+        "text": "教师姓名是黄群"
       },
       {
         "id": "D",
-        "text": "huangqun@pku.edu.cn"
+        "text": "课程名称是计算机网络-2026年秋Socket编程入门"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「计算机网络-2026年秋Socket编程入门」。这一页写有：huangqun@pku.edu.cn。",
-    "quote": "huangqun@pku.edu.cn"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "封面课程名称是「计算机网络-2026年秋Socket编程入门」。",
+    "quote": "计算机网络-2026年秋Socket编程入门"
   },
   {
     "page": 2,
-    "stem": "本页「创建一个网络应用」写明了下列哪一项？",
+    "stem": "创建一个网络应用时，客户程序、服务器程序和套接字各自承担什么角色？",
     "options": [
       {
         "id": "A",
-        "text": "read从描述符fd中读取(接收)长度为返回值的字节数至buf中"
+        "text": "网络应用由一个客户程序和一个服务器程序组成"
+      },
+      {
+        "id": "B",
+        "text": "客户程序和服务器程序只能运行在同一台端系统上，不能通过网络通信"
+      },
+      {
+        "id": "C",
+        "text": "两个程序可以运行在不同的端系统上，并通过网络进行通信"
+      },
+      {
+        "id": "D",
+        "text": "Socket是程序间调用网络发送和接收数据的接口"
+      }
+    ],
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "本页说明网络应用由客户程序和服务器程序组成，二者可在不同端系统上通过网络通信；Socket是程序间调用网络发送和接收数据的接口。",
+    "quote": "Socket( 套接字 )： 程序间调用网络发送 / 接收数据的接口"
+  },
+  {
+    "page": 3,
+    "stem": "回音服务样例中，客户程序和服务器分别如何处理键盘输入和回送数据？",
+    "options": [
+      {
+        "id": "A",
+        "text": "客户程序从键盘读入一行字符后，直接在屏幕上显示，并不发送给服务器"
       },
       {
         "id": "B",
@@ -38,203 +71,206 @@
       },
       {
         "id": "C",
-        "text": "sa_family是2字节的地址家族，一般是“AF_xxx”形式的常量，常用地址类"
-      },
-      {
-        "id": "D",
-        "text": "两个程序可以运行在不同的端系统上，并通过网络进行通信"
-      }
-    ],
-    "answer": "D",
-    "explanation": "本页标题为「创建一个网络应用」。这一页写有：两个程序可以运行在不同的端系统上，并通过网络进行通信。",
-    "quote": "两个程序可以运行在不同的端系统上，并通过网络进行通信"
-  },
-  {
-    "page": 3,
-    "stem": "本页「样例程序：回音服务」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
         "text": "服务器接收数据，然后将收到的数据回送给客户"
       },
       {
-        "id": "B",
-        "text": "/* Returns file descriptor or -1 on error */"
-      },
-      {
-        "id": "C",
-        "text": "应用可以通过socket API调用两种传输服务:不可靠的数据报服务：由UDP协议实现"
-      },
-      {
         "id": "D",
-        "text": "Linux系统（包括socket API)使用 struct sockaddr"
+        "text": "客户接收回送的数据，在屏幕上显示出来"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「样例程序：回音服务」。这一页写有：服务器接收数据，然后将收到的数据回送给客户。",
-    "quote": "服务器接收数据，然后将收到的数据回送给客户"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "回音服务中，客户把键盘读入的一行发给服务器，服务器回送数据，客户再把回送内容显示在屏幕上。",
+    "quote": "客户程序从键盘读入一行字符（数据），发送给服务器"
   },
   {
     "page": 4,
-    "stem": "本页「应用编程接口：socket API」写明了下列哪一项？",
+    "stem": "socket API采用哪种通信模式，并且可以通过它调用哪两种传输服务？",
     "options": [
       {
         "id": "A",
-        "text": "14 while (fgets(sendline, MAXLINE, stdin) != NULL) {"
+        "text": "socket API采用客户-服务器模式，客户总是主动发起通信的一方"
       },
       {
         "id": "B",
-        "text": "通过绑定监听描述符"
+        "text": "不可靠的数据报服务由UDP协议实现"
       },
       {
         "id": "C",
-        "text": "可靠的字节流服务：由TCP协议实现"
+        "text": "可靠的字节流服务由TCP协议实现"
       },
       {
         "id": "D",
-        "text": "ssize_t sendto("
+        "text": "不可靠的数据报服务由TCP协议实现"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「应用编程接口：socket API」。这一页写有：可靠的字节流服务：由TCP协议实现。",
-    "quote": "可靠的字节流服务：由TCP协议实现"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页写明客户-服务器模式，以及UDP提供不可靠数据报服务、TCP提供可靠字节流服务。",
+    "quote": "不可靠的数据报服务： 由 UDP 协议实现"
   },
   {
     "page": 5,
-    "stem": "本页「使用socket: 套接字描述符」写明了下列哪一项？",
+    "stem": "在套接字描述符上收发数据时，read和write各自完成什么？",
     "options": [
       {
         "id": "A",
-        "text": "SOCK_DGRAM代表UDP数据报"
+        "text": "read从描述符fd中读取（接收）长度为返回值的字节数至buf中"
       },
       {
         "id": "B",
-        "text": "自身主机IP地址"
+        "text": "write向描述符fd中写入（发送）buf中长度为返回值的字节数"
       },
       {
         "id": "C",
-        "text": "读写操作前，需要对套接字描述符进行设置"
+        "text": "read从描述符fd中读取数据后丢弃这些字节，并不放入buf"
       },
       {
         "id": "D",
-        "text": "int write(int fd, void *buf, size_t count);"
+        "text": "在套接字描述符上的发送、接收数据的行为可以用文件读写调用完成"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「使用socket: 套接字描述符」。这一页写有：int write(int fd, void *buf, size_t count);。",
-    "quote": "int write(int fd, void *buf, size_t count);"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "套接字收发可以用文件读写完成：read把返回值长度的字节读入buf，write把返回值长度的字节从buf写出。",
+    "quote": "在套接字描述符上的发送、接收数据的行为可以用文件读写调用完成"
   },
   {
     "page": 6,
-    "stem": "本页「问题」写明了下列哪一项？",
+    "stem": "读写操作前，套接字描述符需要关联哪些网络相关信息？",
     "options": [
       {
         "id": "A",
-        "text": "端口号（port number）：端口号被用来区分同一个主机上的不同进程"
+        "text": "读写操作前，需要对套接字描述符进行设置，并与网络相关信息关联"
       },
       {
         "id": "B",
-        "text": "如：网络通信类型（TCP、UDP）"
+        "text": "需要设置的信息包括网络通信类型（TCP、UDP）和自身主机IP地址"
       },
       {
         "id": "C",
-        "text": "recvfrom收到的消息可以来自不同的客户端；"
+        "text": "当主机有多个网络应用时，用端口区分应用程序，同时还要设置通信对象"
       },
       {
         "id": "D",
-        "text": "阻塞 / 非阻塞"
+        "text": "仅仅read与write函数就足够完成套接字通信，不必再设置描述符"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「问题」。这一页写有：如：网络通信类型（TCP、UDP）。",
-    "quote": "如：网络通信类型（TCP、UDP）"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页指出仅仅read与write不够，读写前要把描述符与通信类型、本机IP、端口和通信对象关联。",
+    "quote": "读写操作前，需要对套接字描述符进行设置"
   },
   {
     "page": 7,
-    "stem": "本页「进程如何标识自己」写明了下列哪一项？",
+    "stem": "为什么不能只用主机地址标识进程，进程标识最终包括什么？",
     "options": [
       {
         "id": "A",
-        "text": "因此，进程标识包括：主机地址 +与该进程关联的端口号"
+        "text": "可以用进程所在主机的地址单独标识进程"
       },
       {
         "id": "B",
-        "text": "因此，即使多个连接共用服务器端口号，也能区分"
+        "text": "不能只用主机地址标识进程，因为同一个主机上可能运行着许多进程"
       },
       {
         "id": "C",
-        "text": "Socket(套接字)：程序间调用网络发送/接收数据的接口"
+        "text": "端口号被用来区分同一个主机上的不同进程"
       },
       {
         "id": "D",
-        "text": "char sa_data[14]; /*value of address，14 bytes*/"
+        "text": "进程标识包括主机地址以及与该进程关联的端口号"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「进程如何标识自己」。这一页写有：因此，进程标识包括：主机地址 +与该进程关联的端口号。",
-    "quote": "因此，进程标识包括：主机地址 +与该进程关联的端口号"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "同一主机上可能有许多进程，因此进程标识是主机地址加上与该进程关联的端口号。",
+    "quote": "主机地址 + 与该进程关联的端口号"
   },
   {
     "page": 8,
-    "stem": "本页「创建套接字：socket()」写明了下列哪一项？",
+    "stem": "调用socket()创建套接字时，domain和type分别指明什么？",
     "options": [
       {
         "id": "A",
-        "text": "u_short sa_family; /*type of address，2 bytes*/"
+        "text": "客户或服务器调用socket()创建本地套接字，并返回套接字描述符"
       },
       {
         "id": "B",
-        "text": "int domain, /* AF_UNIX, AF_INET, etc. */"
+        "text": "domain指明网络层地址家族，一般是“AF_xxx”形式的常量"
       },
       {
         "id": "C",
-        "text": "客户端调用connect向服务器发起建立连接的请求"
+        "text": "SOCK_STREAM代表TCP字节流，SOCK_DGRAM代表UDP数据报"
       },
       {
         "id": "D",
-        "text": "14 inet_pton(AF_INET, argv[1], &servaddr.sin_addr);"
+        "text": "SOCK_STREAM代表UDP数据报，SOCK_DGRAM代表TCP字节流"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「创建套接字：socket()」。这一页写有：int domain, /* AF_UNIX, AF_INET, etc. */。",
-    "quote": "int domain, /* AF_UNIX, AF_INET, etc. */"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "socket()返回套接字描述符；domain指明地址家族，type中SOCK_STREAM对应TCP字节流，SOCK_DGRAM对应UDP数据报。",
+    "quote": "SOCK_STREAM 代表 TCP 字节流"
   },
   {
     "page": 9,
-    "stem": "本页「绑定套接字地址：bind()」写明了下列哪一项？",
+    "stem": "bind()如何绑定服务器本地地址，客户程序不调用bind()时端口如何分配？",
     "options": [
       {
         "id": "A",
-        "text": "同时输出至标准输出"
+        "text": "bind()用来将服务器本地套接字地址sa与描述符socket_fd绑定"
       },
       {
         "id": "B",
-        "text": "参数：套接字描述符"
+        "text": "这里的地址等于本地IP加上进程端口号"
       },
       {
         "id": "C",
-        "text": "const struct sockaddr *to,"
+        "text": "客户程序不需要调用bind()，操作系统将为其在1024～50000之间分配一个端口号"
       },
       {
         "id": "D",
-        "text": "TCP with"
+        "text": "客户程序不需要调用bind()，操作系统将为其在1039～50000之间分配一个端口号"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「绑定套接字地址：bind()」。这一页写有：参数：套接字描述符。",
-    "quote": "参数：套接字描述符"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "bind把本地IP加端口号组成的地址绑定到socket_fd；客户通常不调用bind，由操作系统在1024～50000之间分配端口。",
+    "quote": "操作系统将为其在 1024 ～ 50000 之间分配一个端口号"
   },
   {
     "page": 10,
-    "stem": "本页「绑定套接字地址：通用地址」写明了下列哪一项？",
+    "stem": "Socket API为什么都使用struct sockaddr，调用时为什么要强制类型转换？",
     "options": [
       {
         "id": "A",
-        "text": "SOCK_DGRAM代表UDP数据报"
+        "text": "所有Socket API函数都用struct sockaddr作为参数"
       },
       {
         "id": "B",
-        "text": "由应用开发者控制"
+        "text": "struct sockaddr是通用的套接字地址结构，是其他地址结构的“虚父类”"
       },
       {
         "id": "C",
@@ -242,195 +278,372 @@
       },
       {
         "id": "D",
-        "text": "8 servaddr.sin_family = AF_INET;"
+        "text": "调用时为防止编译错误不需要做强制类型转换"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「绑定套接字地址：通用地址」。这一页写有：调用时为防止编译错误需要做强制类型转换。",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Socket API统一使用通用地址结构struct sockaddr，因此调用时需要强制类型转换以避免编译错误。",
     "quote": "调用时为防止编译错误需要做强制类型转换"
   },
   {
     "page": 11,
-    "stem": "本页「绑定套接字地址：IPv4地址」写明了下列哪一项？",
+    "stem": "struct sockaddr_in如何描述IPv4套接字地址，sin_family和sin_port各存放什么？",
     "options": [
       {
         "id": "A",
-        "text": "sin_port：存放端口号(按照网络字节序存储)"
+        "text": "struct sockaddr_in是专门描述IPv4套接字地址的结构，可以当作struct sockaddr的一个“子类”"
       },
       {
         "id": "B",
-        "text": "结束服务，继续为下个客户端服务"
+        "text": "sin_family是AF_INET(IPv4)，是编程时实际使用的地址类型"
       },
       {
         "id": "C",
-        "text": "客户端的IP地址和端口记录在cliaddr中"
+        "text": "sin_port存放端口号，并按照网络字节序存储"
       },
       {
         "id": "D",
-        "text": "由应用开发者控制"
+        "text": "struct sockaddr_in不是专门描述IPv4套接字地址的结构"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「绑定套接字地址：IPv4地址」。这一页写有：sin_port：存放端口号(按照网络字节序存储)。",
-    "quote": "sin_port：存放端口号(按照网络字节序存储)"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "sockaddr_in专门描述IPv4地址；sin_family为AF_INET，sin_port按网络字节序存放端口号。",
+    "quote": "struct sockaddr_in 是专门描述 IPv4 套接字地址的结构"
   },
   {
     "page": 12,
-    "stem": "本页「struct sockaddr 与 struct so…」写明了下列哪一项？",
+    "stem": "用户初始化套接字地址时为何使用struct sockaddr_in，调用API时为何再强制转换？",
     "options": [
       {
         "id": "A",
-        "text": "struct sockaddr 可以看作是 struct sockaddr_in 的“父类”"
+        "text": "Linux系统（包括socket API）使用struct sockaddr"
       },
       {
         "id": "B",
-        "text": "客户端的IP地址和端口记录在cliaddr中"
+        "text": "用户使用struct sockaddr_in进行初始化，因为这样更结构化"
       },
       {
         "id": "C",
-        "text": "客户接收回送的数据，在屏幕上显示出来"
+        "text": "调用socket API时强制转换为struct sockaddr，以统一接口"
       },
       {
         "id": "D",
-        "text": "两个程序可以运行在不同的端系统上，并通过网络进行通信"
+        "text": "Linux系统在排除socket API之后才使用struct sockaddr"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「struct sockaddr 与 struct sockaddr_in」。这一页写有：struct sockaddr 可以看作是 struct sockaddr_in 的“父类”。",
-    "quote": "struct sockaddr 可以看作是 struct sockaddr_in 的“父类”"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "系统接口使用sockaddr；用户用更结构化的sockaddr_in初始化，调用API时再强制转换为sockaddr。",
+    "quote": "使用 struct sockaddr_in 进行初始化（更结构化）"
   },
   {
     "page": 13,
-    "stem": "本页「关闭套接字：close()」写明了下列哪一项？",
+    "stem": "对TCP和UDP套接字描述符调用close()时，各自会引起什么？",
     "options": [
       {
         "id": "A",
-        "text": "连接关闭后释放资源"
+        "text": "客户和服务器调用close()关闭一个套接字"
       },
       {
         "id": "B",
-        "text": "阻塞 / 非阻塞"
+        "text": "当实参fd为TCP套接字描述符时，close()会向远程进程发送关闭连接的消息，并在连接关闭后释放资源"
       },
       {
         "id": "C",
-        "text": "17 sendto(sockfd, mesg, n, 0, cliaddr, len);"
+        "text": "当实参fd为UDP套接字描述符时，close()会引起为此描述符分配的资源被内核释放"
       },
       {
         "id": "D",
-        "text": "读写操作前，需要对套接字描述符进行设置"
+        "text": "当实参fd为UDP套接字描述符时，close()也会向远程进程发送关闭连接的消息"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「关闭套接字：close()」。这一页写有：连接关闭后释放资源。",
-    "quote": "连接关闭后释放资源"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "只有TCP描述符调用close时才发送关闭连接消息并在连接关闭后释放资源；UDP描述符则由内核释放该描述符资源。",
+    "quote": "当实参 fd 为 TCP 套接字描述符时"
   },
   {
     "page": 14,
-    "stem": "本页「UDP与TCP的Socket API」写明了下列哪一项？",
+    "stem": "UDP和TCP在用套接字描述符收发数据前，各自是否需要建立连接？",
     "options": [
       {
         "id": "A",
-        "text": "Socket(套接字)：程序间调用网络发送/接收数据的接口"
+        "text": "UDP是无连接的，可以直接用fd收发数据，无需建立连接"
       },
       {
         "id": "B",
-        "text": "sendto时，直接在参数里指定目标，不用管目标是否接受数据（无连接）"
+        "text": "TCP是面向连接的，在收发数据前还需要建立连接，收发完成后也需要关闭"
       },
       {
         "id": "C",
-        "text": "需要多次调用，确保完成"
+        "text": "sendto时直接在参数里指定目标，不用管目标是否接受数据"
       },
       {
         "id": "D",
-        "text": "fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
+        "text": "TCP在收发数据前还不需要建立连接"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「UDP与TCP的Socket API」。这一页写有：sendto时，直接在参数里指定目标，不用管目标是否接受数据（无连接）。",
-    "quote": "sendto时，直接在参数里指定目标，不用管目标是否接受数据（无连接）"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "UDP无连接，可直接用fd收发；TCP面向连接，收发前要建立连接，完成后还要关闭。",
+    "quote": "UDP：无连接，可以直接用 fd 收发数据，无需建立连接"
   },
   {
     "page": 15,
-    "stem": "本页「UDP的发送与接收函数」写明了下列哪一项？",
+    "stem": "sendto和recvfrom分别如何发送和接收UDP数据？",
     "options": [
       {
         "id": "A",
-        "text": "const struct sockaddr *sa,"
+        "text": "recvfrom成功时返回读到的字节数，出错时返回-1"
       },
       {
         "id": "B",
-        "text": "int flags, /* usually 0*/"
+        "text": "客户或服务器调用sendto发送数据，数据在buff中，对方地址在to中"
       },
       {
         "id": "C",
-        "text": "char sa_data[14]; /*value of address，14 bytes*/"
+        "text": "客户或服务器调用recvfrom接收数据，收到的数据放在buff中，对方地址在from中"
       },
       {
         "id": "D",
-        "text": "type指明传输层协议：SOCK_STREAM代表TCP字节流"
+        "text": "sendto从套接字读取数据，recvfrom负责发送数据"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「UDP的发送与接收函数」。这一页写有：int flags, /* usually 0*/。",
-    "quote": "int flags, /* usually 0*/"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "UDP发送与接收函数页说明sendto按to中的地址发送buff中的数据，recvfrom把收到的数据放入buff并记录from中的对方地址。",
+    "quote": "客户或服务器调用recvfrom()接收数据"
   },
   {
     "page": 16,
-    "stem": "本页「UDP的发送与接收函数」写明了下列哪一项？",
+    "stem": "sendto和recvfrom的返回值表示什么，为什么可能要多次调用？",
     "options": [
       {
         "id": "A",
-        "text": "14 for ( ; ; ) {"
+        "text": "返回值永远等于参数里的字节数，一次调用一定完成"
       },
       {
         "id": "B",
-        "text": "返回值：本次调用实际发送/接收的字节数"
+        "text": "返回值可能小于参数里的字节数，例如发生截断或中断"
       },
       {
         "id": "C",
-        "text": "Linux系统中程序通过访问套接字描述符来进行套接字通信"
+        "text": "返回值是本次调用实际发送或接收的字节数"
       },
       {
         "id": "D",
-        "text": "bind声明对某个端口（如HTTP对80端口）的占用"
+        "text": "需要多次调用，才能确保发送或接收完成"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「UDP的发送与接收函数」。这一页写有：返回值：本次调用实际发送/接收的字节数。",
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "这一页写明返回值是本次实际发送或接收的字节数，可能小于参数中的字节数，因此需要多次调用以确保完成。",
     "quote": "返回值：本次调用实际发送/接收的字节数"
   },
   {
     "page": 17,
-    "stem": "本页「基于UDP的套接字通信流程」写明了下列哪一项？",
+    "stem": "基于UDP的套接字通信流程中，服务器循环如何为不同客户端提供服务？",
     "options": [
       {
         "id": "A",
-        "text": "struct in_addr {"
+        "text": "服务器在While(true)循环中反复调用recvfrom接收请求并用sendto回送应答"
       },
       {
         "id": "B",
-        "text": "采用客户-服务器模式：客户总是主动发起通信的一方，服务器始终在等待客户的服务请求到来"
+        "text": "recvfrom收到的消息可以来自不同的客户端"
       },
       {
         "id": "C",
-        "text": "更复杂的socket编程"
+        "text": "sendto即为一次服务，返回后继续为下个客户端服务"
       },
       {
         "id": "D",
-        "text": "sendto即为一次服务，返回后继续为下个客户端服务"
+        "text": "recvfrom收到的消息只能来自同一个预先绑定的客户端"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「基于UDP的套接字通信流程」。这一页写有：sendto即为一次服务，返回后继续为下个客户端服务。",
-    "quote": "sendto即为一次服务，返回后继续为下个客户端服务"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "服务器在While(true)中recvfrom/sendto；消息可来自不同客户端，一次sendto就是一次服务，随后继续服务下一个客户端。",
+    "quote": "recvfrom 收到的消息可以来自不同的客户端"
   },
   {
     "page": 18,
-    "stem": "本页「UDP回音服务器代码：main」写明了下列哪一项？",
+    "stem": "UDP回音服务器的main函数如何创建套接字并回送收到的报文？",
     "options": [
       {
         "id": "A",
-        "text": "12 bind(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
+        "text": "服务器使用SOCK_STREAM，并且从不调用recvfrom"
+      },
+      {
+        "id": "B",
+        "text": "随后用sendto把刚收到的n字节数据发回同一个客户端地址"
+      },
+      {
+        "id": "C",
+        "text": "循环中先用recvfrom接收报文，并记录客户端地址"
+      },
+      {
+        "id": "D",
+        "text": "服务器用SOCK_DGRAM创建UDP套接字，并把地址绑定到预定义端口8000"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "UDP回音服务器main创建数据报套接字、绑定8000端口，循环中recvfrom后用sendto按原长度回送。",
+    "quote": "n = recvfrom(sockfd, mesg, MAXLINE, 0, cliaddr, &len);"
+  },
+  {
+    "page": 19,
+    "stem": "UDP回音客户端Part 1如何准备服务器地址？",
+    "options": [
+      {
+        "id": "A",
+        "text": "命令行参数不足时打印usage: echoCli <IPaddress>并退出"
+      },
+      {
+        "id": "B",
+        "text": "客户端创建SOCK_DGRAM套接字"
+      },
+      {
+        "id": "C",
+        "text": "用inet_pton把命令行中的IP地址写入servaddr，并把端口设为SERV_PORT"
+      },
+      {
+        "id": "D",
+        "text": "客户端不读取命令行IP地址，服务器地址始终为空"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "UDP回音客户端Part 1检查参数、创建数据报套接字，并把命令行IP和SERV_PORT写入servaddr。",
+    "quote": "UDP回音客户端代码：Part 1"
+  },
+  {
+    "page": 20,
+    "stem": "UDP回音客户端第二部分循环里，sendto和recvfrom各自完成什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "随后用recvfrom接收回音，并把收到的内容写到标准输出"
+      },
+      {
+        "id": "B",
+        "text": "循环从标准输入读取一行后，用sendto把这一行发给服务器"
+      },
+      {
+        "id": "C",
+        "text": "sendto的目的地址是servaddr，长度为sizeof(servaddr)"
+      },
+      {
+        "id": "D",
+        "text": "循环只调用recvfrom，从不调用sendto"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "UDP回音客户端第二部分在循环中用sendto把输入行发给servaddr，再用recvfrom接收并输出回音。",
+    "quote": "sendto(sockfd, sendline, strlen(sendline), 0, (struct sockaddr *)servaddr, sizeof(servaddr));"
+  },
+  {
+    "page": 21,
+    "stem": "样例代码没有考虑哪两个函数的返回值？",
+    "options": [
+      {
+        "id": "A",
+        "text": "样例代码已经完整检查了sendto和recvfrom的返回值"
+      },
+      {
+        "id": "B",
+        "text": "样例代码没有考虑recvfrom的返回值"
+      },
+      {
+        "id": "C",
+        "text": "样例代码没有考虑sendto的返回值"
+      },
+      {
+        "id": "D",
+        "text": "样例代码没有考虑sendto与recvfrom这两个函数的返回值"
+      }
+    ],
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "警告页写明样例代码没有考虑sendto与recvfrom的返回值。",
+    "quote": "样例代码没有考虑sendto与recvfrom返回值"
+  },
+  {
+    "page": 22,
+    "stem": "使用TCP套接字编程时为何需要建立连接，TCP连接可以怎样理解？",
+    "options": [
+      {
+        "id": "A",
+        "text": "使用TCP套接字编程时，需要建立连接"
+      },
+      {
+        "id": "B",
+        "text": "可将TCP连接想像成一对套接字之间的一条封闭管道"
+      },
+      {
+        "id": "C",
+        "text": "发送端TCP将要发送的字节序列从管道的一端（套接字）送入，接收端从另一端取出"
+      },
+      {
+        "id": "D",
+        "text": "使用TCP套接字编程时，不需要建立连接"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP编程需要建立连接；连接可看成一对套接字之间的封闭管道，发送端送入字节序列，接收端取出。",
+    "quote": "可将 TCP 连接想像成一对套接字之间的一条封闭管道"
+  },
+  {
+    "page": 23,
+    "stem": "TCP服务器如何用监听套接字和连接套接字接待新的连接请求？",
+    "options": [
+      {
+        "id": "A",
+        "text": "服务器进程维护多个套接字，包括1个监听套接字和多个连接套接字"
       },
       {
         "id": "B",
@@ -438,203 +651,90 @@
       },
       {
         "id": "C",
-        "text": "struct sockaddr是通用的套接字地址结构，是其他地址结构的“虚父类”"
+        "text": "若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户"
       },
       {
         "id": "D",
-        "text": "int write(int fd, void *buf, size_t count);"
+        "text": "服务器进程维护4个监听套接字和多个连接套接字"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「UDP回音服务器代码：main」。这一页写有：12 bind(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));。",
-    "quote": "12 bind(sockfd, (struct sockaddr *) &servaddr, sizeof(servaddr));"
-  },
-  {
-    "page": 19,
-    "stem": "本页「UDP回音客户端代码：Part 1」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "9 sockfd = socket(AF_INET, SOCK_DGRAM, 0);"
-      },
-      {
-        "id": "B",
-        "text": "阻塞 / 非阻塞"
-      },
-      {
-        "id": "C",
-        "text": "在线手册：Linux man pages (die.net)"
-      },
-      {
-        "id": "D",
-        "text": "Socket编程：通过套接字描述符fd进行收发数据"
-      }
+    "answers": [
+      "A",
+      "B",
+      "C"
     ],
-    "answer": "A",
-    "explanation": "本页标题为「UDP回音客户端代码：Part 1」。这一页写有：9 sockfd = socket(AF_INET, SOCK_DGRAM, 0);。",
-    "quote": "9 sockfd = socket(AF_INET, SOCK_DGRAM, 0);"
-  },
-  {
-    "page": 20,
-    "stem": "本页「UDP回音客户端代码：Part 2」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "需要在通信完毕后调用close关闭"
-      },
-      {
-        "id": "B",
-        "text": "20 exit(0);"
-      },
-      {
-        "id": "C",
-        "text": "套接字描述符的创建、地址绑定"
-      },
-      {
-        "id": "D",
-        "text": "回答：不能！因为同一个主机上可能运行着许多进程"
-      }
-    ],
-    "answer": "B",
-    "explanation": "本页标题为「UDP回音客户端代码：Part 2」。这一页写有：20 exit(0);。",
-    "quote": "20 exit(0);"
-  },
-  {
-    "page": 21,
-    "stem": "本页课件的标题是下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "14 for ( ; ; ) {"
-      },
-      {
-        "id": "B",
-        "text": "Warning：样例代码没有考虑sendto与recvfrom返回值"
-      },
-      {
-        "id": "C",
-        "text": "6 fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
-      },
-      {
-        "id": "D",
-        "text": "注意：只是分配新的描述符，但不分配端口"
-      }
-    ],
-    "answer": "B",
-    "explanation": "这一页课件的标题是「Warning：样例代码没有考虑sendto与recvfrom返回值」。",
-    "quote": "Warning：样例代码没有考虑sendto与recvfrom返回值"
-  },
-  {
-    "page": 22,
-    "stem": "本页「TCP套接字：面向连接」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "1 int main(int argc, char **argv){"
-      },
-      {
-        "id": "B",
-        "text": "UDP：收发数据"
-      },
-      {
-        "id": "C",
-        "text": "可将TCP连接想像成一对套接字之间的一条封闭管道：发送端TCP将要发送的字节序列从管道的一端（套接字）送入"
-      },
-      {
-        "id": "D",
-        "text": "监听套接字上可以继续等待：若给每个连接套接字分配一个进程，服务进程继续监听，则允许服务器同时服务多个客户（并发模式）"
-      }
-    ],
-    "answer": "C",
-    "explanation": "本页标题为「TCP套接字：面向连接」。这一页写有：可将TCP连接想像成一对套接字之间的一条封闭管道：发送端TCP将要发送的字节序列从管道的一端（套接字）送入。",
-    "quote": "可将TCP连接想像成一对套接字之间的一条封闭管道：发送端TCP将要发送的字节序列从管道的一端（套接字）送入"
-  },
-  {
-    "page": 23,
-    "stem": "本页「服务器端：监听新连接请求」写明了下列哪一项？",
-    "options": [
-      {
-        "id": "A",
-        "text": "也可以使用原服务进程处理所有连接套接字（循环模式）"
-      },
-      {
-        "id": "B",
-        "text": "I/O多路复用：同时处理多个套接字描述符（select, poll, epoll…）"
-      },
-      {
-        "id": "C",
-        "text": "7 exit(EXIT_FAILURE);"
-      },
-      {
-        "id": "D",
-        "text": "listen：监听某个端口上是否有连接请求"
-      }
-    ],
-    "answer": "A",
-    "explanation": "本页标题为「服务器端：监听新连接请求」。这一页写有：也可以使用原服务进程处理所有连接套接字（循环模式）。",
-    "quote": "也可以使用原服务进程处理所有连接套接字（循环模式）"
+    "explanation": "服务器维护1个监听套接字和多个连接套接字；收到请求后创建连接套接字，并发模式可同时服务多个客户。",
+    "quote": "服务器进程维护多个套接字，包括 1 个监听套接字 + 多个连接套接字"
   },
   {
     "page": 24,
-    "stem": "本页「建立连接：connect()」写明了下列哪一项？",
+    "stem": "客户端调用connect()发起连接时，服务器的地址信息放在哪里？",
     "options": [
       {
         "id": "A",
-        "text": "优点：无论何种类型的网络地址，都能统一处理，简化了操作系统实现"
+        "text": "客户端调用connect向服务器发起建立连接的请求"
       },
       {
         "id": "B",
-        "text": "send/recv: 针对网络程序，加入第四个参数进行控制"
+        "text": "服务器的IP地址和端口信息在servaddr中"
       },
       {
         "id": "C",
-        "text": "const struct sockaddr *servaddr, /* server address */"
+        "text": "connect的参数包括套接字描述符socket_fd、服务器地址servaddr和地址结构长度addrlen"
       },
       {
         "id": "D",
-        "text": "I/O多路复用：同时处理多个套接字描述符（select, poll, epoll…）"
+        "text": "客户端调用connect时，服务器地址放在cliaddr中而不是servaddr中"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「建立连接：connect()」。这一页写有：const struct sockaddr *servaddr, /* server address */。",
-    "quote": "const struct sockaddr *servaddr, /* server address */"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "客户端调用connect发起连接，服务器IP和端口放在servaddr中；函数参数包括socket_fd、servaddr和addrlen。",
+    "quote": "服务器的 IP 地址和端口信息在 servaddr 中"
   },
   {
     "page": 25,
-    "stem": "本页「TCP服务器监听套接字：listen()」写明了下列哪一项？",
+    "stem": "listen()把套接字变成什么状态，参数backlog设定什么？",
     "options": [
       {
         "id": "A",
-        "text": "UDP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源"
+        "text": "listen()将主动套接字转变为被动套接字，进入监听状态"
       },
       {
         "id": "B",
-        "text": "sin_zero：为与sockaddr大小兼容而保留的空字节"
+        "text": "backlog设定了监听队列长度"
       },
       {
         "id": "C",
-        "text": "int backlog;) //maximum connection queue length"
+        "text": "listen的注释把backlog说明为maximum connection queue length"
       },
       {
         "id": "D",
-        "text": "3 struct sockaddr_in servaddr;"
+        "text": "backlog设定的是发送缓冲区的字节数，而不是监听队列长度"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「TCP服务器监听套接字：listen()」。这一页写有：int backlog;) //maximum connection queue length。",
-    "quote": "int backlog;) //maximum connection queue length"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "listen把主动套接字变成被动监听套接字；backlog设定监听队列长度，注释为maximum connection queue length。",
+    "quote": "backlog 设定了监听队列长度"
   },
   {
     "page": 26,
-    "stem": "本页「TCP套接字接收连接请求：accept()」写明了下列哪一项？",
+    "stem": "accept()从已建立连接的队列中取出客户端后，返回值和客户端地址如何使用？",
     "options": [
       {
         "id": "A",
-        "text": "3 struct sockaddr_in servaddr;"
+        "text": "服务端从已建立连接的队列中出队列一个客户端"
       },
       {
         "id": "B",
-        "text": "客户或服务器调用socket()创建本地套接字，返回套接字描述符"
+        "text": "返回值是用来和客户端交换数据的临时套接字描述符，通信完毕后需要调用close关闭"
       },
       {
         "id": "C",
@@ -642,236 +742,276 @@
       },
       {
         "id": "D",
-        "text": "application"
+        "text": "返回值是用来和服务器交换数据的临时套接字描述符"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「TCP套接字接收连接请求：accept()」。这一页写有：客户端的IP地址和端口记录在cliaddr中。",
-    "quote": "客户端的IP地址和端口记录在cliaddr中"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "accept从已建立连接队列取出一个客户端，返回与该客户端通信的临时描述符，并把客户端地址记入cliaddr。",
+    "quote": "返回值是用来和客户端交换数据的临时套接字描述符"
   },
   {
     "page": 27,
-    "stem": "本页「基于TCP的套接字通信流程」写明了下列哪一项？",
+    "stem": "基于TCP的套接字通信流程中，双方建立连接后如何收发，服务器如何继续服务？",
     "options": [
       {
         "id": "A",
-        "text": "(struct sockaddr *)servaddr, sizeof(servaddr));"
+        "text": "客户端调用connect，服务器依次调用bind、listen和accept"
       },
       {
         "id": "B",
-        "text": "结束服务，继续为下个客户端服务"
+        "text": "双方通过write和read收发数据，客户端读到的内容同时输出至标准输出"
       },
       {
         "id": "C",
-        "text": "fprintf(stderr, %s\\n, \"usage: echoCli <IPaddress>\");"
+        "text": "服务器在while(true)循环中结束一次服务后，继续为下个客户端服务"
       },
       {
         "id": "D",
-        "text": "6 sockfd = socket(AF_INET, SOCK_DGRAM, 0);"
+        "text": "服务器结束一次服务后，继续为下个服务器服务"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「基于TCP的套接字通信流程」。这一页写有：结束服务，继续为下个客户端服务。",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP流程中客户端connect，服务器bind、listen、accept；双方write/read，服务器在while(true)中继续服务下一个客户端。",
     "quote": "结束服务，继续为下个客户端服务"
   },
   {
     "page": 28,
-    "stem": "本页「TCP回音服务端代码：main」写明了下列哪一项？",
+    "stem": "TCP回音服务端main如何创建监听套接字，并在循环中接受连接？",
     "options": [
       {
         "id": "A",
-        "text": "(struct sockaddr *)servaddr, sizeof(servaddr));"
+        "text": "listenfd是监听的套接字描述符，由socket(AF_INET, SOCK_STREAM, 0)创建"
       },
       {
         "id": "B",
-        "text": "对方通信进程的地址在from中"
+        "text": "服务器对listenfd调用bind和listen后，在循环中用accept得到connfd"
       },
       {
         "id": "C",
-        "text": "17 str_echo(connfd); /* process the request */"
+        "text": "connfd是临时套接字描述符，accept只是分配新的描述符，但不分配端口"
       },
       {
         "id": "D",
-        "text": "struct sockaddr_in是专门描述IPv4套接字地址的结构，可以当作struct sockaddr的一个“子类”"
+        "text": "服务器用SOCK_DGRAM创建套接字，并且循环中从不调用accept"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「TCP回音服务端代码：main」。这一页写有：17 str_echo(connfd); /* process the request */。",
-    "quote": "17 str_echo(connfd); /* process the request */"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "main用SOCK_STREAM创建listenfd，bind和listen后循环accept得到connfd；注释说明accept只分配新描述符，不分配端口。",
+    "quote": "监听的套接字描述符"
   },
   {
     "page": 29,
-    "stem": "本页「服务端通过sockfd提供回音服务」写明了下列哪一项？",
+    "stem": "str_echo如何从连接套接字读数据并写回，读失败时如何处理？",
     "options": [
       {
         "id": "A",
-        "text": "transport"
+        "text": "str_echo从sockfd读取数据到buf，读到的字节数大于0时再把同样长度的数据写回sockfd"
       },
       {
         "id": "B",
-        "text": "2 char mesg[MAXLINE];"
+        "text": "若n小于0且errno等于EINTR，则回到again处再次尝试读取"
       },
       {
         "id": "C",
-        "text": "bind声明对某个端口（如HTTP对80端口）的占用"
+        "text": "若n小于0且不是EINTR，则报告fail to read并以EXIT_FAILURE退出"
       },
       {
         "id": "D",
-        "text": "1 void str_echo(int sockfd)"
+        "text": "str_echo只向sockfd写入数据，从不从sockfd读取"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「服务端通过sockfd提供回音服务」。这一页写有：1 void str_echo(int sockfd)。",
-    "quote": "1 void str_echo(int sockfd)"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "str_echo在读到的字节数大于0时把n字节写回；EINTR则重试，其他读失败则报错并退出。",
+    "quote": "while ( (n = read(sockfd, buf, MAXLINE)) > 0)"
   },
   {
     "page": 30,
-    "stem": "本页「回音客户端代码：main」写明了下列哪一项？",
+    "stem": "TCP回音客户端main在连接服务器之前做了哪些准备？",
     "options": [
       {
         "id": "A",
-        "text": "socklen_t sa_len);"
+        "text": "随后连接服务器，并调用str_cli处理标准输入"
       },
       {
         "id": "B",
-        "text": "16 str_cli(stdin, sockfd);"
+        "text": "参数不是两个时打印usage: echoCli <IPaddress>"
       },
       {
         "id": "C",
-        "text": "连接关闭后释放资源"
+        "text": "客户端不连接服务器，只在本地回显输入"
       },
       {
         "id": "D",
-        "text": "9 servaddr.sin_addr.s_addr = htonl(INADDR_ANY);"
+        "text": "客户端创建流套接字，并把服务器地址写入servaddr"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「回音客户端代码：main」。这一页写有：16 str_cli(stdin, sockfd);。",
-    "quote": "16 str_cli(stdin, sockfd);"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "回音客户端main检查参数、创建套接字、填写服务器地址、连接后调用str_cli。",
+    "quote": "回音客户端代码：main"
   },
   {
     "page": 31,
-    "stem": "本页「客户端通过sockfd获得回音服务」写明了下列哪一项？",
+    "stem": "TCP回音客户端str_cli如何把一行输入发给服务器并读回显？",
     "options": [
       {
         "id": "A",
-        "text": "4 5 while (fgets(sendline, MAXLINE, fp) != NULL) {"
+        "text": "str_cli用fgets从输入读入一行"
       },
       {
         "id": "B",
-        "text": "同时输出至标准输出"
+        "text": "然后用write把这一行写到sockfd"
       },
       {
         "id": "C",
-        "text": "应用需显式地创建、使用和释放套接字"
+        "text": "str_cli只从sockfd读取，从不向服务器写入"
       },
       {
         "id": "D",
-        "text": "因此，进程标识包括：主机地址 +与该进程关联的端口号"
+        "text": "再用read从sockfd读回显，并用fputs输出"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「客户端通过sockfd获得回音服务」。这一页写有：4 5 while (fgets(sendline, MAXLINE, fp) != NULL) {。",
-    "quote": "4 5 while (fgets(sendline, MAXLINE, fp) != NULL) {"
+    "answers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "客户端str_cli把输入行写入sockfd，再读取回显并输出。",
+    "quote": "客户端通过sockfd获得回音服务"
   },
   {
     "page": 32,
-    "stem": "本页课件的标题是下列哪一项？",
+    "stem": "read与write的返回值表示什么，它和期望值有什么关系？",
     "options": [
       {
         "id": "A",
-        "text": "int protocol); /* usually zero */"
+        "text": "read与write返回的是实际接收或发送的字节数"
       },
       {
         "id": "B",
-        "text": "套接字描述符的创建、地址绑定"
+        "text": "read与write的这个返回值可能小于期望值"
       },
       {
         "id": "C",
-        "text": "45 if (argc != 2){"
+        "text": "read的返回值是实际接收的字节数，write的返回值是实际发送的字节数"
       },
       {
         "id": "D",
-        "text": "Warning：read与write的返回实际接收/发送字节数（可能小于期望值）"
+        "text": "read与write总是一次返回全部期望字节数"
       }
     ],
-    "answer": "D",
-    "explanation": "这一页课件的标题是「Warning：read与write的返回实际接收/发送字节数（可能小于期望值）」。",
-    "quote": "Warning：read与write的返回实际接收/发送字节数（可能小于期望值）"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页警告read与write返回实际接收或发送的字节数，并且这个值可能小于期望值。",
+    "quote": "read 与 write 的返回实际接收 / 发送字节数（可能小于期望值）"
   },
   {
     "page": 33,
-    "stem": "本页「比较：bind, listen, accept」写明了下列哪一项？",
+    "stem": "accept接受连接后如何分配描述符，系统内部怎样区分多个连接？",
     "options": [
       {
         "id": "A",
-        "text": "阅读：教材 2.7"
+        "text": "accept从队列取出连接请求，如果决定接受，则为该连接分配新的描述符fd"
       },
       {
         "id": "B",
-        "text": "多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号"
+        "text": "多个连接存在时，每个连接有各自的fd，但共用监听时的端口号"
       },
       {
         "id": "C",
-        "text": "服务器进程在监听套接字上等待客户的连接请求"
+        "text": "系统内部用源IP地址、源端口号、目的IP地址和目的端口号区分连接"
       },
       {
         "id": "D",
-        "text": "套接字描述符的创建、地址绑定"
+        "text": "多个连接存在时，每个连接使用各自不同的监听端口号"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「比较：bind, listen, accept」。这一页写有：多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号。",
-    "quote": "多个连接存在时，每个连接有各自的fd，但共用一个端口号，即监听时的端口号"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "accept接受请求后分配新fd；多个连接共用监听端口，系统用四元组区分连接。",
+    "quote": "系统内部用“源 IP 地址，源端口号，目的 IP 地址，目的端口号”区分连接"
   },
   {
     "page": 34,
-    "stem": "本页「比较：read/write, send/recv, s…」写明了下列哪一项？",
+    "stem": "read/write、send/recv和sendto/recvfrom在网络程序中各有什么用法？",
     "options": [
       {
         "id": "A",
-        "text": "UDP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源"
+        "text": "read/write与文件操作使用统一的接口"
       },
       {
         "id": "B",
-        "text": "struct sockaddr 可以看作是 struct sockaddr_in 的“父类”"
+        "text": "send/recv针对网络程序，加入第四个参数进行控制"
       },
       {
         "id": "C",
-        "text": "while(true)"
+        "text": "sendto/recvfrom供UDP使用；UDP也可以使用read/write或send/recv，但需要额外指定发送目标或接收来源"
       },
       {
         "id": "D",
-        "text": "服务器收到连接请求后，系统自动创建一个临时套接字（称连接套接字），与客户进程通信"
+        "text": "sendto/recvfrom供TCP使用，UDP不能使用这两个函数"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「比较：read/write, send/recv, sendto/recvfrom」。这一页写有：UDP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源。",
-    "quote": "UDP也可以使用read/write，send/recv，但需要额外指定发送目标/接收来源"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "read/write与文件接口统一；send/recv增加flags；sendto/recvfrom用于UDP，UDP也可在额外指定对端后使用前两类函数。",
+    "quote": "sendto/recvfrom: UDP 使用"
   },
   {
     "page": 35,
-    "stem": "本页「总结」写明了下列哪一项？",
+    "stem": "本讲总结中，Socket编程如何收发数据，更复杂的socket编程包括哪些处理方式？",
     "options": [
       {
         "id": "A",
-        "text": "Linux系统中程序通过访问套接字描述符来进行套接字通信"
+        "text": "Socket编程通过套接字描述符fd进行收发数据"
       },
       {
         "id": "B",
-        "text": "客户端调用connect向服务器发起建立连接的请求"
+        "text": "在线手册是Linux man pages（die.net）"
       },
       {
         "id": "C",
-        "text": "ssize_t sendto("
+        "text": "I/O多路复用同时处理多个套接字描述符，例如select、poll和epoll"
       },
       {
         "id": "D",
-        "text": "Socket编程：通过套接字描述符fd进行收发数据"
+        "text": "Socket编程不通过套接字描述符fd收发数据"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「总结」。这一页写有：Socket编程：通过套接字描述符fd进行收发数据。",
-    "quote": "Socket编程：通过套接字描述符fd进行收发数据"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "总结指出Socket编程通过fd收发数据，在线手册是Linux man pages，I/O多路复用可用select、poll、epoll处理多个描述符。",
+    "quote": "Socket 编程： 通过套接字描述符 fd 进行收发数据"
   }
 ]

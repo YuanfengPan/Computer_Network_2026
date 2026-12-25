@@ -276,6 +276,18 @@ body {
   border-top: 1px solid #f0f0f0;
 }
 
+.slide-question .ant-checkbox-wrapper {
+  align-items: flex-start;
+  white-space: normal;
+  line-height: 1.45;
+  margin-inline-start: 0;
+}
+
+.slide-question .ant-checkbox-wrapper span:last-child {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .slide-reader-zoom {
   position: fixed;
   inset: 0;

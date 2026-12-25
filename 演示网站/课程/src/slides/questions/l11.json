@@ -1,927 +1,1074 @@
 [
   {
     "page": 1,
-    "stem": "本页「计算机网络-2025年秋传输层（5）：新型传输层协议」写明了下列哪一项？",
+    "stem": "本讲封面印出的课程名称、教师姓名、联系邮箱是什么？",
     "options": [
       {
         "id": "A",
-        "text": "主机A发送启用了REMOVE_ADDR字段的报文段，指定要删除的路径地址"
+        "text": "联系邮箱是huangqun@pku.edu.cn"
       },
       {
         "id": "B",
-        "text": "应用: 浏览器；"
+        "text": "课程名称是计算机网络-2025年秋传输层（5）：新型传输层协议"
       },
       {
         "id": "C",
-        "text": "huangqun@pku.edu.cn"
+        "text": "教师姓名是黄群"
       },
       {
         "id": "D",
-        "text": "数据中心移动网络"
+        "text": "课程名称是计算机网络-2026年秋传输层（5）：新型传输层协议"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「计算机网络-2025年秋传输层（5）：新型传输层协议」。这一页写有：huangqun@pku.edu.cn。",
-    "quote": "huangqun@pku.edu.cn"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "封面课程名称是「计算机网络-2025年秋传输层（5）：新型传输层协议」。",
+    "quote": "计算机网络-2025年秋传输层（5）：新型传输层协议"
   },
   {
     "page": 2,
-    "stem": "本页「DCCP」写明了下列哪一项？",
+    "stem": "本讲目录把DCCP、MPTCP、QUIC中的哪些部分列为本讲内容？",
     "options": [
       {
         "id": "A",
-        "text": "显式新增：仅新增路径（并不启用新的子流），使用ADD_ADDR字段"
+        "text": "目录把「QUIC」列为本讲内容"
       },
       {
         "id": "B",
-        "text": "第一段数据随密钥同时发送建连仅需1RTT"
+        "text": "目录删去了「DCCP」，并把它改成「DCCP习题课」"
       },
       {
         "id": "C",
-        "text": "SeqNum与ACK只是用来拥塞控制，不要求可靠传输"
+        "text": "目录把「DCCP」列为本讲内容"
       },
       {
         "id": "D",
-        "text": "MPTCP"
+        "text": "目录把「MPTCP」列为本讲内容"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「DCCP」。这一页写有：MPTCP。",
-    "quote": "MPTCP"
+    "answers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "目录把「DCCP」列为本讲内容；目录把「MPTCP」列为本讲内容；目录把「QUIC」列为本讲内容",
+    "quote": "DCCP"
   },
   {
     "page": 3,
-    "stem": "本页「UDP的问题」写明了下列哪一项？",
+    "stem": "UDP缺少拥塞控制机制时，这一页指出了哪些后果，以及给出的解决方案是什么？",
     "options": [
       {
         "id": "A",
-        "text": "基于QUIC的传输架构"
+        "text": "拥塞发生时，UDP既感知不到拥塞，也不会降低其发送速率，从而影响应用性能。"
       },
       {
         "id": "B",
-        "text": "DCCP-Data + DCCP-Ack"
+        "text": "UDP没有拥塞控制对TCP协议极不友好，会损害网络公平性，因为TCP让出的带宽都被UDP占了。"
       },
       {
         "id": "C",
-        "text": "更符合互联网体系结构"
+        "text": "这一页给出的解决方案是给UDP增加拥塞控制机制。"
       },
       {
         "id": "D",
-        "text": "一些容忍少量丢包、但延迟敏感的应用，适合采用UDP传输：如视频会议、在线游戏等"
+        "text": "拥塞发生时UDP会主动降低发送速率，因此不必再给UDP增加拥塞控制。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「UDP的问题」。这一页写有：一些容忍少量丢包、但延迟敏感的应用，适合采用UDP传输：如视频会议、在线游戏等。",
-    "quote": "一些容忍少量丢包、但延迟敏感的应用，适合采用UDP传输：如视频会议、在线游戏等"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "UDP没有拥塞控制：拥塞时既感知不到拥塞，也不会降低发送速率；这对TCP不友好并损害公平性；解决方案是给UDP增加拥塞控制机制。",
+    "quote": "然而，UDP没有拥塞控制机制"
   },
   {
     "page": 4,
-    "stem": "本页「DCCP：UDP + 拥塞控制」写明了下列哪一项？",
+    "stem": "DCCP在UDP之上增加了哪些拥塞控制手段，它提供怎样的数据报服务和拥塞控制？",
     "options": [
       {
         "id": "A",
-        "text": "Data/ACK/DataACK"
+        "text": "DCCP等于UDP加上拥塞控制，并增加了ACK报文、包序列号和面向连接等拥塞控制手段。"
       },
       {
         "id": "B",
-        "text": "增加ACK报文、包序列号、面向连接等拥塞控制手段"
+        "text": "DCCP提供不可靠数据报流服务：UDP报文段可能丢失、乱序到达，并且没有流量控制。"
       },
       {
         "id": "C",
-        "text": "QUIC在用户态实现"
+        "text": "DCCP提供模块化的拥塞控制，应用可以根据需要选择不同的拥塞控制机制。"
       },
       {
         "id": "D",
-        "text": "则MPTCP两个子流获得的带宽应为瓶颈带宽的1/2，而不是2/3"
+        "text": "DCCP提供可靠的字节流服务，并要求所有连接使用同一种拥塞控制机制。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「DCCP：UDP + 拥塞控制」。这一页写有：增加ACK报文、包序列号、面向连接等拥塞控制手段。",
-    "quote": "增加ACK报文、包序列号、面向连接等拥塞控制手段"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "DCCP=UDP+拥塞控制，增加ACK、包序列号和面向连接等手段；它提供不可靠数据报流服务，并提供模块化拥塞控制。",
+    "quote": "DCCP=UDP+ 拥塞控制"
   },
   {
     "page": 5,
-    "stem": "本页「DCCP连接」写明了下列哪一项？",
+    "stem": "DCCP的连接由什么组成，A到B方向的半连接如何发送报文，同一方向的ACK段和Data段能否合并？",
     "options": [
       {
         "id": "A",
-        "text": "例如手机WIFI断开时，常常自动转为使用移动信号"
+        "text": "DCCP是面向连接的，两个主机之间有一个由两个方向的半连接组成的全双工连接。"
       },
       {
         "id": "B",
-        "text": "A向B发送Data报文段"
+        "text": "以A到B方向的半连接为例，A向B发送Data报文段，B向A发送ACK报文段。"
       },
       {
         "id": "C",
-        "text": "SYN/ACK+MP_CAPABLE(Key-B)"
+        "text": "同一方向的ACK段和Data段可以合并成DataAck报文段。"
       },
       {
         "id": "D",
-        "text": "Linux内核已经支持MPTCP协议，当前最新版本为v0.95（ http://www.multipath-tcp.org/ ）"
+        "text": "DCCP不是面向连接的，同一方向的ACK段和Data段也不能合并。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「DCCP连接」。这一页写有：A向B发送Data报文段。",
-    "quote": "A向B发送Data报文段"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "DCCP面向连接，全双工连接由两个半连接组成；A到B方向由A发Data、B发ACK；同一方向的ACK和Data可合并为DataAck。",
+    "quote": "DCCP是面向连接的，两个主机之间有一个全双工连接"
   },
   {
     "page": 6,
-    "stem": "本页「DCCP的报文类型」写明了下列哪一项？",
+    "stem": "DCCP报文类型表中，DCCP-Request、DCCP-Response、DCCP-DataAck和DCCP-CloseReq分别表示什么？",
     "options": [
       {
         "id": "A",
-        "text": "常规TCP连接的建立过程-三次握手"
+        "text": "DCCP-Request表示来自客户端的打开连接请求。"
       },
       {
         "id": "B",
-        "text": "Transmit ack info"
+        "text": "DCCP-Response表示来自服务器的打开连接响应。"
       },
       {
         "id": "C",
-        "text": "华为Link Turbo技术？"
+        "text": "DCCP-DataAck表示DCCP-Data与DCCP-Ack的合并，DCCP-CloseReq表示来自服务器的关闭连接请求。"
       },
       {
         "id": "D",
-        "text": "IANA（互联网数字分配机构）建议QUIC使用UDP的443端口"
+        "text": "DCCP-Request表示来自服务器的打开连接响应，DCCP-CloseReq表示来自客户端的关闭连接请求。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「DCCP的报文类型」。这一页写有：Transmit ack info。",
-    "quote": "Transmit ack info"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "表中DCCP-Request是客户端的打开连接请求，DCCP-Response是服务器的打开连接响应，DCCP-DataAck是Data与Ack的合并，DCCP-CloseReq是服务器的关闭连接请求。",
+    "quote": "An open connection request(from client)"
   },
   {
     "page": 7,
-    "stem": "本页「DCCP的交互流程」写明了下列哪一项？",
+    "stem": "DCCP交互流程中，连接建立、数据传输和连接终止分别怎样进行？",
     "options": [
       {
         "id": "A",
-        "text": "TCP BBR（2016年论文）"
+        "text": "连接建立时，客户端发送Request，服务器回复Response，客户端再发送ACK。"
       },
       {
         "id": "B",
-        "text": "DCCP-Reset"
+        "text": "数据传输阶段可以交换Data、ACK或DataAck报文。"
       },
       {
         "id": "C",
-        "text": "多个streams实现了独立的多流复用"
+        "text": "连接终止时，服务器发送CloseReq，客户端回复Close，服务器再发送Reset，客户端进入TIMEWAIT并等待2个MSL。"
       },
       {
         "id": "D",
-        "text": "CloseReq"
+        "text": "连接建立时由服务器先发送Request，数据传输阶段不允许使用DataAck。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「DCCP的交互流程」。这一页写有：CloseReq。",
-    "quote": "CloseReq"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "图(a)是Request、Response、ACK；图(b)使用Data/ACK/DataAck；图(c)使用CloseReq、Close、Reset，客户端进入TIMEWAIT并等待2 MSL。",
+    "quote": "（a）连接建立"
   },
   {
     "page": 8,
-    "stem": "本页「DCCP的报文格式」写明了下列哪一项？",
+    "stem": "DCCP报文包括哪四个域，扩展位X等于1和X等于0时序号如何存放？",
     "options": [
       {
         "id": "A",
-        "text": "QUIC使用Connection ID来表示每个连接"
+        "text": "DCCP位于传输层，DCCP报文包括Generic Header、Additional Fields、Options和Application Payload四个域。"
       },
       {
         "id": "B",
-        "text": "Offset：判断数据重复与顺序"
+        "text": "当X等于1时使用常规序号，报头中同时给出Sequence Number的高位和低位。"
       },
       {
         "id": "C",
-        "text": "TCP BIC（2004年论文）"
+        "text": "当X等于0时使用短序号，报头中只有一段Sequence Number。"
       },
       {
         "id": "D",
-        "text": "Destination Port"
+        "text": "DCCP位于应用层，并且X等于1时只使用短序号。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「DCCP的报文格式」。这一页写有：Destination Port。",
-    "quote": "Destination Port"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "DCCP位于传输层。报文四个域是Generic Header、Additional Fields、Options和Application Payload。X=1用常规序号并区分高低位，X=0用短序号。",
+    "quote": "DCCP报文包括四个域"
   },
   {
     "page": 9,
-    "stem": "本页「DCCP的拥塞控制机制」写明了下列哪一项？",
+    "stem": "DCCP用多少字节的CCID标识拥塞控制机制，目前RFC定义的CCID2和CCID3对应哪种机制？",
     "options": [
       {
         "id": "A",
-        "text": "数据中心移动网络"
+        "text": "不同的拥塞控制机制由一个1字节的CCID来标识，连接建立时两个终端协商确定。"
       },
       {
         "id": "B",
-        "text": "目前DCCP的RFC文档定义了两个CCID，分别是2和3，其余的值保留"
+        "text": "目前RFC文档定义的CCID2对应TCP-like Congestion Control。"
       },
       {
         "id": "C",
-        "text": "提升传输的可靠性"
+        "text": "目前RFC文档定义的CCID3对应TCP-Friendly Rate Control(TFRC)。"
       },
       {
         "id": "D",
-        "text": "加密算法由谷歌定义的算法，换成更通用的TLS"
+        "text": "CCID2对应TCP-Friendly Rate Control(TFRC)，CCID3对应TCP-like Congestion Control。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「DCCP的拥塞控制机制」。这一页写有：目前DCCP的RFC文档定义了两个CCID，分别是2和3，其余的值保留。",
-    "quote": "目前DCCP的RFC文档定义了两个CCID，分别是2和3，其余的值保留"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "不同拥塞控制机制由1字节CCID标识，连接建立时两端协商。RFC目前定义CCID2为TCP-like Congestion Control，CCID3为TCP-Friendly Rate Control(TFRC)。",
+    "quote": "CCID2：TCP-like Congestion Control"
   },
   {
     "page": 10,
-    "stem": "本页「DCCP的拥塞控制机制」写明了下列哪一项？",
+    "stem": "CCID2和CCID3分别怎样控制发送，这一页如何比较二者调节发包速率的平滑程度？",
     "options": [
       {
         "id": "A",
-        "text": "2020年， Facebook 宣布其超过 75% 的网络流量使用 QUIC；……"
+        "text": "CCID2中发送方维持一个发送窗口，接收方回复的ACK包括一段时间内收到的所有包的序号，用于支持SACK机制。"
       },
       {
         "id": "B",
-        "text": "接收方对收到的包回复ACK报文，包括一段时间内收到的所有包的序号（用于支持SACK机制）"
+        "text": "CCID2在丢包或收到ECN标记时把发送窗口减半，收到正常ACK时发送窗口线性增长。"
       },
       {
         "id": "C",
-        "text": "上图：每个数据流使用单独的TCP连接"
+        "text": "CCID3由接收方计算丢包率并报告给发送方，发送方按丢包率计算发送速率后发包，并且CCID3可以更平滑地调节发包速率。"
       },
       {
         "id": "D",
-        "text": "每个packet number只会出现一次，ACK没有歧义！"
+        "text": "CCID2在丢包时把发送窗口加倍，CCID3则不向发送方报告丢包率。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「DCCP的拥塞控制机制」。这一页写有：接收方对收到的包回复ACK报文，包括一段时间内收到的所有包的序号（用于支持SACK机制）。",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "CCID2维持发送窗口，ACK携带已收序号以支持SACK，丢包或ECN时窗口减半，正常ACK时线性增长。CCID3按丢包率计算发送速率，并能更平滑地调节发包速率。",
     "quote": "接收方对收到的包回复ACK报文，包括一段时间内收到的所有包的序号（用于支持SACK机制）"
   },
   {
     "page": 11,
-    "stem": "本页「DCCP可靠传输」写明了下列哪一项？",
+    "stem": "DCCP的SeqNum与ACK用来做什么，接收方的ACK可以不含什么，发送方发现丢包后怎样？",
     "options": [
       {
         "id": "A",
-        "text": "用于MPTCP连接管理的操作（TCP选项字段）：MP_CAPABLE：建立MPTCP连接"
+        "text": "SeqNum与ACK只是用来拥塞控制，不要求可靠传输。"
       },
       {
         "id": "B",
-        "text": "各个stream独立交付"
+        "text": "接收方的ACK可以不含序列号，例如CCID3只反馈丢包率。"
       },
       {
         "id": "C",
-        "text": "接收方：ACK可以不含序列号（如CCID3，只反馈丢包率）"
+        "text": "发送方发现丢包也没有义务。"
       },
       {
         "id": "D",
-        "text": "多路径TCP协议（MPTCP）：将单一数流切分为若干TCP子流，同时利用多条路径进行传输"
+        "text": "SeqNum与ACK要求可靠传输，接收方的ACK必须包含序列号。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「DCCP可靠传输」。这一页写有：接收方：ACK可以不含序列号（如CCID3，只反馈丢包率）。",
-    "quote": "接收方：ACK可以不含序列号（如CCID3，只反馈丢包率）"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "SeqNum与ACK只是用来拥塞控制，不要求可靠传输。接收方ACK可以不含序列号，例如CCID3只反馈丢包率。发送方发现丢包也没有义务。",
+    "quote": "SeqNum与ACK只是用来拥塞控制，不要求可靠传输"
   },
   {
     "page": 12,
-    "stem": "本页「DCCP」写明了下列哪一项？",
+    "stem": "本讲目录把DCCP、MPTCP、QUIC中的哪些部分列为本讲内容？",
     "options": [
       {
         "id": "A",
-        "text": "CCID3：TCP-Friendly Rate Control(TFRC)"
+        "text": "目录把「DCCP」列为本讲内容"
       },
       {
         "id": "B",
-        "text": "REMOVE_ADDR(A3-ID)"
+        "text": "目录把「MPTCP」列为本讲内容"
       },
       {
         "id": "C",
-        "text": "MPTCP"
+        "text": "目录把「QUIC」列为本讲内容"
       },
       {
         "id": "D",
-        "text": "TCP Vegas（1995年论文）、TCP Westwood（2001年论文）"
+        "text": "目录声称本讲只做「MPTCP」的实验验收，不再列出其余章节"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「DCCP」。这一页写有：MPTCP。",
-    "quote": "MPTCP"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "目录把「DCCP」列为本讲内容；目录把「MPTCP」列为本讲内容；目录把「QUIC」列为本讲内容",
+    "quote": "DCCP"
   },
   {
     "page": 13,
-    "stem": "本页「传统TCP协议的不足与改进方案」写明了下列哪一项？",
+    "stem": "传统TCP在传输路径上有什么限制，为什么多路径传输更适合当前网络，MPTCP如何切分数据流？",
     "options": [
       {
         "id": "A",
-        "text": "提升吞吐量：多路径TCP连接的各个子流获得的总吞吐量，不应低于其最优路径上单路径TCP连接的吞吐量"
+        "text": "传统TCP协议仅支持单路径传输，只能利用终端主机上的一个网络接口传输数据。"
       },
       {
         "id": "B",
-        "text": "截止2017年，互联网上7%的数据使用QUIC进行传送"
+        "text": "同时具备多个网络接口的设备越来越普及，移动网络和数据中心网络中的设备也天然拥有多个网络接口。"
       },
       {
         "id": "C",
-        "text": "各个stream独立交付"
+        "text": "多路径TCP协议将单一数据流切分为若干TCP子流，同时利用多条路径进行传输。"
       },
       {
         "id": "D",
-        "text": "多路径TCP协议（MPTCP）：将单一数流切分为若干TCP子流，同时利用多条路径进行传输"
+        "text": "传统TCP已经能同时使用终端主机上的全部网络接口传输同一个数据流。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「传统TCP协议的不足与改进方案」。这一页写有：多路径TCP协议（MPTCP）：将单一数流切分为若干TCP子流，同时利用多条路径进行传输。",
-    "quote": "多路径TCP协议（MPTCP）：将单一数流切分为若干TCP子流，同时利用多条路径进行传输"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "传统TCP只支持单路径和一个网络接口。多接口设备普及，移动网络和数据中心网络具备多路径基础。MPTCP把单一数据流切成若干TCP子流并走多条路径。",
+    "quote": "传统TCP协议仅支持单路径传输，即只能利用终端主机上的一个网络接口传输数据"
   },
   {
     "page": 14,
-    "stem": "本页「MPTCP的优势」写明了下列哪一项？",
+    "stem": "MPTCP的多径带宽聚合和可靠性提升分别解决什么问题，图中聚合后的最高带宽是多少？",
     "options": [
       {
         "id": "A",
-        "text": "提升传输的可靠性"
+        "text": "多径带宽聚合是指聚合不同路径上的可用带宽，以获得更高的网络带宽。"
       },
       {
         "id": "B",
-        "text": "在单个连接中，建立相互独立的多个QUIC流，某个流的数据包丢失不影响其它流的数据交付"
+        "text": "提升传输的可靠性是指避免因单条路径性能恶化或中断导致的应用连接中断。"
       },
       {
         "id": "C",
-        "text": "QUIC丢包只会影响相关的流"
+        "text": "图中LTE最高300Mbps、Wi-Fi最高866Mbps，聚合后最高可达1.17Gbps。"
       },
       {
         "id": "D",
-        "text": "B向A发送ACK报文段"
+        "text": "MPTCP只使用一条路径，因此单条路径中断时应用连接必然中断。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「MPTCP的优势」。这一页写有：提升传输的可靠性。",
-    "quote": "提升传输的可靠性"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "多径带宽聚合用于获得更高带宽；可靠性提升用于避免单路径恶化或中断造成应用连接中断。图中聚合最高带宽为1.17Gbps。",
+    "quote": "聚合不同路径上的可用带宽，以获得更高的网络带宽"
   },
   {
     "page": 15,
-    "stem": "本页「MPTCP在网络体系结构中的位置」写明了下列哪一项？",
+    "stem": "MPTCP位于协议栈的什么位置，这一页如何定义路径和子流？",
     "options": [
       {
         "id": "A",
-        "text": "MPTCP兼容并扩展了TCP协议：TCP基本头不变，只定义了新的选项，从而对网络层也是透明的"
+        "text": "MPTCP位于套接字和TCP之间，可在源主机和目的主机的多对网络接口间分别建立TCP连接。"
       },
       {
         "id": "B",
-        "text": "IETF QUIC工作组成立"
+        "text": "路径是本地主机与远程主机之间可用于建立连接的一对网络接口，用本地IP地址、本地端口、远程IP地址和远程端口这个四元组表示。"
       },
       {
         "id": "C",
-        "text": "解决方案：给UDP增加拥塞控制机制"
+        "text": "子流是在单个路径上运行的TCP流。"
       },
       {
         "id": "D",
-        "text": "Destination Port"
+        "text": "子流是在单个路径上运行的UDP流，路径只用一个IP地址表示。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「MPTCP在网络体系结构中的位置」。这一页写有：MPTCP兼容并扩展了TCP协议：TCP基本头不变，只定义了新的选项，从而对网络层也是透明的。",
-    "quote": "MPTCP兼容并扩展了TCP协议：TCP基本头不变，只定义了新的选项，从而对网络层也是透明的"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "MPTCP位于套接字和TCP之间。路径是一对网络接口及其四元组。子流是单个路径上的TCP流。",
+    "quote": "MPTCP位于套接字和TCP之间"
   },
   {
     "page": 16,
-    "stem": "本页「MPTCP连接管理」写明了下列哪一项？",
+    "stem": "用于MPTCP连接管理的TCP选项包括哪些操作，建立MPTCP连接时先做什么、再做什么？",
     "options": [
       {
         "id": "A",
-        "text": "QUIC丢包只会影响相关的流"
+        "text": "MP_CAPABLE用于建立MPTCP连接，MP_JOIN用于把新的子流附加到已有连接。"
       },
       {
         "id": "B",
-        "text": "ACK+MP_JOIN(HMAC-A)"
+        "text": "ADD_ADDR用于新增可用路径，REMOVE_ADDR用于删除路径，MP_FASTCLOSE用于关闭所有子流。"
       },
       {
         "id": "C",
-        "text": "用于MPTCP连接管理的操作（TCP选项字段）：MP_CAPABLE：建立MPTCP连接"
+        "text": "建立MPTCP连接时，首先初始化一条与常规TCP连接相似的MPTCP连接，然后把其它子流附加到已经存在的MPTCP连接上。"
       },
       {
         "id": "D",
-        "text": "解决方案：给UDP增加拥塞控制机制"
+        "text": "建立MPTCP连接时先附加全部子流，并且MP_CAPABLE只用于删除路径。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「MPTCP连接管理」。这一页写有：用于MPTCP连接管理的操作（TCP选项字段）：MP_CAPABLE：建立MPTCP连接。",
-    "quote": "用于MPTCP连接管理的操作（TCP选项字段）：MP_CAPABLE：建立MPTCP连接"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "连接管理选项包括MP_CAPABLE、MP_JOIN、ADD_ADDR、REMOVE_ADDR和MP_FASTCLOSE。建立时先初始化一条连接，再附加其它子流。",
+    "quote": "MP_CAPABLE：建立MPTCP连接"
   },
   {
     "page": 17,
-    "stem": "本页「初始化MPTCP连接」写明了下列哪一项？",
+    "stem": "初始化MPTCP连接时使用哪一对地址，带MP_CAPABLE的三次握手分别交换了什么？",
     "options": [
       {
         "id": "A",
-        "text": "初始化一条MPTCP连接（A1->B1)"
+        "text": "初始化的是主机A地址A1到主机B地址B1的一条MPTCP连接。"
       },
       {
         "id": "B",
-        "text": "A向B发送Data报文段"
+        "text": "主机A发出启用了MP_CAPABLE的SYN报文，用来询问主机B是否支持MPTCP。"
       },
       {
         "id": "C",
-        "text": "TCP为保持数据的有序性，出现丢包时，会等待该数据到达后，再提交给上层应用"
+        "text": "主机B支持时回复启用MP_CAPABLE并附上自己密钥的SYN/ACK，主机A再发送附上双方密钥的ACK，至此初始化完成。"
       },
       {
         "id": "D",
-        "text": "TCP：1个连接1对双向字节流"
+        "text": "初始化使用地址A2和地址B2，并且握手报文不启用MP_CAPABLE。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「初始化MPTCP连接」。这一页写有：初始化一条MPTCP连接（A1->B1)。",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "初始化连接是A1到B1。SYN、SYN/ACK和ACK都启用MP_CAPABLE，并交换Key-B以及Key-A、Key-B。",
     "quote": "初始化一条MPTCP连接（A1->B1)"
   },
   {
     "page": 18,
-    "stem": "本页「附加子流到MPTCP连接上」写明了下列哪一项？",
+    "stem": "向已有MPTCP连接附加子流时，新子流使用哪一对地址，附加过程启用什么字段，前两步握手携带哪些信息？",
     "options": [
       {
         "id": "A",
-        "text": "QUIC底层使用UDP进传输"
+        "text": "新创建的子流从主机A的地址A2连到主机B的地址B2，并附加到已经存在的MPTCP连接上。"
       },
       {
         "id": "B",
-        "text": "在同时支持蜂窝移动数据网络和Wi-Fi网络的iOS设备中，优先以 Wi-Fi 建立 MPTCP 连接，蜂窝移动接口建立备用连接"
+        "text": "附加子流需要启用MP_JOIN字段。"
       },
       {
         "id": "C",
-        "text": "增加ACK报文、包序列号、面向连接等拥塞控制手段"
+        "text": "主机A的SYN携带MP_JOIN以及Token-B、R-A和A2-ID，主机B的SYN/ACK携带MP_JOIN以及HMAC-B、R-B和B2-ID。"
       },
       {
         "id": "D",
-        "text": "SYN+MP_JOIN(Token-B, R-A，A2-ID)"
+        "text": "新子流从地址A1连到地址B1，附加时启用MP_CAPABLE而不是MP_JOIN。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「附加子流到MPTCP连接上」。这一页写有：SYN+MP_JOIN(Token-B, R-A，A2-ID)。",
-    "quote": "SYN+MP_JOIN(Token-B, R-A，A2-ID)"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "新子流是A2到B2，附加时启用MP_JOIN。图中SYN携带Token-B、R-A和A2-ID，SYN/ACK携带HMAC-B、R-B和B2-ID。",
+    "quote": "创建新的子流（A2->B2）附加到已经存在的MPTCP连接"
   },
   {
     "page": 19,
-    "stem": "本页「MPTCP路径管理和关闭连接」写明了下列哪一项？",
+    "stem": "MPTCP隐式新增和显式新增路径各怎样进行，关闭单个子流时采用什么做法？",
     "options": [
       {
         "id": "A",
-        "text": "CLOSEREQ"
+        "text": "隐式新增使用MP_JOIN方式新增子流。"
       },
       {
         "id": "B",
-        "text": "TCL建连、TLS建连串行进行"
+        "text": "显式新增仅新增路径，并不启用新的子流，使用ADD_ADDR字段。"
       },
       {
         "id": "C",
-        "text": "REMOVE_ADDR(A3-ID)"
+        "text": "关闭单个子流与关闭常规TCP连接一致。"
       },
       {
         "id": "D",
-        "text": "MPTCP实现网络公平性的方法：限制各个子流窗口增长速度的总和，不超过单路径TCP连接的窗口增长速度"
+        "text": "隐式新增仅新增路径并且不启用新的子流，关闭单个子流时使用MP_FASTCLOSE关闭全部连接。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「MPTCP路径管理和关闭连接」。这一页写有：REMOVE_ADDR(A3-ID)。",
-    "quote": "REMOVE_ADDR(A3-ID)"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "隐式新增使用MP_JOIN方式新增子流。显式新增仅新增路径，并不启用新的子流，使用ADD_ADDR字段。关闭单个子流与关闭常规TCP连接一致。",
+    "quote": "隐式新增：使用MP_JOIN方式新增子流"
   },
   {
     "page": 20,
-    "stem": "本页「MPTCP的数据调度」写明了下列哪一项？",
+    "stem": "多路径传输中同一数据流的数据包为什么会乱序到达，乱序数据包如何处理，MPTCP怎样把数据分给各个子流？",
     "options": [
       {
         "id": "A",
-        "text": "主机A发出SYN报文段，其中启用了MP_CAPBLE字段，用以询问主机B是否支持MPTCP"
+        "text": "发送端把属于同一个数据流的数据包调度到不同路径上传输，由于路径差异，这些数据包往往无法按发送顺序到达接收端。"
       },
       {
         "id": "B",
-        "text": "在多路径传输中，发送端将属于同一个数据流的数据包调度到不同的路径上传输，由于不同路径的差异，这些数据包往往无法按照发送顺序到达接收端"
+        "text": "乱序到达的数据包需暂存在接收缓存中，直到能够按序交付给上层应用，这既影响实时性，也影响网络吞吐量。"
       },
       {
         "id": "C",
-        "text": "QUIC底层使用UDP进传输"
+        "text": "MPTCP根据拥塞窗口大小及路径延迟，将数据按比例分配给各个子流，尽力保证数据包按序到达接收端。"
       },
       {
         "id": "D",
-        "text": "TCL建连、TLS建连串行进行"
+        "text": "乱序数据包由接收端直接丢弃，MPTCP也不根据拥塞窗口和路径延迟分配数据。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「MPTCP的数据调度」。这一页写有：在多路径传输中，发送端将属于同一个数据流的数据包调度到不同的路径上传输，由于不同路径的差异，这些数据包往往无法按照发送顺序到达接收端。",
-    "quote": "在多路径传输中，发送端将属于同一个数据流的数据包调度到不同的路径上传输，由于不同路径的差异，这些数据包往往无法按照发送顺序到达接收端"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "发送端把同一数据流调度到不同路径，因此可能乱序到达。乱序包暂存在接收缓存。MPTCP按拥塞窗口和路径延迟把数据按比例分给子流。图中还标出了低速链路和高速链路。",
+    "quote": "在多路径传输中，发送端将属于同一个数据流的数据包调度到不同的路径上传输"
   },
   {
     "page": 21,
-    "stem": "本页「MPTCP的拥塞控制」写明了下列哪一项？",
+    "stem": "MPTCP拥塞控制对提升吞吐量、公平性和均衡拥塞提出了哪些设计目标？",
     "options": [
       {
         "id": "A",
-        "text": "创建新的子流（A2->B2）附加到已经存在的MPTCP连接"
+        "text": "提升吞吐量时，多路径TCP连接的各个子流获得的总吞吐量，不应低于其最优路径上单路径TCP连接的吞吐量。"
       },
       {
         "id": "B",
-        "text": "公平性是关注的重点"
+        "text": "公平性要求多路径TCP连接在同一网络瓶颈处的多个子流，不能过多地侵占其它单路径TCP连接的带宽。"
       },
       {
         "id": "C",
-        "text": "多个streams实现了独立的多流复用"
+        "text": "均衡拥塞要求多路径TCP连接在满足前两个准则的情况下，实现各个子流之间的负载均衡，并尽可能将拥塞路径上的流量迁移到较好的路径上。"
       },
       {
         "id": "D",
-        "text": "拥塞控制是模块化的，可以方便地使用各种TCP拥塞控制算法，如CUBIC等"
+        "text": "提升吞吐量时，多路径UDP连接的各个子流获得的总吞吐量，不应低于其最优路径上单路径UDP连接的吞吐量。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「MPTCP的拥塞控制」。这一页写有：公平性是关注的重点。",
-    "quote": "公平性是关注的重点"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "提升吞吐量要求各子流总吞吐量不应低于最优路径上单路径TCP连接的吞吐量。公平性要求同一瓶颈处的多个子流不能过多侵占其它单路径TCP连接的带宽。均衡拥塞要求在满足前两个准则时做负载均衡，并尽可能把拥塞路径上的流量迁移到较好的路径上。",
+    "quote": "提升吞吐量：多路径TCP连接的各个子流获得的总吞吐量，不应低于其最优路径上单路径TCP连接的吞吐量"
   },
   {
     "page": 22,
-    "stem": "本页「MPTCP的应用现状」写明了下列哪一项？",
+    "stem": "Linux和iOS目前怎样支持MPTCP，同时具备蜂窝网络和Wi-Fi的iOS设备如何选择建立MPTCP连接的接口？",
     "options": [
       {
         "id": "A",
-        "text": "iPhone和iPad上的Multipath TCP（https://support.apple.com/zh-cn/HT201373）"
+        "text": "Linux内核已经支持MPTCP协议，当前最新版本为v0.95。"
       },
       {
         "id": "B",
-        "text": "上图：每个数据流使用单独的TCP连接"
+        "text": "在同时支持蜂窝移动数据网络和Wi-Fi网络的iOS设备中，优先以Wi-Fi建立MPTCP连接，蜂窝移动接口建立备用连接。"
       },
       {
         "id": "C",
-        "text": "DCCP-Data + DCCP-Ack"
+        "text": "如果Wi-Fi不可用或不可靠，MPTCP立即在后台切换到蜂窝移动数据网络。"
       },
       {
         "id": "D",
-        "text": "TCP Tahoe（1986年进入BSD Unix，1988年论文发表）"
+        "text": "Linux内核尚不支持MPTCP，iOS设备在两种网络都可用时优先使用蜂窝网络建立MPTCP连接。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「MPTCP的应用现状」。这一页写有：iPhone和iPad上的Multipath TCP（https://support.apple.com/zh-cn/HT201373）。",
-    "quote": "iPhone和iPad上的Multipath TCP（https://support.apple.com/zh-cn/HT201373）"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Linux内核支持MPTCP，最新版本为v0.95。iOS在蜂窝和Wi-Fi同时可用时优先用Wi-Fi建立MPTCP连接，Wi-Fi不可用或不可靠时再切到蜂窝网络。",
+    "quote": "Linux内核已经支持MPTCP协议，当前最新版本为v0.95"
   },
   {
     "page": 23,
-    "stem": "本页「DCCP」写明了下列哪一项？",
+    "stem": "本讲目录把DCCP、MPTCP、QUIC中的哪些部分列为本讲内容？",
     "options": [
       {
         "id": "A",
-        "text": "QUIC"
+        "text": "目录把「QUIC」写成与本讲正文无关的课程通知"
       },
       {
         "id": "B",
-        "text": "如：预留接口，用户自定义拥塞控制"
+        "text": "目录把「DCCP」列为本讲内容"
       },
       {
         "id": "C",
-        "text": "ADD_ADDR：新增可用路径"
+        "text": "目录把「MPTCP」列为本讲内容"
       },
       {
         "id": "D",
-        "text": "TCP收到这一序号的ACK时，无法判断是针对哪个包的ACK，从而影响后续操作，如测量RTT的大小"
+        "text": "目录把「QUIC」列为本讲内容"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「DCCP」。这一页写有：QUIC。",
-    "quote": "QUIC"
+    "answers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "目录把「DCCP」列为本讲内容；目录把「MPTCP」列为本讲内容；目录把「QUIC」列为本讲内容",
+    "quote": "DCCP"
   },
   {
     "page": 24,
-    "stem": "本页「TCP存在的问题」写明了下列哪一项？",
+    "stem": "TCP实现在操作系统内核中会带来什么限制，TLS加TCP在传输前需要几个RTT握手，互联网流量有什么趋势？",
     "options": [
       {
         "id": "A",
-        "text": "作为传输优化的最终受益者，应用无法对TCP进行修改"
+        "text": "TCP实现在操作系统内核中，作为传输优化最终受益者的应用无法对TCP进行修改，操作系统的更新也跟不上应用的需求和节奏。"
       },
       {
         "id": "B",
-        "text": "DCCP-Request"
+        "text": "TLS与TCP的体系握手时延很大，传输前需要3个RTT进行握手。"
       },
       {
         "id": "C",
-        "text": "CLOSEREQ"
+        "text": "互联网上的大趋势是低时延需求越来越强烈，并且加密流量占比越来越大。"
       },
       {
         "id": "D",
-        "text": "用于MPTCP连接管理的操作（TCP选项字段）：MP_CAPABLE：建立MPTCP连接"
+        "text": "应用可以直接修改内核中的TCP，TLS加TCP在传输前只需要1个RTT握手。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「TCP存在的问题」。这一页写有：作为传输优化的最终受益者，应用无法对TCP进行修改。",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP在内核中，应用无法修改，操作系统更新也跟不上应用。TLS加TCP传输前需要3个RTT。趋势是低时延需求更强、加密流量占比更大。",
     "quote": "作为传输优化的最终受益者，应用无法对TCP进行修改"
   },
   {
     "page": 25,
-    "stem": "本页「TCP存在的问题」写明了下列哪一项？",
+    "stem": "TCP多流复用为什么会出现队头阻塞，网页中的图片作为数据流有什么特点，为什么不给每个数据单独建立TCP连接？",
     "options": [
       {
         "id": "A",
-        "text": "Additional Fields"
+        "text": "TCP多流复用存在队头阻塞问题：出现丢包时，后面的数据需要等丢失的包重传完成才能使用。"
       },
       {
         "id": "B",
-        "text": "因此，QUIC分离确认接收与向上层交付数据"
+        "text": "网页传输中，每个单独的图片即为一个数据流，不同数据流之间相互独立。"
       },
       {
         "id": "C",
-        "text": "下图：多个数据流复用一个TCP连接"
+        "text": "TCP传输需要保持有序性，为每个数据建立单独的TCP连接又很低效，因此出现了多流复用。"
       },
       {
         "id": "D",
-        "text": "在同时支持蜂窝移动数据网络和Wi-Fi网络的iOS设备中，优先以 Wi-Fi 建立 MPTCP 连接，蜂窝移动接口建立备用连接"
+        "text": "TCP出现丢包时，后面已经到达的数据可以立刻交给应用，因此不会形成队头阻塞。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「TCP存在的问题」。这一页写有：下图：多个数据流复用一个TCP连接。",
-    "quote": "下图：多个数据流复用一个TCP连接"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP要保持有序，丢包后后面的数据要等重传完成，从而造成队头阻塞。网页中每个图片是相互独立的数据流。单独建连很低效，所以使用多流复用。",
+    "quote": "TCP多流复用存在队头阻塞问题"
   },
   {
     "page": 26,
-    "stem": "本页「QUIC：UDP基础 + TCP/TLS/HTTP特性」写明了下列哪一项？",
+    "stem": "QUIC替代了传统传输架构中的哪些功能，它在哪里实现，拥塞控制有什么特点？",
     "options": [
       {
         "id": "A",
-        "text": "TCP提供数据传输服务"
+        "text": "传统架构中，TCP提供数据传输服务，TLS对数据进行加密，HTTP定义如何发起请求和响应请求。"
       },
       {
         "id": "B",
-        "text": "2020年，华为在最新的HMS core网络加速套件中推出hQUIC"
+        "text": "基于QUIC的传输架构中，QUIC替代TCP、TLS和部分HTTP的功能。"
       },
       {
         "id": "C",
-        "text": "Data/ACK/DataACK"
+        "text": "QUIC实现在用户态中，底层基于UDP，拥塞控制是模块化的，可以方便地使用CUBIC等各种TCP拥塞控制算法。"
       },
       {
         "id": "D",
-        "text": "发送方根据丢包率计算发送速率，并根据发送速率发包"
+        "text": "QUIC实现在操作系统内核中，并且不能使用CUBIC这类TCP拥塞控制算法。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「QUIC：UDP基础 + TCP/TLS/HTTP特性」。这一页写有：TCP提供数据传输服务。",
-    "quote": "TCP提供数据传输服务"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "传统架构由TCP、TLS和HTTP组成。QUIC替代TCP、TLS和部分HTTP功能，在用户态基于UDP实现，拥塞控制模块化并可用CUBIC等算法。",
+    "quote": "QUIC替代TCP、TLS和部分HTTP的功能"
   },
   {
     "page": 27,
-    "stem": "本页「QUIC连接建立」写明了下列哪一项？",
+    "stem": "传统TCP建连、传输与加密同时进行的初步优化，以及QUIC建连，分别需要几个RTT？",
     "options": [
       {
         "id": "A",
-        "text": "ACK+MP_JOIN(HMAC-A)"
+        "text": "传统TCP建连时，传输建连和TLS建连串行进行，建连需要3个RTT。"
       },
       {
         "id": "B",
-        "text": "理论上，TCP也可以多流复用，但是……"
+        "text": "初步优化让传输建连与加密建连同时进行，建连需要2个RTT。"
       },
       {
         "id": "C",
-        "text": "(Server)"
+        "text": "QUIC把第一段数据随密钥同时发送，建连仅需1个RTT。"
       },
       {
         "id": "D",
-        "text": "TCP：1个连接1对双向字节流"
+        "text": "QUIC建连需要3个RTT，第一段数据必须等密钥交换完成后再单独发送。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「QUIC连接建立」。这一页写有：(Server)。",
-    "quote": "(Server)"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "传统建连串行进行，需要3个RTT。初步优化同时进行传输建连和加密建连，需要2个RTT。QUIC把第一段数据随密钥同时发送，仅需1个RTT。",
+    "quote": "第一段数据随密钥同时发送建连仅需1RTT"
   },
   {
     "page": 28,
-    "stem": "本页「QUIC包格式介绍（简化）」写明了下列哪一项？",
+    "stem": "QUIC使用什么协议传输，QUIC包在UDP中处于什么位置，IANA建议QUIC使用哪个UDP端口？",
     "options": [
       {
         "id": "A",
-        "text": "QUIC包作为UDP的数据载荷"
+        "text": "QUIC底层使用UDP进行传输，QUIC包作为UDP的数据载荷。"
       },
       {
         "id": "B",
-        "text": "Destination Port"
+        "text": "IANA建议QUIC使用UDP的443端口。"
       },
       {
         "id": "C",
-        "text": "Application Payload"
+        "text": "QUIC包作为TCP的数据载荷，这一页画出了全部20多种frame的完整格式。"
       },
       {
         "id": "D",
-        "text": "MPTCP位于套接字和TCP之间：MPTCP可在源主机和目的主机的多对网络接口间分别建立TCP连接，并将数据流分配到多条TCP连接上传输"
+        "text": "QUIC底层使用TCP传输，IANA建议QUIC使用UDP的458端口。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「QUIC包格式介绍（简化）」。这一页写有：QUIC包作为UDP的数据载荷。",
+    "answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "QUIC用UDP传输，QUIC包是UDP的数据载荷。IANA建议使用UDP的443端口。错项把载荷说成TCP，并把简化图说成完整格式。",
     "quote": "QUIC包作为UDP的数据载荷"
   },
   {
     "page": 29,
-    "stem": "本页「QUIC多数据流」写明了下列哪一项？",
+    "stem": "TCP连接和QUIC连接分别能传输多少字节流，一个QUIC报文能否包含来自多个流的数据？",
     "options": [
       {
         "id": "A",
-        "text": "CLOSEREQ"
+        "text": "TCP是1个连接对应1对双向字节流。"
       },
       {
         "id": "B",
-        "text": "Sequence Number"
+        "text": "一个QUIC连接可以用于传输多个字节流。"
       },
       {
         "id": "C",
-        "text": "QUIC：多字节流"
+        "text": "每个QUIC报文甚至可以包含来自多个stream的数据，多个streams实现了独立的多流复用。"
       },
       {
         "id": "D",
-        "text": "关闭单个子流：与关闭常规TCP连接一致"
+        "text": "一个QUIC连接只能传输一对双向字节流，一个QUIC报文也不能包含多个stream的数据。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「QUIC多数据流」。这一页写有：QUIC：多字节流。",
-    "quote": "QUIC：多字节流"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP一个连接对应一对双向字节流。一个QUIC连接可以传输多个字节流，一个QUIC报文可以包含多个stream的数据，从而实现独立的多流复用。",
+    "quote": "一个QUIC连接，可以用于传输多个字节流（streams）"
   },
   {
     "page": 30,
-    "stem": "本页「无队头阻塞的多流复用」写明了下列哪一项？",
+    "stem": "TCP多流复用出现丢包时哪些流需要等待，QUIC如何让各流互不影响，单个流占用接收端缓冲区有什么限制？",
     "options": [
       {
         "id": "A",
-        "text": "聚合不同路径上的可用带宽，以获得更高的网络带宽"
+        "text": "TCP为保持数据的有序性，出现丢包时会等待该数据到达后再提交给上层应用；多流复用时某个数据流的数据包丢失，会使得TCP连接上所有数据流都需要等待。"
       },
       {
         "id": "B",
-        "text": "关闭单个子流：与关闭常规TCP连接一致"
+        "text": "QUIC在单个连接中建立相互独立的多个QUIC流，某个流的数据包丢失不影响其它流的数据交付；TCP保证整个连接的数据交付有序，QUIC仅保持流内部数据有序。"
       },
       {
         "id": "C",
-        "text": "TCP丢包会阻塞所有后续的流"
+        "text": "单个流对接收端缓冲区的占用不能超过阈值。"
       },
       {
         "id": "D",
-        "text": "TCP CUBIC（2006年进入Linux 2.6.19，2008年论文发表）"
+        "text": "TCP多流复用出现丢包时只有丢失的那一个流需要等待，并且单个流可以不受限制地占用接收端缓冲区。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「无队头阻塞的多流复用」。这一页写有：TCP丢包会阻塞所有后续的流。",
-    "quote": "TCP丢包会阻塞所有后续的流"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP多流复用丢包时所有数据流都需要等待。QUIC各流相互独立，某个流丢包不影响其它流交付，并且只保持流内部有序。单个流对接收端缓冲区的占用不能超过阈值。",
+    "quote": "同时限制：单个流对接收端缓冲区的占用不能超过阈值"
   },
   {
     "page": 31,
-    "stem": "本页「明确的包序号和更精确的RTT」写明了下列哪一项？",
+    "stem": "TCP中的Seq有什么作用，QUIC为什么把确认接收和向上层交付数据分开，Packet Number和Offset分别做什么？",
     "options": [
       {
         "id": "A",
-        "text": "整个QUIC包被加密传输"
+        "text": "TCP中，ACK将Seq用于ACKNum以确认接收成功，接收端交付数据时再用Seq判断重复数据与顺序。"
       },
       {
         "id": "B",
-        "text": "MPTCP：根据拥塞窗口大小及路径延迟，将数据按比例分配给各个子流，尽力保证数据包按序到达接收端，降低数据乱序到达对网络性能产生的不利影响"
+        "text": "因为一个packet可包含多个stream的frame，各个stream独立交付，TCP的seq对各个frame意义不大，所以QUIC分离确认接收与向上层交付数据。"
       },
       {
         "id": "C",
-        "text": "以A to B方向的半连接为例"
+        "text": "Packet Number用于在ACK中确认packet接收，Offset用于判断数据重复与顺序，并且同一个连接中每个QUIC包的包号都不一样。"
       },
       {
         "id": "D",
-        "text": "TCP中Seq的作用"
+        "text": "QUIC仍用同一个序号同时完成确认接收和交付排序，Offset只用于在ACK中确认packet丢弃。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「明确的包序号和更精确的RTT」。这一页写有：TCP中Seq的作用。",
-    "quote": "TCP中Seq的作用"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP的Seq同时用于确认和排序。QUIC因多stream frame而分离这两件事：Packet Number用于ACK确认接收，Offset用于判断重复与顺序。包号单调递增。",
+    "quote": "Packet Number：ACK中确认packet接收"
   },
   {
     "page": 32,
-    "stem": "本页「明确的包序号和更精确的RTT」写明了下列哪一项？",
+    "stem": "TCP重传为什么会产生歧义，QUIC怎样消除这种歧义并帮助更准确地测量RTT？",
     "options": [
       {
         "id": "A",
-        "text": "主机B收到后，选择恰当时机关闭所有连接，并向主机A发出确认"
+        "text": "TCP的重传包使用和原包相同的序号，因此可能某一序号被用了不止一次。"
       },
       {
         "id": "B",
-        "text": "QUIC解决重传歧义的方法：QUIC的packet number单调递增，对于重传包也会递增packet number"
+        "text": "TCP收到这一序号的ACK时，无法判断是针对哪个包的ACK，从而影响后续操作，例如测量RTT的大小。"
       },
       {
         "id": "C",
-        "text": "ACK／RST(Key-B)"
+        "text": "QUIC的packet number单调递增，重传包也会递增packet number，因此每个packet number只会出现一次；接收端还记录收到包与发出ACK之间的时延并反馈给发送端。"
       },
       {
         "id": "D",
-        "text": "IETF MPTCP工作组提出的拥塞控制的设计目标"
+        "text": "TCP重传时会改用新的序号，所以接收方总能判断这个ACK对应哪一个包。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「明确的包序号和更精确的RTT」。这一页写有：QUIC解决重传歧义的方法：QUIC的packet number单调递增，对于重传包也会递增packet number。",
-    "quote": "QUIC解决重传歧义的方法：QUIC的packet number单调递增，对于重传包也会递增packet number"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP重传复用原序号，ACK无法对应到具体哪一个包，从而影响RTT测量。QUIC重传也递增packet number，每个包号只出现一次，并由接收端反馈收包到发ACK的时延。",
+    "quote": "TCP的重传包使用和原包相同的序号，因此可能某一序号被用了不止一次"
   },
   {
     "page": 33,
-    "stem": "本页「IP地址/端口切换无需重新建立连接」写明了下列哪一项？",
+    "stem": "IP地址或端口发生变化时TCP连接会怎样，手机从WiFi切到移动信号时这一页如何描述这个过程？",
     "options": [
       {
         "id": "A",
-        "text": "DCCP是面向连接的，两个主机之间有一个全双工连接：由两个方向的半连接组成"
+        "text": "IP地址或端口发生变化时，TCP连接会断开。"
       },
       {
         "id": "B",
-        "text": "子流：在单个路径上运行的 TCP 流称为子流"
+        "text": "例如手机WiFi断开时，常常自动转为使用移动信号，此时TCP会断连，需要应用进行处理。"
       },
       {
         "id": "C",
-        "text": "你好，咱们加密通话吧"
+        "text": "手机上经常出现WiFi和移动网络之间的相互切换，切换连接会导致客户端IP变化，IP变化时TCP需要重新建立连接。"
       },
       {
         "id": "D",
-        "text": "IP变化时，TCP需要重新建立连接"
+        "text": "IP地址变化时TCP连接保持不变，应用也不需要处理这次切换。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「IP地址/端口切换无需重新建立连接」。这一页写有：IP变化时，TCP需要重新建立连接。",
-    "quote": "IP变化时，TCP需要重新建立连接"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "IP或端口变化时TCP连接断开。手机WiFi断开后常改用移动信号，TCP断连需要应用处理。图中切换导致客户端IP变化，TCP需要重新建立连接。",
+    "quote": "IP地址/端口发生变化时，TCP连接会断开"
   },
   {
     "page": 34,
-    "stem": "本页「连接标识符(Connection ID)：用于对连接进…」写明了下列哪一项？",
+    "stem": "QUIC怎样支持IP或端口切换，连接切换由哪一层管理？",
     "options": [
       {
         "id": "A",
-        "text": "Transmit ack info"
+        "text": "QUIC使用Connection ID来表示每个连接，IP地址或端口的变化不影响对原有连接的识别。"
       },
       {
         "id": "B",
-        "text": "DCTCP（2010年论文发表，2012年前后进入Linux 3.18）"
+        "text": "客户端IP地址或端口发生变化时，QUIC可以快速恢复。"
       },
       {
         "id": "C",
-        "text": "TCP多流复用存在队头阻塞问题"
+        "text": "连接的切换由传输层进行管理，这样更符合互联网体系结构，也不再需要应用重复造轮子。"
       },
       {
         "id": "D",
-        "text": "IP地址或端口的变化不影响对原有连接的识别"
+        "text": "QUIC在IP地址变化后无法识别原有连接，必须由应用重新建立连接。"
       }
     ],
-    "answer": "D",
-    "explanation": "本页标题为「连接标识符(Connection ID)：用于对连接进行表示和识别」。这一页写有：IP地址或端口的变化不影响对原有连接的识别。",
-    "quote": "IP地址或端口的变化不影响对原有连接的识别"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "QUIC用Connection ID表示连接，IP或端口变化不影响识别，并且可以快速恢复。切换由传输层管理，更符合体系结构，应用不必重复处理。",
+    "quote": "QUIC使用Connection ID来表示每个连接"
   },
   {
     "page": 35,
-    "stem": "本页「QUIC易于部署和更新」写明了下列哪一项？",
+    "stem": "QUIC的整包加密和用户态实现分别带来什么好处，为什么客户需要和服务器进行版本协商？",
     "options": [
       {
         "id": "A",
-        "text": "如果 Wi-Fi 不可用或不可靠，MPTCP 立即在后台切换到蜂窝移动数据网络"
+        "text": "整个QUIC包被加密传输，用于保护用户数据隐私，并避免被中间设备识别和修改。"
       },
       {
         "id": "B",
-        "text": "整个QUIC包被加密传输"
+        "text": "QUIC在用户态实现，与操作系统解耦，从而能和应用一同快速迭代。"
       },
       {
         "id": "C",
-        "text": "主机A发送启用了REMOVE_ADDR字段的报文段，指定要删除的路径地址"
+        "text": "由于QUIC快速迭代，会同时存在众多QUIC版本，因此客户需要和服务器进行不引入额外时延的版本协商。"
       },
       {
         "id": "D",
-        "text": "关闭所有子流：主机A发送启用了MP_FASTCLOSE字段的报文段，其中附加了主机B的密钥用以身份认证"
+        "text": "QUIC包以明文传输，中间设备可以识别和修改QUIC header中的信息。"
       }
     ],
-    "answer": "B",
-    "explanation": "本页标题为「QUIC易于部署和更新」。这一页写有：整个QUIC包被加密传输。",
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "整包加密保护隐私并避免中间设备识别和修改。用户态实现使QUIC能与应用一同迭代。多版本并存，所以需要不引入额外时延的版本协商。",
     "quote": "整个QUIC包被加密传输"
   },
   {
     "page": 36,
-    "stem": "本页「QUIC的发展状态」写明了下列哪一项？",
+    "stem": "从Google开始设计QUIC到HTTP 3.0发布，这一页给出了哪些发展节点？",
     "options": [
       {
         "id": "A",
-        "text": "聚合不同路径上的可用带宽，以获得更高的网络带宽"
+        "text": "2012年Google开始设计QUIC的初始版本，2013年开始在Chromium浏览器中测试，2014年作为HTTPS的底层协议在谷歌部署。"
       },
       {
         "id": "B",
-        "text": "Packet Number：ACK中确认packet接收"
+        "text": "2016年IETF QUIC工作组成立，截止2017年互联网上7%的数据使用QUIC进行传送。"
       },
       {
         "id": "C",
-        "text": "开始在Chromium浏览器中进行测试"
+        "text": "2018年IETF宣布HTTP/3将弃用TCP并改为使用QUIC，2020年华为在HMS core中推出hQUIC，2022年发布以QUIC为基础的HTTP 3.0。"
       },
       {
         "id": "D",
-        "text": "建立MPTCP连接的过程与建立常规TCP连接相似，不同之处在于启用了MP_CAPBLE字段，并交换了用于身份认证和建立子流的密钥信息"
+        "text": "截止2017年互联网上使用QUIC传送的数据占比是70%，并且IETF在2018年宣布HTTP/3继续只使用TCP。"
       }
     ],
-    "answer": "C",
-    "explanation": "本页标题为「QUIC的发展状态」。这一页写有：开始在Chromium浏览器中进行测试。",
-    "quote": "开始在Chromium浏览器中进行测试"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "时间线给出2012年设计、2013年Chromium测试、2014年HTTPS部署、2016年IETF工作组、2017年7%流量、2018年HTTP/3改用QUIC、2020年华为hQUIC，以及2022年HTTP 3.0。",
+    "quote": "截止2017年，互联网上7%的数据使用QUIC进行传送"
   },
   {
     "page": 37,
-    "stem": "本页「总结」写明了下列哪一项？",
+    "stem": "本讲总结在拥塞控制和新型传输层协议下分别列出了哪些内容，TCP Tahoe和TCP Reno的年份是什么？",
     "options": [
       {
         "id": "A",
-        "text": "TCP BIC（2004年论文）"
+        "text": "拥塞控制部分列出了TCP Tahoe、TCP Reno、慢启动优化、TCP New Reno、SACK、TCP Vegas、TCP Westwood、TCP BIC、TCP CUBIC、TCP BBR和DCTCP。"
       },
       {
         "id": "B",
-        "text": "解决方案：给UDP增加拥塞控制机制"
+        "text": "TCP Tahoe是1986年进入BSD Unix、1988年论文发表；TCP Reno是1986年进入BSD Unix、1990年论文发表。"
       },
       {
         "id": "C",
-        "text": "从而，MPTCP连接通过各子流获得的总吞吐量和单路径TCP连接获得的吞吐量相当"
+        "text": "新型传输层协议部分列出了DCCP、MPTCP和QUIC。"
       },
       {
         "id": "D",
-        "text": "操作系统的更新往往跟不上应用的需求和节奏"
+        "text": "新型传输层协议部分只列出了传统TCP，并且TCP Reno是1990年才进入BSD Unix。"
       }
     ],
-    "answer": "A",
-    "explanation": "本页标题为「总结」。这一页写有：TCP BIC（2004年论文）。",
-    "quote": "TCP BIC（2004年论文）"
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "总结的拥塞控制部分列出Tahoe、Reno等机制；Tahoe为1986年进入BSD、1988年发表，Reno为1986年进入BSD、1990年发表。新型传输层协议列出DCCP、MPTCP和QUIC。",
+    "quote": "TCP Tahoe（1986年进入BSD Unix，1988年论文发表）"
   }
 ]
