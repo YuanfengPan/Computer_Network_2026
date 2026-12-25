@@ -62,7 +62,7 @@ describe('slide decks', () => {
     expect(multi).toBeGreaterThan(100)
     expect(questionsForLecture('01')[1].stem).toBe('本课程的办公房间和联系邮箱是哪些？')
     expect(questionsForLecture('01')[2].stem).toBe('本讲要求学生掌握的内容包括哪些？')
-    expect(questionsForLecture('03')[42].stem).toBe('用 HTTP/1.0 打开一个页面时，本页写出的连接过程包括哪些？')
+    expect(questionsForLecture('03')[42].stem).toBe('HTTP/1.0 打开包含 2 幅 jpg 图像的页面时，需要几次完整的连接过程，这些过程包含几次 TCP 过程和 HTTP 过程，每次完整的连接过程包括哪些步骤？')
     expect(questionsForLecture('08')[1].stem).toBe('TCP 为通信双方的应用进程提供哪些服务？')
     expect(questionsForLecture('08')[2].stem).toContain('可靠传输')
     expect(questionsForLecture('01')[3].stem).toContain('主教材')
