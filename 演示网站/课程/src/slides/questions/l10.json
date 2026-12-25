@@ -88,23 +88,23 @@
   },
   {
     "page": 4,
-    "stem": "拥塞控制仍是研究热点的会议日程里，出现了哪些相关题目？",
+    "stem": "2023年9月12日星期二的拥塞控制技术分会里，列出了哪些报告题目？",
     "options": [
       {
         "id": "A",
-        "text": "日程中有面向超低延迟的子毫秒拥塞控制"
+        "text": "日程列出了Host Congestion Control。"
       },
       {
         "id": "B",
-        "text": "日程中还有数据中心网络丢包和可扩展队列的报告"
+        "text": "星期二Track 2列出了Sub-RTT Congestion Control for Ultra-Low Latency。"
       },
       {
         "id": "C",
-        "text": "日程只有早餐和休息，没有任何拥塞控制报告"
+        "text": "这一天的日程只有早餐和休息，没有任何拥塞控制报告。"
       },
       {
         "id": "D",
-        "text": "日程中有Host Congestion Control"
+        "text": "日程还列出了Masking Corruption Packet Losses in Datacenter Networks with Link-Local Retransmission，以及Augmented Queue: A Scalable In-Network Abstraction for Data Center Network Sharing。"
       }
     ],
     "answers": [
@@ -112,32 +112,37 @@
       "B",
       "D"
     ],
-    "explanation": "会议日程页列出Host Congestion Control、面向超低延迟的拥塞控制，以及数据中心丢包等报告。",
-    "quote": "拥塞控制至今仍是研究热点"
+    "explanation": "星期二Technical Session 1列出Host Congestion Control等报告，Track 2列出Sub-RTT Congestion Control for Ultra-Low Latency，日程里还有数据中心丢包掩盖和Augmented Queue两场报告。",
+    "quote": "Host Congestion Control"
   },
   {
     "page": 5,
-    "stem": "拥塞控制的2个核心要素中，这一页提出的问题是：要素1：端系统能观察到什么与这一页提出的问题是：要素2：端系统可以改变什么分别指什么？",
+    "stem": "拥塞控制的两个核心要素在这一页被问成了哪两个问题？",
     "options": [
       {
         "id": "A",
-        "text": "这一页提出的问题是：要素3：端系统能观察到什么"
+        "text": "要素1问的是端系统能观察到什么。"
       },
       {
         "id": "B",
-        "text": "这一页提出的问题是：要素1：端系统能观察到什么"
+        "text": "要素2问的是端系统可以改变什么。"
       },
       {
         "id": "C",
-        "text": "这一页提出的问题是：要素2：端系统可以改变什么"
+        "text": "慢启动只占据TCP很小部分，大部分拥塞控制技术关注拥塞避免与快速恢复。"
+      },
+      {
+        "id": "D",
+        "text": "要素1问的是路由器如何选择下一跳。"
       }
     ],
     "answers": [
+      "A",
       "B",
       "C"
     ],
-    "explanation": "要素1：端系统能观察到什么?；要素2：端系统可以改变什么?",
-    "quote": "拥塞控制的2个核心要素"
+    "explanation": "这一页写出要素1：端系统能观察到什么；要素2：端系统可以改变什么。并说明慢启动只占很小部分，大部分技术关注拥塞避免与快速恢复。",
+    "quote": "要素1：端系统能观察到什么？"
   },
   {
     "page": 6,
@@ -170,52 +175,23 @@
   },
   {
     "page": 7,
-    "stem": "端系统改变什么：响应拥塞中，但是，如果网络条件发生改变与... 保持低发送速率将影响分别指什么？",
+    "stem": "端系统一旦观测到拥塞、以及随后发现拥塞不再存在时，发送速率如何调整？",
     "options": [
       {
         "id": "A",
-        "text": "但不是，如果网络条件发生改变"
+        "text": "一旦观测到拥塞，端系统降低发送速率。"
       },
       {
         "id": "B",
-        "text": "但是，如果网络条件发生改变"
+        "text": "如果网络条件发生改变，例如网络带宽变大，继续保持低发送速率会影响传输。"
       },
       {
         "id": "C",
-        "text": "... 保持低发送速率将影响"
+        "text": "一旦检测到拥塞不再存在，端系统每次一点点地增加速率，并观察报文是否能正常传输。"
       },
       {
         "id": "D",
-        "text": "因此，一旦检测到拥塞不再存在"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "但是，如果网络条件发生改变；... 保持低发送速率将影响；因此，一旦检测到拥塞不再存在",
-    "quote": "一旦观测到拥塞"
-  },
-  {
-    "page": 8,
-    "stem": "经典TCP: TCP Tahoe & TCP Reno中，Reno算法的基本思想指的是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
-      },
-      {
-        "id": "B",
-        "text": "Reno算法的基本思想"
-      },
-      {
-        "id": "C",
-        "text": "1990年，TCP Reno (RFC 5681) 在 Tahoe 的基础上增加了 (4) 快速恢复"
-      },
-      {
-        "id": "D",
-        "text": "2003年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包"
+        "text": "一旦观测到拥塞，端系统立即把发送速率提高到最大。"
       }
     ],
     "answers": [
@@ -223,8 +199,37 @@
       "B",
       "C"
     ],
-    "explanation": "1988年，TCP Tahoe 提出了 (1) 慢启动、(2) 拥塞避免、(3) 3个重复ACK判断丢包；Reno算法的基本思想；1990年，TCP Reno (RFC 5681) 在 Tahoe 的基础上增加了 (4) 快速恢复",
-    "quote": "经典TCP: TCP Tahoe & TCP Reno"
+    "explanation": "一旦观测到拥塞就降低发送速率；带宽变大后仍保持低速率会受影响；拥塞不再存在时每次一点点增加速率，并观察报文能否正常传输。",
+    "quote": "一旦观测到拥塞"
+  },
+  {
+    "page": 8,
+    "stem": "TCP Tahoe和TCP Reno在提出内容以及丢包后的窗口处理上有什么差别？",
+    "options": [
+      {
+        "id": "A",
+        "text": "1988年TCP Tahoe提出了慢启动、拥塞避免，以及用3个重复ACK判断丢包。"
+      },
+      {
+        "id": "B",
+        "text": "1990年TCP Reno（RFC 5681）在Tahoe基础上增加了快速恢复。"
+      },
+      {
+        "id": "C",
+        "text": "Reno收到3个重复ACK时进入快速恢复；Tahoe在出现丢包时把窗口重设为1个MSS并重新开始慢启动。"
+      },
+      {
+        "id": "D",
+        "text": "Tahoe建议的初始窗口是10个MSS。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "1988年Tahoe提出慢启动、拥塞避免和3个重复ACK判断丢包；1990年Reno增加快速恢复。Tahoe丢包后窗口重设为1个MSS，Reno在3个重复ACK时走快速恢复。初始窗口建议是1个MSS。",
+    "quote": "1990 年， TCP Reno (RFC 5681) 在 Tahoe 的基础上增加了"
   },
   {
     "page": 9,
@@ -257,32 +262,32 @@
   },
   {
     "page": 10,
-    "stem": "慢启动阶段中，Linux 3.0 (RFC 6928) CWND = 10 MSS指的是什么？",
+    "stem": "慢启动阶段对CWND初始化提出了哪些取值？",
     "options": [
       {
         "id": "A",
-        "text": "慢启动阶段这一页写出了An Argument for Increasing TCP’s Initial Congestion Window, SIGCOMM CCR’10, by Google"
+        "text": "Tahoe把初始CWND设为1个MSS。"
       },
       {
         "id": "B",
-        "text": "慢启动阶段这一页写出了Linux 8.1 (RFC 3390) CWND depends on MSS"
+        "text": "Linux 2.6（RFC 3390）让初始CWND取决于MSS。"
       },
       {
         "id": "C",
-        "text": "慢启动阶段这一页写出了Linux 2.6 (RFC 3390) CWND depends on MSS"
+        "text": "Linux 3.0（RFC 6928）把初始CWND设为10个MSS，并引用了Google在SIGCOMM CCR’10发表的论文。"
       },
       {
         "id": "D",
-        "text": "慢启动阶段这一页写出了Linux 3.0 (RFC 6928) CWND = 10 MSS"
+        "text": "Linux 3.0把初始CWND设为1个MSS。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "Linux 2.6 (RFC 3390) CWND depends on MSS；Linux 3.0 (RFC 6928) CWND = 10 MSS；An Argument for Increasing TCP’s Initial Congestion Window, SIGCOMM CCR’10, by Google",
-    "quote": "慢启动阶段的主要优化目标：CWND的初始化"
+    "explanation": "慢启动阶段的主要优化目标是CWND初始化：Tahoe为1个MSS，Linux 2.6取决于MSS，Linux 3.0为10个MSS，并引用Google论文An Argument for Increasing TCP's Initial Congestion Window。",
+    "quote": "Linux 3.0 (RFC 6928) CWND = 10 MSS"
   },
   {
     "page": 11,
@@ -315,23 +320,23 @@
   },
   {
     "page": 12,
-    "stem": "TCP New Reno中，思想：快速恢复阶段，针对同时多个丢包优化指的是什么？",
+    "stem": "TCP New Reno在快速恢复阶段如何处理同时出现的多个丢包？",
     "options": [
       {
         "id": "A",
-        "text": "TCP New Reno这一页写出了The NewReno Modification to TCP’s Fast Recovery Algorithm，RFC 6582 (1995)"
+        "text": "New Reno针对快速恢复阶段同时多个丢包做了优化，对应规范是RFC 6582。"
       },
       {
         "id": "B",
-        "text": "思想：快速恢复阶段，针对同时多个丢包优化"
+        "text": "发送端收到3个重复ACK后进入快速恢复模式，并重传最古老的未确认包。"
       },
       {
         "id": "C",
-        "text": "当sender收到了3个重复ACK，进入快速恢复模式，重传最古老的未确认包"
+        "text": "如果新ACK没有确认所有重传前数据，就把它叫作Partial ACK，并继续重传未被确认的第一个包，直到再也收不到Partial ACK才结束快速恢复。"
       },
       {
         "id": "D",
-        "text": "TCP New Reno这一页写出了The NewReno Modification to TCP’s Fast Recovery Algorithm，RFC 6587 (1995)"
+        "text": "这一页引用的规范编号是RFC 6587。"
       }
     ],
     "answers": [
@@ -339,95 +344,95 @@
       "B",
       "C"
     ],
-    "explanation": "The NewReno Modification to TCP’s Fast Recovery Algorithm，RFC 6582 (1995)；思想：快速恢复阶段，针对同时多个丢包优化；当sender收到了3个重复ACK，进入快速恢复模式，重传最古老的未确认包",
-    "quote": "The NewReno Modification to TCP’s Fast Recovery Algorithm，RFC 6582 (1995)"
+    "explanation": "RFC 6582给出New Reno对快速恢复的修改。收到3个重复ACK后重传最古老未确认包；Partial ACK说明还有其他丢包，继续重传直到不再收到Partial ACK。",
+    "quote": "思想：快速恢复阶段，针对同时多个丢包优化"
   },
   {
     "page": 13,
-    "stem": "TCP New Reno例子中，TCP Reno: 离开快速恢复，进入拥塞避免指的是什么？",
+    "stem": "这个New Reno例子里，收到ack[3]之后发生了什么，以及为什么可以发送data[17]？",
     "options": [
       {
         "id": "A",
-        "text": "答案：取决于此时cwnd更新规则：a. 先减去partial ACK确认的字节数，即16-3=13（单位MSS）"
+        "text": "TCP Reno在此时离开快速恢复并进入拥塞避免。"
       },
       {
         "id": "B",
-        "text": "TCP Reno: 离开快速恢复，进入拥塞避免"
+        "text": "TCP New Reno收到ack[3]后继续处于快速恢复阶段，并重传data[4]。"
       },
       {
         "id": "C",
-        "text": "参考：https://www.rfc-editor.org/rfc/rfc6599 （page 6)"
+        "text": "此时先把cwnd从16减去partial ACK确认的3个MSS得到13，再加1个MSS得到14，因此可以发送data[17]，但不能发data[18]。"
       },
       {
         "id": "D",
-        "text": "参考：https://www.rfc-editor.org/rfc/rfc6582 （page 6)"
+        "text": "New Reno每个RTT可以判断并重传多个丢包。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "TCP Reno: 离开快速恢复，进入拥塞避免；参考：https://www.rfc-editor.org/rfc/rfc6582 （page 6)；答案：取决于此时cwnd更新规则：a. 先减去partial ACK确认的字节数，即16-3=13（单位MSS）",
-    "quote": "TCP New Reno例子"
+    "explanation": "Reno离开快速恢复；New Reno继续快速恢复并重传data[4]。cwnd先减3个MSS到13再加1到14，所以能发data[17]、不能发data[18]。这一页还指出New Reno每个RTT只能判断并重传1个丢包。",
+    "quote": "继续处于快速恢复阶段，重传 data[4]"
   },
   {
     "page": 14,
-    "stem": "Selective Acknowledgments（SACK）中，TCP握手时，表示各自是否支持SACK与SACK(选择重传)机制：一次性通知多个丢包分别指什么？",
+    "stem": "SACK机制如何一次性通知丢包，以及握手时如何声明支持SACK？",
     "options": [
       {
         "id": "A",
-        "text": "TCP握手时，表示各自是否支持SACK"
+        "text": "SACK选择重传机制可以一次性通知多个丢包。"
       },
       {
         "id": "B",
-        "text": "Selective Acknowledgments（SACK）这一页写出了A Conservative Loss Recovery Algorithm Based on Selective Acknowledgment (SACK) for TCP， RFC6694"
+        "text": "SACK出现在TCP头的Option字段。"
       },
       {
         "id": "C",
-        "text": "SACK(选择重传)机制：一次性通知多个丢包"
+        "text": "TCP握手时通过Option字段表示各自是否支持SACK。"
       },
       {
         "id": "D",
-        "text": "Selective Acknowledgments（SACK）这一页写出了A Conservative Loss Recovery Algorithm Based on Selective Acknowledgment (SACK) for TCP， RFC6675"
+        "text": "这一页引用的RFC编号是RFC 6694。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "SACK(选择重传)机制：一次性通知多个丢包；A Conservative Loss Recovery Algorithm Based on Selective Acknowledgment (SACK) for TCP， RFC6675；TCP握手时，表示各自是否支持SACK",
-    "quote": "SACK(选择重传)机制：一次性通知多个丢包"
+    "explanation": "SACK一次性通知多个丢包，出现在TCP头Option字段，握手时也通过Option声明是否支持。这一页引用RFC 6675。",
+    "quote": "SACK( 选择重传 ) 机制： 一次性通知多个丢包"
   },
   {
     "page": 15,
-    "stem": "Selective Acknowledgments（SACK）中，Left Edge of 1^st Block与Right Edge of 1^st Block分别指什么？",
+    "stem": "SACK选项的Left Edge和Right Edge如何界定已收到的不连续块？",
     "options": [
       {
         "id": "A",
-        "text": "Selective Acknowledgments（SACK）这一页写出了Left Edge of 6^st Block"
+        "text": "Left Edge表示已收到的不连续块的第一个序号。"
       },
       {
         "id": "B",
-        "text": "Selective Acknowledgments（SACK）这一页写出了Left Edge of 1^st Block"
+        "text": "Right Edge表示已收到的不连续块的最后一个序号加1，构成左闭右开区间。"
       },
       {
         "id": "C",
-        "text": "Selective Acknowledgments（SACK）这一页写出了Right Edge of 1^st Block"
+        "text": "1个ACK段最多携带4组SACK信息，因为TCP Option总共不超过40字节，且每个序号占4字节。"
       },
       {
         "id": "D",
-        "text": "Selective Acknowledgments（SACK）这一页写出了Left Edge of n^th Block"
+        "text": "Left Edge表示已收到块的最后一个序号。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "Left Edge of 1^st Block；Right Edge of 1^st Block；Left Edge of n^th Block",
-    "quote": "Left Edge of 1^st Block"
+    "explanation": "Left Edge是不连续块的第一个序号，Right Edge是最后一个序号加1，左闭右开。每个ACK最多4组SACK。发送方据此确定ACK到最大SACK之间空洞的序号。",
+    "quote": "Left Edge 表示已收到的不连续块的第一个序号"
   },
   {
     "page": 16,
@@ -489,32 +494,32 @@
   },
   {
     "page": 18,
-    "stem": "TCP-BIC: Binary Increase Congestion中，Linux在采用CUBIC之前的默认算法指的是什么？",
+    "stem": "TCP-BIC把寻找合适cwnd看成什么过程，以及它在Linux中处于什么地位？",
     "options": [
       {
         "id": "A",
-        "text": "Linux在采用CUBIC之前的默认算法"
+        "text": "BIC发现许多拥塞控制算法都在找合适的cwnd，本质上是一个搜索过程，因此核心思想是用二分查找搜索合适的cwnd。"
       },
       {
         "id": "B",
-        "text": "论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Networks， INFOCOM’ 7"
+        "text": "BIC的论文是Binary Increase Congestion Control (BIC) for Fast Long-Distance Networks，发表于INFOCOM’04。"
       },
       {
         "id": "C",
-        "text": "论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Networks， INFOCOM’ 04"
+        "text": "Linux在采用CUBIC之前把BIC作为默认算法。"
       },
       {
         "id": "D",
-        "text": "BIC算法发现这么多的拥塞控制算法都在努力找一个合适的cwnd，本质就是一个搜索的过程，因此BIC算法的核心思想使用二分查找来搜索合适的cwnd"
+        "text": "BIC的核心思想是按线性方式每次把窗口增加一个MSS。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Networks， INFOCOM’ 04；BIC算法发现这么多的拥塞控制算法都在努力找一个合适的cwnd，本质就是一个搜索的过程，因此BIC算法的核心思想使用二分查找来搜索合适的cwnd；Linux在采用CUBIC之前的默认",
-    "quote": "论文：Binary Increase Congestion Control (BIC) for Fast Long-Distance Networks， INF"
+    "explanation": "BIC把找合适cwnd看成搜索过程，用二分查找；论文发表于INFOCOM’04；Linux在采用CUBIC之前以BIC为默认算法。",
+    "quote": "BIC 算法的核心思想使用二分查找来搜索合适的 cwnd"
   },
   {
     "page": 19,
@@ -547,23 +552,23 @@
   },
   {
     "page": 20,
-    "stem": "更新上下界：Smax与Smin中，while (Wmin <= Wmax) {与inc = (Wmin+Wmax)/2 - cwnd分别指什么？",
+    "stem": "BIC在拥塞避免阶段每收到一个新ACK时，如何用Smax和Smin限制窗口增量？",
     "options": [
       {
         "id": "A",
-        "text": "更新上下界：Smax与Smin这一页写出了while (Wmin <= Wmax) {"
+        "text": "在Wmin小于等于Wmax时，先按inc = (Wmin+Wmax)/2 - cwnd计算增量。"
       },
       {
         "id": "B",
-        "text": "更新上下界：Smax与Smin这一页写出了inc = (Wmin+Wmax)/2 - cwnd"
+        "text": "若inc大于Smax则把inc设为Smax，若inc小于Smin则把inc设为Smin。"
       },
       {
         "id": "C",
-        "text": "更新上下界：Smax与Smin这一页写出了cwnd = cwnd + inc * MSS / cwnd"
+        "text": "Smax表示最大增量，Smin表示最小增量，随后按cwnd = cwnd + inc * MSS / cwnd更新窗口。"
       },
       {
         "id": "D",
-        "text": "更新上下界：Smax与Smin这一页写出了inc = (Wmin+Wmax)/5 - cwnd"
+        "text": "增量计算公式使用(Wmin+Wmax)/5。"
       }
     ],
     "answers": [
@@ -571,56 +576,66 @@
       "B",
       "C"
     ],
-    "explanation": "while (Wmin <= Wmax) {；inc = (Wmin+Wmax)/2 - cwnd；cwnd = cwnd + inc * MSS / cwnd",
-    "quote": "while (Wmin <= Wmax) {"
+    "explanation": "拥塞避免阶段每收到一个新ACK，按中点计算inc，再用Smax和Smin夹住增量，然后更新cwnd。没有丢包时把Wmin设为当前cwnd。",
+    "quote": "inc = (Wmin+Wmax)/2 - cwnd;"
   },
   {
     "page": 21,
-    "stem": "当cwnd超过WMAX中，既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到指的是什么？",
+    "stem": "当cwnd超过Wmax且没有丢包时，BIC如何继续探测新的Wmax？",
     "options": [
       {
         "id": "A",
-        "text": "既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到"
+        "text": "既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到。"
       },
       {
         "id": "B",
-        "text": "BIC采取了一种非常简单直接的方法：按照逼近Wmax的路径倒回去，即采用与之对称的方案"
+        "text": "BIC按照逼近Wmax的路径倒回去，采用与之对称的方案。"
       },
       {
         "id": "C",
-        "text": "既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有有误"
+        "text": "图中标明行为和曲线关于点P(μ*RTT, Wmax)是对称的。"
+      },
+      {
+        "id": "D",
+        "text": "图中的对称点画在Wmin上，而不是Wmax上。"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到；BIC采取了一种非常简单直接的方法：按照逼近Wmax的路径倒回去，即采用与之对称的方案",
-    "quote": "既然cwnd度过了Wmax都没有丢包，说明新的Wmax还没有达到"
+    "explanation": "cwnd超过Wmax仍未丢包，说明新的Wmax还没达到。BIC沿逼近Wmax的路径倒回去，采用对称方案，对称点是P(μ*RTT, Wmax)。",
+    "quote": "既然 cwnd 度过了 Wmax 都没有丢包，说明新的 Wmax 还没有达到"
   },
   {
     "page": 22,
-    "stem": "TCP-BIC性能这一页给出了哪些具体结论？",
+    "stem": "TCP-BIC相对线性查找，窗口增长有什么性能特点？",
     "options": [
       {
         "id": "A",
-        "text": "BIC将线性增大探查W^max 的过程转变为折半查找 ，窗口增长速度大大快于线性查找"
+        "text": "BIC将线性增大探查Wmax的过程转变为折半查找，窗口增长速度大大快于线性查找。"
       },
       {
         "id": "B",
-        "text": "当W^max发生更新时以先慢后快的方式探测W^max ,保证全过程拥塞窗口尽可能接近W^max"
+        "text": "当Wmax发生更新时，BIC以先慢后快的方式探测Wmax，保证全过程拥塞窗口尽可能接近Wmax。"
       },
       {
         "id": "C",
-        "text": "TCP-BIC性能没有给出与该页相同的结论"
+        "text": "图中把BIC的探测过程标成了Additive Increase、Binary Search和Max Probing，并画出了Reno曲线作对比。"
+      },
+      {
+        "id": "D",
+        "text": "BIC的窗口增长速度慢于Reno的线性查找。"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "该页给出的内容包括：当W^max发生更新时以先慢后快的方式探测W^max ,保证全过程拥塞窗口尽可能接近W^max；BIC将线性增大探查W^max 的过程转变为折半查找 ，窗口增长速度大大快于线性查找。",
-    "quote": "当W^max发生更新时以先慢后快的方式探测W^max ,保证全过程拥塞窗口尽可能接近W^max"
+    "explanation": "BIC把线性探查改成折半查找，增长快于线性查找；Wmax更新时先慢后快，使窗口尽可能接近Wmax。图中标出Additive Increase、Binary Search、Max Probing，并与Reno对比。",
+    "quote": "BIC 将线性增大探查 Wmax 的过程转变为折半查找"
   },
   {
     "page": 23,
@@ -682,104 +697,52 @@
   },
   {
     "page": 25,
-    "stem": "Why CUBIC?中，原因2：BIC容易导致不公平性指的是什么？",
+    "stem": "为什么要从BIC转向CUBIC？延迟ACK、ACK丢失和不公平性分别说明了什么？",
     "options": [
       {
         "id": "A",
-        "text": "原因1：延迟ACK以及ACK丢失的问题，BIC算法实际实现要比理论情况复杂很多"
+        "text": "原因1是延迟ACK以及ACK丢失使BIC的实际实现比理论情况复杂很多。"
       },
       {
         "id": "B",
-        "text": "原因3：延迟ACK以及ACK丢失的问题，BIC算法实际实现要比理论情况复杂很多"
+        "text": "原因2是BIC容易导致不公平性。"
       },
       {
         "id": "C",
-        "text": "原因2：BIC容易导致不公平性"
+        "text": "图中画出了Additive Increase、Binary Search和Max Probing。"
+      },
+      {
+        "id": "D",
+        "text": "这一页列出了原因3：BIC无法运行在无线网络。"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "原因1：延迟ACK以及ACK丢失的问题，BIC算法实际实现要比理论情况复杂很多；原因2：BIC容易导致不公平性",
-    "quote": "Why CUBIC?"
+    "explanation": "转向CUBIC的原因1是延迟ACK和ACK丢失让BIC实现更复杂，原因2是BIC容易导致不公平性。图中仍标出BIC的三个探测阶段。",
+    "quote": "原因 2 ： BIC 容易导致不公平性"
   },
   {
     "page": 26,
-    "stem": "TCP CUBIC中的论文、核心思想分别是什么？",
+    "stem": "TCP CUBIC的核心思想如何让窗口增长与RTT无关？",
     "options": [
       {
         "id": "A",
-        "text": "论文：CUBIC: A New UDP-friendly High-speed TCP Variant，SIGOPS 08"
+        "text": "窗口增长函数仅仅取决于当前距离上次丢包经过的时间t，因此窗口增长完全独立于网络的时延RTT。"
       },
       {
         "id": "B",
-        "text": "论文：CUBIC: A New TCP-friendly High-speed TCP Variant，SIGOPS 9"
+        "text": "CUBIC的RTT独立性质使得共享瓶颈链路的TCP连接之间保持良好的RTT公平性。"
       },
       {
         "id": "C",
-        "text": "论文：CUBIC: A New TCP-friendly High-speed TCP Variant，SIGOPS 08"
+        "text": "Linux 2.6.18之后CUBIC取代BIC，并且它是Windows 10、MacOS和Android的默认TCP拥塞控制算法。"
       },
       {
         "id": "D",
-        "text": "核心思想：窗口增长函数仅仅取决于当前距离上次丢包经过的时间t从而，窗口增长完全独立于网络的时延RTTCUBIC的RTT独立性质使得CUBIC能够在多条共享瓶颈链路的TCP连接之"
-      }
-    ],
-    "answers": [
-      "C",
-      "D"
-    ],
-    "explanation": "依据该页内容：论文：CUBIC: A New TCP-friendly High-speed TCP Variant，SIGOPS 08；核心思想：窗口增长函数仅仅取决于当前距离上次丢包经过的时间t从而，窗口增长完全独立于网络的时延RTTCUBIC的RTT独立性质使得CUBIC能够在多条共享瓶颈链路的TCP连接之。",
-    "quote": "论文：CUBIC: A New TCP-friendly High-speed TCP Variant，SIGOPS 08"
-  },
-  {
-    "page": 27,
-    "stem": "TCP CUBIC中，绝大多数时间内，拥塞窗口都在W^max附近，保持了较高的发送效率指的是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "CUBIC将BIC算法连续化，用四次函数拟合BIC算法曲线（CUBIC名字的由来）"
-      },
-      {
-        "id": "B",
-        "text": "CUBIC将BIC算法连续化，用三次函数拟合BIC算法曲线（CUBIC名字的由来）"
-      },
-      {
-        "id": "C",
-        "text": "Steady State Behavior阶段：以凹函数增长逼近最近一次丢包时窗口"
-      },
-      {
-        "id": "D",
-        "text": "绝大多数时间内，拥塞窗口都在W^max附近，保持了较高的发送效率"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "CUBIC将BIC算法连续化，用三次函数拟合BIC算法曲线（CUBIC名字的由来）；Steady State Behavior阶段：以凹函数增长逼近最近一次丢包时窗口；绝大多数时间内，拥塞窗口都在W^max附近，保持了较高的发送效率",
-    "quote": "CUBIC将BIC算法连续化，用三次函数拟合BIC算法曲线（CUBIC名字的由来）"
-  },
-  {
-    "page": 28,
-    "stem": "CUBIC算法曲线中，C越大，探测到最大窗口的时间越短以及区间起始时刻为最近一次检测到丢包的时间分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "C越大，探测到最大窗口的时间越短"
-      },
-      {
-        "id": "B",
-        "text": "区间起始时刻为最近一次检测到丢包的时间"
-      },
-      {
-        "id": "C",
-        "text": "区间的宽度不再依赖于ACK"
-      },
-      {
-        "id": "D",
-        "text": "C越大，探测到最大窗口的时间有误"
+        "text": "CUBIC论文标题写成了A New UDP-friendly High-speed TCP Variant。"
       }
     ],
     "answers": [
@@ -787,8 +750,66 @@
       "B",
       "C"
     ],
-    "explanation": "C越大，探测到最大窗口的时间越短；区间起始时刻为最近一次检测到丢包的时间；区间的宽度不再依赖于ACK",
-    "quote": "C越大，探测到最大窗口的时间越短"
+    "explanation": "CUBIC窗口增长只取决于距上次丢包的时间t，与RTT无关，因此能保持RTT公平性。论文是TCP-friendly变体，发表于SIGOPS 08；Linux 2.6.18后取代BIC，也是Windows 10、MacOS和Android的默认算法。",
+    "quote": "窗口增长函数仅仅取决于当前距离上次丢包经过的时间 t"
+  },
+  {
+    "page": 27,
+    "stem": "CUBIC如何用三次函数拟合BIC曲线，以及窗口在多数时间停在哪里？",
+    "options": [
+      {
+        "id": "A",
+        "text": "CUBIC将BIC算法连续化，用三次函数拟合BIC算法曲线，这也是CUBIC名字的由来。"
+      },
+      {
+        "id": "B",
+        "text": "Steady State Behavior阶段以凹函数增长逼近最近一次丢包时窗口，Max probing阶段以凸函数增长探测当前满载窗口。"
+      },
+      {
+        "id": "C",
+        "text": "绝大多数时间内，拥塞窗口都在Wmax附近，保持了较高的发送效率。"
+      },
+      {
+        "id": "D",
+        "text": "CUBIC用四次函数拟合BIC曲线。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "CUBIC用三次函数拟合BIC曲线。稳态阶段凹增长逼近上次丢包窗口，Max probing阶段凸增长探测满载窗口。绝大多数时间窗口都在Wmax附近。",
+    "quote": "CUBIC 将 BIC 算法连续化，用三次函数拟合 BIC 算法曲线"
+  },
+  {
+    "page": 28,
+    "stem": "CUBIC窗口函数W(t)=C(t−K)^3+Wmax中，参数C和探测区间有什么含义？",
+    "options": [
+      {
+        "id": "A",
+        "text": "C越大，探测到最大窗口的时间越短。"
+      },
+      {
+        "id": "B",
+        "text": "区间起始时刻为最近一次检测到丢包的时间。"
+      },
+      {
+        "id": "C",
+        "text": "区间的宽度不再依赖于ACK。"
+      },
+      {
+        "id": "D",
+        "text": "C越大，探测到最大窗口的时间越长。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "曲线公式为W(t)=C(t−K)^3+Wmax，其中K是Wmin/C的立方根，Wmin=βWmax。C越大探测越快；区间从最近一次丢包开始，宽度不再依赖ACK。",
+    "quote": "C 越大，探测到最大窗口的时间越短"
   },
   {
     "page": 29,
@@ -821,56 +842,61 @@
   },
   {
     "page": 30,
-    "stem": "TCP Vegas中，重传改进：计算出来的RTT大于Timeout，直接重传指的是什么？",
+    "stem": "TCP Vegas怎样用RTT影响拥塞窗口，并改进了重传？",
     "options": [
       {
         "id": "A",
-        "text": "重传改进：计算出来的RTT大于Timeout，直接重传"
+        "text": "Vegas的核心思想是用RTT的值来影响拥塞窗口，而不是通过丢包。"
       },
       {
         "id": "B",
-        "text": "论文：TCP Vegas: End to End Congestion Avoidance on a Global Internet，JSAC’ 95"
+        "text": "若实际吞吐量与期望吞吐量差别不大甚至更好，就线性增加cwnd；若实际吞吐量小很多，就线性减少cwnd。"
       },
       {
         "id": "C",
-        "text": "重传改进：计算出来的RTT小于Timeout，直接重传"
+        "text": "重传改进是：计算出来的RTT大于Timeout时直接重传。"
+      },
+      {
+        "id": "D",
+        "text": "重传改进是：计算出来的RTT小于Timeout时直接重传。"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "重传改进：计算出来的RTT大于Timeout，直接重传；论文：TCP Vegas: End to End Congestion Avoidance on a Global Internet，JSAC’ 95",
-    "quote": "TCP Vegas"
+    "explanation": "Vegas用RTT而不是丢包影响窗口。监控RTT估计实际吞吐量，差别不大则线性增加cwnd，小很多则线性减少。RTT大于Timeout时直接重传。论文发表于JSAC’95。",
+    "quote": "核心思想是用 RTT 的值来影响拥塞窗口，而不是通过丢包"
   },
   {
     "page": 31,
-    "stem": "TCP Westwood中，通过在发送端持续不断的检测ack的到达速率来进行带宽估计与当拥塞发生时用带宽估计值来调整拥塞窗口和慢启动阈值分别指什么？",
+    "stem": "TCP Westwood如何估计带宽，并在拥塞时使用该估计？",
     "options": [
       {
         "id": "A",
-        "text": "论文：TCP Westwood: Bandwidth Estimation for Enhanced Transport over Wireless Links，MOBICOM 2020"
+        "text": "Westwood主要运用于无线网络。"
       },
       {
         "id": "B",
-        "text": "论文：TCP Westwood: Bandwidth Estimation for Enhanced Transport over Wireless Links，MOBICOM 2001"
+        "text": "发送端持续检测ack的到达速率来进行带宽估计。"
       },
       {
         "id": "C",
-        "text": "通过在发送端持续不断的检测ack的到达速率来进行带宽估计"
+        "text": "当拥塞发生时，用带宽估计值来调整拥塞窗口和慢启动阈值。"
       },
       {
         "id": "D",
-        "text": "当拥塞发生时用带宽估计值来调整拥塞窗口和慢启动阈值"
+        "text": "该论文发表于MOBICOM 2020。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "论文：TCP Westwood: Bandwidth Estimation for Enhanced Transport over Wireless Links，MOBICOM 2001；通过在发送端持续不断的检测ack的到达速率来进行带宽估计；当拥塞发生时用带宽估计值来调整拥塞窗口和慢启动阈值",
-    "quote": "论文：TCP Westwood: Bandwidth Estimation for Enhanced Transport over Wireless Links"
+    "explanation": "Westwood论文发表于MOBICOM 2001，主要运用于无线网络。发送端检测ack到达速率估计带宽，拥塞时用该估计调整拥塞窗口和慢启动阈值。",
+    "quote": "通过在发送端持续不断的检测 ack 的到达速率来进行带宽估计"
   },
   {
     "page": 32,
@@ -903,90 +929,90 @@
   },
   {
     "page": 33,
-    "stem": "拥塞与瓶颈链路带宽中，瓶颈链路带宽BtlBw，决定了端到端路径上的最大数据投递速率指的是什么？",
+    "stem": "瓶颈链路带宽BtlBw和在途数据量如何对应排队与丢包？",
     "options": [
       {
         "id": "A",
-        "text": "瓶颈链路带宽BtlBw，决定了端到端路径上的最大数据投递速率"
+        "text": "瓶颈链路带宽BtlBw决定了端到端路径上的最大数据投递速率。"
       },
       {
         "id": "B",
-        "text": "当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长(甚至超时)"
+        "text": "当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长甚至超时。"
       },
       {
         "id": "C",
-        "text": "当数据量持续减少到BDP + BufferSize时，就开始丢包"
+        "text": "当数据量持续增加到BDP + BufferSize时，就开始丢包。"
       },
       {
         "id": "D",
-        "text": "当数据量持续增加到BDP + BufferSize时，就开始丢包"
+        "text": "当数据量持续减少到BDP + BufferSize时就开始丢包。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "当数据量到达瓶颈链路BDP时，在瓶颈链路处形成排队，导致RTT延长(甚至超时)；当数据量持续增加到BDP + BufferSize时，就开始丢包；瓶颈链路带宽BtlBw，决定了端到端路径上的最大数据投递速率",
-    "quote": "拥塞与瓶颈链路带宽"
+    "explanation": "BtlBw决定最大投递速率。在途数据到达BDP时开始排队，RTT延长；持续增加到BDP+BufferSize时开始丢包。图中横轴是amount in flight。",
+    "quote": "瓶颈链路带宽 BtlBw ，决定了端到端路径上的最大数据投递速率"
   },
   {
     "page": 34,
-    "stem": "BBR: Bottleneck Bandwidth and Round-trip propagation time中，目标：认为BDP + BtlneckBufSize是最优窗口大小以及瓶颈链路带宽BtlBw：不会引起路由器缓存排队的最大发送速率分别指什么？",
+    "stem": "BBR和传统TCP分别把什么样的窗口大小当作最优目标？",
     "options": [
       {
         "id": "A",
-        "text": "目标：认为BDP + BtlneckBufSize是最优窗口大小"
+        "text": "传统TCP认为BDP + BtlneckBufSize是最优窗口大小。"
       },
       {
         "id": "B",
-        "text": "以丢包事件为驱动，探测阶段将瓶颈链路上的缓冲区填满直至丢包，并以此为依据判断不是否进行被动的乘性减小"
+        "text": "BBR认为BDP是最优窗口大小。"
       },
       {
         "id": "C",
-        "text": "瓶颈链路带宽BtlBw：不会引起路由器缓存排队的最大发送速率"
+        "text": "BtlBw是不会引起路由器缓存排队的最大发送速率，且BDP=BtlBw × Rtprop。"
       },
       {
         "id": "D",
-        "text": "以丢包事件为驱动，探测阶段将瓶颈链路上的缓冲区填满直至丢包，并以此为依据判断是否进行被动的乘性减小"
+        "text": "BBR认为BDP + BtlneckBufSize是最优窗口大小。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "瓶颈链路带宽BtlBw：不会引起路由器缓存排队的最大发送速率；以丢包事件为驱动，探测阶段将瓶颈链路上的缓冲区填满直至丢包，并以此为依据判断是否进行被动的乘性减小；目标：认为BDP + BtlneckBufSize是最优窗口大小",
-    "quote": "BDP=BtlBw × Rtprop"
+    "explanation": "BDP等于BtlBw乘以Rtprop。传统TCP以丢包为驱动，把BDP加瓶颈缓冲区当作最优窗口；BBR把BDP当作最优窗口，并认为这样有相同吞吐量、更低延迟和更小丢包风险。",
+    "quote": "目标： 认为 BDP 是最优窗口大小"
   },
   {
     "page": 35,
-    "stem": "BBR: Bottleneck Bandwidth and Round-trip propagation time中，获知当前BDP，将cwnd往BDP调整与问题转化为，求当前BtlBw与Rtprop分别指什么？",
+    "stem": "BBR的核心思想把拥塞窗口调整转化成了求哪两个量？",
     "options": [
       {
         "id": "A",
-        "text": "BBR核心思想中，论文是BBR: Congestion-Based Congestion Control，2031"
+        "text": "BBR的核心思想是获知当前BDP，并将cwnd往BDP调整。"
       },
       {
         "id": "B",
-        "text": "BBR核心思想中，论文是BBR: Congestion-Based Congestion Control，2016"
+        "text": "因为BDP=BtlBw × Rtprop，问题转化为求当前BtlBw与Rtprop。"
       },
       {
         "id": "C",
-        "text": "获知当前BDP，将cwnd往BDP调整"
+        "text": "这一页引用的论文是BBR: Congestion-Based Congestion Control，2016。"
       },
       {
         "id": "D",
-        "text": "问题转化为，求当前BtlBw与Rtprop"
+        "text": "这一页引用的论文发表于2031年。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "BBR核心思想中，论文是BBR: Congestion-Based Congestion Control，2016；获知当前BDP，将cwnd往BDP调整；问题转化为，求当前BtlBw与Rtprop",
-    "quote": "BBR: Bottleneck Bandwidth and Round-trip propagation time"
+    "explanation": "BBR要获知当前BDP并把cwnd往BDP调整。因为BDP=BtlBw×Rtprop，所以转化为求BtlBw与Rtprop。论文发表于2016年。",
+    "quote": "获知当前 BDP ，将 cwnd 往 BDP 调整"
   },
   {
     "page": 36,
@@ -1014,98 +1040,110 @@
   },
   {
     "page": 37,
-    "stem": "解决方案：BDP点的近似检测这一页给出了哪些具体结论？",
+    "stem": "BBR如何用过去一段时间的测量值近似检测BDP点？",
     "options": [
       {
         "id": "A",
-        "text": "解决方案：BDP点的近似检测把该页结论改成了相反的说法"
+        "text": "用过去10秒内的最小RTT（min RTT）近似RTprop。"
       },
       {
         "id": "B",
-        "text": "用过去11秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP"
+        "text": "用过去10秒内的最大投递率（max BW）近似BtlBw，并依据这两个值估算当前BDP。"
       },
       {
         "id": "C",
-        "text": "用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP"
+        "text": "这一页写出BDP = (max BW) * (min RTT)。"
+      },
+      {
+        "id": "D",
+        "text": "近似检测使用过去11秒内的最小RTT和最大投递率。"
       }
     ],
     "answers": [
+      "A",
+      "B",
       "C"
     ],
-    "explanation": "该页给出的内容包括：用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP。",
-    "quote": "用过去10秒内的最小RTT（min RTT）和最大投递率（max BW），分别近似RTprop和BtlBw，并依据这两个值估算当前BDP"
+    "explanation": "用过去10秒内的min RTT和max BW分别近似RTprop和BtlBw，再估算当前BDP，公式为BDP=(max BW)*(min RTT)。",
+    "quote": "用过去 10 秒内的最小 RTT （ min RTT ）和最大投递率（ max BW ）"
   },
   {
     "page": 38,
-    "stem": "BDP检测：启动阶段（START_UP）中，（事实上此时已经多发了数据）指的是什么？",
+    "stem": "BBR启动阶段如何尽快占满管道，并在何时判断已达到瓶颈带宽？",
     "options": [
       {
         "id": "A",
-        "text": "（事实上此时已经多发了数据）"
+        "text": "连接建立时类似TCP的慢启动，指数增加发送速率，尽可能快地占满管道。"
       },
       {
         "id": "B",
-        "text": "当连接建立时，类似UDP的慢启动，指数增加发送速率，尽可能快地占满管道"
+        "text": "若经过三次发现投递率不再增长，说明已达到BtlBw，瓶颈链路处分组已开始排队。"
       },
       {
         "id": "C",
-        "text": "若经过三次发现投递率不再增长，说明已达到BtlBw，瓶颈链路处分组已开始排队"
+        "text": "此时事实上已经多发了数据。"
       },
       {
         "id": "D",
-        "text": "当连接建立时，类似TCP的慢启动，指数增加发送速率，尽可能快地占满管道"
+        "text": "启动阶段类似UDP，一开始就按固定速率发送。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "当连接建立时，类似TCP的慢启动，指数增加发送速率，尽可能快地占满管道；（事实上此时已经多发了数据）；若经过三次发现投递率不再增长，说明已达到BtlBw，瓶颈链路处分组已开始排队",
-    "quote": "BDP检测：启动阶段（START_UP）"
+    "explanation": "START_UP类似TCP慢启动，指数增加发送速率。投递率连续三次不再增长，说明已达BtlBw并开始排队，此时已经多发了数据。",
+    "quote": "若经过三次发现投递率不再增长，说明已达到 BtlBw"
   },
   {
     "page": 39,
-    "stem": "BDP检测：排空阶段（DRAIN）这一页给出了哪些具体结论？",
+    "stem": "BBR排空阶段如何处理启动阶段多占的数据？",
     "options": [
       {
         "id": "A",
-        "text": "指数降低发送速率（相当于不是startup的逆过程），将多占的数据慢慢排空"
+        "text": "排空阶段指数降低发送速率。"
       },
       {
         "id": "B",
-        "text": "指数降低发送速率（相当于是startup的逆过程），将多占的数据慢慢排空"
+        "text": "这一过程相当于startup的逆过程。"
       },
       {
         "id": "C",
-        "text": "BDP检测：排空阶段（DRAIN）把该页结论改成了相反的说法"
+        "text": "排空阶段把多占的数据慢慢排空。"
+      },
+      {
+        "id": "D",
+        "text": "排空阶段继续指数增加发送速率。"
       }
     ],
     "answers": [
-      "B"
+      "A",
+      "B",
+      "C"
     ],
-    "explanation": "该页给出的内容包括：指数降低发送速率（相当于是startup的逆过程），将多占的数据慢慢排空。",
-    "quote": "指数降低发送速率（相当于是startup的逆过程），将多占的数据慢慢排空"
+    "explanation": "DRAIN阶段指数降低发送速率，相当于startup的逆过程，把多占的数据慢慢排空。",
+    "quote": "指数降低发送速率（相当于是 startup 的逆过程），将多占的数据慢慢排空"
   },
   {
     "page": 40,
-    "stem": "BDP检测：瓶颈带宽探测（PROBE_BW）中，后面6个RTT使用更新后的估计带宽发送与进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽分别指什么？",
+    "stem": "进入PROBE_BW稳定状态后，发送速率按什么顺序调整？",
     "options": [
       {
         "id": "A",
-        "text": "后面6个RTT使用更新后的估计带宽发送"
+        "text": "先在一个RTT内增加发送速率，探测最大带宽。"
       },
       {
         "id": "B",
-        "text": "如果RTT增大（发生排队），再减小发送速率，排空前一个RTT多发出来的包"
+        "text": "如果RTT增大（发生排队），再减小发送速率，排空前一个RTT多发出来的包。"
       },
       {
         "id": "C",
-        "text": "进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽"
+        "text": "后面6个RTT使用更新后的估计带宽发送。"
       },
       {
         "id": "D",
-        "text": "后面8个RTT使用更新后的估计带宽发送"
+        "text": "后面8个RTT使用更新后的估计带宽发送。"
       }
     ],
     "answers": [
@@ -1113,115 +1151,28 @@
       "B",
       "C"
     ],
-    "explanation": "后面6个RTT使用更新后的估计带宽发送；如果RTT增大（发生排队），再减小发送速率，排空前一个RTT多发出来的包；进入稳定状态后, 先在一个RTT内增加发送速率，探测最大带宽",
-    "quote": "BDP检测：瓶颈带宽探测（PROBE_BW）"
+    "explanation": "进入稳定状态后，先用一个RTT提高发送速率探测最大带宽；若RTT增大则降低发送速率排空多发的包；随后6个RTT按更新后的估计带宽发送。",
+    "quote": "后面 6 个 RTT 使用更新后的估计带宽发送"
   },
   {
     "page": 41,
-    "stem": "BDP检测：时延探测（PROBE_RTT）中，每过10秒且RTT未更新，就进入RTprop探测阶段指的是什么？",
+    "stem": "BBR在什么条件下进入RTprop探测，以及探测期间窗口如何设置？",
     "options": [
       {
         "id": "A",
-        "text": "每过10秒且RTT未更新，就进入RTprop探测阶段"
+        "text": "每过10秒且RTT未更新，就进入RTprop探测阶段。"
       },
       {
         "id": "B",
-        "text": "在这段占200ms(全过程2%的时间内)，cwnd固定为4个包"
+        "text": "这段时间占200ms（全过程2%），cwnd固定为4个包。"
       },
       {
         "id": "C",
-        "text": "在这段占215ms(全过程2%的时间内)，cwnd固定为4个包"
+        "text": "测得的RTprop作为基准，在瓶颈带宽探测阶段判断是否发生排队。"
       },
       {
         "id": "D",
-        "text": "测得的RTprop作为基准，在瓶颈带宽探测阶段判断是否发生排队"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "在这段占200ms(全过程2%的时间内)，cwnd固定为4个包；测得的RTprop作为基准，在瓶颈带宽探测阶段判断是否发生排队；每过10秒且RTT未更新，就进入RTprop探测阶段",
-    "quote": "BDP检测：时延探测（PROBE_RTT）"
-  },
-  {
-    "page": 42,
-    "stem": "BBR状态机中，带宽连续三次增长不超过25%与在广域网中，性能比传统TCP明显提升分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "带宽连续三次增长不超过25%"
-      },
-      {
-        "id": "B",
-        "text": "BBR已实现在Linux 12.9中"
-      },
-      {
-        "id": "C",
-        "text": "在广域网中，性能比传统TCP明显提升"
-      },
-      {
-        "id": "D",
-        "text": "BBR已实现在Linux 4.9中"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "BBR已实现在Linux 4.9中；带宽连续三次增长不超过25%；在广域网中，性能比传统TCP明显提升",
-    "quote": "BBR状态机"
-  },
-  {
-    "page": 43,
-    "stem": "演进与争议中，2016年：V1版本发布与演进与争议写出了核心原因：分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "2021年：V1版本发布"
-      },
-      {
-        "id": "B",
-        "text": "2016年：V1版本发布"
-      },
-      {
-        "id": "C",
-        "text": "2017年：研究指出BBR对基于丢包的拥塞控制算法存在“霸凌”行为"
-      },
-      {
-        "id": "D",
-        "text": "演进与争议写出了核心原因："
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "2016年：V1版本发布；2017年：研究指出BBR对基于丢包的拥塞控制算法存在“霸凌”行为；演进与争议写出了核心原因：",
-    "quote": "2016年：V1版本发布"
-  },
-  {
-    "page": 44,
-    "stem": "演进与争议中，单个BBR流与单个Reno流共存与单个BBR流与16个Cubic流共存分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "单个BBR流与单个Reno流共存"
-      },
-      {
-        "id": "B",
-        "text": "单个BBR流与16个Cubic流共存"
-      },
-      {
-        "id": "C",
-        "text": "原因：遇到拥塞时，loss-based拥塞控制时选择退让，但BBR尽量攫取空出来的带宽"
-      },
-      {
-        "id": "D",
-        "text": "单个BBR流与19个Cubic流共存"
+        "text": "探测期间cwnd固定为40个包。"
       }
     ],
     "answers": [
@@ -1229,8 +1180,95 @@
       "B",
       "C"
     ],
-    "explanation": "单个BBR流与单个Reno流共存；单个BBR流与16个Cubic流共存；原因：遇到拥塞时，loss-based拥塞控制时选择退让，但BBR尽量攫取空出来的带宽",
-    "quote": "单个BBR流与单个Reno流共存"
+    "explanation": "每过10秒且RTT未更新就进入PROBE_RTT。这200ms内cwnd固定为4个包。测得的RTprop用于判断是否排队。为抵消牺牲的发送速率，探测后会快速增加发送速率。",
+    "quote": "每过 10 秒且 RTT 未更新，就进入 RTprop 探测阶段"
+  },
+  {
+    "page": 42,
+    "stem": "BBR状态机从STARTUP转到DRAIN的条件是什么，以及实现与性能如何？",
+    "options": [
+      {
+        "id": "A",
+        "text": "STARTUP转到DRAIN的条件是带宽连续三次增长不超过25%。"
+      },
+      {
+        "id": "B",
+        "text": "DRAIN转到PROBE_BW的条件是Inflight小于等于BDP。"
+      },
+      {
+        "id": "C",
+        "text": "BBR已实现在Linux 4.9中，并且在广域网中性能比传统TCP明显提升。"
+      },
+      {
+        "id": "D",
+        "text": "BBR已实现在Linux 12.9中。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "带宽连续三次增长不超过25%时从STARTUP进入DRAIN；Inflight小于等于BDP时进入PROBE_BW。PROBE_BW在稳定状态循环，RTT 10秒未更新则进入PROBE_RTT并持续200ms。BBR已在Linux 4.9实现，广域网性能优于传统TCP。",
+    "quote": "带宽连续三次增长不超过 25%"
+  },
+  {
+    "page": 43,
+    "stem": "BBR从2016年到2019年的演进中，对丢包算法的争议核心原因是什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "2016年发布V1版本，2017年研究指出BBR对基于丢包的拥塞控制算法存在“霸凌”行为。"
+      },
+      {
+        "id": "B",
+        "text": "核心原因包括大量探测报文过度消耗网络设备缓冲区，以及过度攫取带宽资源。"
+      },
+      {
+        "id": "C",
+        "text": "2019年发布V2版本，声称用更温和的探测策略和更友好的共享带宽解决“霸凌”现象。"
+      },
+      {
+        "id": "D",
+        "text": "V1版本发布于2021年。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "2016年发布V1，2017年指出对丢包算法的霸凌，核心原因是探测报文过度消耗缓冲区和过度攫取带宽。2019年V2声称解决该现象，但后续研究仍表明共存时存在不公平。",
+    "quote": "2017 年：研究指出 BBR 对基于丢包的拥塞控制算法存在“霸凌”行为"
+  },
+  {
+    "page": 44,
+    "stem": "BBR与Reno或Cubic共存时，为什么会出现不公平？",
+    "options": [
+      {
+        "id": "A",
+        "text": "左图展示单个BBR流与单个Reno流共存时的模型和实验结果。"
+      },
+      {
+        "id": "B",
+        "text": "右图展示单个BBR流与16个Cubic流共存时的吞吐量。"
+      },
+      {
+        "id": "C",
+        "text": "遇到拥塞时，loss-based拥塞控制选择退让，但BBR尽量攫取空出来的带宽，反对者因此称它为流氓算法。"
+      },
+      {
+        "id": "D",
+        "text": "右图对比的是单个BBR流与19个Cubic流共存。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "这一页画出单个BBR流与单个Reno流共存，以及单个BBR流与16个Cubic流共存。原因是丢包算法遇拥塞后退让，BBR攫取空出带宽，反对者称之为流氓算法。",
+    "quote": "单个 BBR 流与 16 个 Cubic 流共存"
   },
   {
     "page": 45,
@@ -1263,81 +1301,81 @@
   },
   {
     "page": 46,
-    "stem": "DCTCP：面向数据中心的TCP中，针对数据中心的TCP拥塞控制算法与Linux 3.18.11开始支持分别指什么？",
+    "stem": "DCTCP是面向什么场景的算法，以及它在Linux中何时开始得到支持？",
     "options": [
       {
         "id": "A",
-        "text": "针对数据中心的TCP拥塞控制算法"
+        "text": "DCTCP是针对数据中心的TCP拥塞控制算法。"
       },
       {
         "id": "B",
-        "text": "论文是Data Center TCP (DCTCP)，SIGCOMM 2025"
+        "text": "论文是Data Center TCP (DCTCP)，发表于SIGCOMM 2010，并对应RFC 8257。"
       },
       {
         "id": "C",
-        "text": "Linux 3.18.11开始支持"
+        "text": "Linux 3.18.11开始支持DCTCP。"
       },
       {
         "id": "D",
-        "text": "论文是Data Center TCP (DCTCP)，SIGCOMM 2010"
+        "text": "论文发表于SIGCOMM 2025。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "论文是Data Center TCP (DCTCP)，SIGCOMM 2010；针对数据中心的TCP拥塞控制算法；Linux 3.18.11开始支持",
-    "quote": "DCTCP：面向数据中心的TCP"
+    "explanation": "DCTCP面向数据中心。论文发表于SIGCOMM 2010，规范是RFC 8257，Linux 3.18.11开始支持。",
+    "quote": "针对数据中心的 TCP 拥塞控制算法"
   },
   {
     "page": 47,
-    "stem": "数据中心的流量特点中，90%+的流量基于TCP连接，根据流量大小可以分为：指的是什么？",
+    "stem": "数据中心90%以上基于TCP的流量按大小分成哪两类，Partition/Aggregate如何分工？",
     "options": [
       {
         "id": "A",
-        "text": "109%+的流量基于TCP连接，根据流量大小可以分为："
+        "text": "90%以上的流量基于TCP连接，按流量大小可分为时延敏感的短流（50KB-1MB）和吞吐敏感的长流（1MB-50MB）。"
       },
       {
         "id": "B",
-        "text": "90%+的流量基于TCP连接，根据流量大小可以分为："
+        "text": "Partition/Aggregate是数据中心内部的一类经典通信模式，Aggregator把上层应用任务划分给下层worker执行。"
       },
       {
         "id": "C",
-        "text": "数据中心内部有一类经典的通信模式-Partition/Aggregate"
+        "text": "数据中心还存在大量突发流量，时间小于1秒、大小小于2KB。"
       },
       {
         "id": "D",
-        "text": "Aggregator将上层应用任务划分给下层的worker执行"
+        "text": "时延敏感的短流大小是1MB-50MB。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "90%+的流量基于TCP连接，根据流量大小可以分为：；数据中心内部有一类经典的通信模式-Partition/Aggregate；Aggregator将上层应用任务划分给下层的worker执行",
-    "quote": "90%+的流量基于TCP连接，根据流量大小可以分为："
+    "explanation": "TCP流量分成50KB-1MB的时延敏感短流和1MB-50MB的吞吐敏感长流。Partition/Aggregate中Aggregator把任务分给worker。另有时间小于1秒、大小小于2KB的突发流量。",
+    "quote": "时延敏感的短流（ 50KB-1MB ）"
   },
   {
     "page": 48,
-    "stem": "数据中心的性能问题中，由于缓冲区满，最后一个包被丢弃，需要重传指的是什么？",
+    "stem": "Incast问题是怎样在数据中心交换机端口上造成丢包的？",
     "options": [
       {
         "id": "A",
-        "text": "在一个很短的时间内，大量流量同时到达交换机的一个端口，导致缓冲区被占满，最终导致丢包"
+        "text": "在一个很短的时间内，大量流量同时到达交换机的一个端口，导致缓冲区被占满，最终导致丢包。"
       },
       {
         "id": "B",
-        "text": "在并发流量很大的情况下，即使每条流的包很小，也会产生Incast问题"
+        "text": "在并发流量很大的情况下，即使每条流的包很小，也会产生Incast问题。"
       },
       {
         "id": "C",
-        "text": "由于缓冲区满，最后一个包被丢弃，需要重传"
+        "text": "由于缓冲区满，最后一个包被丢弃，需要重传。"
       },
       {
         "id": "D",
-        "text": "由于缓冲区满，最后一个包被丢弃，不需要重传"
+        "text": "由于缓冲区满，最后一个包被丢弃后不需要重传。"
       }
     ],
     "answers": [
@@ -1345,115 +1383,28 @@
       "B",
       "C"
     ],
-    "explanation": "在一个很短的时间内，大量流量同时到达交换机的一个端口，导致缓冲区被占满，最终导致丢包；在并发流量很大的情况下，即使每条流的包很小，也会产生Incast问题；由于缓冲区满，最后一个包被丢弃，需要重传",
-    "quote": "Incast"
+    "explanation": "Incast是短时间内大量流量同时到达同一交换机端口，缓冲区被占满后丢包。即使每条流的包很小也会发生。最后一个包被丢弃后需要重传。",
+    "quote": "在一个很短的时间内，大量流量同时到达交换机的一个端口"
   },
   {
     "page": 49,
-    "stem": "数据中心的性能问题中，由于缓冲区被长流的包占满，短流的包被丢弃，需要重传指的是什么？",
+    "stem": "长流占用缓冲区时，短流的延迟和丢包会受到什么影响？",
     "options": [
       {
         "id": "A",
-        "text": "交换机的不同端口通常共享同一块缓冲区，即使长流和短流通过不同的端口，短流通过的端口也会出现缓冲区不足的问题"
+        "text": "长流和短流同时通过交换机的同一个端口时，由于长流占用较多缓冲区空间，短流延迟增大甚至丢包。"
       },
       {
         "id": "B",
-        "text": "由于缓冲区被长流的包占满，短流的包被丢弃，需要重传"
+        "text": "交换机的不同端口通常共享同一块缓冲区，即使长流和短流通过不同端口，短流通过的端口也会出现缓冲区不足。"
       },
       {
         "id": "C",
-        "text": "由于缓冲区被长流的包占满，短流的包被丢弃，不需要重传"
+        "text": "由于缓冲区被长流的包占满，短流的包被丢弃，需要重传。"
       },
       {
         "id": "D",
-        "text": "长流和短流同时通过交换机的同一个端口时，由于长流占用较多的缓冲区空间，导致短流延迟增大，甚至丢包"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "长流和短流同时通过交换机的同一个端口时，由于长流占用较多的缓冲区空间，导致短流延迟增大，甚至丢包；交换机的不同端口通常共享同一块缓冲区，即使长流和短流通过不同的端口，短流通过的端口也会出现缓冲区不足的问题；由于缓冲区被长流的包占满，短流的包被丢弃，需要重传",
-    "quote": "2. Queue Buildup"
-  },
-  {
-    "page": 50,
-    "stem": "数据中心需要什么样的传输层协议中，数据中心需要什么样的传输层协议写出了容忍高突发流量与数据中心有大量时延敏感的短流，如网页搜索等分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "数据中心有大量时延敏感的短流，如网页搜索等"
-      },
-      {
-        "id": "B",
-        "text": "数据中心有大量时延敏感的短流，如网页搜有误"
-      },
-      {
-        "id": "C",
-        "text": "数据中心需要什么样的传输层协议写出了容忍高突发流量"
-      },
-      {
-        "id": "D",
-        "text": "在Partition/Aggregate通信模式中，所有Worker几乎会在同一时间向Aggregator返回执行结果，产生很高的突发流量"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "数据中心需要什么样的传输层协议写出了容忍高突发流量；在Partition/Aggregate通信模式中，所有Worker几乎会在同一时间向Aggregator返回执行结果，产生很高的突发流量；数据中心有大量时延敏感的短流，如网页搜索等",
-    "quote": "数据中心需要什么样的传输层协议写出了容忍高突发流量"
-  },
-  {
-    "page": 51,
-    "stem": "DCTCP核心思想中，一旦发现拥塞，发送窗口减至原窗口的（1-α/2），α 反映了拥塞程度以及当交换机队列的瞬时长度超过某个阈值时，交换机在报文头设置ECN标记分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "一旦发现拥塞，发送窗口减至原窗口的（4-α/2），α 反映了拥塞程度"
-      },
-      {
-        "id": "B",
-        "text": "一旦发现拥塞，发送窗口减至原窗口的（1-α/2），α 反映了拥塞程度"
-      },
-      {
-        "id": "C",
-        "text": "拥塞程度的衡量：ECN标记（explicit congestion notification）"
-      },
-      {
-        "id": "D",
-        "text": "当交换机队列的瞬时长度超过某个阈值时，交换机在报文头设置ECN标记"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "一旦发现拥塞，发送窗口减至原窗口的（1-α/2），α 反映了拥塞程度；拥塞程度的衡量：ECN标记（explicit congestion notification）；当交换机队列的瞬时长度超过某个阈值时，交换机在报文头设置ECN标记",
-    "quote": "根据网络拥塞程度精细地减小发送窗口："
-  },
-  {
-    "page": 52,
-    "stem": "DCTCP：发送端、接收端、交换机协作中，当队列长度超过K时，给随后到来的包标记ECN与仅当ECN报文出现或消失时才立即发送ACK，分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "当队列长度超过K时，给随后到来的包标记ECN"
-      },
-      {
-        "id": "B",
-        "text": "仅当ECN报文出现或消失时才立即发送ACK，"
-      },
-      {
-        "id": "C",
-        "text": "其中F=# of 𝑚𝑎𝑟𝑘𝑒𝑑 𝐴𝐶𝐾𝑠𝑇𝑜𝑡𝑎𝑙 # 𝑜𝑓 ACKs"
-      },
-      {
-        "id": "D",
-        "text": "当队列长度低于K时，给随后到来的包标记ECN"
+        "text": "由于缓冲区被长流的包占满，短流的包被丢弃后不需要重传。"
       }
     ],
     "answers": [
@@ -1461,94 +1412,181 @@
       "B",
       "C"
     ],
-    "explanation": "当队列长度超过K时，给随后到来的包标记ECN；仅当ECN报文出现或消失时才立即发送ACK，；其中F=# of 𝑚𝑎𝑟𝑘𝑒𝑑 𝐴𝐶𝐾𝑠𝑇𝑜𝑡𝑎𝑙 # 𝑜𝑓 ACKs",
-    "quote": "交换机"
+    "explanation": "Queue Buildup发生在长短流走同一端口时，长流占缓冲导致短流延迟增大甚至丢包。Buffer Pressure来自端口共享同一块缓冲区。短流包被丢弃后需要重传。",
+    "quote": "Queue Buildup"
+  },
+  {
+    "page": 50,
+    "stem": "数据中心传输层协议需要同时满足哪三点，并把队列维持在什么水平？",
+    "options": [
+      {
+        "id": "A",
+        "text": "协议需要容忍高突发流量，因为Partition/Aggregate中所有Worker几乎会在同一时间向Aggregator返回执行结果。"
+      },
+      {
+        "id": "B",
+        "text": "协议需要低时延，因为数据中心有大量时延敏感的短流，如网页搜索等。"
+      },
+      {
+        "id": "C",
+        "text": "协议需要高吞吐，并且要把缓冲区队列长度维持在一个较低的水平。"
+      },
+      {
+        "id": "D",
+        "text": "数据中心几乎没有时延敏感的短流，因此不要求低时延。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "数据中心需要容忍高突发流量、低时延和高吞吐。高突发来自Worker同时返回结果；低时延因为有网页搜索等短流；高吞吐因为有文件传输等长流。要同时做到这三点，队列长度需要维持在较低水平。",
+    "quote": "传输层协议需要将缓冲区队列长度维持在一个较低的水平"
+  },
+  {
+    "page": 51,
+    "stem": "DCTCP发现拥塞后如何减小发送窗口，并用什么信号衡量拥塞程度？",
+    "options": [
+      {
+        "id": "A",
+        "text": "一旦发现拥塞，发送窗口减至原窗口的（1-α/2），α反映了拥塞程度；传统TCP中α总为1。"
+      },
+      {
+        "id": "B",
+        "text": "DCTCP用ECN标记衡量拥塞程度。"
+      },
+      {
+        "id": "C",
+        "text": "当交换机队列的瞬时长度超过某个阈值时，交换机在报文头设置ECN标记。"
+      },
+      {
+        "id": "D",
+        "text": "一旦发现拥塞，发送窗口减至原窗口的（4-α/2）。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "DCTCP按拥塞程度精细减小窗口：拥塞时窗口变为原窗口的(1-α/2)，传统TCP中α总为1。拥塞程度用ECN标记衡量，队列瞬时长度超过阈值时交换机设置ECN。",
+    "quote": "一旦发现拥塞，发送窗口减至原窗口的（ 1-α/2 ）"
+  },
+  {
+    "page": 52,
+    "stem": "DCTCP中交换机、接收端和发送端如何协作更新窗口？",
+    "options": [
+      {
+        "id": "A",
+        "text": "交换机在队列长度超过K时，给随后到来的包标记ECN。"
+      },
+      {
+        "id": "B",
+        "text": "接收端仅当ECN报文出现或消失时才立即发送ACK，否则采取Delay ACK的策略。"
+      },
+      {
+        "id": "C",
+        "text": "发送端每个RTT更新一次发送窗口，按α ← (1−g)α + αF更新拥塞程度，并按Cwnd ← (1 − α/2) * Cwnd调整窗口。"
+      },
+      {
+        "id": "D",
+        "text": "交换机在队列长度低于K时给随后到来的包标记ECN。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "队列超过K时交换机标记ECN。接收端只在ECN出现或消失时立即ACK，否则Delay ACK。发送端每个RTT更新窗口，α按(1−g)α+αF更新，F为被标记ACK占比，再按(1−α/2)调整Cwnd。实现只需约30行代码改动，并在交换机上设置K。",
+    "quote": "当队列长度超过K时，给随后到来的包标记ECN"
   },
   {
     "page": 53,
-    "stem": "DCTCP和TCP的比较中，DCTCP能将队列长度稳定地维持在一个很低的水平指的是什么？",
+    "stem": "在Win 7和Broadcom 1Gbps交换机的两条长流实验中，DCTCP与TCP的队列长度有何不同？",
     "options": [
       {
         "id": "A",
-        "text": "DCTCP和TCP的比较这一页写出了Scenario: 2 long-lived flows, K = 20KB"
+        "text": "实验设置是Win 7、Broadcom 1Gbps Switch，场景是2条长流且K = 20KB。"
       },
       {
         "id": "B",
-        "text": "DCTCP能将队列长度稳定地维持在一个很低的水平"
+        "text": "DCTCP能将队列长度稳定地维持在一个很低的水平。"
       },
       {
         "id": "C",
-        "text": "DCTCP和TCP的比较这一页写出了Setup: Win 10, Broadcom 1Gbps Switch"
+        "text": "TCP的队列长度不仅高，而且波动很大，因此DCTCP更适用于现代数据中心。"
       },
       {
         "id": "D",
-        "text": "DCTCP和TCP的比较这一页写出了Setup: Win 7, Broadcom 1Gbps Switch"
+        "text": "实验设置使用的是Win 10。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "Setup: Win 7, Broadcom 1Gbps Switch；Scenario: 2 long-lived flows, K = 20KB；DCTCP能将队列长度稳定地维持在一个很低的水平",
-    "quote": "(Kbytes)"
+    "explanation": "实验在Win 7和Broadcom 1Gbps交换机上跑2条长流，K=20KB。DCTCP队列稳定且很低，TCP队列又高又波动，因此DCTCP更适用于现代数据中心。",
+    "quote": "DCTCP 能将队列长度稳定地维持在一个很低的水平"
   },
   {
     "page": 54,
-    "stem": "为什么DCTCP能取得良好性能中，为什么DCTCP能取得良好性能写出了容忍高突发流量与采用标记策略，使得发送端在丢包之前就感知到拥塞分别指什么？",
+    "stem": "DCTCP为什么能同时做到容忍高突发流量、低时延和高吞吐？",
     "options": [
       {
         "id": "A",
-        "text": "采用标记策略，使得发送端在丢包之前就感知到拥塞"
+        "text": "DCTCP维持了较低的队列长度，可以留出较大的缓冲区给突发流量。"
       },
       {
         "id": "B",
-        "text": "为什么DCUDP能取得良好性能写出了容忍高突发流量"
+        "text": "采用标记策略，使得发送端在丢包之前就感知到拥塞；队列较短也减少了排队时延。"
       },
       {
         "id": "C",
-        "text": "为什么DCTCP能取得良好性能写出了容忍高突发流量"
+        "text": "DCTCP根据拥塞程度精确调节窗口，发送窗口变化比较平滑，不会出现吞吐量骤降。"
       },
       {
         "id": "D",
-        "text": "DCTCP维持了较低的队列长度，可以留出较大的缓冲区给突发流量"
+        "text": "这一页分析的算法是DCUDP。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "为什么DCTCP能取得良好性能写出了容忍高突发流量；DCTCP维持了较低的队列长度，可以留出较大的缓冲区给突发流量；采用标记策略，使得发送端在丢包之前就感知到拥塞",
-    "quote": "为什么DCTCP能取得良好性能写出了容忍高突发流量"
+    "explanation": "低队列给突发流量留出缓冲，标记策略让发送端在丢包前感知拥塞，短队列减少排队时延，精确调窗使吞吐不骤降。论文Analysis of DCTCP发表于SIGMETRICS’11。",
+    "quote": "DCTCP 维持了较低的队列长度，可以留出较大的缓冲区给突发流量"
   },
   {
     "page": 55,
-    "stem": "总结中，TCP Tahoe（1986年进入BSD Unix，1988年论文发表）指的是什么？",
+    "stem": "本讲总结里，TCP Tahoe、TCP Reno和TCP CUBIC的时间节点是什么？",
     "options": [
       {
         "id": "A",
-        "text": "TCP Tahoe（1991年进入BSD Unix，1988年论文发表）"
+        "text": "TCP Tahoe在1986年进入BSD Unix，1988年论文发表。"
       },
       {
         "id": "B",
-        "text": "TCP Tahoe（1986年进入BSD Unix，1988年论文发表）"
+        "text": "TCP Reno在1986年进入BSD Unix，1990年论文发表。"
       },
       {
         "id": "C",
-        "text": "TCP Reno（1986年进入BSD Unix，1990年论文发表）"
+        "text": "TCP CUBIC在2006年进入Linux 2.6.19，2008年论文发表。"
       },
       {
         "id": "D",
-        "text": "慢启动优化（TCP Tahoe -> Linux 2.6 -> Linux 3.0，2010年论文发表）"
+        "text": "TCP Tahoe在1991年进入BSD Unix。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "TCP Tahoe（1986年进入BSD Unix，1988年论文发表）；TCP Reno（1986年进入BSD Unix，1990年论文发表）；慢启动优化（TCP Tahoe -> Linux 2.6 -> Linux 3.0，2010年论文发表）",
-    "quote": "TCP Tahoe（1986年进入BSD Unix，1988年论文发表）"
+    "explanation": "总结页写明Tahoe于1986年进入BSD Unix、1988年论文发表；Reno于1986年进入BSD Unix、1990年论文发表；CUBIC于2006年进入Linux 2.6.19、2008年论文发表。同页还有New Reno 1995、SACK 1996 RFC、BBR 2016，以及DCTCP 2010年论文、2012年前后进入Linux 3.18。",
+    "quote": "TCP Tahoe （ 1986 年进入 BSD Unix ， 1988 年论文发表）"
   }
 ]

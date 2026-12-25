@@ -59,23 +59,23 @@
   },
   {
     "page": 3,
-    "stem": "可靠传输概念图中，数据包从源到目的经过什么样的网络核心？",
+    "stem": "可靠传输概念图中，数据包怎样从源到达目的，中间的网络核心被标成了什么？",
     "options": [
       {
         "id": "A",
-        "text": "数据包从左侧的源发出，到达右侧的目的"
+        "text": "网络核心被标为不可靠信道。"
       },
       {
         "id": "B",
-        "text": "数据包在网络核心中经过多个转发节点"
+        "text": "数据包从左侧的源发出，经过网络核心，到达右侧的目的。"
       },
       {
         "id": "C",
-        "text": "网络核心被标为不可靠信道"
+        "text": "数据包在网络核心中经过多个转发节点。"
       },
       {
         "id": "D",
-        "text": "网络核心被标为可靠信道，数据包不会在途中出问题"
+        "text": "网络核心被标为可靠信道，数据包在途中不会出错、丢失或乱序。"
       }
     ],
     "answers": [
@@ -83,104 +83,124 @@
       "B",
       "C"
     ],
-    "explanation": "可靠传输概念页画出源、目的和标为不可靠信道的网络核心，数据包经多个节点转发。",
+    "explanation": "概念图左侧是源、右侧是目的，中间云图标为网络核心：不可靠信道，数据包经过多个转发节点。",
     "quote": "网络核心：不可靠信道"
   },
   {
     "page": 4,
-    "stem": "可靠传输概念中，不可靠信道：外部信号干扰导致比特错误（数据损坏）以及网络核心：不可靠信道分别指什么？",
+    "stem": "外部信号干扰导致比特错误时，源发出的 001010 到达目的后变成了什么，原因是什么？",
     "options": [
       {
         "id": "A",
-        "text": "不可靠信道：外部信号干扰导致比特错误（数据损坏）"
+        "text": "源发出的比特是 001010，到达目的时变成了 001110。"
       },
       {
         "id": "B",
-        "text": "完全可靠信道：外部信号干扰导致比特错误（数据损坏）"
+        "text": "网络核心中传输的比特也已经变成 001110。"
       },
       {
         "id": "C",
-        "text": "网络核心：不可靠信道"
+        "text": "外部信号干扰导致比特错误，数据损坏。"
+      },
+      {
+        "id": "D",
+        "text": "到达目的的比特仍是 001010，没有发生错误。"
       }
     ],
     "answers": [
       "A",
-      "C"
-    ],
-    "explanation": "网络核心：不可靠信道；不可靠信道：外部信号干扰导致比特错误（数据损坏）",
-    "quote": "源"
-  },
-  {
-    "page": 5,
-    "stem": "可靠传输概念中，不可靠信道：链路过载导致数据丢失与网络核心：不可靠信道分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "可靠信道：链路过载导致数据丢失"
-      },
-      {
-        "id": "B",
-        "text": "不可靠信道：链路过载导致数据丢失"
-      },
-      {
-        "id": "C",
-        "text": "网络核心：不可靠信道"
-      }
-    ],
-    "answers": [
       "B",
       "C"
     ],
-    "explanation": "不可靠信道：链路过载导致数据丢失；网络核心：不可靠信道",
-    "quote": "可靠传输概念"
+    "explanation": "图中源发出 001010，途中和目的处变成 001110，说明外部信号干扰导致比特错误。",
+    "quote": "不可靠信道：外部信号干扰导致比特错误（数据损坏）"
+  },
+  {
+    "page": 5,
+    "stem": "链路过载时，图中被红色叉号标出的数据包说明不可靠信道上发生了什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "图中有一个数据包被红色叉号标出，表示该包丢失。"
+      },
+      {
+        "id": "B",
+        "text": "链路过载导致数据丢失。"
+      },
+      {
+        "id": "C",
+        "text": "这个丢失发生在标为不可靠信道的网络核心中。"
+      },
+      {
+        "id": "D",
+        "text": "所有数据包都完整到达目的，没有丢失。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "链路过载图在网络核心中用红色叉号标出一个丢失的数据包。",
+    "quote": "不可靠信道：链路过载导致数据丢失"
   },
   {
     "page": 6,
-    "stem": "可靠传输概念中，不可靠信道：多路径导致乱序与网络核心：不可靠信道分别指什么？",
+    "stem": "多路径传输时，源发出的数据包顺序和目的收到的顺序分别是什么？",
     "options": [
       {
         "id": "A",
-        "text": "不可靠信道：多路径导致乱序"
+        "text": "源按 3、2、1 的顺序发出数据包。"
       },
       {
         "id": "B",
-        "text": "网络核心：不可靠信道"
+        "text": "目的按 1、3、2 的顺序收到数据包。"
       },
       {
         "id": "C",
-        "text": "可靠信道：多路径导致乱序"
+        "text": "多路径导致数据包乱序。"
+      },
+      {
+        "id": "D",
+        "text": "目的仍按 3、2、1 的顺序收到，没有乱序。"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "不可靠信道：多路径导致乱序；网络核心：不可靠信道",
-    "quote": "可靠传输概念"
+    "explanation": "源发出顺序是 3、2、1，目的收到顺序是 1、3、2，对应多路径导致乱序。",
+    "quote": "不可靠信道：多路径导致乱序"
   },
   {
     "page": 7,
-    "stem": "可靠传输概念中，网络核心：不可靠信道指的是什么？",
+    "stem": "可靠传输要保证数据在不可靠信道上怎样从源传送到目的？",
     "options": [
       {
         "id": "A",
-        "text": "网络核心：不可靠信道"
+        "text": "可靠传输保证数据完整地从源到目的传送。"
       },
       {
         "id": "B",
-        "text": "可靠传输：保证数据在不可靠信道上完整、错误、有序地从源到目的进行传送"
+        "text": "可靠传输保证数据正确地从源到目的传送。"
       },
       {
         "id": "C",
-        "text": "可靠传输：保证数据在不可靠信道上完整、正确、有序地从源到目的进行传送"
+        "text": "可靠传输保证数据有序地从源到目的传送。"
+      },
+      {
+        "id": "D",
+        "text": "可靠传输允许数据在不可靠信道上乱序到达目的。"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "网络核心：不可靠信道；可靠传输：保证数据在不可靠信道上完整、正确、有序地从源到目的进行传送",
-    "quote": "可靠传输概念"
+    "explanation": "本页结论是：可靠传输保证数据在不可靠信道上完整、正确、有序地从源到目的进行传送。",
+    "quote": "可靠传输：保证数据在不可靠信道上完整、正确、有序地从源到目的进行传送"
   },
   {
     "page": 8,
@@ -242,81 +262,23 @@
   },
   {
     "page": 10,
-    "stem": "可靠传输的形式化描述中，不可靠信道以及发送方分别指什么？",
+    "stem": "可靠传输形式化描述图中，发送方、接收方以及二者之间的信道分别标在哪里？",
     "options": [
       {
         "id": "A",
-        "text": "图中标出了不可靠信道"
+        "text": "左侧标出发送方。"
       },
       {
         "id": "B",
-        "text": "图中标出了完全可靠信道"
+        "text": "右侧标出接收方。"
       },
       {
         "id": "C",
-        "text": "可靠传输的形式化描述写出了图中标出了发送方"
+        "text": "发送方和接收方之间的管道标为不可靠信道。"
       },
       {
         "id": "D",
-        "text": "可靠传输的形式化描述写出了图中标出了接收方"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "图中标出了发送方；图中标出了接收方；图中标出了不可靠信道",
-    "quote": "发送方"
-  },
-  {
-    "page": 11,
-    "stem": "可靠传输的形式化描述中，deliver_data():由可靠传输协议调用，将数据交给上层指的是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "udt_send(): 由不可靠传输协议调用，将数据包交给不可靠信道传输"
-      },
-      {
-        "id": "B",
-        "text": "rdt_send(): 由上层调用 (如应用程序)，处理上层待发送数据"
-      },
-      {
-        "id": "C",
-        "text": "udt_send(): 由可靠传输协议调用，将数据包交给不可靠信道传输"
-      },
-      {
-        "id": "D",
-        "text": "deliver_data():由可靠传输协议调用，将数据交给上层"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "rdt_send(): 由上层调用 (如应用程序)，处理上层待发送数据；udt_send(): 由可靠传输协议调用，将数据包交给不可靠信道传输；deliver_data():由可靠传输协议调用，将数据交给上层",
-    "quote": "发送方"
-  },
-  {
-    "page": 12,
-    "stem": "学习可靠传输的方法（1）中，从最简单的场景开始，考虑如何设计可靠性协议与先达成可靠性，然后优化性能分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "从最简单的场景开始，考虑如何设计可靠性协议"
-      },
-      {
-        "id": "B",
-        "text": "先达成可靠性，然后优化性能"
-      },
-      {
-        "id": "C",
-        "text": "可能出错，也可能丢包"
-      },
-      {
-        "id": "D",
-        "text": "从最简单的场景开始，考虑如何设计不可靠性协议"
+        "text": "中间管道标为可靠信道。"
       }
     ],
     "answers": [
@@ -324,66 +286,124 @@
       "B",
       "C"
     ],
-    "explanation": "从最简单的场景开始，考虑如何设计可靠性协议；先达成可靠性，然后优化性能；可能出错，也可能丢包",
-    "quote": "从最简单的场景开始，考虑如何设计可靠性协议"
+    "explanation": "形式化描述图只有发送方、接收方，以及中间标为不可靠信道的管道。",
+    "quote": "不可靠信道"
   },
   {
-    "page": 13,
-    "stem": "学习可靠传输的方法（2）中，发送方或者接收方的功能，可以用有限状态机（FSM）进行表示与状态的变化仅由事件引起分别指什么？",
+    "page": 11,
+    "stem": "可靠传输的 rdt_send、udt_send、rdt_rcv 和 deliver_data 分别由谁调用，并把数据交给哪里？",
     "options": [
       {
         "id": "A",
-        "text": "发送方或者接收方的功能，可以用有限状态机（FSM）进行表示"
+        "text": "rdt_send 由上层应用程序调用，处理上层待发送数据。"
       },
       {
         "id": "B",
-        "text": "状态的变化仅由事件引起"
+        "text": "udt_send 由可靠传输协议调用，把数据包交给不可靠信道传输。"
       },
       {
         "id": "C",
-        "text": "可靠性机制是分布式算法：接收方、接收方各自都应执行相应操作，协同保证可靠性"
+        "text": "rdt_rcv 在数据到达时由下层不可靠信道调用；deliver_data 由可靠传输协议调用，把数据交给上层。"
       },
       {
         "id": "D",
-        "text": "可靠性机制是分布式算法：发送方、接收方各自都应执行相应操作，协同保证可靠性"
+        "text": "deliver_data 由上层应用程序调用，把数据交给不可靠信道。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "可靠性机制是分布式算法：发送方、接收方各自都应执行相应操作，协同保证可靠性；发送方或者接收方的功能，可以用有限状态机（FSM）进行表示；状态的变化仅由事件引起",
-    "quote": "可靠性机制是分布式算法：发送方、接收方各自都应执行相应操作，协同保证可靠性"
+    "explanation": "四个接口中，rdt_send 由上层调用，udt_send 交给不可靠信道，rdt_rcv 由下层调用，deliver_data 把数据交给上层。",
+    "quote": "deliver_data():由可靠传输协议调用，将数据交给上层"
   },
   {
-    "page": 14,
-    "stem": "术语说明中，大部分现代文献资料也都用packet指应用层以下的数据以及各个网络层次，对于所传数据有不同名称分别指什么？",
+    "page": 12,
+    "stem": "学习可靠传输时，三个信道场景从简单到复杂分别是什么情况？",
     "options": [
       {
         "id": "A",
-        "text": "大部分现代文献资料也都用packet指应用层以下的数据"
+        "text": "场景1是信道不出错，也不丢包。"
       },
       {
         "id": "B",
-        "text": "大部分现代文献资料也都用packet指应用层以下的有误"
+        "text": "场景2是信道出错，但不丢包。"
       },
       {
         "id": "C",
-        "text": "各个网络层次，对于所传数据有不同名称"
+        "text": "场景3是信道可能出错，也可能丢包。"
       },
       {
         "id": "D",
-        "text": "本章节统一使用packet指代传输的数据单元"
+        "text": "学习顺序是先做性能优化，再设计可靠性协议。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "各个网络层次，对于所传数据有不同名称；本章节统一使用packet指代传输的数据单元；大部分现代文献资料也都用packet指应用层以下的数据",
-    "quote": "各个网络层次，对于所传数据有不同名称"
+    "explanation": "本页要求从最简单场景开始，先达成可靠性，然后优化性能。场景3之后才是性能优化和乱序处理。",
+    "quote": "从最简单的场景开始，考虑如何设计可靠性协议"
+  },
+  {
+    "page": 13,
+    "stem": "可靠传输中，发送方和接收方的功能以及状态变化如何描述？",
+    "options": [
+      {
+        "id": "A",
+        "text": "可靠性机制是分布式算法，发送方和接收方各自执行相应操作。"
+      },
+      {
+        "id": "B",
+        "text": "发送方或接收方的功能可以用有限状态机表示。"
+      },
+      {
+        "id": "C",
+        "text": "状态的变化仅由事件引起。"
+      },
+      {
+        "id": "D",
+        "text": "状态可以在没有事件时自行变化。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "可靠性是发送方和接收方共同执行的分布式算法，功能用 FSM 表示，状态变化仅由事件引起。",
+    "quote": "状态的变化仅由事件引起"
+  },
+  {
+    "page": 14,
+    "stem": "各网络层次怎样称呼所传数据，本章节统一用什么名称指代传输的数据单元？",
+    "options": [
+      {
+        "id": "A",
+        "text": "应用层把所传数据称为消息，传输层称为报文段。"
+      },
+      {
+        "id": "B",
+        "text": "网络层把所传数据称为数据包或分组，链路层称为帧。"
+      },
+      {
+        "id": "C",
+        "text": "本章节统一使用 packet 指代传输的数据单元。"
+      },
+      {
+        "id": "D",
+        "text": "本章节统一使用 frame 指代传输的数据单元。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "各层对所传数据有不同名称。本章节统一使用 packet，不是 frame。",
+    "quote": "本章节统一使用 packet 指代传输的数据单元"
   },
   {
     "page": 15,
@@ -416,23 +436,23 @@
   },
   {
     "page": 16,
-    "stem": "场景1：完美信道 - 乌托邦协议(rdt 1.0)中，瞬间完成：发送方/接收方能够生成/处理无穷多的数据与始终就绪：发送方/接收方的网络层始终处于就绪状态分别指什么？",
+    "stem": "乌托邦协议 rdt 1.0 对完美信道和收发双方作出了哪些假设？",
     "options": [
       {
         "id": "A",
-        "text": "瞬间完成：发送方/接收方能够生成/处理无穷多的数据"
+        "text": "完美信道上报文不会丢失或受损。"
       },
       {
         "id": "B",
-        "text": "始终就绪：发送方/接收方的网络层始终处于就绪状态"
+        "text": "发送方和接收方的网络层始终处于就绪状态。"
       },
       {
         "id": "C",
-        "text": "完美信道：报文不会丢失或受损"
+        "text": "发送方和接收方能够瞬间生成或处理无穷多的数据。"
       },
       {
         "id": "D",
-        "text": "瞬间完成：接收方/接收方能够生成/处理无穷多的数据"
+        "text": "乌托邦协议要处理流量控制和纠错。"
       }
     ],
     "answers": [
@@ -440,66 +460,66 @@
       "B",
       "C"
     ],
-    "explanation": "瞬间完成：发送方/接收方能够生成/处理无穷多的数据；始终就绪：发送方/接收方的网络层始终处于就绪状态；完美信道：报文不会丢失或受损",
-    "quote": "场景1：完美信道 - 乌托邦协议(rdt 1.0)"
+    "explanation": "乌托邦协议被描述为完美但不现实，不处理任何流量控制或纠错工作。",
+    "quote": "完美信道：报文不会丢失或受损"
   },
   {
     "page": 17,
-    "stem": "场景1：完美信道 - 乌托邦协议(rdt 1.0)中，from_lower_layer(&packet)以及extract_data(packet, &data)分别指什么？",
+    "stem": "rdt 1.0 接收方循环怎样等待事件，并在获得数据包之后执行哪些操作？",
     "options": [
       {
         "id": "A",
-        "text": "场景1：完美信道 - 乌托邦协议(rdt 1.0)这一页写出了from_lower_layer(&packet)"
+        "text": "接收方先等待事件，再从下一层获得数据包。"
       },
       {
         "id": "B",
-        "text": "场景1：完美信道 - 乌托邦协议(rdt 1.0)这一页写出了extract_data(packet, &data)"
+        "text": "接收方调用 extract_data 解封装数据。"
       },
       {
         "id": "C",
-        "text": "form_lower_layer(&packet)"
+        "text": "接收方调用 to_upper_layer 把数据传递给上一层。"
       },
       {
         "id": "D",
-        "text": "场景1：完美信道 - 乌托邦协议(rdt 1.0)这一页写出了packet = make_pkt(data)"
+        "text": "接收方调用 make_pkt 把数据封装成数据包后再交给上一层。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "packet = make_pkt(data)；from_lower_layer(&packet)；extract_data(packet, &data)",
-    "quote": "接收方"
+    "explanation": "接收方循环是 wait_for_event、from_lower_layer、extract_data、to_upper_layer。make_pkt 属于发送方。",
+    "quote": "extract_data(packet, &data)"
   },
   {
     "page": 18,
-    "stem": "场景1：完美信道 - 乌托邦协议(rdt 1.0)中，Wait for call from below以及Wait for call from above分别指什么？",
+    "stem": "rdt 1.0 发送方状态机在 Wait for call from above 时如何处理 rdt_send？",
     "options": [
       {
         "id": "A",
-        "text": "场景1：完美信道 - 乌托邦协议(rdt 1.0)这一页写出了Wait for call from below"
+        "text": "发送方状态是 Wait for call from above。"
       },
       {
         "id": "B",
-        "text": "Wiat for call from below"
+        "text": "收到 rdt_send(data) 后执行 packet = make_pkt(data)。"
       },
       {
         "id": "C",
-        "text": "场景1：完美信道 - 乌托邦协议(rdt 1.0)这一页写出了Wait for call from above"
+        "text": "发送方随后调用 udt_send(packet)。"
       },
       {
         "id": "D",
-        "text": "场景1：完美信道 - 乌托邦协议(rdt 1.0)这一页写出了packet = make_pkt(data)"
+        "text": "发送方状态是 Wait for call from below，并调用 deliver_data。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "Wait for call from above；packet = make_pkt(data)；Wait for call from below",
-    "quote": "对应的发送方与接收方状态机"
+    "explanation": "Wait for call from below 是接收方状态。发送方在收到上层调用后封装数据并交给下层。",
+    "quote": "Wait for call from above"
   },
   {
     "page": 19,
@@ -532,129 +552,139 @@
   },
   {
     "page": 20,
-    "stem": "场景2：有错但不丢包信道中，网络核心：不可靠信道指的是什么？",
+    "stem": "有错但不丢包信道假设数据包中的比特会发生什么，目的端如何发现？",
     "options": [
       {
         "id": "A",
-        "text": "信道传输时，数据包中某些比特会发生3-1翻转，但可以被校验检测"
+        "text": "信道传输时，数据包中某些比特会发生 0-1 翻转。"
       },
       {
         "id": "B",
-        "text": "信道传输时，数据包中某些比特会发生0-1翻转，但可以被校验检测"
+        "text": "这些比特错误可以被校验检测到。"
       },
       {
         "id": "C",
-        "text": "网络核心：不可靠信道"
+        "text": "图中源发出 001010，目的收到 001110，并标出检测出错。"
+      },
+      {
+        "id": "D",
+        "text": "目的收到的比特仍是 001010，校验没有发现错误。"
       }
     ],
     "answers": [
+      "A",
       "B",
       "C"
     ],
-    "explanation": "信道传输时，数据包中某些比特会发生0-1翻转，但可以被校验检测；网络核心：不可靠信道",
-    "quote": "假设"
+    "explanation": "场景2假设比特会 0-1 翻转但可被校验检测。图中目的收到 001110 并标出检测出错。",
+    "quote": "信道传输时，数据包中某些比特会发生 0-1 翻转，但可以被校验检测"
   },
   {
     "page": 21,
-    "stem": "现实生活中的类似场景：打电话中，“喂？请再说一遍”以及语音信号带杂音、听不清、重复内容分别指什么？",
+    "stem": "打电话类比中，听者听不清带杂音的语音后怎样回复，说话人随后做什么？",
     "options": [
       {
         "id": "A",
-        "text": "现实生活中的类似场景：打电话写出了“喂？请再说一遍”"
+        "text": "语音信号带杂音，听者标为听不清。"
       },
       {
         "id": "B",
-        "text": "这一页同时标出了语音信号带杂音、听不清、重复内容"
+        "text": "听者回复“喂？请再说一遍”。"
       },
       {
         "id": "C",
-        "text": "现实生活中的类似场景：打电话写出了“喂？请再说两遍”"
+        "text": "说话人随后重复刚才的内容。"
+      },
+      {
+        "id": "D",
+        "text": "听者听清后直接说下一句话，不再要求重复。"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "“喂？请再说一遍”；这一页同时标出了语音信号带杂音、听不清、重复内容",
-    "quote": "语音信号带杂音"
+    "explanation": "本页是听不清的情况：听者要求再说一遍，说话人重复内容。",
+    "quote": "“喂？请再说一遍”"
   },
   {
     "page": 22,
-    "stem": "现实生活中的类似场景：打电话中，“嗯，好！”以及正常语音分别指什么？",
+    "stem": "打电话类比中，听者听清正常语音后怎样回复，对话随后怎样继续？",
     "options": [
       {
         "id": "A",
-        "text": "图中标出了“嗯，好！”"
+        "text": "说话人发出正常语音，听者标为听的清楚。"
       },
       {
         "id": "B",
-        "text": "图中标出了“嗯，好有误"
+        "text": "听者回复“嗯，好！”。"
       },
       {
         "id": "C",
-        "text": "现实生活中的类似场景：打电话写出了图中标出了正常语音"
+        "text": "说话人随后说出下一句话。"
       },
       {
         "id": "D",
-        "text": "现实生活中的类似场景：打电话写出了图中标出了听的清楚"
+        "text": "听者因为听不清而要求再说一遍。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "图中标出了正常语音；图中标出了听的清楚；图中标出了“嗯，好！”",
-    "quote": "正常语音"
+    "explanation": "本页是听清的情况：听者回复“嗯，好！”，说话人接着说下一句话。",
+    "quote": "“嗯，好！”"
   },
   {
     "page": 23,
-    "stem": "思想方法：自动重传请求中，重复内容 / 新数据与三要素：（接收方）差错检测、（接收方）反馈、（发送方）重传分别指什么？",
+    "stem": "自动重传请求依赖哪三个要素，图中反馈之后发送方还会发送什么？",
     "options": [
       {
         "id": "A",
-        "text": "三要素：（接收方）差错检测、（接收方）反馈、（接收方）重传"
+        "text": "自动重传请求是基于反馈的重传，接收方标出检测错误。"
       },
       {
         "id": "B",
-        "text": "重复内容 / 新数据"
+        "text": "三要素是接收方差错检测、接收方反馈和发送方重传。"
       },
       {
         "id": "C",
-        "text": "自动重传请求（ARQ, Automatic Repeat reQuest）: 基于反馈的重传"
+        "text": "图中反馈之后，发送方会发送重复内容或新数据。"
       },
       {
         "id": "D",
-        "text": "三要素：（接收方）差错检测、（接收方）反馈、（发送方）重传"
+        "text": "发送方在收到反馈后只发送新数据，从不重复刚才的内容。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "重复内容 / 新数据；自动重传请求（ARQ, Automatic Repeat reQuest）: 基于反馈的重传；三要素：（接收方）差错检测、（接收方）反馈、（发送方）重传",
-    "quote": "发送方"
+    "explanation": "ARQ 基于反馈重传。图中反馈之后，发送方既可能重复内容，也可能发送新数据。",
+    "quote": "自动重传请求（ ARQ, Automatic Repeat reQuest ）：基于反馈的重传"
   },
   {
     "page": 24,
-    "stem": "rdt 2.0协议中，发送方：发送一个数据包后暂停，等待ACK或NAK到达后发送下一个包指的是什么？",
+    "stem": "rdt 2.0 中 ACK 和 NAK 分别告诉发送方什么，发送方发出一个数据包后做什么？",
     "options": [
       {
         "id": "A",
-        "text": "acknowledgements (ACKs): 接收方告诉发送方，收到正确数据包"
+        "text": "ACK 告诉发送方接收方收到了正确数据包。"
       },
       {
         "id": "B",
-        "text": "negative acknowledgements (NAKs): 接收方告诉发送方，收到数据有错误"
+        "text": "NAK 告诉发送方接收方收到的数据有错误。"
       },
       {
         "id": "C",
-        "text": "发送方：发送一个数据包后暂停，等待ACK或NAK到达后发送下一个包"
+        "text": "发送方发送一个数据包后暂停，等待 ACK 或 NAK 到达后再发送下一个包。"
       },
       {
         "id": "D",
-        "text": "acknowledgements (ACKs): 接收方告诉接收方，收到正确数据包"
+        "text": "ACK 与 NAK 必须携带全部数据内容，不能使用哑帧。"
       }
     ],
     "answers": [
@@ -662,115 +692,115 @@
       "B",
       "C"
     ],
-    "explanation": "acknowledgements (ACKs): 接收方告诉发送方，收到正确数据包；negative acknowledgements (NAKs): 接收方告诉发送方，收到数据有错误；发送方：发送一个数据包后暂停，等待ACK或NAK到达后发送下一个包",
-    "quote": "反馈内容"
+    "explanation": "ACK 和 NAK 的内容不重要，可以使用哑帧。发送方发完一个包后等待确认再发下一包。",
+    "quote": "发送方：发送一个数据包后暂停，等待ACK或NAK到达后发送下一个包"
   },
   {
     "page": 25,
-    "stem": "场景2：停等式协议 (rdt 2.0)中，rdt2.0是最简单的ARQ协议与此类协议又称停-等式协议（stop-and-wait）分别指什么？",
+    "stem": "rdt 2.0 作为停等式协议，属于哪类 ARQ，发送方每发送一个报文后如何动作？",
     "options": [
       {
         "id": "A",
-        "text": "rdt2.0是最简单的ARQ协议"
+        "text": "rdt 2.0 是最简单的 ARQ 协议。"
       },
       {
         "id": "B",
-        "text": "此类协议又称停-等式协议（stop-and-wait）"
+        "text": "此类协议又称停-等式协议。"
       },
       {
         "id": "C",
-        "text": "发送5个报文后就停下，等待后再发"
+        "text": "发送方发送 1 个报文后就停下，等待后再发。"
       },
       {
         "id": "D",
-        "text": "发送1个报文后就停下，等待后再发"
+        "text": "发送方可以在未收到确认前连续发送多个数据帧。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "此类协议又称停-等式协议（stop-and-wait）；发送1个报文后就停下，等待后再发；rdt2.0是最简单的ARQ协议",
-    "quote": "场景2：停等式协议 (rdt 2.0)"
+    "explanation": "rdt 2.0 是最简单的 ARQ，又称停-等式协议，发送 1 个报文后停下等待。",
+    "quote": "此类协议又称停 - 等式协议（ stop-and-wait ）"
   },
   {
     "page": 26,
-    "stem": "场景2：rdt 2.0的FSM表示中，snkpkt = make_pkt(data, checksum)以及rdt_rcv(rcvpkt) && isACK(rcvpkt)分别指什么？",
+    "stem": "rdt 2.0 发送方如何发出数据包，并在收到 NAK 或正确 ACK 时分别做什么？",
     "options": [
       {
         "id": "A",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了snkpkt = make_pkt(data, checksum)"
+        "text": "上层调用 rdt_send 后，发送方用 make_pkt 加入 checksum 并发送数据包。"
       },
       {
         "id": "B",
-        "text": "sknpkt = make_pkt(data, checksum)"
+        "text": "等待 ACK 或 NAK 时，若收到 NAK，发送方再次 udt_send 当前数据包。"
       },
       {
         "id": "C",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了rdt_rcv(rcvpkt) && isACK(rcvpkt)"
+        "text": "若收到正确的 ACK，发送方返回 Wait for call from above。"
       },
       {
         "id": "D",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了Wait for call from below"
+        "text": "收到 NAK 后，发送方直接进入下一步并发送新的数据包。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "rdt_rcv(rcvpkt) && isACK(rcvpkt)；Wait for call from below；snkpkt = make_pkt(data, checksum)",
-    "quote": "Wait for call from above"
+    "explanation": "收到 NAK 时发送方重传当前包；收到 ACK 时才回到等待上层调用的状态。",
+    "quote": "rdt_rcv(rcvpkt) && isACK(rcvpkt)"
   },
   {
     "page": 27,
-    "stem": "场景2：rdt 2.0的FSM表示中，snkpkt = make_pkt(data, checksum)以及rdt_rcv(rcvpkt) && isACK(rcvpkt)分别指什么？",
+    "stem": "rdt 2.0 图中用红线标出的正确路径，发送方和接收方分别怎样配合？",
     "options": [
       {
         "id": "A",
-        "text": "接收端把 snkpkt 直接当成已经校验正确的数据，不再生成确认"
+        "text": "红线标出的发送动作包括 make_pkt(data, checksum) 和 udt_send。"
       },
       {
         "id": "B",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了snkpkt = make_pkt(data, checksum)"
+        "text": "接收方收到 notcorrupt 的数据包后交付数据并发送 ACK。"
       },
       {
         "id": "C",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了rdt_rcv(rcvpkt) && isACK(rcvpkt)"
+        "text": "发送方收到 isACK 的反馈后回到 Wait for call from above。"
       },
       {
         "id": "D",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了Wait for call from below"
+        "text": "红线标出的接收动作是收到 corrupt 数据包后发送 NAK。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "snkpkt = make_pkt(data, checksum)；rdt_rcv(rcvpkt) && isACK(rcvpkt)；Wait for call from below",
-    "quote": "Wait for call from above"
+    "explanation": "本页红线标出正确接收并回复 ACK 的路径。corrupt 后发送 NAK 的路径没有用红线标出。",
+    "quote": "rdt_rcv(rcvpkt) && notcorrupt(rcvpkt)"
   },
   {
     "page": 28,
-    "stem": "场景2：rdt 2.0的FSM表示中，Wait for call from below指的是什么？",
+    "stem": "rdt 2.0 图中数据包出错时，接收方和发送方如何完成重传？",
     "options": [
       {
         "id": "A",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了snkpkt = make_pkt(data, checksum)"
+        "text": "接收方检测到 corrupt 后发送 NAK。"
       },
       {
         "id": "B",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了rdt_rcv(rcvpkt) && isACK(rcvpkt)"
+        "text": "发送方收到 isNAK 后再次 udt_send 当前数据包。"
       },
       {
         "id": "C",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了Wait for call from below"
+        "text": "正确路径上，接收方仍会交付数据并发送 ACK。"
       },
       {
         "id": "D",
-        "text": "场景2：rdt 2.0的FSM表示这一页写出了snkpkt = make_pkt(data, checksum)5"
+        "text": "数据包出错时，接收方直接交付数据并发送 ACK。"
       }
     ],
     "answers": [
@@ -778,115 +808,115 @@
       "B",
       "C"
     ],
-    "explanation": "snkpkt = make_pkt(data, checksum)；rdt_rcv(rcvpkt) && isACK(rcvpkt)；Wait for call from below",
-    "quote": "Wait for call from above"
+    "explanation": "本页同时标出正确路径和出错路径。出错时接收方发送 NAK，发送方重传当前包。",
+    "quote": "rdt_rcv(rcvpkt) && corrupt(rcvpkt)"
   },
   {
     "page": 29,
-    "stem": "场景2：rdt 2.0的缺陷中，选择1是发送方通知接收方重传ACK或NAK与检测出ACK或NAK有错后，发送方不知道接收方的状况分别指什么？",
+    "stem": "ACK 或 NAK 出错后发送方遇到什么问题，本页列出的三种选择各有什么缺陷？",
     "options": [
       {
         "id": "A",
-        "text": "选择1是发送方通知接收方重传ACK或NAK"
+        "text": "若 ACK 或 NAK 出错，发送方不知道接收方的状况。"
       },
       {
         "id": "B",
-        "text": "检测出ACK或NAK有错后，发送方不知道接收方的状况"
+        "text": "选择1让接收方重传 ACK 或 NAK，但通知本身也可能出错并陷入死循环。"
       },
       {
         "id": "C",
-        "text": "问题不是如果ACK或NAK出错"
+        "text": "选择2用更复杂校验纠正差错但开销大；选择3由发送方直接重传，接收方会收到多份数据。"
       },
       {
         "id": "D",
-        "text": "问题是如果ACK或NAK出错"
+        "text": "若 ACK 或 NAK 出错，发送方仍然清楚知道接收方的状况。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "检测出ACK或NAK有错后，发送方不知道接收方的状况；问题是如果ACK或NAK出错；选择1是发送方通知接收方重传ACK或NAK",
-    "quote": "场景2：rdt 2.0的缺陷"
+    "explanation": "ACK 或 NAK 出错后，发送方不知道接收方的状况。三种选择各有所列缺陷。",
+    "quote": "问题：如果ACK或NAK出错"
   },
   {
     "page": 30,
-    "stem": "场景2：rdt 2.1中，选择1是发送方通知接收方重传ACK或NAK与检测出ACK或NAK有错后，发送方不知道接收方的状况分别指什么？",
+    "stem": "rdt 2.1 采用哪一种选择处理 ACK 或 NAK 出错，发送方和接收方还要增加哪些操作？",
     "options": [
       {
         "id": "A",
-        "text": "选择1是发送方通知接收方重传ACK或NAK"
+        "text": "rdt 2.1 选择由发送方直接重传数据包。"
       },
       {
         "id": "B",
-        "text": "检测出ACK或NAK有错后，接收方不知道接收方的状况"
+        "text": "发送方在数据包中加上序号 Seq，用来区分不同数据包。"
       },
       {
         "id": "C",
-        "text": "检测出ACK或NAK有错后，发送方不知道接收方的状况"
+        "text": "接收方忽略序号重复的数据包。"
       },
       {
         "id": "D",
-        "text": "问题是如果ACK或NAK出错"
+        "text": "rdt 2.1 选择让接收方重传 ACK 或 NAK，发送方不再重传数据。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "问题是如果ACK或NAK出错；选择1是发送方通知接收方重传ACK或NAK；检测出ACK或NAK有错后，发送方不知道接收方的状况",
-    "quote": "场景2：rdt 2.1"
+    "explanation": "本页高亮选择3：发送方直接重传，并增加序号，接收方忽略重复序号的数据包。",
+    "quote": "选择3：发送方直接重传"
   },
   {
     "page": 31,
-    "stem": "场景2：rdt 2.1中，方案2：每个ACK/NAK都需要解码，开销大与方案3是只在出错时重传分别指什么？",
+    "stem": "停等协议中，方案2与方案3的开销差异是什么，序号 seq 需要多大范围？",
     "options": [
       {
         "id": "A",
-        "text": "这一页提出的问题是：问题1不是重传（方案3）与复杂编码（方案2）的优势"
+        "text": "方案2要求每个 ACK/NAK 都解码，开销大；方案3只在出错时重传。"
       },
       {
         "id": "B",
-        "text": "方案2：每个ACK/NAK都需要解码，开销大"
+        "text": "停等协议下，序号 seq 只需要区分当前数据包是否是前一次发送的重传。"
       },
       {
         "id": "C",
-        "text": "方案3是只在出错时重传"
+        "text": "停等协议下，1 bit 序号就足够。"
       },
       {
         "id": "D",
-        "text": "这一页提出的问题是：问题1是重传（方案3）与复杂编码（方案2）的优势"
+        "text": "停等协议下，序号至少需要 8 bit 才能区分重传。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "方案2：每个ACK/NAK都需要解码，开销大；方案3是只在出错时重传；问题1是重传（方案3）与复杂编码（方案2）的优势？",
-    "quote": "场景2：rdt 2.1"
+    "explanation": "停等协议下 1 bit 足够。前一次 seq=0 时重传仍用 0，下一个数据包用 1，反之亦然。",
+    "quote": "在停等协议下，序号 seq 只需要区分当前数据包是否是前一次发送的重传，1 bit 足够"
   },
   {
     "page": 32,
-    "stem": "场景2：rdt 2.1中，需要区分当前要发送的数据包seq=0还是seq=1与需要区分等待的下一个数据包seq=0还是seq=1分别指什么？",
+    "stem": "rdt 2.1 中，发送方和接收方如何用序号 0 或 1 区分数据包？",
     "options": [
       {
         "id": "A",
-        "text": "需要区分当前要发送的数据包seq=0还是seq=1"
+        "text": "发送方给每个数据包加入取值 0 或 1 的序列号 seq。"
       },
       {
         "id": "B",
-        "text": "需要区分等待的下一个数据包seq=0还是seq=1"
+        "text": "发送方需要区分当前要发送的数据包 seq 是 0 还是 1。"
       },
       {
         "id": "C",
-        "text": "如果到达数据包seq与等待的不一致，则为重复数据包"
+        "text": "接收方需要区分等待的下一个数据包 seq 是 0 还是 1。"
       },
       {
         "id": "D",
-        "text": "需要区分当前要发送的数据包seq=3还是seq=1"
+        "text": "到达数据包的 seq 与等待的 seq 不一致时，接收方把它当作新数据包交付。"
       }
     ],
     "answers": [
@@ -894,115 +924,28 @@
       "B",
       "C"
     ],
-    "explanation": "需要区分当前要发送的数据包seq=0还是seq=1；需要区分等待的下一个数据包seq=0还是seq=1；如果到达数据包seq与等待的不一致，则为重复数据包",
-    "quote": "发送方:"
+    "explanation": "到达数据包 seq 与等待的不一致时，该包是重复数据包。收发双方状态数量都比 rdt 2.0 翻倍。",
+    "quote": "如果到达数据包 seq 与等待的不一致，则为重复数据包"
   },
   {
     "page": 33,
-    "stem": "场景2：rdt 2.1发送方FSM中，Wait for call 0 from above指的是什么？",
+    "stem": "rdt 2.1 发送方从两个等待上层调用的状态发出数据包时各使用哪个序号，等待确认时如何处理损坏反馈或 NAK？",
     "options": [
       {
         "id": "A",
-        "text": "场景2：rdt 2.1发送方FSM这一页写出了Wait for call 0 from above"
+        "text": "从 Wait for call 0 from above 出发时，发送方执行 make_pkt(0, data, checksum)。"
       },
       {
         "id": "B",
-        "text": "场景2：rdt 2.1发送方FSM这一页写出了sndpkt = make_pkt(0, data, checksum)"
+        "text": "从 Wait for call 1 from above 出发时，发送方执行 make_pkt(1, data, checksum)。"
       },
       {
         "id": "C",
-        "text": "场景2：rdt 2.1发送方FSM这一页写出了sndpkt = make_pkt(2, data, checksum)"
+        "text": "等待 ACK 或 NAK 时，若收到 corrupt 反馈或 NAK，发送方重传当前数据包。"
       },
       {
         "id": "D",
-        "text": "场景2：rdt 2.1发送方FSM这一页写出了sndpkt = make_pkt(1, data, checksum)"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "sndpkt = make_pkt(0, data, checksum)；sndpkt = make_pkt(1, data, checksum)；Wait for call 0 from above",
-    "quote": "场景2：rdt 2.1发送方FSM"
-  },
-  {
-    "page": 34,
-    "stem": "场景2：rdt 2.1接收方FSM中，sndpkt = make_pkt(NAK, chksum)指的是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "场景2：rdt 2.1接收方FSM这一页写出了rdt_rcv(rcvpkt) && (corrupt(rcvpkt)"
-      },
-      {
-        "id": "B",
-        "text": "rtd_rcv(rcvpkt) && (corrupt(rcvpkt)"
-      },
-      {
-        "id": "C",
-        "text": "场景2：rdt 2.1接收方FSM这一页写出了sndpkt = make_pkt(NAK, chksum)"
-      },
-      {
-        "id": "D",
-        "text": "场景2：rdt 2.1接收方FSM这一页写出了rdt_rcv(rcvpkt) && notcorrupt(rcvpkt)"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "sndpkt = make_pkt(NAK, chksum)；rdt_rcv(rcvpkt) && notcorrupt(rcvpkt)；rdt_rcv(rcvpkt) && (corrupt(rcvpkt)",
-    "quote": "Wait for"
-  },
-  {
-    "page": 35,
-    "stem": "场景2：进一步优化 – 不需要NAK（rdt 2.2)中，rdt 2.2: 在ACK中加上最近成功接收的seq与rdt 2.1中，ACK与NAK不携带任何信息分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "发送方就不可以判断最近发送是否成功（通过比较ACK的seq与自己的seq）"
-      },
-      {
-        "id": "B",
-        "text": "发送方就可以判断最近发送是否成功（通过比较ACK的seq与自己的seq）"
-      },
-      {
-        "id": "C",
-        "text": "rdt 2.2: 在ACK中加上最近成功接收的seq"
-      },
-      {
-        "id": "D",
-        "text": "rdt 2.1中，ACK与NAK不携带任何信息"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "发送方就可以判断最近发送是否成功（通过比较ACK的seq与自己的seq）；rdt 2.2: 在ACK中加上最近成功接收的seq；rdt 2.1中，ACK与NAK不携带任何信息",
-    "quote": "场景2：进一步优化 – 不需要NAK（rdt 2.2)"
-  },
-  {
-    "page": 36,
-    "stem": "场景2：rdt 2.2发送方FSM中，Wait for call 0 from above指的是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "场景2：rdt 2.2发送方FSM这一页写出了sndpkt = make_pkt(0, data, checksum)"
-      },
-      {
-        "id": "B",
-        "text": "场景2：rdt 2.2发送方FSM这一页写出了sndpkt = make_pkt(1, data, checksum)"
-      },
-      {
-        "id": "C",
-        "text": "场景2：rdt 2.2发送方FSM这一页写出了Wait for call 0 from above"
-      },
-      {
-        "id": "D",
-        "text": "场景2：rdt 2.2发送方FSM这一页写出了sndpkt = make_pkt(4, data, checksum)"
+        "text": "从 Wait for call 0 from above 出发时，发送方执行 make_pkt(1, data, checksum)。"
       }
     ],
     "answers": [
@@ -1010,37 +953,124 @@
       "B",
       "C"
     ],
-    "explanation": "sndpkt = make_pkt(0, data, checksum)；sndpkt = make_pkt(1, data, checksum)；Wait for call 0 from above",
-    "quote": "场景2：rdt 2.2发送方FSM"
+    "explanation": "序号 0 的数据包从 Wait for call 0 from above 发出。corrupt 或 NAK 时重传当前包。",
+    "quote": "sndpkt = make_pkt(0, data, checksum)"
   },
   {
-    "page": 37,
-    "stem": "场景2：rdt 2.2接收方FSM中，sndpkt = make_pkt(ACK, 1, chksum)指的是什么？",
+    "page": 34,
+    "stem": "rdt 2.1 接收方在等待序号 0 时，收到损坏数据包、正确的序号 0 或正确的序号 1 分别做什么？",
     "options": [
       {
         "id": "A",
-        "text": "场景2：rdt 2.2接收方FSM这一页写出了sndpkt = make_pkt(ACK, 1, chksum)"
+        "text": "收到 corrupt 数据包时，接收方构造并发送 NAK。"
       },
       {
         "id": "B",
-        "text": "场景2：rdt 2.2接收方FSM这一页写出了rdt_rcv(rcvpkt) && notcorrupt(rcvpkt) && has_seq0(rcvpkt)"
+        "text": "收到 notcorrupt 且 has_seq0 的数据包时，接收方交付数据并发送 ACK。"
       },
       {
         "id": "C",
-        "text": "场景2：rdt 2.2接收方FSM这一页写出了rdt_rcv(rcvpkt) && notcorrupt(rcvpkt) && has_seq4(rcvpkt)"
+        "text": "收到 notcorrupt 但 has_seq1 的数据包时，接收方发送 ACK 且不交付数据。"
       },
       {
         "id": "D",
-        "text": "场景2：rdt 2.2接收方FSM这一页写出了rdt_rcv(rcvpkt) && notcorrupt(rcvpkt) && has_seq1(rcvpkt)"
+        "text": "收到 corrupt 数据包时，接收方交付数据并发送 ACK。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "rdt_rcv(rcvpkt) && notcorrupt(rcvpkt) && has_seq1(rcvpkt)；sndpkt = make_pkt(ACK, 1, chksum)；rdt_rcv(rcvpkt) && notcorrupt(rcvpkt) && has_seq0(rcvpkt)",
-    "quote": "Wait for"
+    "explanation": "损坏包回复 NAK。期望序号的正确包交付并回复 ACK。非期望序号的正确包只回复 ACK。rdt 2.1 的 ACK 和 NAK 不带序号。",
+    "quote": "sndpkt = make_pkt(NAK, chksum)"
+  },
+  {
+    "page": 35,
+    "stem": "rdt 2.2 怎样利用 ACK 中的序号，从而不再需要 NAK？",
+    "options": [
+      {
+        "id": "A",
+        "text": "rdt 2.1 中 ACK 与 NAK 不携带任何信息。"
+      },
+      {
+        "id": "B",
+        "text": "rdt 2.2 在 ACK 中加上最近成功接收的 seq。"
+      },
+      {
+        "id": "C",
+        "text": "发送方比较 ACK 的 seq 与自己的 seq，判断最近发送是否成功。"
+      },
+      {
+        "id": "D",
+        "text": "当 ACK 出错或 ACK.seq 不等于自己的 seq 时，发送方继续等待而不重传。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "rdt 2.2 用带序号的 ACK 代替 NAK。ACK 出错或序号不匹配时，发送方进行重传。",
+    "quote": "rdt 2.2: 在ACK中加上最近成功接收的seq"
+  },
+  {
+    "page": 36,
+    "stem": "rdt 2.2 发送方发出序号 0 的数据包后，用什么条件判断确认正确并进入下一步，什么情况下重传？",
+    "options": [
+      {
+        "id": "A",
+        "text": "从 Wait for call 0 from above 出发时，发送方构造序号为 0 的数据包。"
+      },
+      {
+        "id": "B",
+        "text": "等待序号 0 的确认时，正确且 isACK(rcvpkt,0) 会使发送方进入下一步。"
+      },
+      {
+        "id": "C",
+        "text": "等待序号 0 的确认时，corrupt 或 isACK(rcvpkt,1) 会使发送方重传当前数据包。"
+      },
+      {
+        "id": "D",
+        "text": "等待序号 0 的确认时，收到正确的 isACK(rcvpkt,1) 会使发送方进入下一步。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "等待序号 0 时，只有正确的 ACK0 才进入下一步；损坏或 ACK1 会重传当前包。",
+    "quote": "rdt_rcv(rcvpkt) && notcorrupt(rcvpkt) && isACK(rcvpkt,0)"
+  },
+  {
+    "page": 37,
+    "stem": "rdt 2.2 接收方成功收到序号 1 的数据包后，ACK 里写入哪个序号，损坏或非期望序号时做什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "在 Wait for 1 from below 时，正确且 has_seq1 的数据包会被交付。"
+      },
+      {
+        "id": "B",
+        "text": "此时接收方构造 sndpkt = make_pkt(ACK, 1, chksum)。"
+      },
+      {
+        "id": "C",
+        "text": "收到 corrupt 或非期望序号的数据包时，接收方再次发送当前的 sndpkt。"
+      },
+      {
+        "id": "D",
+        "text": "成功收到序号 1 的数据包后，接收方构造的 ACK 序号是 0。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "成功收到序号 1 后，ACK 写入序号 1。损坏或序号不符时重发上一份 ACK。",
+    "quote": "sndpkt = make_pkt(ACK, 1, chksum)"
   },
   {
     "page": 38,
@@ -1073,52 +1103,52 @@
   },
   {
     "page": 39,
-    "stem": "场景3：有错且可丢包信道中，数据包在传输过程中可能会丢失 ，永远不可能到达接收方指的是什么？",
+    "stem": "有错且可丢包信道中，数据包可能永远到达不了接收方，rdt 3.0 怎样处理，本场景是否考虑乱序？",
     "options": [
       {
         "id": "A",
-        "text": "数据包在传输过程中可能会丢失 ，永远不可能到达发送方"
+        "text": "信道不仅会出错，还会丢失数据包，数据包可能永远到达不了接收方。"
       },
       {
         "id": "B",
-        "text": "数据包在传输过程中可能会丢失 ，永远不可能到达接收方"
+        "text": "本场景不考虑乱序。"
       },
       {
         "id": "C",
-        "text": "发送方增加一个计时器(timer)，如果经过一段时间没有收到确认，发送方将超时，于是再次发送该数据包"
+        "text": "发送方增加计时器，超时后再次发送该数据包。"
       },
       {
         "id": "D",
-        "text": "如果数据包只是发生了延迟（而不是丢失），会导致接收方收到多个数据包"
+        "text": "本场景把乱序作为必须处理的情况，并且发送方不使用计时器。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "数据包在传输过程中可能会丢失 ，永远不可能到达接收方；发送方增加一个计时器(timer)，如果经过一段时间没有收到确认，发送方将超时，于是再次发送该数据包；如果数据包只是发生了延迟（而不是丢失），会导致接收方收到多个数据包",
-    "quote": "假设"
+    "explanation": "场景3中数据包可能丢失且本场景不考虑乱序。rdt 3.0 用计时器在超时后重发。若只是延迟，接收方可能收到多个数据包，可用 seq 判断重复。",
+    "quote": "数据包在传输过程中可能会丢失，永远不可能到达接收方"
   },
   {
     "page": 40,
-    "stem": "场景3：有错且可丢包信道中，Case 2：过长的延时 (long delay)与Case 1：ACK丢失分别指什么？",
+    "stem": "ACK 丢失或过长延时后，接收方为什么会收到多份数据？",
     "options": [
       {
         "id": "A",
-        "text": "Case 2：过长的延时 (long delay)"
+        "text": "Case 1 中 ACK 在传输中丢失，发送方超时后重发 A1。"
       },
       {
         "id": "B",
-        "text": "Case 1：ACK丢失"
+        "text": "Case 1 中接收方因此收到 A1 的另一个副本。"
       },
       {
         "id": "C",
-        "text": "B收到A1的另一个副本"
+        "text": "Case 2 是过长的延时，两种场景都会导致接收方收到多份数据。"
       },
       {
         "id": "D",
-        "text": "Case 4：过长的延时 (long delay)"
+        "text": "这两种场景都不会让接收方收到重复数据，因此不需要数据判重。"
       }
     ],
     "answers": [
@@ -1126,110 +1156,115 @@
       "B",
       "C"
     ],
-    "explanation": "Case 2：过长的延时 (long delay)；Case 1：ACK丢失；B收到A1的另一个副本",
-    "quote": "场景3：有错且可丢包信道"
+    "explanation": "ACK 丢失和过长延时都会让接收方收到多份数据，因此需要数据判重。",
+    "quote": "两种场景都会导致接收方收到多份数据"
   },
   {
     "page": 41,
-    "stem": "rdt3.0发送方FSM中，&& isACK(rcvpkt,0)指的是什么？",
+    "stem": "rdt 3.0 发送方发出数据包、发生超时以及收到正确 ACK 时，计时器分别怎样处理？",
     "options": [
       {
         "id": "A",
-        "text": "rdt3.0发送方FSM这一页写出了&& isACK(rcvpkt,0)"
+        "text": "发出序号 0 的数据包时，发送方启动计时器。"
       },
       {
         "id": "B",
-        "text": "rdt3.0发送方FSM这一页写出了sndpkt = make_pkt(0, data, checksum)"
+        "text": "在 Wait for ACK0 时发生超时，发送方重传当前数据包并重新启动计时器。"
       },
       {
         "id": "C",
-        "text": "rdt3.0发送方FSM这一页写出了sndpkt = make_pkt(3, data, checksum)"
+        "text": "收到正确且 isACK(rcvpkt,0) 的反馈时，发送方停止计时器。"
       },
       {
         "id": "D",
-        "text": "rdt3.0发送方FSM这一页写出了sndpkt = make_pkt(1, data, checksum)"
+        "text": "收到正确的 ACK0 后，发送方保持计时器继续运行，直到下一个数据包发出。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "sndpkt = make_pkt(0, data, checksum)；sndpkt = make_pkt(1, data, checksum)；&& isACK(rcvpkt,0)",
-    "quote": "rdt3.0发送方FSM"
+    "explanation": "发出数据包时启动计时器，超时后重传并重启计时器，收到正确 ACK 后停止计时器。损坏或错误序号的反馈上，本页提问是马上重传还是等待超时。",
+    "quote": "timeout / udt_send(sndpkt) / start_timer"
   },
   {
     "page": 42,
-    "stem": "rdt 3.0接收方FSM中，与rdt 2.2完全一样与对于接收方，处理的都是同样的重复数据分别指什么？",
+    "stem": "rdt 3.0 接收方状态机与 rdt 2.2 相比有什么不同？",
     "options": [
       {
         "id": "A",
-        "text": "与rdt 2.2完全一样"
+        "text": "rdt 3.0 接收方状态机与 rdt 2.2 完全一样。"
       },
       {
         "id": "B",
-        "text": "rdt 11与rdt 2.2的区别只在于发送方增加超时重传"
+        "text": "rdt 3.0 与 rdt 2.2 的区别只在于发送方增加超时重传。"
       },
       {
         "id": "C",
-        "text": "对于接收方，处理的都是同样的重复数据"
+        "text": "对接收方来说，处理的都是同样的重复数据。"
       },
       {
         "id": "D",
-        "text": "rdt 3.0与rdt 2.2的区别只在于发送方增加超时重传"
+        "text": "rdt 3.0 接收方必须增加计时器，并且不再发送带序号的 ACK。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "rdt 3.0与rdt 2.2的区别只在于发送方增加超时重传；与rdt 2.2完全一样；对于接收方，处理的都是同样的重复数据",
-    "quote": "rdt 3.0接收方FSM"
+    "explanation": "接收方 FSM 与 rdt 2.2 一样，仍按序号构造 ACK。区别只在发送方增加超时重传。",
+    "quote": "与 rdt 2.2 完全一样"
   },
   {
     "page": 43,
-    "stem": "rdt 3.0实例（1）中，发送方、接收方、接收 pkt1与rdt 3.0实例（1）写出了(b) 数据包丢失分别指什么？",
+    "stem": "rdt 3.0 实例中，无丢包和数据包丢失两种情况分别怎样推进？",
     "options": [
       {
         "id": "A",
-        "text": "这一页同时标出了发送方、接收方、接收 pkt1"
+        "text": "无丢包时，接收方依次接收 pkt0 和 pkt1，并分别发送 ack0 和 ack1。"
       },
       {
         "id": "B",
-        "text": "这一页同时标出了发送方、接收方、接收 pkt4"
+        "text": "数据包丢失时，第一次发出的 pkt1 没有到达接收方。"
       },
       {
         "id": "C",
-        "text": "rdt 3.0实例（1）写出了(b) 数据包丢失"
+        "text": "发送方超时后重传 pkt1，接收方随后收到重传的 pkt1。"
+      },
+      {
+        "id": "D",
+        "text": "数据包丢失时，接收方在超时前已经收到第一次发出的 pkt1。"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "(b) 数据包丢失；这一页同时标出了发送方、接收方、接收 pkt1",
-    "quote": "发送方"
+    "explanation": "无丢包图中收发按序进行。数据包丢失图中 pkt1 丢失，超时后发送方重传 pkt1。",
+    "quote": "(b) 数据包丢失"
   },
   {
     "page": 44,
-    "stem": "rdt 3.0实例（2）中，rdt 3.0实例（2）写出了(c) ACK丢失与(d) ACK延迟导致过早重传分别指什么？",
+    "stem": "rdt 3.0 实例中，ACK 丢失和 ACK 延迟分别导致接收方怎样处理重传的数据包？",
     "options": [
       {
         "id": "A",
-        "text": "rdt 3.0实例（2）写出了(c) ACK丢失"
+        "text": "ACK 丢失时，ack1 没有到达发送方，发送方超时后重传 pkt1。"
       },
       {
         "id": "B",
-        "text": "(d) ACK延迟导致过早重传"
+        "text": "接收方收到重传的 pkt1 后检测出重复，并再次发送 ack1。"
       },
       {
         "id": "C",
-        "text": "rdt 3.0实例（2）写出了超时重传 pkt0"
+        "text": "ACK 延迟导致过早重传时，接收方也会收到重复的 pkt1，随后还会出现超时重传 pkt0。"
       },
       {
         "id": "D",
-        "text": "超时重传 pkt3"
+        "text": "ACK 丢失时，发送方在没有超时的情况下就立即重传 pkt1。"
       }
     ],
     "answers": [
@@ -1237,95 +1272,95 @@
       "B",
       "C"
     ],
-    "explanation": "(c) ACK丢失；(d) ACK延迟导致过早重传；超时重传 pkt0",
-    "quote": "接收 pkt1"
+    "explanation": "ACK 丢失后发送方超时重传 pkt1，接收方检测重复。ACK 延迟图中先过早重传 pkt1，之后又超时重传 pkt0。",
+    "quote": "(c) ACK 丢失"
   },
   {
     "page": 45,
-    "stem": "停等式协议的效率中，停等式协议的效率写出了效率的评估与F = 数据大小 (bits)分别指什么？",
+    "stem": "停等式协议的发送时间和信道利用率，按数据大小 F、发送速率 R 和往返延迟怎样计算？",
     "options": [
       {
         "id": "A",
-        "text": "停等式协议的效率写出了效率的评估"
+        "text": "rdt 2.0、rdt 2.1、rdt 2.2 和 rdt 3.0 都是停等式协议。"
       },
       {
         "id": "B",
-        "text": "F = 数据大小 (bits)"
+        "text": "发送一帧的时间是 F/R，往返延迟 RTT = 2I。"
       },
       {
         "id": "C",
-        "text": "rdt 7, rdt 2.1, rdt 2.2, rdt 3.0都是停等式协议"
+        "text": "信道利用率等于 F/(F+R·RTT)。"
       },
       {
         "id": "D",
-        "text": "rdt 2.0, rdt 2.1, rdt 2.2, rdt 3.0都是停等式协议"
+        "text": "信道利用率等于 RTT/(F+R)。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "rdt 2.0, rdt 2.1, rdt 2.2, rdt 3.0都是停等式协议；停等式协议的效率写出了效率的评估；F = 数据大小 (bits)",
-    "quote": "rdt 2.0, rdt 2.1, rdt 2.2, rdt 3.0都是停等式协议"
+    "explanation": "停止等待协议的发送工作时间是 F/R，空闲时间是 RTT，利用率是 F/(F+R·RTT)。",
+    "quote": "信道利用率（line utilization）=F/(F+R·RTT)"
   },
   {
     "page": 46,
-    "stem": "停等式协议的效率中，此时, t = RTT + F / R以及最后一个bit发送完毕, t = F / R分别指什么？",
+    "stem": "停等式协议时间线上，最后一个比特发送完毕和收到 ACK 分别对应哪个时刻？",
     "options": [
       {
         "id": "A",
-        "text": "此时, t = RTT + F / R"
+        "text": "第一个 bit 开始发送时 t = 0。"
       },
       {
         "id": "B",
-        "text": "此时, t = RTT + F /有误"
+        "text": "最后一个 bit 发送完毕时 t = F/R。"
       },
       {
         "id": "C",
-        "text": "最后一个bit发送完毕, t = F / R"
+        "text": "收到 ACK 后可以开始传输下一个数据包，此时 t = RTT + F/R。"
       },
       {
         "id": "D",
-        "text": "收到ACK，可以开始传输下一个数据包"
+        "text": "收到 ACK 时 t = F/R，发送方必须再等待一个完整 RTT 才能开始下一包。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "最后一个bit发送完毕, t = F / R；收到ACK，可以开始传输下一个数据包；此时, t = RTT + F / R",
-    "quote": "第一个bit开始发送, t = 0"
+    "explanation": "最后一个 bit 在 t = F/R 发完。收到 ACK 并开始下一包时，t = RTT + F/R。",
+    "quote": "此时, t = RTT + F / R"
   },
   {
     "page": 47,
-    "stem": "停等式协议的效率中，例子是长肥网络 (LFN，Long Fat Network)与高带宽是1 Mbps分别指什么？",
+    "stem": "长肥网络例子中，帧长 1000 bits、带宽 1 Mbps 时利用率是多少，根因是什么？",
     "options": [
       {
         "id": "A",
-        "text": "例子不是长肥网络 (LFN，Long Fat Network)"
+        "text": "这个长肥网络例子的帧长度是 1000 bits，带宽是 1 Mbps。"
       },
       {
         "id": "B",
-        "text": "例子是长肥网络 (LFN，Long Fat Network)"
+        "text": "长传播延迟是 270 ms，利用率极低，为 1/541。"
       },
       {
         "id": "C",
-        "text": "高带宽是1 Mbps"
+        "text": "根因是只能有一个没有被确认的帧在发送中。"
       },
       {
         "id": "D",
-        "text": "帧长度是1000 bits"
+        "text": "该例子的利用率接近 1，因为停等协议已经让数据充满管道。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "例子是长肥网络 (LFN，Long Fat Network)；高带宽是1 Mbps；帧长度是1000 bits",
-    "quote": "停等式协议的效率"
+    "explanation": "每帧发送 1 毫秒，541 毫秒后才能收到确认，利用率 1/541。停等协议无法使数据充满管道。",
+    "quote": "利用率极低： 1/541"
   },
   {
     "page": 48,
@@ -1358,105 +1393,52 @@
   },
   {
     "page": 49,
-    "stem": "流水线传输中，信道内有多个正在传输且未被确认的数据包与允许发送方在没收到确认前连续发送多个数据包分别指什么？",
+    "stem": "流水线传输允许发送方在确认到达前连续发送数据包，信道里会出现什么？",
     "options": [
       {
         "id": "A",
-        "text": "信道内有多个正在传输且未被确认的数据包"
+        "text": "发送方可以在没收到确认前连续发送多个数据包。"
       },
       {
         "id": "B",
-        "text": "允许接收方在没收到确认前连续发送多个数据包"
+        "text": "信道内有多个正在传输且未被确认的数据包。"
       },
       {
         "id": "C",
-        "text": "允许发送方在没收到确认前连续发送多个数据包"
+        "text": "图(b)的流水线协议中同时存在多个 data packets 和 ACK packets。"
+      },
+      {
+        "id": "D",
+        "text": "流水线传输要求发送方收到确认后才能发送下一个数据包。"
       }
     ],
     "answers": [
       "A",
+      "B",
       "C"
     ],
-    "explanation": "信道内有多个正在传输且未被确认的数据包；允许发送方在没收到确认前连续发送多个数据包",
-    "quote": "流水线传输"
+    "explanation": "流水线允许连续发送多个数据包，信道内因此有多个尚未确认的数据包。图(a)才是停等协议。",
+    "quote": "允许发送方在没收到确认前连续发送多个数据包"
   },
   {
     "page": 50,
-    "stem": "流水线传输中，第一个bit开始发送, t = 0与最后一个bit发送完毕, t = L / R分别指什么？",
+    "stem": "3 个数据包的流水线传输中，时间线和网络利用率相对停等类协议是怎样的？",
     "options": [
       {
         "id": "A",
-        "text": "第一个bit开始发送, t = 0"
+        "text": "第一个 bit 开始发送时 t = 0，第一个数据包的最后一个 bit 发送完毕时 t = L/R。"
       },
       {
         "id": "B",
-        "text": "5-数据包流水线的网络利用率是停等类的3倍"
+        "text": "三个数据包到达后，接收方分别发送 ACK，收到 ACK 后 t = RTT + L/R。"
       },
       {
         "id": "C",
-        "text": "最后一个bit发送完毕, t = L / R"
+        "text": "3 个数据包流水线的网络利用率是停等类的 3 倍，Usender = (3L/R)/(RTT+L/R)。"
       },
       {
         "id": "D",
-        "text": "3-数据包流水线的网络利用率是停等类的3倍"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "3-数据包流水线的网络利用率是停等类的3倍；第一个bit开始发送, t = 0；最后一个bit发送完毕, t = L / R",
-    "quote": "流水线传输"
-  },
-  {
-    "page": 51,
-    "stem": "流水线传输的要点中，事项2：发送方需保存所有未被确认的数据包与事项1：增大序号seq的范围分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "事项4：发送方需保存所有未被确认的数据包"
-      },
-      {
-        "id": "B",
-        "text": "事项2：发送方需保存所有未被确认的数据包"
-      },
-      {
-        "id": "C",
-        "text": "事项1：增大序号seq的范围"
-      },
-      {
-        "id": "D",
-        "text": "事项3：处理多个数据包的丢失、损坏、超长延迟，尤其引入乱序"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "事项2：发送方需保存所有未被确认的数据包；事项1：增大序号seq的范围；事项3：处理多个数据包的丢失、损坏、超长延迟，尤其引入乱序",
-    "quote": "流水线传输的要点"
-  },
-  {
-    "page": 52,
-    "stem": "限制最多有N个未确认数据包中，发送方：降低缓存未确认包的内存开销与接收方：避免处理速度跟不上发送速度分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "发送方：降低缓存未确认包的内存开销"
-      },
-      {
-        "id": "B",
-        "text": "接收方：避免处理速度跟不上发送速度"
-      },
-      {
-        "id": "C",
-        "text": "Seq：有限bit位即可表示"
-      },
-      {
-        "id": "D",
-        "text": "接收方：降低缓存未确认包的内存开销"
+        "text": "3 个数据包流水线的利用率与停等类相同，公式分子仍是 L/R。"
       }
     ],
     "answers": [
@@ -1464,66 +1446,124 @@
       "B",
       "C"
     ],
-    "explanation": "发送方：降低缓存未确认包的内存开销；接收方：避免处理速度跟不上发送速度；Seq：有限bit位即可表示",
-    "quote": "限制最多有N个未确认数据包"
+    "explanation": "3 包流水线利用率是停等类的 3 倍，公式为 Usender = (3L/R)/(RTT+L/R)。",
+    "quote": "3- 数据包流水线的网络利用率是停等类的 3 倍"
   },
   {
-    "page": 53,
-    "stem": "滑动窗口机制中，通常：发送窗口大小 = 接收窗口大小与接收窗口：可以连续接收的最多数据报文数分别指什么？",
+    "page": 51,
+    "stem": "流水线传输为什么要增大序号 seq 的范围，发送方还要保存哪些数据包？",
     "options": [
       {
         "id": "A",
-        "text": "通常：发送窗口大小 = 接收窗口大小"
+        "text": "每一个等待确认的数据包都需要一个唯一的 seq。"
       },
       {
         "id": "B",
-        "text": "接收窗口：可以连续接收的最多数据报文数"
+        "text": "停等协议中的序号 0 和 1 不足够使用，seq 被确认后可以复用。"
       },
       {
         "id": "C",
-        "text": "接收窗口：不可以连续接收的最多数据报文数"
+        "text": "发送方需保存所有未被确认的数据包。"
       },
       {
         "id": "D",
-        "text": "发送窗口：在收到对方确认的信息之前，可以连续发出的最多数据报文数"
+        "text": "流水线传输继续使用停等协议的序号 0 和 1 即可，发送方不必保存未确认数据包。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "接收窗口：可以连续接收的最多数据报文数；发送窗口：在收到对方确认的信息之前，可以连续发出的最多数据报文数；通常：发送窗口大小 = 接收窗口大小",
-    "quote": "滑动窗口机制"
+    "explanation": "事项1增大序号范围，事项2要求发送方保存未确认数据包。事项3处理丢失、损坏、超长延迟和乱序。",
+    "quote": "事项 1 ：增大序号 seq 的范围"
   },
   {
-    "page": 54,
-    "stem": "滑动窗口机制中，发出一个报文后窗口的下限前移一格与交付上层且发出确认后窗口的上限前移分别指什么？",
+    "page": 52,
+    "stem": "限制最多有 N 个未确认数据包，能降低哪些开销？",
     "options": [
       {
         "id": "A",
-        "text": "发出一个报文后窗口的下限前移一格"
+        "text": "发送方可以降低缓存未确认包的内存开销。"
       },
       {
         "id": "B",
-        "text": "发送窗口与接收窗口(窗口大小9)"
+        "text": "接收方可以避免处理速度跟不上发送速度。"
       },
       {
         "id": "C",
-        "text": "交付上层且发出确认后窗口的上限前移"
+        "text": "Seq 用有限 bit 位即可表示。"
       },
       {
         "id": "D",
-        "text": "发送窗口与接收窗口(窗口大小7)"
+        "text": "限制未确认数据包会增加带宽开销，并且 Seq 必须用无限多的 bit 表示。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "发送窗口与接收窗口(窗口大小7)；发出一个报文后窗口的下限前移一格；交付上层且发出确认后窗口的上限前移",
-    "quote": "滑动窗口机制"
+    "explanation": "限制 N 可降低发送方内存、避免接收方跟不上、减少带宽开销，并让 Seq 用有限 bit 表示。这也称为滑动窗口机制。",
+    "quote": "发送方：降低缓存未确认包的内存开销"
+  },
+  {
+    "page": 53,
+    "stem": "滑动窗口中，发送窗口和接收窗口通常是什么关系，各自限制什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "发送窗口是在收到对方确认之前可以连续发出的最多数据报文数。"
+      },
+      {
+        "id": "B",
+        "text": "接收窗口是可以连续接收的最多数据报文数。"
+      },
+      {
+        "id": "C",
+        "text": "通常发送窗口大小等于接收窗口大小。"
+      },
+      {
+        "id": "D",
+        "text": "接收窗口不能连续接收报文，发送窗口大小总是大于接收窗口。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "滑动窗口限制可连续发出但未确认的报文数。接收窗口驱动发送窗口滑动，通常两者大小相等。",
+    "quote": "通常：发送窗口大小 = 接收窗口大小"
+  },
+  {
+    "page": 54,
+    "stem": "窗口大小为 7 时，发送一个报文和交付确认之后，窗口边界怎样前移？",
+    "options": [
+      {
+        "id": "A",
+        "text": "发送窗口与接收窗口的大小都是 7。"
+      },
+      {
+        "id": "B",
+        "text": "发出一个报文后，发送窗口的下限前移一格。"
+      },
+      {
+        "id": "C",
+        "text": "交付上层且发出确认后，接收窗口的上限前移。"
+      },
+      {
+        "id": "D",
+        "text": "图中的窗口大小是 9，发出报文后窗口下限保持不动。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "窗口大小为 7。发出报文后发送窗口下限前移；收到确认后发送窗口上限前移；交付上层并确认后接收窗口上限前移。",
+    "quote": "发出一个报文后窗口的下限前移一格"
   },
   {
     "page": 55,
@@ -1585,110 +1625,23 @@
   },
   {
     "page": 57,
-    "stem": "回退N：设计思想中，发送端超时后，重传所有未被确认的报文与缺点：重传包数量大，增加发送端与信道负担分别指什么？",
+    "stem": "回退 N 在接收端收到出错或乱序报文、以及发送端超时后分别怎样处理？",
     "options": [
       {
         "id": "A",
-        "text": "发送端超时后，重传所有未被确认的报文"
+        "text": "接收端收到出错报文或乱序报文时，丢弃并且不发送确认。"
       },
       {
         "id": "B",
-        "text": "缺点：重传包数量大，增加发送端与信道负担"
+        "text": "发送端超时后，重传所有未被确认的报文。"
       },
       {
         "id": "C",
-        "text": "缺点：重传包数量大，清零发送端与信道负担"
+        "text": "回退 N 的缺点是重传包数量大，增加发送端与信道负担。"
       },
       {
         "id": "D",
-        "text": "当接收端收到一个出错报文或乱序报文时，丢弃（即使从未收到过）并且不发送确认"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "当接收端收到一个出错报文或乱序报文时，丢弃（即使从未收到过）并且不发送确认；发送端超时后，重传所有未被确认的报文；缺点：重传包数量大，增加发送端与信道负担",
-    "quote": "思想"
-  },
-  {
-    "page": 58,
-    "stem": "回退N：发送方中，next_seqnum：下一个发送数据包的seq值以及保存所有未被确认数据包（最多N个）分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "next_seqnum：下一个发送数据包的seq值"
-      },
-      {
-        "id": "B",
-        "text": "next_seqnum：下一个接收数据包的seq值"
-      },
-      {
-        "id": "C",
-        "text": "保存所有未被确认数据包（最多N个）"
-      },
-      {
-        "id": "D",
-        "text": "send_base：当前第一个未确认数据包"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "保存所有未被确认数据包（最多N个）；send_base：当前第一个未确认数据包；next_seqnum：下一个发送数据包的seq值",
-    "quote": "保存所有未被确认数据包（最多N个）"
-  },
-  {
-    "page": 59,
-    "stem": "回退N发送方FSM在超时和收到确认时分别做什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "回退N发送方一次只能有一个未确认分组"
-      },
-      {
-        "id": "B",
-        "text": "超时后重传从base开始的所有已发送未确认分组"
-      },
-      {
-        "id": "C",
-        "text": "收到确认后向前移动base，窗口有空位时继续发送"
-      },
-      {
-        "id": "D",
-        "text": "发送方可以在窗口内连续发送多个分组"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "回退N发送方可流水发送；超时重传所有未确认分组，收到确认后移动窗口。",
-    "quote": "回退N：发送方FSM"
-  },
-  {
-    "page": 60,
-    "stem": "回退N：接收方中，正常ACK：收到期望seq的数据包，发送ACK指的是什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "正常ACK：收到期望seq的数据包，发送ACK"
-      },
-      {
-        "id": "B",
-        "text": "回退N：接收方这一页写出了&& hasseqnum(rcvpkt,expectedseqnum)"
-      },
-      {
-        "id": "C",
-        "text": "回退N：接收方这一页写出了sndpkt = make_pkt(expectedseqnum,ACK,chksum)"
-      },
-      {
-        "id": "D",
-        "text": "正常ACK：收到期望seq的数据包，接收ACK"
+        "text": "接收端会缓存乱序报文并立即发送确认，发送端超时后只重传一个报文。"
       }
     ],
     "answers": [
@@ -1696,37 +1649,124 @@
       "B",
       "C"
     ],
-    "explanation": "正常ACK：收到期望seq的数据包，发送ACK；&& hasseqnum(rcvpkt,expectedseqnum)；sndpkt = make_pkt(expectedseqnum,ACK,chksum)",
-    "quote": "维护下一个期望的seq值"
+    "explanation": "回退 N 丢弃出错或乱序报文且不确认，超时后重传全部未确认报文。优点是减轻接收端负担。",
+    "quote": "发送端超时后，重传所有未被确认的报文"
   },
   {
-    "page": 61,
-    "stem": "回退N：例子中，接收 pkt5, 忽略, 重发 ack1与接收 pkt3, 忽略, 重发 ack1分别指什么？",
+    "page": 58,
+    "stem": "回退 N 发送方用 send_base 和 next_seqnum 维护哪些未确认数据包？",
     "options": [
       {
         "id": "A",
-        "text": "接收 pkt5, 忽略, 重发 ack1"
+        "text": "发送方保存所有未被确认数据包，最多 N 个。"
       },
       {
         "id": "B",
-        "text": "接收 pkt3, 忽略, 重发 ack1"
+        "text": "send_base 是当前第一个未确认数据包。"
       },
       {
         "id": "C",
-        "text": "接收 pkt3, 忽略, 重发 ack3"
+        "text": "next_seqnum 是下一个发送数据包的 seq 值。"
       },
       {
         "id": "D",
-        "text": "接收 pkt4, 忽略, 重发 ack1"
+        "text": "next_seqnum 是下一个要接收数据包的 seq 值，send_base 是已经确认的最后一个数据包。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "接收 pkt3, 忽略, 重发 ack1；接收 pkt4, 忽略, 重发 ack1；接收 pkt5, 忽略, 重发 ack1",
-    "quote": "回退N：例子"
+    "explanation": "发送方最多保存 N 个未确认包。send_base 指向第一个未确认包，next_seqnum 指向下一个待发送序号。",
+    "quote": "send_base：当前第一个未确认数据包"
+  },
+  {
+    "page": 59,
+    "stem": "回退 N 发送方状态机在超时、收到不小于 base 的确认，以及窗口未满时分别做什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "超时时，发送方重新启动计时器，并重传从 base 到 nextseqnum-1 的数据包。"
+      },
+      {
+        "id": "B",
+        "text": "收到正确且确认号不小于 base 的 ACK 后，base 更新为 getacknum(rcvpkt)+1。"
+      },
+      {
+        "id": "C",
+        "text": "上层请求发送且 nextseqnum 小于 base+N 时，发送方发出该数据包。"
+      },
+      {
+        "id": "D",
+        "text": "回退 N 发送方同一时刻只允许一个未被确认的数据包。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "超时后重传窗口内全部未确认包。确认号不小于 base 时窗口前移。窗口未满时可以继续发送。初始 base 和 nextseqnum 都是 1。",
+    "quote": "base = getacknum(rcvpkt)+1"
+  },
+  {
+    "page": 60,
+    "stem": "回退 N 接收方收到期望序号的数据包，以及收到错误或乱序数据包时分别怎样确认？",
+    "options": [
+      {
+        "id": "A",
+        "text": "收到期望 seq 的数据包时，接收方按顺序接收并发送 ACK。"
+      },
+      {
+        "id": "B",
+        "text": "状态机在 notcorrupt 且 hasseqnum(rcvpkt, expectedseqnum) 时交付数据，并构造该期望序号的 ACK。"
+      },
+      {
+        "id": "C",
+        "text": "收到错误或乱序数据包时，接收方忽略该包，并重发已收到的最大 seq 作为 ACK。"
+      },
+      {
+        "id": "D",
+        "text": "收到乱序数据包时，接收方缓存该包，并为这个乱序序号发送新的 ACK。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "回退 N 接收方维护下一个期望 seq。错误或乱序时不缓存，只重复已收到的最大 seq。",
+    "quote": "正常 ACK ：收到期望 seq 的数据包，发送 ACK"
+  },
+  {
+    "page": 61,
+    "stem": "回退 N 例子中窗口大小 N=4 且 pkt2 丢失后，接收方对随后到达的 pkt3 到 pkt5 做什么，超时后发送方重传哪些包？",
+    "options": [
+      {
+        "id": "A",
+        "text": "接收方收到 pkt3、pkt4 和 pkt5 后都忽略这些包，并重发 ack1。"
+      },
+      {
+        "id": "B",
+        "text": "pkt2 超时后，发送方重传 pkt2 到 pkt5。"
+      },
+      {
+        "id": "C",
+        "text": "重传之后，接收方依次接收 pkt2 到 pkt5，并发送 ack2 到 ack5。"
+      },
+      {
+        "id": "D",
+        "text": "接收方收到 pkt3 后缓存它，并发送 ack3。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "pkt2 丢失后，pkt3、pkt4、pkt5 都被忽略并重发 ack1。超时后发送方从 pkt2 开始回退重传。",
+    "quote": "接收 pkt3, 忽略, 重发 ack1"
   },
   {
     "page": 62,
@@ -1759,168 +1799,23 @@
   },
   {
     "page": 63,
-    "stem": "选择重传中，接收端需要缓存已经接收的数据包，以便按顺序交付给上一层与缺点：接收端缓存、发送端逐包计时器分别指什么？",
+    "stem": "选择重传中，接收方为何要缓存已经接收的数据包，发送方超时后重传哪些包？",
     "options": [
       {
         "id": "A",
-        "text": "若接收方发出连续的若干包后，收到对其中某一包的ACK错误，或某一包的定时器超时， 则只重传该出错或超时的数据包"
+        "text": "接收方对每个数据包独立确认。"
       },
       {
         "id": "B",
-        "text": "若发送方发出连续的若干包后，收到对其中某一包的ACK错误，或某一包的定时器超时， 则只重传该出错或超时的数据包"
+        "text": "若某一包的 ACK 错误或定时器超时，发送方只重传该出错或超时的数据包。"
       },
       {
         "id": "C",
-        "text": "接收端需要缓存已经接收的数据包，以便按顺序交付给上一层"
+        "text": "接收方需要缓存已经接收的数据包，以便按顺序交付给上一层。"
       },
       {
         "id": "D",
-        "text": "缺点：接收端缓存、发送端逐包计时器"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "若发送方发出连续的若干包后，收到对其中某一包的ACK错误，或某一包的定时器超时， 则只重传该出错或超时的数据包；接收端需要缓存已经接收的数据包，以便按顺序交付给上一层；缺点：接收端缓存、发送端逐包计时器",
-    "quote": "选择重传"
-  },
-  {
-    "page": 64,
-    "stem": "选择重传的发送窗口和接收窗口分别保存哪些数据包？",
-    "options": [
-      {
-        "id": "A",
-        "text": "只有接收端保存数据包，发送端不保留已发送的数据"
-      },
-      {
-        "id": "B",
-        "text": "发送窗口中包括已经确认、已经发送但未确认，以及可用但尚未发送的序号"
-      },
-      {
-        "id": "C",
-        "text": "发送端和接收端都保存数据包，窗口大小都是N"
-      },
-      {
-        "id": "D",
-        "text": "接收窗口可以缓存已经到达、失序但已经确认的数据包"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "选择重传页画出收发双方窗口都保存数据包，接收端可以缓存失序但已确认的分组。",
-    "quote": "选择重传：发送端与接收端都保存数据包"
-  },
-  {
-    "page": 65,
-    "stem": "选择重传：处理事件中，事件1：发送数据与当下一个seq在窗口内，发送分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "当下一个seq在窗口内，发送"
-      },
-      {
-        "id": "B",
-        "text": "事件2：数据包n到期"
-      },
-      {
-        "id": "C",
-        "text": "事件6：发送数据"
-      },
-      {
-        "id": "D",
-        "text": "事件1：发送数据"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "事件1：发送数据；当下一个seq在窗口内，发送；事件2：数据包n到期",
-    "quote": "事件1：发送数据"
-  },
-  {
-    "page": 66,
-    "stem": "选择重传：处理事件中，接收方事件2：需要确认，以推进发送窗口与接收方事件3：发送窗口已经推进，无需确认分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "接收方事件2：需要确认，以推进发送窗口"
-      },
-      {
-        "id": "B",
-        "text": "接收方事件7：发送窗口已经推进，无需确认"
-      },
-      {
-        "id": "C",
-        "text": "接收方事件3：发送窗口已经推进，无需确认"
-      },
-      {
-        "id": "D",
-        "text": "关键问题：ACK丢失，导致发送窗口无法推进"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "关键问题：ACK丢失，导致发送窗口无法推进；接收方事件2：需要确认，以推进发送窗口；接收方事件3：发送窗口已经推进，无需确认",
-    "quote": "选择重传：处理事件"
-  },
-  {
-    "page": 67,
-    "stem": "选择重传：例子中，向上一层交付pkt2, pkt3, pkt4, pkt5与接收 pkt3, 缓存, 发送 ack3分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "向上一层交付pkt4, pkt3, pkt4, pkt5"
-      },
-      {
-        "id": "B",
-        "text": "向上一层交付pkt2, pkt3, pkt4, pkt5"
-      },
-      {
-        "id": "C",
-        "text": "接收 pkt3, 缓存, 发送 ack3"
-      },
-      {
-        "id": "D",
-        "text": "接收 pkt4, 缓存, 发送 ack4"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "向上一层交付pkt2, pkt3, pkt4, pkt5；接收 pkt3, 缓存, 发送 ack3；接收 pkt4, 缓存, 发送 ack4",
-    "quote": "选择重传：例子"
-  },
-  {
-    "page": 68,
-    "stem": "选择重传：例子中，0 1 2 3 4 5 6 7 8与接收 pkt0, 发送 ack0分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "选择重传：例子这一页写出了0 1 2 3 4 5 6 7 8"
-      },
-      {
-        "id": "B",
-        "text": "接收 pkt0, 发送 ack0"
-      },
-      {
-        "id": "C",
-        "text": "这一页提出的问题是：此时recvbase=6，如果不发送ack 2会怎样"
-      },
-      {
-        "id": "D",
-        "text": "选择重传：例子这一页写出了2 1 2 3 4 5 6 7 8"
+        "text": "发送方超时后重传所有未被确认的数据包，接收方不缓存已经接收的数据包。"
       }
     ],
     "answers": [
@@ -1928,90 +1823,240 @@
       "B",
       "C"
     ],
-    "explanation": "0 1 2 3 4 5 6 7 8；接收 pkt0, 发送 ack0；此时recvbase=6，如果不发送ack 2会怎样？",
-    "quote": "选择重传：例子"
+    "explanation": "选择重传逐包确认，超时或 ACK 错误时只重传该包。优点是减少重传数量，缺点是接收端缓存和发送端逐包计时器。",
+    "quote": "接收端需要缓存已经接收的数据包，以便按顺序交付给上一层"
+  },
+  {
+    "page": 64,
+    "stem": "选择重传中，发送端和接收端怎样保存数据包，接收窗口标出了哪些序号？",
+    "options": [
+      {
+        "id": "A",
+        "text": "选择重传的发送端与接收端都保存数据包。"
+      },
+      {
+        "id": "B",
+        "text": "发送方用 send_base 和 nextseqnum 标出大小为 N 的窗口。"
+      },
+      {
+        "id": "C",
+        "text": "接收窗口内是期望但尚未收到的序号，以及窗口内可接受的序号。"
+      },
+      {
+        "id": "D",
+        "text": "接收窗口保存的是位于 rcv_base 左侧、已经确认的失序缓存数据包。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "失序但已确认的缓存包画在 rcv_base 左侧，位于接收窗口之外。接收窗口从 rcv_base 起，大小为 N。",
+    "quote": "选择重传：发送端与接收端都保存数据包"
+  },
+  {
+    "page": 65,
+    "stem": "选择重传发送方在下一个 seq 位于窗口内、数据包 n 到期、以及收到窗口内 ACK 时分别做什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "事件1中，当下一个 seq 在窗口内时，发送方发送该数据包。"
+      },
+      {
+        "id": "B",
+        "text": "事件2中，数据包 n 到期后，发送方重传 n 并重置计时器。"
+      },
+      {
+        "id": "C",
+        "text": "事件3中，收到窗口内的 ACK(n) 后，发送方标记 n 为已接收。"
+      },
+      {
+        "id": "D",
+        "text": "事件1中，即使下一个 seq 不在窗口内，发送方也会立即发送。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "发送方三个事件是窗口内发送、到期重传并重置计时器、收到 ACK 后标记已接收。若 n 等于 sendbase，还要更新 sendbase。",
+    "quote": "事件 1 ：发送数据"
+  },
+  {
+    "page": 66,
+    "stem": "选择重传中，ACK 丢失为什么会使发送窗口无法推进，接收方对 rcv_base 之前的报文为何仍要确认？",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACK 丢失会导致发送窗口无法推进。"
+      },
+      {
+        "id": "B",
+        "text": "接收方事件2需要确认，以便推进发送窗口。"
+      },
+      {
+        "id": "C",
+        "text": "该确认对应的序号范围是 recv_base-N 到 recv_base-1。"
+      },
+      {
+        "id": "D",
+        "text": "接收方事件3对已经推进的发送窗口仍必须再次确认，否则窗口会回退。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "事件2确认 rcv_base 之前的报文，以免 ACK 丢失后发送窗口无法推进。事件3对应发送窗口已经推进，无需确认。",
+    "quote": "关键问题：ACK 丢失，导致发送窗口无法推进"
+  },
+  {
+    "page": 67,
+    "stem": "选择重传例子中窗口 N=4 且 pkt2 丢失后，接收方如何处理随后到达的 pkt3，并在 pkt2 重传后交付哪些包？",
+    "options": [
+      {
+        "id": "A",
+        "text": "接收方收到 pkt3 后缓存它，并发送 ack3。"
+      },
+      {
+        "id": "B",
+        "text": "接收方随后缓存 pkt4 和 pkt5，并分别发送 ack4 和 ack5。"
+      },
+      {
+        "id": "C",
+        "text": "pkt2 超时重传到达后，接收方向上一层交付 pkt2、pkt3、pkt4 和 pkt5，并发送 ack2。"
+      },
+      {
+        "id": "D",
+        "text": "接收方收到 pkt3 后忽略它，并且不发送 ack3。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "选择重传会缓存失序的 pkt3、pkt4、pkt5 并逐包确认。pkt2 到达后一起按序交付。",
+    "quote": "接收 pkt3, 缓存, 发送 ack3"
+  },
+  {
+    "page": 68,
+    "stem": "选择重传例子中，ACK2 丢失导致 pkt2 超时重传后，接收方怎样处理再次到达的 pkt2？",
+    "options": [
+      {
+        "id": "A",
+        "text": "接收方先前已经按序接收 pkt0 到 pkt3，并发送了 ack0 到 ack3。"
+      },
+      {
+        "id": "B",
+        "text": "pkt2 超时后发送方重传 pkt2。"
+      },
+      {
+        "id": "C",
+        "text": "接收方忽略再次到达的 pkt2，但仍然发送 ack2。"
+      },
+      {
+        "id": "D",
+        "text": "接收方把再次到达的 pkt2 当作新数据交付，并且不再发送 ack2。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "本页中 pkt2 起初已经到达，丢失的是 ack2。超时重传后，接收方忽略重复的 pkt2，但仍发送 ack2。此时 recvbase=6。",
+    "quote": "忽略 pkt2 ，但发送 ack 2"
   },
   {
     "page": 69,
-    "stem": "复用seq对选择重传的影响中，解决方案：窗口大小不能超过seq取值空间的一半（证明）与seq 取值: 0, 1, 2, 3分别指什么？",
+    "stem": "序号取值为 0、1、2、3 且窗口大小为 3 时，选择重传会出现什么问题，解决方案对窗口大小有什么限制？",
     "options": [
       {
         "id": "A",
-        "text": "解决方案：窗口大小不能超过seq取值空间的一半（证明）"
+        "text": "两个场景下接收方视角完全一致，但发送方过程不同。"
       },
       {
         "id": "B",
-        "text": "seq 取值: 0, 1, 2, 3"
+        "text": "正常 ACK 场景和 ACK 错误场景中，接收方都可能把到达的 seq=0 数据包当作新数据包。"
       },
       {
         "id": "C",
-        "text": "解决方案：窗口大小不能低于seq取值空间的一半（证明）"
+        "text": "解决方案要求窗口大小不能超过 seq 取值空间的一半。"
+      },
+      {
+        "id": "D",
+        "text": "解决方案允许窗口大小超过 seq 取值空间的一半。"
       }
     ],
     "answers": [
       "A",
-      "B"
+      "B",
+      "C"
     ],
-    "explanation": "解决方案：窗口大小不能超过seq取值空间的一半（证明）；seq 取值: 0, 1, 2, 3",
-    "quote": "复用seq对选择重传的影响"
+    "explanation": "窗口大小为 3、序号空间为 4 时，接收方无法区分新的 seq=0 和重传。解决方案是窗口大小不能超过 seq 取值空间的一半。",
+    "quote": "解决方案：窗口大小不能超过 seq 取值空间的一半（证明）"
   },
   {
     "page": 70,
-    "stem": "GBN与SR对比中，不缓存接收报文，通过重传所有未确认报文解决与接收方：失序报文处理（是否缓存接收报文）分别指什么？",
+    "stem": "GBN 与 SR 在定时器、重传和失序报文处理上有哪些不同？",
     "options": [
       {
         "id": "A",
-        "text": "不缓存接收报文，通过重传所有未确认报文解决"
+        "text": "GBN 只对最早未确认报文使用 1 个计时器，超时重传所有未确认报文。"
       },
       {
         "id": "B",
-        "text": "3个计时器，只对最早未确认报文"
+        "text": "SR 对每个报文维护单独计时器，只重传超时或者发生错误的单个报文。"
       },
       {
         "id": "C",
-        "text": "接收方：失序报文处理（是否缓存接收报文）"
+        "text": "GBN 不缓存接收报文，SR 缓存接收报文并将连续报文交付上层。"
       },
       {
         "id": "D",
-        "text": "1个计时器，只对最早未确认报文"
+        "text": "GBN 对每个报文维护单独计时器，SR 超时后重传所有未确认报文。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "1个计时器，只对最早未确认报文；不缓存接收报文，通过重传所有未确认报文解决；接收方：失序报文处理（是否缓存接收报文）",
-    "quote": "GBN与SR对比"
+    "explanation": "对照表中，GBN 用累积确认且不缓存，SR 对每个报文独立确认并缓存失序报文。",
+    "quote": "GBN 与 SR 对比"
   },
   {
     "page": 71,
-    "stem": "一种极端场景（来自22年上课同学）中，但是，第一个pkt1没有丢失，而是经过漫长时间后才到达接收方指的是什么？",
+    "stem": "序号范围为 1 到 N 的极端场景中，第一个 pkt1 长时间延迟到达后，接收方会把它当作什么？",
     "options": [
       {
         "id": "A",
-        "text": "发送方：只有pkt3发生重传，后依次正常发送pkt2, pkt3, …, pktN"
+        "text": "第一个 pkt1 没有丢失，而是经过漫长时间后才到达接收方。"
       },
       {
         "id": "B",
-        "text": "发送方：只有pkt1发生重传，后依次正常发送pkt2, pkt3, …, pktN"
+        "text": "此时接收方会把这个 pkt1 当作新的 pkt1。"
       },
       {
         "id": "C",
-        "text": "接收方：收到了重传的pkt1, 正常的pkt2, pkt3, …, pktN"
+        "text": "接收方此前已经收到重传的 pkt1，以及正常的 pkt2 到 pktN。"
       },
       {
         "id": "D",
-        "text": "但是，第一个pkt1没有丢失，而是经过漫长时间后才到达接收方"
+        "text": "这个延迟到达的 pkt1 会被接收方当作重复包丢弃。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "发送方：只有pkt1发生重传，后依次正常发送pkt2, pkt3, …, pktN；接收方：收到了重传的pkt1, 正常的pkt2, pkt3, …, pktN；但是，第一个pkt1没有丢失，而是经过漫长时间后才到达接收方",
-    "quote": "一种极端场景（来自22年上课同学）"
+    "explanation": "第一个 pkt1 延迟到达时，接收方会把它当成新的 pkt1。避免方法包括让 TCP 的 N 足够大，以及网络层不允许 pkt 存活过长时间。",
+    "quote": "此时，接收方会把这个 pkt1 当作新的 pkt1"
   },
   {
     "page": 72,
@@ -2044,61 +2089,61 @@
   },
   {
     "page": 73,
-    "stem": "TCP可靠数据传输中，TCP 在不可靠的IP服务上建立可靠的数据传输与基本机制是流水线传输分别指什么？",
+    "stem": "TCP 在不可靠的 IP 服务上建立可靠传输时，序号建立在什么单位上，基本机制是什么？",
     "options": [
       {
         "id": "A",
-        "text": "TCP 在不可靠的IP服务上建立可靠的数据传输"
+        "text": "TCP 在不可靠的 IP 服务上建立可靠的数据传输。"
       },
       {
         "id": "B",
-        "text": "基本机制是流水线传输"
+        "text": "基本机制是流水线传输。"
       },
       {
         "id": "C",
-        "text": "基本机制不是流水线传输"
+        "text": "TCP 对字节建立序号，而不是对报文建立序号。"
       },
       {
         "id": "D",
-        "text": "可能报文出错（但可以校验）、丢包、乱序"
+        "text": "TCP 对每个报文建立序号，基本机制是停等传输。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "基本机制是流水线传输；可能报文出错（但可以校验）、丢包、乱序；TCP 在不可靠的IP服务上建立可靠的数据传输",
-    "quote": "TCP可靠数据传输"
+    "explanation": "TCP 报文可能出错、丢包或乱序。ACK 是下一个期望字节序号，并可捎带在正常数据里。乱序处理没有明确规定实现方式。",
+    "quote": "对字节建立序号，而非报文"
   },
   {
     "page": 74,
-    "stem": "发送序号和确认序号：使用举例中，Seq=79, ACK=43, data = ‘C’与确认序号为80 （对收到‘Ｃ’的确认）分别指什么？",
+    "stem": "主机 A 发送字符 C 之后，主机 B 回送的确认序号和主机 A 随后的确认序号分别是多少？",
     "options": [
       {
         "id": "A",
-        "text": "发送序号和确认序号：使用举例这一页写出了Seq=79, ACK=43, data = ‘C’"
+        "text": "主机 A 发送的报文段序号是 42，确认序号是 79，数据是字符 C。"
       },
       {
         "id": "B",
-        "text": "发送序号和确认序号：使用举例这一页写出了Seq=57, ACK=79, data = ‘C’"
+        "text": "主机 B 回送字符 C 时，发送序号是 79，确认序号是 43。"
       },
       {
         "id": "C",
-        "text": "确认序号为80 （对收到‘Ｃ’的确认）"
+        "text": "主机 A 随后发送不含数据的确认报文段，确认序号是 80。"
       },
       {
         "id": "D",
-        "text": "发送序号和确认序号：使用举例这一页写出了Seq=42, ACK=79, data = ‘C’"
+        "text": "主机 B 回送字符 C 时，确认序号是 42。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "Seq=42, ACK=79, data = ‘C’；Seq=79, ACK=43, data = ‘C’；确认序号为80 （对收到‘Ｃ’的确认）",
-    "quote": "发送序号和确认序号：使用举例"
+    "explanation": "A 用 Seq=42、ACK=79 发送 C。B 用 Seq=79、ACK=43 回送 C。A 最后用 ACK=80 确认收到的 C。",
+    "quote": "Seq=42, ACK=79, data = ‘C’"
   },
   {
     "page": 75,
@@ -2160,105 +2205,81 @@
   },
   {
     "page": 77,
-    "stem": "TCP发送端：事件处理中，事件2：超时:重传包含最小序号的、未确认的报文段重启定时器指的是什么？",
+    "stem": "TCP 发送端收到应用数据后做什么，何时启动定时器，超时后重传哪个报文段？",
     "options": [
       {
         "id": "A",
-        "text": "事件4：超时:重传包含最小序号的、未确认的报文段重启定时器"
+        "text": "收到应用数据时，发送端创建并发送 TCP 报文段。"
       },
       {
         "id": "B",
-        "text": "事件2：超时:重传包含最小序号的、未确认的报文段重启定时器"
+        "text": "若当前没有定时器在运行，发送端启动定时器。"
       },
       {
         "id": "C",
-        "text": "事件1：收到应用数据：创建并发送TCP报文段若当前没有定时器在运行（没有已发送、未确认的报文段），启动定时器"
-      }
-    ],
-    "answers": [
-      "B",
-      "C"
-    ],
-    "explanation": "事件2：超时:重传包含最小序号的、未确认的报文段重启定时器；事件1：收到应用数据：创建并发送TCP报文段若当前没有定时器在运行（没有已发送、未确认的报文段），启动定时器",
-    "quote": "TCP发送端：事件处理"
-  },
-  {
-    "page": 78,
-    "stem": "TCP发送端简化状态机在等待事件时维护哪些序号？",
-    "options": [
-      {
-        "id": "A",
-        "text": "收到确认后更新SendBase"
-      },
-      {
-        "id": "B",
-        "text": "TCP发送端不维护SendBase，只随机选择序号"
-      },
-      {
-        "id": "C",
-        "text": "有数据可发且窗口允许时发送报文段并更新NextSeqNum"
+        "text": "超时时，发送端重传包含最小序号的、未确认的报文段，并重启定时器。"
       },
       {
         "id": "D",
-        "text": "初始时NextSeqNum和SendBase都设为InitialSeqNum"
+        "text": "超时时，发送端重传所有未确认报文段，并且不重启定时器。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "TCP发送端简化状态机初始化NextSeqNum和SendBase，发送后更新下一序号，确认后更新SendBase。",
+    "explanation": "收到 ACK 且确认序号大于基序号时，发送窗口推进；若仍有未确认报文段则重启定时器，否则终止定时器。",
+    "quote": "事件 2 ：超时"
+  },
+  {
+    "page": 78,
+    "stem": "TCP 发送端简化状态机开始时把 NextSeqNum 和 SendBase 设成什么，收到应用数据和超时时分别怎样处理？",
+    "options": [
+      {
+        "id": "A",
+        "text": "初始时 NextSeqNum 和 SendBase 都等于 InitialSeqNum。"
+      },
+      {
+        "id": "B",
+        "text": "收到应用数据后，报文段使用当前 NextSeqNum，然后 NextSeqNum 增加数据长度。"
+      },
+      {
+        "id": "C",
+        "text": "超时时，发送端重传尚未确认且序号最小的报文段，并启动定时器。"
+      },
+      {
+        "id": "D",
+        "text": "收到确认号 y 且 y 大于 SendBase 时，SendBase 保持不变。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "简化状态机初始把 NextSeqNum 和 SendBase 都设为 InitialSeqNum。确认号 y 大于 SendBase 时，SendBase 更新为 y。",
     "quote": "NextSeqNum = InitialSeqNum"
   },
   {
     "page": 79,
-    "stem": "TCP发送端：可能的重传场景中，Seq=92, 8 bytes of data与Seq=100, 20 bytes of data分别指什么？",
+    "stem": "TCP 重传场景中，ACK 丢失后重传的报文段序号是多少，过早超时后又只重传了哪个报文段？",
     "options": [
       {
         "id": "A",
-        "text": "TCP发送端：可能的重传场景这一页写出了Seq=111, 8 bytes of data"
+        "text": "ACK 丢失并重传报文段的场景中，发送和重传的都是 Seq=92、8 bytes 的数据。"
       },
       {
         "id": "B",
-        "text": "TCP发送端：可能的重传场景这一页写出了Seq=92, 8 bytes of data"
+        "text": "过早超时的场景中，只有第一个报文段被重传。"
       },
       {
         "id": "C",
-        "text": "TCP发送端：可能的重传场景这一页写出了Seq=100, 20 bytes of data"
+        "text": "右侧场景中 ACK 丢失，但累计确认 ACK=120 到达后没有发生重传。"
       },
       {
         "id": "D",
-        "text": "TCP发送端：可能的重传场景这一页写出了Seq=120, 15 bytes of data"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "Seq=92, 8 bytes of data；Seq=100, 20 bytes of data；Seq=120, 15 bytes of data",
-    "quote": "Host B"
-  },
-  {
-    "page": 80,
-    "stem": "TCP发送端：可能的重传场景中，如果TCP像GBN一样，重发所有未确认报文，会怎么样？与如果TCP像SR一样，每个报文段使用一个定时器，会怎么样？分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "如果TCP像GBN一样，重发所有未确认报文，会怎么样？"
-      },
-      {
-        "id": "B",
-        "text": "如果TCP像SR一样，每个报文段使用一个定时器，会怎么样？"
-      },
-      {
-        "id": "C",
-        "text": "只使用一个定时器且只重发第一个未确认报文，避免了超时设置过小时重发大量报文段"
-      },
-      {
-        "id": "D",
-        "text": "如果UDP像GBN一样，重发所有未确认报文，会怎么样？"
+        "text": "ACK 丢失的左侧场景中，重传的报文段序号是 100。"
       }
     ],
     "answers": [
@@ -2266,115 +2287,144 @@
       "B",
       "C"
     ],
-    "explanation": "如果TCP像GBN一样，重发所有未确认报文，会怎么样？；如果TCP像SR一样，每个报文段使用一个定时器，会怎么样？；只使用一个定时器且只重发第一个未确认报文，避免了超时设置过小时重发大量报文段",
-    "quote": "思考以下问题："
+    "explanation": "左侧 ACK 丢失后重传 Seq=92。中间过早超时只重传第一个报文段。右侧虽有 ACK 丢失，但后续 ACK=120 到达，因此未重传。",
+    "quote": "ACK 丢失，重传报文段"
   },
   {
-    "page": 81,
-    "stem": "TCP发送端为什么要估计RTT，EstimatedRTT按什么公式更新？",
+    "page": 80,
+    "stem": "TCP 用什么机制减少过早超时和 ACK 丢失造成的不必要重传？",
     "options": [
       {
         "id": "A",
-        "text": "EstimatedRTT = (1-α)*EstimatedRTT + α*SampleRTT，典型取值写作0.125"
+        "text": "TCP 只使用一个定时器且只重发第一个未确认报文，避免超时设置过小时重发大量报文段。"
       },
       {
         "id": "B",
-        "text": "SampleRTT是从发出报文段到收到确认所经过的时间，EstimatedRTT是它的平均值"
+        "text": "TCP 利用累积确认，可以避免重发某些丢失了 ACK 的报文段。"
       },
       {
         "id": "C",
-        "text": "EstimatedRTT直接等于最近一次SampleRTT，不再保留过去的估计"
+        "text": "这两个机制减少了不必要的重传。"
       },
       {
         "id": "D",
-        "text": "超时值太小容易产生不必要的重传，太大则丢包恢复太慢"
+        "text": "TCP 为每个报文段使用一个定时器，超时后重发所有未确认报文段。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "该页说明超时值应大于变化的RTT，并用指数加权移动平均估计EstimatedRTT，公式含有α，典型取值写作0.125。",
-    "quote": "EstimatedRTT = (1-α)*EstimatedRTT + α*SampleRTT"
+    "explanation": "本页说明 TCP 用单一定时器、只重发第一个未确认报文，以及累积确认，减少不必要重传。",
+    "quote": "只使用一个定时器且只重发第一个未确认报文"
   },
   {
-    "page": 82,
-    "stem": "DevRTT和TimeoutInterval分别按什么公式计算？",
+    "page": 81,
+    "stem": "TCP 为何要设置合理的超时值，EstimatedRTT 怎样用 SampleRTT 更新，典型系数是多少？",
     "options": [
       {
         "id": "A",
-        "text": "TimeoutInterval = EstimatedRTT + 4*DevRTT"
+        "text": "超时值太小容易产生不必要的重传，超时值太大则丢包恢复的时间太长。"
       },
       {
         "id": "B",
-        "text": "TimeoutInterval只等于EstimatedRTT，不再加上偏差"
+        "text": "SampleRTT 是从发出某个报文段到收到其确认报文段之间经过的时间。"
       },
       {
         "id": "C",
-        "text": "安全距离的大小与RTT的波动幅度有关，典型取值写作0.25"
+        "text": "EstimatedRTT 等于 (1-α) 乘以原来的 EstimatedRTT，再加上 α 乘以 SampleRTT，典型地该系数等于 0.125。"
       },
       {
         "id": "D",
-        "text": "DevRTT = (1-β)*DevRTT + β*|SampleRTT-EstimatedRTT|"
+        "text": "EstimatedRTT 直接等于最新的 SampleRTT，并且不保留过去的估计。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "该页用β估计SampleRTT与EstimatedRTT的偏差，并把超时值设为EstimatedRTT加4倍DevRTT，典型取值写作0.25。",
+    "explanation": "超时值应大于 RTT，但 RTT 会变化。平均 RTT 用指数加权移动平均估计，典型系数是 0.125。",
+    "quote": "EstimatedRTT = (1- α)*EstimatedRTT + α*SampleRTT"
+  },
+  {
+    "page": 82,
+    "stem": "TCP 的 DevRTT 和 TimeoutInterval 分别按什么公式计算，典型的偏差系数是多少？",
+    "options": [
+      {
+        "id": "A",
+        "text": "DevRTT 等于 (1-β) 乘以原来的 DevRTT，再加上 β 乘以 SampleRTT 与 EstimatedRTT 差值的绝对值。"
+      },
+      {
+        "id": "B",
+        "text": "典型地，该偏差系数等于 0.25。"
+      },
+      {
+        "id": "C",
+        "text": "TimeoutInterval = EstimatedRTT + 4*DevRTT。"
+      },
+      {
+        "id": "D",
+        "text": "TimeoutInterval 等于 EstimatedRTT，不再加上偏差的安全距离。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "瞬时 RTT 与平均 RTT 偏差大时，要在 EstimatedRTT 上加安全距离。超时值是 EstimatedRTT 加 4 倍 DevRTT。",
     "quote": "TimeoutInterval = EstimatedRTT + 4*DevRTT"
   },
   {
     "page": 83,
-    "stem": "TCP发送端优化1：如何设置超时值 - TCP确认的二义性中，TCP确认的二义性问题与重传的TCP报文段使用与原报文段相同的序号分别指什么？",
+    "stem": "TCP 重传报文段使用与原报文段相同的序号后，发送端收到确认时会遇到什么问题，怎样处理 SampleRTT？",
     "options": [
       {
         "id": "A",
-        "text": "UDP确认的二义性问题"
+        "text": "重传的 TCP 报文段使用与原报文段相同的序号，发送端收到确认后无法得知是对哪个报文段进行的确认。"
       },
       {
         "id": "B",
-        "text": "TCP确认的二义性问题"
+        "text": "对重传报文段测量的 SampleRTT 可能不准确。"
       },
       {
         "id": "C",
-        "text": "重传的TCP报文段使用与原报文段相同的序号"
+        "text": "解决方法是忽略有二义性的确认，只对一次发送成功的报文段测量 SampleRTT，重传时停止测量。"
       },
       {
         "id": "D",
-        "text": "发送端收到确认后 ，无法得知是对哪个报文段进行的确认"
+        "text": "重传报文段使用新的序号，因此确认没有二义性。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "TCP确认的二义性问题；重传的TCP报文段使用与原报文段相同的序号；发送端收到确认后 ，无法得知是对哪个报文段进行的确认",
-    "quote": "TCP发送端优化1：如何设置超时值 - TCP确认的二义性"
+    "explanation": "解决方法是忽略有二义性的确认，只对一次发送成功的报文段测量 SampleRTT。TCP 重传一个段时停止测量 SampleRTT。",
+    "quote": "重传的TCP报文段使用与原报文段相同的序号"
   },
   {
     "page": 84,
-    "stem": "TCP发送端优化1：如何设置超时值 - 定时器补偿中，效果：若连续发生超时事件，超时值呈指数增长（至一个设定的上限值）指的是什么？",
+    "stem": "定时器补偿策略在每次重传报文段时怎样调整超时值，连续超时会有什么效果？",
     "options": [
       {
         "id": "A",
-        "text": "若简单忽略重传报文段（不更新EstimtedRTT），则超时值也不会更新，超时设置过小的问题没有解决"
+        "text": "简单忽略重传报文段时，EstimatedRTT 和超时值都不更新。"
       },
       {
         "id": "B",
-        "text": "发送方每重传一个报文段，就直接将超时值增大一倍（不依赖于RTT的更新）"
+        "text": "发送方每重传一个报文段，就直接将超时值增大一倍。"
       },
       {
         "id": "C",
-        "text": "效果：若连续发生超时事件，超时值呈指数增长（至一个设定的上限值）"
+        "text": "若连续发生超时事件，超时值呈指数增长，直到一个设定的上限值。"
       },
       {
         "id": "D",
-        "text": "接收方每重传一个报文段，就直接将超时值增大一倍（不依赖于RTT的更新）"
+        "text": "发送方每重传一个报文段，就把超时值减半。"
       }
     ],
     "answers": [
@@ -2382,90 +2432,95 @@
       "B",
       "C"
     ],
-    "explanation": "若简单忽略重传报文段（不更新EstimtedRTT），则超时值也不会更新，超时设置过小的问题没有解决；发送方每重传一个报文段，就直接将超时值增大一倍（不依赖于RTT的更新）；效果：若连续发生超时事件，超时值呈指数增长（至一个设定的上限值）",
-    "quote": "简单忽略重传报文段的问题："
+    "explanation": "只忽略重传段而不更新超时值，无法解决超时设置过小的问题。补偿策略不依赖 RTT 更新，每次重传把超时值加倍。",
+    "quote": "发送方每重传一个报文段，就直接将超时值增大一倍（不依赖于RTT的更新）"
   },
   {
     "page": 85,
-    "stem": "TCP发送端优化1：如何设置超时值 - Karn算法中，Karn算法结合使用RTT估计值和定时器补偿策略确定超时值：指的是什么？",
+    "stem": "Karn 算法在发生超时以及某个报文段没有重传就被确认时，分别怎样确定超时值？",
     "options": [
       {
         "id": "A",
-        "text": "若发生超时，每次重传时对定时器进行补偿（超时值加倍），直到成功传输一个报文段为止"
+        "text": "Karn 算法使用 EstimatedRTT 估计初始的超时值。"
       },
       {
         "id": "B",
-        "text": "若收到上层应用数据、或某个报文段没有重传就被确认了，用最近的EstimatedRTT估计超时值"
+        "text": "若发生超时，每次重传时对定时器进行补偿，超时值加倍，直到成功传输一个报文段为止。"
       },
       {
         "id": "C",
-        "text": "若发生超时，每次重传时对定时器进行补偿（超时值加倍），直到成功传输两个报文段为止"
+        "text": "若收到上层应用数据，或某个报文段没有重传就被确认了，用最近的 EstimatedRTT 估计超时值。"
       },
       {
         "id": "D",
-        "text": "Karn算法结合使用RTT估计值和定时器补偿策略确定超时值："
+        "text": "发生超时后，Karn 算法继续使用原来的超时值，直到连续成功传输两个报文段。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "Karn算法结合使用RTT估计值和定时器补偿策略确定超时值：；若发生超时，每次重传时对定时器进行补偿（超时值加倍），直到成功传输一个报文段为止；若收到上层应用数据、或某个报文段没有重传就被确认了，用最近的EstimatedRTT估计超时值",
-    "quote": "Karn算法结合使用RTT估计值和定时器补偿策略确定超时值："
+    "explanation": "Karn 算法结合 RTT 估计和定时器补偿。超时后加倍补偿，直到成功传输一个报文段。",
+    "quote": "Karn 算法结合使用 RTT 估计值和定时器补偿策略确定超时值"
   },
   {
     "page": 86,
-    "stem": "TCP发送端优化2：快速重传中，快速重传:所谓快速重传，就是在定时器到期前重发丢失的报文段指的是什么？",
+    "stem": "TCP 快速重传在收到多少个对同一序号的重复确认后，于定时器到期前重发丢失的报文段？",
     "options": [
       {
         "id": "A",
-        "text": "TCP协议规定：当发送方收到对同一序号的5次重复确认时，立即重发包含该序号的报文段XHost BHost ASeq=92, 8 bytes of dataACK=100timeout"
+        "text": "快速重传是在定时器到期前重发丢失的报文段。"
       },
       {
         "id": "B",
-        "text": "TCP协议规定：当发送方收到对同一序号的3次重复确认时，立即重发包含该序号的报文段XHost BHost ASeq=92, 8 bytes of dataACK=100timeout"
+        "text": "当发送方收到对同一序号的 3 次重复确认时，立即重发包含该序号的报文段。"
       },
       {
         "id": "C",
-        "text": "快速重传:所谓快速重传，就是在定时器到期前重发丢失的报文段"
-      }
-    ],
-    "answers": [
-      "B",
-      "C"
-    ],
-    "explanation": "TCP协议规定：当发送方收到对同一序号的3次重复确认时，立即重发包含该序号的报文段XHost BHost ASeq=92, 8 bytes of dataACK=100timeout；快速重传:所谓快速重传，就是在定时器到期前重发丢失的报文段",
-    "quote": "TCP发送端优化2：快速重传"
-  },
-  {
-    "page": 87,
-    "stem": "TCP发送端优化2：快速重传算法中，if (y > SendBase) { //收到更新的确认号与SendBase = y分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "eevnt: ACK received, with ACK field value of y"
-      },
-      {
-        "id": "B",
-        "text": "TCP发送端优化2：快速重传算法这一页写出了event: ACK received, with ACK field value of y"
-      },
-      {
-        "id": "C",
-        "text": "if (y > SendBase) { //收到更新的确认号"
+        "text": "图中丢失的是 Seq=100 的报文段，接收方随后重复返回 ACK=100。"
       },
       {
         "id": "D",
-        "text": "TCP发送端优化2：快速重传算法这一页写出了SendBase = y"
+        "text": "TCP 规定收到 5 次重复确认后才重发丢失的报文段。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "event: ACK received, with ACK field value of y；if (y > SendBase) { //收到更新的确认号；SendBase = y",
-    "quote": "event: ACK received, with ACK field value of y"
+    "explanation": "仅靠超时恢复太慢。发送方可利用重复 ACK 检测丢包，并在收到 3 次对同一序号的重复确认后立即重发。",
+    "quote": "所谓快速重传，就是在定时器到期前重发丢失的报文段"
+  },
+  {
+    "page": 87,
+    "stem": "快速重传算法在确认号 y 大于 SendBase，以及对 y 的重复确认计数达到 3 时分别做什么？",
+    "options": [
+      {
+        "id": "A",
+        "text": "若 y 大于 SendBase，发送端把 SendBase 更新为 y。"
+      },
+      {
+        "id": "B",
+        "text": "若此时仍有尚未确认的报文段，发送端启动定时器。"
+      },
+      {
+        "id": "C",
+        "text": "若收到重复序号的 ACK，发送端累计对 y 的重复确认次数，计数为 3 时重发序号为 y 的报文段。"
+      },
+      {
+        "id": "D",
+        "text": "确认号 y 大于 SendBase 时，发送端立即重发序号为 y 的报文段，并且不更新 SendBase。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "更新的确认号推进 SendBase。否则累计重复 ACK，计数达到 3 时快速重传序号为 y 的报文段。",
+    "quote": "if (y > SendBase) { // 收到更新的确认号"
   },
   {
     "page": 88,
@@ -2498,110 +2553,110 @@
   },
   {
     "page": 89,
-    "stem": "TCP的接收端中，接收方至少每隔一个报文段使用正常方式进行确认与为减小通信量，TCP允许接收端推迟确认：分别指什么？",
+    "stem": "TCP 允许接收端推迟确认时，推迟时间最多多久，接收方至少每隔多少报文段正常确认一次？",
     "options": [
       {
         "id": "A",
-        "text": "接收端可以在收到若干个报文段后，发送一个累积确认的报文段（类似GBN）"
+        "text": "为减小通信量，接收端可以在收到若干个报文段后发送一个累积确认的报文段。"
       },
       {
         "id": "B",
-        "text": "接收方至少每隔一个报文段使用正常方式进行确认"
+        "text": "推迟确认的时间最多为 500 ms。"
       },
       {
         "id": "C",
-        "text": "为减小通信量，UDP允许接收端推迟确认："
+        "text": "接收方至少每隔一个报文段使用正常方式进行确认。"
       },
       {
         "id": "D",
-        "text": "为减小通信量，TCP允许接收端推迟确认："
+        "text": "推迟确认的时间最多为 5 s，接收方可以一直推迟确认而不必正常确认。"
       }
     ],
     "answers": [
       "A",
       "B",
-      "D"
+      "C"
     ],
-    "explanation": "为减小通信量，TCP允许接收端推迟确认：；接收端可以在收到若干个报文段后，发送一个累积确认的报文段（类似GBN）；接收方至少每隔一个报文段使用正常方式进行确认",
-    "quote": "理论上，接收端只需区分两种情况："
+    "explanation": "理论上，收到期望报文段时发送更新确认，其他情况重复当前确认序号。推迟太大会导致不必要重传，并使 RTT 估计不准。",
+    "quote": "推迟确认的时间最多为 500ms"
   },
   {
     "page": 90,
-    "stem": "TCP接收端的事件和处理中，收到一个失序的报文段（序号大于期待的序号）：检测到序号间隙指的是什么？",
+    "stem": "TCP 接收端收到失序报文段，以及收到填补间隙的报文段时，分别立即采取什么动作？",
     "options": [
       {
         "id": "A",
-        "text": "立即发送确认；若报文段始于间隙的低端，更新确认序号（推进发送窗口）"
+        "text": "收到失序报文段并检测到序号间隙时，接收端立即发送确认，重复当前的确认序号。"
       },
       {
         "id": "B",
-        "text": "推迟发送确认，在515ms时间内若无下一个报文段到来，发送确认"
+        "text": "收到部分或全部填充间隙的报文段时，接收端立即发送确认。"
       },
       {
         "id": "C",
-        "text": "收到一个失序的报文段（序号大于期待的序号）：检测到序号间隙"
+        "text": "若该报文段始于间隙的低端，接收端更新确认序号，推进发送窗口。"
       },
       {
         "id": "D",
-        "text": "推迟发送确认，在500ms时间内若无下一个报文段到来，发送确认"
+        "text": "收到失序报文段时，接收端推迟 500 ms 后再确认，并且不重复当前确认序号。"
       }
     ],
     "answers": [
       "A",
-      "C",
-      "D"
+      "B",
+      "C"
     ],
-    "explanation": "推迟发送确认，在500ms时间内若无下一个报文段到来，发送确认；立即发送确认；若报文段始于间隙的低端，更新确认序号（推进发送窗口）；收到一个失序的报文段（序号大于期待的序号）：检测到序号间隙",
-    "quote": "TCP接收端的事件和处理"
+    "explanation": "期望报文段且前序都已确认时，可推迟确认，500 ms 内若无下一报文段到来再发送确认。前一个报文段被推迟确认时，立即确认以便估计 RTT。",
+    "quote": "收到一个失序的报文段（序号大于期待的序号）：检测到序号间隙"
   },
   {
     "page": 91,
-    "stem": "TCP使用GBN还是SR？中，超时后重传从基序号开始的所有分组以及对失序报文段发送重复ACK分别指什么？",
+    "stem": "与 Go-Back-N 相比，TCP 接收方是否缓存失序报文段，发送方超时后重传哪些报文段？",
     "options": [
       {
         "id": "A",
-        "text": "超时后重传从基序号开始的部分分组"
+        "text": "Go-Back-N 接收方不缓存失序的分组，发送方超时后重传从基序号开始的所有分组。"
       },
       {
         "id": "B",
-        "text": "超时后重传从基序号开始的所有分组"
+        "text": "TCP 接收方缓存失序的报文段，并对失序报文段发送重复 ACK。"
       },
       {
         "id": "C",
-        "text": "对失序报文段发送重复ACK"
+        "text": "TCP 发送方超时后仅重传最早未确认的报文段。"
       },
       {
         "id": "D",
-        "text": "超时后仅重传最早未确认的报文段"
+        "text": "TCP 接收方不缓存失序报文段，发送方超时后重传从基序号开始的所有报文段。"
       }
     ],
     "answers": [
+      "A",
       "B",
-      "C",
-      "D"
+      "C"
     ],
-    "explanation": "超时后重传从基序号开始的所有分组；对失序报文段发送重复ACK；超时后仅重传最早未确认的报文段",
-    "quote": "Go-Back-N"
+    "explanation": "TCP 接收方使用累积确认，并优化了推迟确认。发送方还增加了快速重传，并动态估计超时阈值。",
+    "quote": "TCP 接收方：缓存失序的报文段"
   },
   {
     "page": 92,
-    "stem": "TCP使用GBN还是SR？中，单独确认每个正确收到的分组以及对失序报文发送重复ACK分别指什么？",
+    "stem": "与 SR 相比，TCP 的确认方式和定时器使用有哪些不同？",
     "options": [
       {
         "id": "A",
-        "text": "单独确认每个正确收到的分组"
+        "text": "SR 接收方单独确认每个正确收到的分组，发送方每个分组使用一个定时器。"
       },
       {
         "id": "B",
-        "text": "对失序报文发送重复ACK"
+        "text": "TCP 接收方采用累计确认，并对失序报文发送重复 ACK。"
       },
       {
         "id": "C",
-        "text": "只对最早未确认的报文段使用一个定时器"
+        "text": "TCP 发送方只对最早未确认的报文段使用一个定时器，并重传第一个未被确认分组。"
       },
       {
         "id": "D",
-        "text": "单独确认每个错误收到的分组"
+        "text": "TCP 接收方单独确认每个正确收到的分组，发送方为每个报文段维护一个定时器。"
       }
     ],
     "answers": [
@@ -2609,115 +2664,28 @@
       "B",
       "C"
     ],
-    "explanation": "单独确认每个正确收到的分组；对失序报文发送重复ACK；只对最早未确认的报文段使用一个定时器",
-    "quote": "SR"
+    "explanation": "SR 仅重传未被确认的分组。TCP 与 SR 一样会缓存失序分组，但确认和定时器用法不同，并且增加了快速重传和动态超时估计。",
+    "quote": "SR 接收方：单独确认每个正确收到的分组"
   },
   {
     "page": 93,
-    "stem": "TCP使用GBN还是SR？中，SACK选项中给出非连续数据块的上下边界与最新TCP修改意见[RFC2018]也可以使用选择确认分别指什么？",
+    "stem": "修改的 TCP 按 RFC2018 使用选择确认时，SACK 选项给出什么信息，发送方重传哪些数据？",
     "options": [
       {
         "id": "A",
-        "text": "SACK选项中给出非连续数据块的上下边界"
+        "text": "最新 TCP 修改意见 RFC2018 也可以使用选择确认。"
       },
       {
         "id": "B",
-        "text": "最新TCP修改意见[RFC2018]也可以使用选择确认"
+        "text": "SACK 选项中给出非连续数据块的上下边界。"
       },
       {
         "id": "C",
-        "text": "最新TCP修改意见[RFC2033]也可以使用选择确认"
+        "text": "修改的 TCP 发送方仅重传接收方缺失的数据。"
       },
       {
         "id": "D",
-        "text": "修改的TCP [RFC2018]"
-      }
-    ],
-    "answers": [
-      "A",
-      "B",
-      "D"
-    ],
-    "explanation": "最新TCP修改意见[RFC2018]也可以使用选择确认；修改的TCP [RFC2018]；SACK选项中给出非连续数据块的上下边界",
-    "quote": "TCP使用GBN还是SR？"
-  },
-  {
-    "page": 94,
-    "stem": "TCP结合了GBN和SR的优点中，TCP在重传开销方面要优于GBN 和 SR与TCP的差错恢复机制可以看成是GBN和SR的混合体：分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "TCP在重传开销方面要优于GBN 和 SR！"
-      },
-      {
-        "id": "B",
-        "text": "UDP的差错恢复机制可以看成是GBN和SR的混合体："
-      },
-      {
-        "id": "C",
-        "text": "TCP的差错恢复机制可以看成是GBN和SR的混合体："
-      },
-      {
-        "id": "D",
-        "text": "定时器的使用：与GBN类似，只对最早未确认的报文段使用一个定时器"
-      }
-    ],
-    "answers": [
-      "A",
-      "C",
-      "D"
-    ],
-    "explanation": "TCP的差错恢复机制可以看成是GBN和SR的混合体：；定时器的使用：与GBN类似，只对最早未确认的报文段使用一个定时器；TCP在重传开销方面要优于GBN 和 SR！",
-    "quote": "TCP的差错恢复机制可以看成是GBN和SR的混合体："
-  },
-  {
-    "page": 95,
-    "stem": "TCP可靠性小结中，只对最早未确认的报文段使用一个重传定时器以及超时后只重传包含最小序号的、未确认的报文段分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "只对最早未确认的报文段使用两个重传定时器"
-      },
-      {
-        "id": "B",
-        "text": "只对最早未确认的报文段使用一个重传定时器"
-      },
-      {
-        "id": "C",
-        "text": "超时后只重传包含最小序号的、未确认的报文段"
-      },
-      {
-        "id": "D",
-        "text": "以上措施可大量减少因ACK丢失、定时器过早超时引起的重传"
-      }
-    ],
-    "answers": [
-      "B",
-      "C",
-      "D"
-    ],
-    "explanation": "只对最早未确认的报文段使用一个重传定时器；超时后只重传包含最小序号的、未确认的报文段；以上措施可大量减少因ACK丢失、定时器过早超时引起的重传",
-    "quote": "TCP可靠传输的设计要点："
-  },
-  {
-    "page": 96,
-    "stem": "总结中，教材：3.4，3.5.3，3.5.4与有错且丢包信道：rdt 3.0分别指什么？",
-    "options": [
-      {
-        "id": "A",
-        "text": "有错但不丢包信道：rdt 2.0，rdt 2.1，rdt 2.2"
-      },
-      {
-        "id": "B",
-        "text": "教材：3.4，3.5.3，3.5.4"
-      },
-      {
-        "id": "C",
-        "text": "有错且丢包信道：rdt 3.0"
-      },
-      {
-        "id": "D",
-        "text": "有错但不丢包信道：rdt 10，rdt 2.1，rdt 2.2"
+        "text": "修改的 TCP 仍采用累计确认，超时后重传第一个未被确认分组的全部后续数据。"
       }
     ],
     "answers": [
@@ -2725,7 +2693,94 @@
       "B",
       "C"
     ],
-    "explanation": "有错但不丢包信道：rdt 2.0，rdt 2.1，rdt 2.2；教材：3.4，3.5.3，3.5.4；有错且丢包信道：rdt 3.0",
-    "quote": "一般的可靠性方案"
+    "explanation": "普通 TCP 重传第一个未被确认分组。修改的 TCP 仍缓存失序分组、使用一个定时器、快速重传和动态超时估计，但只重传缺失数据。",
+    "quote": "SACK 选项中给出非连续数据块的上下边界"
+  },
+  {
+    "page": 94,
+    "stem": "TCP 的差错恢复为何可看成 GBN 和 SR 的混合体，定时器使用和超时重传分别更接近哪一种？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP 的差错恢复机制可以看成是 GBN 和 SR 的混合体。"
+      },
+      {
+        "id": "B",
+        "text": "定时器的使用与 GBN 类似，只对最早未确认的报文段使用一个定时器。"
+      },
+      {
+        "id": "C",
+        "text": "超时重传与 SR 类似，只重传部分数据。"
+      },
+      {
+        "id": "D",
+        "text": "TCP 在重传开销方面差于 GBN 和 SR。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "TCP 结合了 GBN 的单一定时器和 SR 的部分重传，并且在重传开销方面要优于 GBN 和 SR。",
+    "quote": "TCP 的差错恢复机制可以看成是 GBN 和 SR 的混合体"
+  },
+  {
+    "page": 95,
+    "stem": "TCP 可靠传输超时后只重传哪个报文段，这些措施减少了哪类重传？",
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP 只对最早未确认的报文段使用一个重传定时器。"
+      },
+      {
+        "id": "B",
+        "text": "超时后只重传包含最小序号的、未确认的报文段。"
+      },
+      {
+        "id": "C",
+        "text": "这些措施可大量减少因 ACK 丢失、定时器过早超时引起的重传。"
+      },
+      {
+        "id": "D",
+        "text": "TCP 超时后重传所有未确认报文段，因此会增加因 ACK 丢失引起的重传。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "小结还列出流水式发送、缓存失序报文、累积确认、基于 RTT 估计超时并补偿、不对重传段测 RTT、不连续使用推迟确认，以及收到 3 次重复确认后重发。",
+    "quote": "超时后只重传包含最小序号的、未确认的报文段"
+  },
+  {
+    "page": 96,
+    "stem": "本讲总结把有错但不丢包、有错且丢包信道分别对应到哪些协议，性能优化包括哪些算法？",
+    "options": [
+      {
+        "id": "A",
+        "text": "有错但不丢包信道对应 rdt 2.0、rdt 2.1 和 rdt 2.2。"
+      },
+      {
+        "id": "B",
+        "text": "有错且丢包信道对应 rdt 3.0。"
+      },
+      {
+        "id": "C",
+        "text": "一般可靠性方案的性能优化包括流水线传输、回退 N 算法和选择重传算法。"
+      },
+      {
+        "id": "D",
+        "text": "有错且丢包信道对应 rdt 1.0，本讲教材范围只有第 3.4 节。"
+      }
+    ],
+    "answers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "总结还包括完美信道 rdt 1.0、TCP 发送端和接收端，以及教材 3.4、3.5.3、3.5.4。",
+    "quote": "有错且丢包信道：rdt 3.0"
   }
 ]
